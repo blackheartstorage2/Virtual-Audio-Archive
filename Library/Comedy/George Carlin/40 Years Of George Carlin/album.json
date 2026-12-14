@@ -1,0 +1,54 @@
+{
+  "category": "Comedy",
+  "artist": "George Carlin",
+  "title": "40 Years Of George Carlin",
+  "audio_source": "OpenDrive",
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "total_duration_seconds": 3305.639,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Track 1.mp3",
+      "title": "Track 1",
+      "duration_seconds": 859.167347,
+      "streaming_url": "https://od.lk/s/NjhfMTY5MjA0Mzc4X0NCaTBL/01%20Track%201.mp3"
+    },
+    {
+      "number": 2,
+      "filename": "02 Track 2.mp3",
+      "title": "Track 2",
+      "duration_seconds": 385.776327,
+      "streaming_url": "https://od.lk/s/NjhfMTY5MjA0Mzc1X2xBT2pn/02%20Track%202.mp3"
+    },
+    {
+      "number": 3,
+      "filename": "03 Track 3.mp3",
+      "title": "Track 3",
+      "duration_seconds": 222.171429,
+      "streaming_url": "https://od.lk/s/NjhfMTY5MjA0Mzc3X2Zxck9Z/03%20Track%203.mp3"
+    },
+    {
+      "number": 4,
+      "filename": "04 Track 4.mp3",
+      "title": "Track 4",
+      "duration_seconds": 430.106122,
+      "streaming_url": "https://od.lk/s/NjhfMTY5MjA0Mzc2X1pUOGY0/04%20Track%204.mp3"
+    },
+    {
+      "number": 5,
+      "filename": "05 Track 5.mp3",
+      "title": "Track 5",
+      "duration_seconds": 625.031837,
+      "streaming_url": "https://od.lk/s/NjhfMTY5MjA0Mzc5X2t6Q3lR/05%20Track%205.mp3"
+    },
+    {
+      "number": 6,
+      "filename": "06 Track 6.mp3",
+      "title": "Track 6",
+      "duration_seconds": 783.386122,
+      "streaming_url": "https://od.lk/s/NjhfMTY5MjA0MzgwX0t4ZlRm/06%20Track%206.mp3"
+    }
+  ]
+}
