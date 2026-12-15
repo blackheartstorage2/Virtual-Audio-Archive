@@ -50,5 +50,10 @@
       "duration_seconds": 783.386122,
       "streaming_url": "https://od.lk/s/NjhfMTY5MjA0MzgwX0t4ZlRm/06%20Track%206.mp3"
     }
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpeg",
+    "Artwork/02.jpeg"
   ]
 }
