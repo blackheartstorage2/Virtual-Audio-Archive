@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compact Disc Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="player-layout">
+    <main class="player">
+    <header class="brand">
+      <span>COMPACT DISC PLAYER</span>
+      <span class="model">CD-9000</span>
+    </header>
+
+    <section class="display">
+      <div class="lcd">
+        <div class="lcd-top">
+          <span id="status">POWER OFF</span>
+          <span>COMPACT DISC DIGITAL AUDIO</span>
+        </div>
+        <div class="lcd-main">
+          <div class="track-display">
+            <small>TRACK</small>
+            <span id="track-number">--</span>
+          </div>
+          <div class="time-display">
+          <small>TIME</small>
+          <span id="time">--:--</span>
+          <button id="time-mode" class="time-mode">REMAIN</button>
+</div>
+        </div>
+        <div class="lcd-bottom">
+          <span id="disc-status">NO DISC</span>
+          <span id="play-status">■ STOP</span>
+        </div>
+      </div>
+    </section>
+
+   
+     <section class="controls">
+      <button id="power" class="control power">POWER</button>
+      <button id="load" class="control" disabled>LOAD</button>
+      <button id="previous" class="control" disabled>|◀</button>
+      <button id="rewind" class="control" disabled>◀◀</button>
+      <button id="play" class="control play" disabled>▶</button>
+      <button id="pause" class="control" disabled>Ⅱ</button>
+      <button id="stop" class="control" disabled>■</button>
+      <button id="forward" class="control" disabled>▶▶</button>
+      <button id="next" class="control" disabled>▶|</button>
+      <button id="eject" class="control eject" disabled>EJECT</button>
+    </section>
+ <section class="mechanism">
+      <div class="tray" id="tray">
+        <div class="tray-inner">
+          <div class="disc" id="disc">
+            <div class="disc-label">
+              <span>COMPACT</span>
+              <strong>DISC</strong>
+              <span> DIGITAL AUDIO</span>
+            </div>
+            <div class="disc-hole"></div>
+          </div>
+          <span class="tray-message" id="tray-message">DISC TRAY</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>STEREO DIGITAL AUDIO</span>
+      <span>44.1 kHz / 16 BIT</span>
+    </footer>
+  </main>
+
+  <div class="library-overlay" id="library-overlay" hidden>
+    <section class="library-window">
+      <header class="library-titlebar">
+        <span>SELECT ALBUM</span>
+        <button id="library-close" aria-label="Close">X</button>
+      </header>
+
+      <div class="library-content">
+        <div class="library-location">
+          <span>Location:</span>
+          <span id="library-path">Virtual Audio Archive</span>
+        </div>
+
+        <div class="library-toolbar">
+          <button id="library-back" disabled>⬆ UP</button>
+          <span>Folders and albums</span>
+        </div>
+
+        <div class="library-list" id="library-list">
+        </div>
+
+        <div class="library-selection" id="library-selection">
+          No album selected
+        </div>
+
+        <div class="library-actions">
+          <button id="library-cancel">CANCEL</button>
+          <button id="library-open" disabled>OPEN</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  
+  <section class="artwork-panel" id="artwork-panel">
+    <header class="artwork-header">
+      <span>ALBUM ARTWORK</span>
+      <span id="artwork-page">NO ALBUM SELECTED</span>
+    </header>
+
+    <div class="artwork-display" id="artwork-display">
+      <span class="artwork-placeholder">
+        NO ARTWORK LOADED
+      </span>
+      <img id="artwork-image" alt="Album artwork" hidden>
+    </div>
+
+    <div class="artwork-controls">
+      <button id="artwork-previous" disabled>◀ PREV</button>
+      <button id="artwork-zoom-out" disabled>−</button>
+      <button id="artwork-zoom-in" disabled>+</button>
+      <button id="artwork-next" disabled>NEXT ▶</button>
+    </div>
+  </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
