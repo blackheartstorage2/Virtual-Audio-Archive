@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Abraham!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 311.771,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Abraham! [_SBjRx2OBI4].mp3",
+      "title": "Marx Brothers - Abraham! [_SBjRx2OBI4]",
+      "duration_seconds": 311.771429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNTE4X1FXWU9T?inline=1"
+    }
+  ],
+  "artwork": []
+}

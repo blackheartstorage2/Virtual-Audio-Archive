@@ -1,0 +1,61 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1968 - Smothers Brothers Comedy Hour",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1121.261,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Smothers Brothers Comedy Hour - 01 - Morons.mp3",
+      "title": "Morons",
+      "duration_seconds": 58.025938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDUyX0t5UFY1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Smothers Brothers Comedy Hour - 02 - Troubador Song.mp3",
+      "title": "Troubador Song",
+      "duration_seconds": 468.540189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDUzXzZ5UzRq?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Smothers Brothers Comedy Hour - 03 - Smart Juice.mp3",
+      "title": "Smart Juice",
+      "duration_seconds": 57.007125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDUxX1E0YUxk?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Smothers Brothers Comedy Hour - 08 - Caught In The Draft.mp3",
+      "title": "Caught In The Draft",
+      "duration_seconds": 60.032813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDU0XzZaN3Jn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Smothers Brothers Comedy Hour - 10 - Spread Of Democracy.mp3",
+      "title": "Spread Of Democracy",
+      "duration_seconds": 111.6765,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDU1X05pVHFB?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Smothers Brothers Comedy Hour - 12 - Controversial Material.mp3",
+      "title": "Controversial Material",
+      "duration_seconds": 365.978756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDU2X0NTQ0d1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

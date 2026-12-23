@@ -1,0 +1,164 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "21st Century Yoopers In Space Disc 1 by Da Yoopers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3758.064,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Commodore Sandy.mp3",
+      "title": "- Commodore Sandy",
+      "duration_seconds": 74.016,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTM0X2tHbkxq?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Blast Off.mp3",
+      "title": "- Blast Off",
+      "duration_seconds": 67.968,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTMzX2VQeUEx?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - 21st Century Yoopers In Space.mp3",
+      "title": "- 21st Century Yoopers In Space",
+      "duration_seconds": 182.904,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTM3X2tTelNP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Yooper Love Song.mp3",
+      "title": "- Yooper Love Song",
+      "duration_seconds": 148.512,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTM1X1FiY1lW?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Got My Sisu Working.mp3",
+      "title": "- Got My Sisu Working",
+      "duration_seconds": 182.928,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTQyX0VIcEV1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Bathroom 13 & A Turd.mp3",
+      "title": "- Bathroom 13 & A Turd",
+      "duration_seconds": 177.144,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTQzX1J2bzRH?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Logging Queen.mp3",
+      "title": "- Logging Queen",
+      "duration_seconds": 134.688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTQ3X3NNbFJh?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Designated Driver's Drunk.mp3",
+      "title": "- Designated Driver's Drunk",
+      "duration_seconds": 226.056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTUwX0VHWmxP?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Coming For Our Water.mp3",
+      "title": "- Coming For Our Water",
+      "duration_seconds": 153.312,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTU0X1R4TmZn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Boris Attacks.mp3",
+      "title": "- Boris Attacks",
+      "duration_seconds": 190.776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTU2X3pTRHo5?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - It's Cold.mp3",
+      "title": "- It's Cold",
+      "duration_seconds": 254.592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTU3X1VGZHpl?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Biker's Polka.mp3",
+      "title": "- Biker's Polka",
+      "duration_seconds": 150.696,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTYyXzVnUzFm?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - No Black Bloomers.mp3",
+      "title": "- No Black Bloomers",
+      "duration_seconds": 146.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTYzX2VwbEJQ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Yooper Rocket Boy.mp3",
+      "title": "- Yooper Rocket Boy",
+      "duration_seconds": 159.408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTY2XzdEMlpr?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Shore Leave Canceled.mp3",
+      "title": "- Shore Leave Canceled",
+      "duration_seconds": 59.976,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTcxX0U1NzFU?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - I Taught It Was A Buck.mp3",
+      "title": "- I Taught It Was A Buck",
+      "duration_seconds": 255.768,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTcyX0M0dUZF?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Your Bum Has Bad Breath.mp3",
+      "title": "- Your Bum Has Bad Breath",
+      "duration_seconds": 134.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTczX2h6MURV?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Tough Negaunee Girl.mp3",
+      "title": "- Tough Negaunee Girl",
+      "duration_seconds": 181.68,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTc1X3FjUERn?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Secret Agent Harold.mp3",
+      "title": "- Secret Agent Harold",
+      "duration_seconds": 410.832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTc2X0JiRkRy?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Nimrod Nation.mp3",
+      "title": "- Nimrod Nation",
+      "duration_seconds": 136.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTc4X3NTMEVy?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Snow Day.mp3",
+      "title": "- Snow Day",
+      "duration_seconds": 131.016,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTgyX1AxMkFL?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 - I Love My Stupid Job.mp3",
+      "title": "- I Love My Stupid Job",
+      "duration_seconds": 198.384,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTg2XzNaNXU4?inline=1"
+    }
+  ],
+  "artwork": []
+}

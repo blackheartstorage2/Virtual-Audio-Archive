@@ -1,0 +1,131 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "The Lenny Bruce Originals Vol 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3685.184,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Interview.mp3",
+      "title": "The Interview",
+      "duration_seconds": 152.267755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTgzXzhpUkly?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. DJinni In The Candy Store.mp3",
+      "title": ". DJinni In The Candy Store",
+      "duration_seconds": 113.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjI1NDc3X3hNQ3ZZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Enchanting Transylvania.mp3",
+      "title": ". Enchanting Transylvania",
+      "duration_seconds": 178.704,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjI1NDc4X2U0T3pE?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Interview With Dr. Sholem Stein.mp3",
+      "title": "Interview With Dr. Sholem Stein",
+      "duration_seconds": 481.933061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTg1X25MYnhj?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 The March of High Fidelity.mp3",
+      "title": "The March of High Fidelity",
+      "duration_seconds": 290.795102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTg2X3NjeFZ1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Maria Ouspenskaya Interview.mp3",
+      "title": "Maria Ouspenskaya Interview",
+      "duration_seconds": 15.908571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTg0X001QThK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Father Flotsky's Triumph.mp3",
+      "title": "Father Flotsky's Triumph",
+      "duration_seconds": 474.827755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTg3X0FuaEhx?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 All Broadway Musicals Sound the Same, Especially the Baritones.mp3",
+      "title": "All Broadway Musicals Sound the Same, Especially the Baritones",
+      "duration_seconds": 46.889796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTg4X3FzRFZH?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Shorty Petterstein Interview.mp3",
+      "title": "Shorty Petterstein Interview",
+      "duration_seconds": 259.500408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTg5X0FUUzJZ?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "10 Non Skeddo Flies Again.mp3",
+      "title": "Non Skeddo Flies Again",
+      "duration_seconds": 481.750204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTkwX0RWVWZu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "11 The Kid in the Well.mp3",
+      "title": "The Kid in the Well",
+      "duration_seconds": 181.942857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTkxX2Y5bVE0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "14 Psychopathia Sexualis.mp3",
+      "title": "Psychopathia Sexualis",
+      "duration_seconds": 149.028571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTk0X1NjSndI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "15 Religions, Inc..mp3",
+      "title": "Religions, Inc.",
+      "duration_seconds": 589.635918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTk1X0NvZ2Qw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "16 Three Message Movies (Narcotics, Truth, Tolerance).mp3",
+      "title": "Three Message Movies (Narcotics, Truth, Tolerance)",
+      "duration_seconds": 268.69551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTk3XzY5RXdZ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/17.jpg",
+    "Artwork/18.jpg"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Bert Lahr",
+  "title": "On Screen Stage& Radio",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4458.266,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bert Lahr On Screen, Stage and Radio Full Album [oFxwjJI_7L4].mp3",
+      "title": "Bert Lahr On Screen, Stage and Radio Full Album [oFxwjJI_7L4]",
+      "duration_seconds": 4458.266122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyNTk2X2Q2T2hP?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

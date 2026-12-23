@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Frantics",
+  "title": "Boot To The Head 1987",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2690.847,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Frantics - Boot To The Head (1987 Album).mp3",
+      "title": "The Frantics - Boot To The Head (1987 Album)",
+      "duration_seconds": 2690.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzcwXzJxTWJh?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

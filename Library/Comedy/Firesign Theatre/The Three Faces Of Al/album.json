@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "The Three Faces Of Al",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1991.88,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Three Faces of Al - Firesign Theatre.mp3",
+      "title": "Album cover",
+      "duration_seconds": 1991.88,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTc0X3hMZHl3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

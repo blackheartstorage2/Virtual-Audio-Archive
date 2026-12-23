@@ -1,0 +1,100 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "National Lampoon's Rules of the Road",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2251.067,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "National Lampoon - Rules of the Road - 01 - What Goes on the Road.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 217.581878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDY0X0k3VGlL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "National Lampoon - Rules of the Road - 02 - Thumbin.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 104.680625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDYyXzJCdk1N?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "National Lampoon - Rules of the Road - 03 - Bone-Smugglin Son of a Gun.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 165.702689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDYxX01MNENs?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "National Lampoon - Rules of the Road - 04 - Cock Smoking Across the USA.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 227.482256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDYzX0RndGRk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "National Lampoon - Rules of the Road - 05 - Weiners and Waffles.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 107.083878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDY3X045Yldw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "National Lampoon - Rules of the Road - 06 - Pig-Bottom Texan.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 200.079813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDY5X2Uyc1B2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "National Lampoon - Rules of the Road - 07 - Caught In The Grill of Loneliness.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 178.999,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDcwX3dIaDdS?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "National Lampoon - Rules of the Road - 08 - Antiquin.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 228.083067,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDcxX1c0UlV0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "National Lampoon - Rules of the Road - 09 - Theres No I In Teamster.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 107.397378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDcyXzdzeVZW?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "National Lampoon - Rules of the Road - 10 - Mama Mia Thats a Truck.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 204.2855,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDc0X0RRZ3Rw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "National Lampoon - Rules of the Road - 11 - Free As a Truck.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 241.588378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDc1X3pPQ09O?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "National Lampoon - Rules of the Road - 12 - Why Cant I Drive To Hawaii.mp3",
+      "title": "National Lampoon's Rules of the Road",
+      "duration_seconds": 268.102689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDc2X0VKeVQz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

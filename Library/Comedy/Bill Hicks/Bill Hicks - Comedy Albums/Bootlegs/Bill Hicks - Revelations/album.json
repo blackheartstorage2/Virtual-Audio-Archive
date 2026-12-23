@@ -1,0 +1,136 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Revelations",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4392.28,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - You're In The Right Place.mp3",
+      "title": "01 - You're In The Right Place",
+      "duration_seconds": 222.6938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODYxX1FrT3Za?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Stop Making Jokes About Me.mp3",
+      "title": "02 - Stop Making Jokes About Me",
+      "duration_seconds": 175.7518,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODU2X3kyVTNE?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - We Live In A Dangerous World.mp3",
+      "title": "03 - We Live In A Dangerous World",
+      "duration_seconds": 251.1673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODU4X0lJWHZY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - He Had A Gun.mp3",
+      "title": "04 - He Had A Gun",
+      "duration_seconds": 84.7151,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODU5XzRGR25Q?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Sorry Wrong Meeting.mp3",
+      "title": "05 - Sorry Wrong Meeting",
+      "duration_seconds": 212.5583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODY1X1puUkZN?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - It Seemed So Plausable.mp3",
+      "title": "06 - It Seemed So Plausable",
+      "duration_seconds": 329.6392,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODYzX1ZoVlI4?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Go Back To Bed America.mp3",
+      "title": "07 - Go Back To Bed America",
+      "duration_seconds": 248.0065,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODY0X2dMdXR3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Terminally Ill Stunt People.mp3",
+      "title": "08 - Terminally Ill Stunt People",
+      "duration_seconds": 190.0408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODY5X2Y2eGRN?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - What Could Be Worse.mp3",
+      "title": "09 - What Could Be Worse",
+      "duration_seconds": 121.1559,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODY4X0pydzFR?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Planting Seeds.mp3",
+      "title": "10 - Planting Seeds",
+      "duration_seconds": 158.6416,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODY3X0o4RXBJ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Basic Instinct.mp3",
+      "title": "11 - Basic Instinct",
+      "duration_seconds": 320.3134,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODcwX3Jzb1dt?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Stop With The Goat Boy Thing.mp3",
+      "title": "12 - Stop With The Goat Boy Thing",
+      "duration_seconds": 274.3379,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODcxX292d3BV?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - You Guys Are Weird.mp3",
+      "title": "13 - You Guys Are Weird",
+      "duration_seconds": 185.2604,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODcyX2JkQlVN?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Humans Are So Neat.mp3",
+      "title": "14 - Humans Are So Neat",
+      "duration_seconds": 371.1216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODczXzVGNzJB?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - God Made A Mistake.mp3",
+      "title": "15 - God Made A Mistake",
+      "duration_seconds": 296.5159,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODc0X0FoajFB?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - You Gotta Play Minature Golf.mp3",
+      "title": "16 - You Gotta Play Minature Golf",
+      "duration_seconds": 272.8489,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODc2X0ZsRWV5?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Send In Vanilla Ice.mp3",
+      "title": "17 - Send In Vanilla Ice",
+      "duration_seconds": 433.1885,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODc5XzNBbkZM?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - It's Just A Ride.mp3",
+      "title": "18 - It's Just A Ride",
+      "duration_seconds": 244.3232,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODc4X1hHMEw5?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Two Ronnies",
+  "title": "Vol 3",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2611.487,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Two Ronnies - Vol 3 (Full LP) [akPjm9FENeo].mp3",
+      "title": "The Two Ronnies - Vol 3 (Full LP) [akPjm9FENeo]",
+      "duration_seconds": 2611.487347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1NzY0X0lTZnNO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

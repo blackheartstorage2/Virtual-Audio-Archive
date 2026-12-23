@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Bernard Miles",
+  "title": "Over The Gate",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 901.695,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bernard Miles - Over the Gate EP [XlE7m5SD3LI].mp3",
+      "title": "Bernard Miles - Over the Gate EP [XlE7m5SD3LI]",
+      "duration_seconds": 901.694694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyNTY2X0ExcUlB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

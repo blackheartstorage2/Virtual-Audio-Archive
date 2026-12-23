@@ -1,0 +1,162 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 03",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4083.424,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 03 - 01 - The Amazing Onionheads  Down with V.E.G..mp3",
+      "title": "Down with V.E.G.",
+      "duration_seconds": 196.626875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDk0X1d3UFFN?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 03 - 02 - Jim Infantino  Stress.mp3",
+      "title": "Stress",
+      "duration_seconds": 209.6881,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDk3X0p0N0ZH?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 03 - 03 - The Foremen  Lazin In The Shade (of the Information Superhighway).mp3",
+      "title": "Lazin' In The Shade (of the Information Superhighway)",
+      "duration_seconds": 217.132975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTAxX1RvZlFW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 03 - 04 - Fred Stoller  Thrill Seeker.mp3",
+      "title": "Thrill Seeker",
+      "duration_seconds": 150.1289,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTAwX1B3TXlE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 03 - 05 - Dick Price  God Told Me To Rob The 7-11.mp3",
+      "title": "God Told Me To Rob The 7-11",
+      "duration_seconds": 141.482375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTEwX0UzSEdm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 03 - 06 - Rusty Humphries and the Boneheads  Do The Picard.mp3",
+      "title": "Do The Picard",
+      "duration_seconds": 134.795025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTA4Xzk4TFZP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 03 - 07 - Faust & Lewis  Bald Guys.mp3",
+      "title": "Bald Guys",
+      "duration_seconds": 218.7787,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTA5X3pNc1dG?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 03 - 08 - Weird Al Yankovic  Ill Be Mellow When Im Dead.mp3",
+      "title": "I'll Be Mellow When I'm Dead",
+      "duration_seconds": 210.315025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTEyXzFsMHdO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 03 - 09 - The Happy Schnapps Combo  Harley-Davidson Polka.mp3",
+      "title": "Harley-Davidson Polka",
+      "duration_seconds": 216.03585,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTE2XzRIY0RS?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 03 - 10 - Tom Dark  Rollerblading!.mp3",
+      "title": "Rollerblading!",
+      "duration_seconds": 138.2432,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTE3X1d6S3J0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 03 - 11 - Bananas At Large  Spring Fishin.mp3",
+      "title": "Spring Fishin'",
+      "duration_seconds": 246.494625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTIxX0lDbVN3?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 03 - 12 - Steven Brust  I Was Born About 10,000,000 Songs Ago.mp3",
+      "title": "I Was Born About 10,000,000 Songs Ago",
+      "duration_seconds": 178.23665,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTIzX2pQZHJu?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 03 - 13 - Pat Sojourner  Were Rockin In The Rest Home (In The Year 2030).mp3",
+      "title": "We're Rockin' In The Rest Home (In The Year 2030)",
+      "duration_seconds": 216.297075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTI5X29qTzMy?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 03 - 14 - Burt Shepard  Has Anybody Seen Our Cat.mp3",
+      "title": "Has Anybody Seen Our Cat",
+      "duration_seconds": 160.812975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTMwX2hRaWMw?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 03 - 15 - Joe and Sharon Keefe  The Cat Song.mp3",
+      "title": "The Cat Song",
+      "duration_seconds": 107.052975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTI2XzZMZ0ly?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 03 - 16 - The Mrs. Ackroyd Band  Dachshunds With Errections Cant Climb Stairs.mp3",
+      "title": "Dachshunds With Errections Can't Climb Stairs",
+      "duration_seconds": 194.98115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTMxX0k5QzNt?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 03 - 17 - Heybood Banks  If Pigs Had Wings.mp3",
+      "title": "If Pigs Had Wings",
+      "duration_seconds": 236.385225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTM2XzlYV2xL?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 03 - 18 - Tom (TBone) Stankus  Existential Blues Part Two.mp3",
+      "title": "Existential Blues Part Two",
+      "duration_seconds": 337.76645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTM3X0RnYW0x?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 03 - 19 - The 5 Jones Boys  Mr. Ghost Goes To Town.mp3",
+      "title": "Mr. Ghost Goes To Town",
+      "duration_seconds": 180.979525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTM5X1VsYzEx?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 03 - 20 - The Hollytones  Gridlock Christmas.mp3",
+      "title": "Gridlock Christmas",
+      "duration_seconds": 214.729725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTQxX2x6R01D?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 03 - 21 - Gordon Wallace  Cheerio Cherry Lips Cheerio.mp3",
+      "title": "Cheerio Cherry Lips Cheerio",
+      "duration_seconds": 176.460325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTQ1XzNGOG1o?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/R-1973533-1256328504.jpg",
+    "Artwork/R-1973533-1256328511.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

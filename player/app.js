@@ -81,6 +81,19 @@ audio.addEventListener("ended", () => {
     timeDisplay.textContent = formatTime(audio.duration);
   }
 });
+
+timeModeButton.addEventListener("click", () => {
+  remainingTimeMode = !remainingTimeMode;
+  timeModeButton.textContent = remainingTimeMode ? "ELAPSED" : "REMAIN";
+
+  if (remainingTimeMode && Number.isFinite(audio.duration)) {
+    timeDisplay.textContent = formatTime(
+      Math.max(0, audio.duration - audio.currentTime)
+    );
+  } else {
+    timeDisplay.textContent = formatTime(audio.currentTime);
+  }
+});
 function playCurrentTrack() {
   if (!loadedAlbum || !loadedAlbum.tracks.length) return;
 
@@ -162,57 +175,102 @@ function closeTray() {
   trayMessage.textContent = "DISC TRAY";
   discStatus.textContent = "NO DISC";
   statusDisplay.textContent = "READY";
-  timeModeButton.addEventListener("click", () => {
-  remainingTimeMode = !remainingTimeMode;
-
-  timeModeButton.textContent = remainingTimeMode ? "ELAPSED" : "REMAIN";
-
-  if (remainingTimeMode && Number.isFinite(audio.duration)) {
-    timeDisplay.textContent = formatTime(
-      Math.max(0, audio.duration - audio.currentTime)
-    );
-  } else {
-    timeDisplay.textContent = formatTime(audio.currentTime);
-  }
-});
   updateControls();
 }
-const libraryFolders = {
-  "Virtual Audio Archive": {
-    type: "folder",
-    items: [
-      { name: "Comedy", type: "folder" },
-      { name: "Music", type: "folder" }
-    ]
-  },
+let libraryFolders = {};
+let catalogueLoaded = false;
 
-  "Comedy": {
-    type: "folder",
-    items: [
-      { name: "George Carlin", type: "folder" }
-    ]
-  },
+async function loadLibraryCatalogue() {
+  if (catalogueLoaded) return;
 
-  "George Carlin": {
-    type: "folder",
-    items: [
-      { name: "40 Years Of George Carlin", type: "folder" }
-    ]
-  },
+  const catalogueUrl = new URL(
+    "../Library/Comedy/catalogue.json",
+    window.location.href
+  );
 
-  "40 Years Of George Carlin": {
-    type: "folder",
-    items: [
-      {
-        name: "40 Years Of George Carlin",
-        type: "album",
-        json: "../Library/Comedy/George Carlin/40 Years Of George Carlin/album.json",
-        artwork: "../Library/Comedy/George Carlin/40 Years Of George Carlin/Artwork/disc.jpg"
-      }
-    ]
+  const response = await fetch(catalogueUrl);
+  if (!response.ok) {
+    throw new Error("Could not load Comedy catalogue");
   }
-};
 
+  const catalogue = await response.json();
+  const comedyItems = [];
+  const artists = new Map();
+
+  for (const [folder, album] of Object.entries(catalogue)) {
+    const albumItem = {
+      name: album.title,
+      type: "album",
+      json: new URL(album.json, catalogueUrl).href,
+      artwork: album.artwork
+        ? new URL(album.artwork, catalogueUrl).href
+        : null
+    };
+
+    if (!folder.includes("/")) {
+      const folderKey = "album:" + folder;
+
+      libraryFolders[folderKey] = {
+        type: "folder",
+        name: album.title,
+        items: [albumItem]
+      };
+
+      comedyItems.push({
+        name: album.title,
+        type: "folder",
+        folderKey: folderKey
+      });
+
+      continue;
+    }
+
+    const artistKey = "artist:" + album.artist;
+
+    if (!artists.has(album.artist)) {
+      const artistFolder = {
+        name: album.artist,
+        type: "folder",
+        folderKey: artistKey
+      };
+
+      artists.set(album.artist, artistFolder);
+
+      libraryFolders[artistKey] = {
+        type: "folder",
+        name: album.artist,
+        items: []
+      };
+    }
+
+    libraryFolders[artistKey].items.push(albumItem);
+  }
+
+  comedyItems.push(...artists.values());
+
+  libraryFolders["Virtual Audio Archive"] = {
+    type: "folder",
+    name: "Virtual Audio Archive",
+    items: [
+      { name: "Comedy", type: "folder", folderKey: "Comedy" },
+      { name: "Music", type: "folder", folderKey: "Music" }
+    ]
+  };
+
+  libraryFolders["Comedy"] = {
+    type: "folder",
+    name: "Comedy",
+    items: comedyItems
+  };
+
+  libraryFolders["Music"] = {
+    type: "folder",
+    name: "Music",
+    items: []
+  };
+
+  catalogueLoaded = true;
+}
 let currentFolder = "Virtual Audio Archive";
 let selectedAlbum = null;
 let folderHistory = [];
@@ -220,7 +278,7 @@ let folderHistory = [];
 function renderLibrary() {
   const folder = libraryFolders[currentFolder];
 
-  libraryPath.textContent = currentFolder;
+  libraryPath.textContent = folder.name || currentFolder;
   libraryList.innerHTML = "";
   librarySelection.textContent = selectedAlbum
     ? selectedAlbum.name
@@ -241,13 +299,17 @@ function renderLibrary() {
 
       entry.addEventListener("click", () => {
         folderHistory.push(currentFolder);
-        currentFolder = item.name;
+        currentFolder = item.folderKey;
         selectedAlbum = null;
         renderLibrary();
       });
     } else {
+      const artworkMarkup = item.artwork
+        ? `<img src="${item.artwork}" alt="">`
+        : `<span class="library-icon" style="font-size:48px">💿</span>`;
+
       entry.innerHTML = `
-        <img src="${item.artwork}" alt="">
+        ${artworkMarkup}
         <span class="library-name">${item.name}</span>
       `;
 
@@ -273,15 +335,22 @@ libraryBackButton.addEventListener("click", () => {
   selectedAlbum = null;
   renderLibrary();
 });
-function openLibrary() {
+async function openLibrary() {
   if (!poweredOn) return;
 
-  currentFolder = "Virtual Audio Archive";
-  selectedAlbum = null;
-  folderHistory = [];
+  try {
+    await loadLibraryCatalogue();
 
-  renderLibrary();
-  libraryOverlay.hidden = false;
+    currentFolder = "Virtual Audio Archive";
+    selectedAlbum = null;
+    folderHistory = [];
+
+    renderLibrary();
+    libraryOverlay.hidden = false;
+  } catch (error) {
+    console.error("Library loading failed:", error);
+    librarySelection.textContent = "Unable to load library";
+  }
 }
 
 
@@ -413,8 +482,9 @@ async function openSelectedAlbum() {
     currentTrackIndex = 0;
     renderArtwork();
 
-    disc.style.background =
-      `url("${selectedAlbum.artwork}") center / cover no-repeat`;
+    disc.style.background = selectedAlbum.artwork
+      ? `url("${selectedAlbum.artwork}") center / cover no-repeat`
+      : "";
 
     disc.querySelector(".disc-label").style.display = "none";
     disc.querySelector(".disc-hole").style.display = "none";

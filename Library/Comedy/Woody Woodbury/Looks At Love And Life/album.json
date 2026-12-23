@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Woody Woodbury",
+  "title": "Looks At Love And Life",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2210.403,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Woody Woodbury Looks At Love And Life Full Album [jQjYUFjIqMo].mp3",
+      "title": "Woody Woodbury Looks At Love And Life Full Album [jQjYUFjIqMo]",
+      "duration_seconds": 2210.403265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjgxNzQxX0dhanp5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

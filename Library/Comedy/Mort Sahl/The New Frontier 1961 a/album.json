@@ -1,0 +1,114 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "The New Frontier 1961 a",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2875.348,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Intro, Academy Awards and Patriotism.mp3",
+      "title": "- Intro, Academy Awards and Patriotism",
+      "duration_seconds": 181.879083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTk0XzRwZGpi?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Cuba, Stevenson.mp3",
+      "title": "- Cuba, Stevenson",
+      "duration_seconds": 112.44525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTkzX3Q5Z1FR?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Kennedy Magic.mp3",
+      "title": "- The Kennedy Magic",
+      "duration_seconds": 66.069083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTkyX3JobnVn?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The New Frontier, Mort and Democrats.mp3",
+      "title": "- The New Frontier, Mort and Democrats",
+      "duration_seconds": 109.680417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTk1X0d3cG5o?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Royal Family, Press Conferences.mp3",
+      "title": "- The Royal Family, Press Conferences",
+      "duration_seconds": 140.589167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTk2X1NiMzVF?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Mort on TV, Little Brother is Watching.mp3",
+      "title": "- Mort on TV, Little Brother is Watching",
+      "duration_seconds": 199.041917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTk4X3Z4Sk5v?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kennedy and Sarnoff, Debates and Steve Allen.mp3",
+      "title": "- Kennedy and Sarnoff, Debates and Steve Allen",
+      "duration_seconds": 497.017917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NjAzX2pUWGtq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Presidential Gala, Frank Sinatra.mp3",
+      "title": "- Presidential Gala, Frank Sinatra",
+      "duration_seconds": 64.138917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NjExX1VpanhO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Airplane to Florida.mp3",
+      "title": "- Airplane to Florida",
+      "duration_seconds": 478.550917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NjE2X3labTJX?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kennedy's Mass Appeal.mp3",
+      "title": "- Kennedy's Mass Appeal",
+      "duration_seconds": 242.627167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NjI5X0lZb3Jq?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - TV and Censorship.mp3",
+      "title": "- TV and Censorship",
+      "duration_seconds": 307.339917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NjQwX0pZaHJa?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Press on Honeymoon, Propaganda.mp3",
+      "title": "- Press on Honeymoon, Propaganda",
+      "duration_seconds": 152.744,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Njk0X2lvSUdh?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Inauguration, A Jewish President in 40 Years.mp3",
+      "title": "- Inauguration, A Jewish President in 40 Years",
+      "duration_seconds": 175.932083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzE1X244UzVu?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - GE Executives and Pete Seger in Jail.mp3",
+      "title": "- GE Executives and Pete Seger in Jail",
+      "duration_seconds": 147.292583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzIxX0MwcXRJ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/03.jpg"
+  ]
+}

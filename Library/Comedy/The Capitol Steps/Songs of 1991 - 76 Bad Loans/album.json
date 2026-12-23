@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1991 - 76 Bad Loans",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3107.77,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - 76 Bad Loans (entire CD).mp3",
+      "title": "Capitol Steps: 76 Bad Loans",
+      "duration_seconds": 3107.769625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjAxX1lGQ1FM?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

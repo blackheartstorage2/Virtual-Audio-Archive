@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr. Demento 20th Anniversary Collection - Disc 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3564.335,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Dancin' Fool.MP3",
+      "title": "Dancin' Fool",
+      "duration_seconds": 227.45135,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTMxX2pENTR2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Star Trekkin'.MP3",
+      "title": "Star Trekkin'",
+      "duration_seconds": 216.4538,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTM2X0FjNjhu?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Time Warp.MP3",
+      "title": "The Time Warp",
+      "duration_seconds": 199.05625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTM0X1R1ZG5T?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Masochism Tango.MP3",
+      "title": "Masochism Tango",
+      "duration_seconds": 176.381975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTQwX0tlSER3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Homecoming Queen's Got A Gun.MP3",
+      "title": "The Homecoming Queen's Got A Gun",
+      "duration_seconds": 281.132975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTQzX1Y3eU12?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - The Ballad Of Irving.MP3",
+      "title": "The Ballad Of Irving",
+      "duration_seconds": 207.859525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTM3X1VrSklt?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - The Battle Of Kookamonga.MP3",
+      "title": "The Battle Of Kookamonga",
+      "duration_seconds": 159.7681,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTI5X0FSYzhY?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - King Tut.MP3",
+      "title": "King Tut",
+      "duration_seconds": 132.9142,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTQxX2RJbmRY?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Der Fuehrer's Face.MP3",
+      "title": "Der Fuehrer's Face",
+      "duration_seconds": 159.062775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTQ0X0J1OUY5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Fish Heads.MP3",
+      "title": "Fish Heads",
+      "duration_seconds": 146.91585,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTM1X2oyd2hk?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Poisoning Pigeons In The Park.MP3",
+      "title": "Poisoning Pigeons In The Park",
+      "duration_seconds": 129.36155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTMwX1o4S1dX?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Sahra Cynthia Sylvia Stout Would Not Take The Garbage Out.MP3",
+      "title": "Sahra Cynthia Sylvia Stout Would Not Take The Garbage Out",
+      "duration_seconds": 167.892175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTMyXzRWN1VU?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - The Cockroach That Ate Cincinnati.MP3",
+      "title": "The Cockroach That Ate Cincinnati",
+      "duration_seconds": 131.68645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTI4X0RaZ1ZM?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Surfin' Bird.MP3",
+      "title": "Surfin' Bird",
+      "duration_seconds": 144.930525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTM5X0Y0T2p6?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Pencil Neck Geek.MP3",
+      "title": "Pencil Neck Geek",
+      "duration_seconds": 209.63585,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTI3X2RpWmFl?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Ti Kwan LeepBoot To The Head.MP3",
+      "title": "Ti Kwan Leep/Boot To The Head",
+      "duration_seconds": 368.852175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTM4X3NRck1J?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Existential Blues.MP3",
+      "title": "Existential Blues",
+      "duration_seconds": 374.494625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTMzX2hXUE5W?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - They're Coming To Take Me Away, Ha-Haaa!.MP3",
+      "title": "They're Coming To Take Me Away, Ha-Haaa!",
+      "duration_seconds": 130.484825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTQyX2UzUE90?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01..jpg",
+    "Artwork/02..jpg"
+  ]
+}

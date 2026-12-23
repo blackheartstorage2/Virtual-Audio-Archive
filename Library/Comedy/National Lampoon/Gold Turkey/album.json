@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "Gold Turkey",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2418.73,
+  "tracks": [
+    {
+      "number": 9,
+      "filename": "A Laugh From The Past.mp3",
+      "title": "A Laugh From The Past",
+      "duration_seconds": 280.4245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzk5X0c2dHJ0?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Front Row Center.mp3",
+      "title": "Front Row Center",
+      "duration_seconds": 120.215525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzk3XzlocGh0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Hockey.mp3",
+      "title": "Hockey",
+      "duration_seconds": 21.44655,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzk2X1hPc2M2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Jimmy Dugan Story.mp3",
+      "title": "Jimmy Dugan Story",
+      "duration_seconds": 99.18695,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzk4X0ZqWnV6?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Megaphone Newsreel.mp3",
+      "title": "Megaphone Newsreel",
+      "duration_seconds": 204.0947,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODAwX2VZcmdV?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Mr. Veal Chop_Rosenburgs.mp3",
+      "title": "Mr. Veal Chop/Rosenburgs",
+      "duration_seconds": 39.889,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODA0X01HUEZn?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "My Husband.mp3",
+      "title": "My Husband",
+      "duration_seconds": 149.655525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODA1X1l1THZG?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Prison Farm.mp3",
+      "title": "Prison Farm",
+      "duration_seconds": 95.190225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODA3X05RZW5J?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Public Disservice_Alternative Child.mp3",
+      "title": "Public Disservice/Alternative Child",
+      "duration_seconds": 231.73225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODA5XzVjSjcy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Stand Up_Flash Bazbo.mp3",
+      "title": "Stand Up/Flash Bazbo",
+      "duration_seconds": 191.608175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODExX0hnaUgw?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "The Immigrants.mp3",
+      "title": "The Immigrants",
+      "duration_seconds": 428.930625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODEyXzVDdktZ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Trial_Terminal Football_Flash Bazbo.mp3",
+      "title": "Trial/Terminal Football/Flash Bazbo",
+      "duration_seconds": 252.31675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODE0XzFxRVhN?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "We'll Be Back_Mother Goose's Wine.mp3",
+      "title": "We'll Be Back/Mother Goose's Wine",
+      "duration_seconds": 139.0498,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODE4XzM4UUM1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Well-Intentioned Blues.mp3",
+      "title": "Well-Intentioned Blues",
+      "duration_seconds": 164.9894,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODIwX2lOcjdr?inline=1"
+    }
+  ],
+  "artwork": []
+}

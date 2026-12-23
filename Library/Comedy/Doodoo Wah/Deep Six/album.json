@@ -1,0 +1,224 @@
+{
+  "category": "Comedy",
+  "artist": "Doodoo Wah",
+  "title": "Deep Six",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4017.215,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. Recycle Your Oil.mp3",
+      "title": "Cover",
+      "duration_seconds": 61.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDk2X21oanBp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Florida (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 211.983673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDk3X1p2TE5x?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Robin-s Bail Bonds.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.693878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDk4X29nNjV5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Bush It.mp3",
+      "title": "Cover",
+      "duration_seconds": 137.508571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDk5X0hKTWhw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. Mr. Perry-s.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.275918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTAwX3d0bVlK?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. The Grope (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 166.426122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTAxX0V0TWZr?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Water Pumps.mp3",
+      "title": "Cover",
+      "duration_seconds": 41.795918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTAyX2JYR0E0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Calaveras Grown.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.693878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTAzX3ZMa3hS?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. The Bride Landed on the Best Man-s Head.mp3",
+      "title": "Cover",
+      "duration_seconds": 149.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTA0X2ROV09K?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. Jordan Am a Hard Road to Travel (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 165.799184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTA1X2M2QVBS?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Black Oak Casino.mp3",
+      "title": "Cover",
+      "duration_seconds": 61.936327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTA2X0M5REtH?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012. That-s What-s the Matter with Men (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 210.102857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTA3X05TdmU3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "013. Auto-B-Craft.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.275918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTA4X05PSUVT?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "014. Little Rabbit (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 252.447347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTA5X3lTeXY3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "015. Woody-s Cabin Outfitters.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTEwX3kwWmI2?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "016. Dave-s Song (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 168.85551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTExX245SHdX?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "017. Jackson Tire Service.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.145306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTEyX3E1ZUhr?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "018. Cluck Old Hen (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 284.499592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTEzX25wamZQ?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "019. Tia-s Tub -n- Toys.mp3",
+      "title": "Cover",
+      "duration_seconds": 61.64898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTE0X08xQXNq?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "020. Fuel Pumps.mp3",
+      "title": "Cover",
+      "duration_seconds": 38.321633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTE1X3c1N1h0?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "021. Dear Congressman Condit (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 239.699592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTE2X3Jzd1Jq?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "022. At Network.mp3",
+      "title": "Cover",
+      "duration_seconds": 61.309388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTE3XzN2cFBI?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "023. Don-t Forget Your Nuts.mp3",
+      "title": "Cover",
+      "duration_seconds": 146.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTE4X2V5RWdy?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "024. Don-t Pet the Dog (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 222.145306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTE5X3F4NGtq?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "025. Clyde and Jesus and the Pledge of Allegiance.mp3",
+      "title": "Cover",
+      "duration_seconds": 158.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTIwXzBVU09v?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "026. Mama Don-t Allow (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 319.817143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTIxX3d1SFlW?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "027. O Sama (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 120.790204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTIyX1JycGI4?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "028. Sweet Pea Septic Service (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 135.497143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTIzX2ZKRlNz?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "029. Your Engine.mp3",
+      "title": "Cover",
+      "duration_seconds": 36.440816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTI0X0xQYTY2?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "030. All the Good Times Are Past and Gone (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 189.413878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTI1X3UyWkFB?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

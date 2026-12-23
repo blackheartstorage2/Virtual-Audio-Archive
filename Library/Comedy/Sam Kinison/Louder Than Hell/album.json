@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Sam Kinison",
+  "title": "Louder Than Hell",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2531.544,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Manson.mp3",
+      "title": "- Manson",
+      "duration_seconds": 164.4,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDU2X0N4ZmFB?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Relationships.mp3",
+      "title": "- Relationships",
+      "duration_seconds": 395.664,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDU4X1dQa29L?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Jesus.mp3",
+      "title": "- Jesus",
+      "duration_seconds": 298.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDU5X2JzbVpS?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Devil.mp3",
+      "title": "- Devil",
+      "duration_seconds": 267.744,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDU3X2t5SFZk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Big Menu.mp3",
+      "title": "- Big Menu",
+      "duration_seconds": 179.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDc4X0NUYUlI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Alphabet.mp3",
+      "title": "- Alphabet",
+      "duration_seconds": 199.056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDgwX1Z3b3Bx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Libya.mp3",
+      "title": "- Libya",
+      "duration_seconds": 164.856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDgxX3dXcGNY?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - World Hunger.mp3",
+      "title": "- World Hunger",
+      "duration_seconds": 247.296,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDgyX3hMa1Jm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Love Song.mp3",
+      "title": "- Love Song",
+      "duration_seconds": 154.584,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDg0X1Zrbkh3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Blind.mp3",
+      "title": "- Blind",
+      "duration_seconds": 207.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDg1XzFYQXk3?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Sexual Therapy.mp3",
+      "title": "- Sexual Therapy",
+      "duration_seconds": 163.392,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDg2X3ZFQlBm?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Letter from Home.mp3",
+      "title": "- Letter from Home",
+      "duration_seconds": 88.728,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDg3XzRPR1ZR?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

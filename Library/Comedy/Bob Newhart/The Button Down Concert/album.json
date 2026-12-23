@@ -1,0 +1,299 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Newhart",
+  "title": "The Button Down Concert",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 12845.14,
+  "tracks": [
+    {
+      "number": 3,
+      "filename": "03 Salt and Pepper Nutsack.mp3",
+      "title": "Salt and Pepper Nutsack",
+      "duration_seconds": 200.620408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzgxX1FnWG1O?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 King Kong.mp3",
+      "title": "King Kong",
+      "duration_seconds": 274.546939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzg0X3Zic3FX?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Driving Instructor.mp3",
+      "title": "Driving Instructor",
+      "duration_seconds": 469.446531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzgzX0NxNWpw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Abe Lincoln Versus Madison Avenue.mp3",
+      "title": "Abe Lincoln Versus Madison Avenue",
+      "duration_seconds": 343.14449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzgyX2NWVVg1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 The Cruise of the U.S.S. Codfish.mp3",
+      "title": "The Cruise of the U.S.S. Codfish",
+      "duration_seconds": 315.402449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzg3X3JHcUJH?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The Nude Police Line-Up.mp3",
+      "title": "The Nude Police Line-Up",
+      "duration_seconds": 181.995102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzg4X0ZLVlh4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Newhart - A Friend With A Dog.mp3",
+      "title": "A Friend with a Dog",
+      "duration_seconds": 404.532245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzg5X01oSDZL?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Bob Newhart - Abe Lincoln Vs. Madison Avenue.mp3",
+      "title": "Abe Lincoln vs. Madison Avenue",
+      "duration_seconds": 454.713469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzkwX3VVcTNa?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Newhart - Ben Franklin In Analysis.mp3",
+      "title": "Ben Franklin in Analysis",
+      "duration_seconds": 430.106122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzkxX3NuNjQ2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Newhart - Bomb Disposal.mp3",
+      "title": "Defusing a Bomb",
+      "duration_seconds": 430.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzkyX2RJVHIw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Newhart - Bus Drivers School.mp3",
+      "title": "Bus Drivers School",
+      "duration_seconds": 378.174694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzkzXzdFTGVC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Newhart - Buying A House.mp3",
+      "title": "Buying a House",
+      "duration_seconds": 248.372245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzk0X3l5cVdn?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Newhart - Daddy Of All Hangovers.mp3",
+      "title": "Daddy of All Hangovers",
+      "duration_seconds": 227.526531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzk1X0lHRlpM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Newhart - Driving Instructor (Pilot Script For A New Tv S.mp3",
+      "title": "Driving Instructor (Pilot Script for a New TV Series)",
+      "duration_seconds": 488.124082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzk2X2pYYmE2?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Bob Newhart - Introducing Tobacco To Civilization.mp3",
+      "title": "Introducing Tobacco to Civilization",
+      "duration_seconds": 368.091429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzk3X3hLcnF2?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Newhart - King Kong.mp3",
+      "title": "King Kong",
+      "duration_seconds": 372.27102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzk4X2FzSEw0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Newhart - Ledge Psychology.mp3",
+      "title": "Ledge Psychology",
+      "duration_seconds": 320.862041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzk5X3ZEbnNM?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Newhart - Merchandising The Wright Brothers.mp3",
+      "title": "Merchandising the Wright Brothers",
+      "duration_seconds": 196.466939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDAwX29BWFc0?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Newhart - Modern Witch Doctor.mp3",
+      "title": "Modern Witch Doctor",
+      "duration_seconds": 182.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDAxX3ZHTFFh?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Newhart - On Poodles And Planes.mp3",
+      "title": "On Poodles and Planes",
+      "duration_seconds": 196.022857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDAyX1p4RnRB?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Newhart - On Trains And Planes.mp3",
+      "title": "On Trains and Planes",
+      "duration_seconds": 377.782857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDAzX1NWTDBG?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Newhart - Retirement Party.mp3",
+      "title": "Retirement Party",
+      "duration_seconds": 498.938776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDA0X3NWNVdO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Newhart - Returning A Gift.mp3",
+      "title": "Returning a Gift",
+      "duration_seconds": 287.608163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDA1X2JKSWFx?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Newhart - Rocket Scientist.mp3",
+      "title": "Rocket Scientist",
+      "duration_seconds": 428.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDA2X2R6Nndz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Newhart - The Cruise Of The U.S.S. Codfish.mp3",
+      "title": "The Cruise of the U.S.S. Codfish",
+      "duration_seconds": 304.822857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDA3XzlseVNv?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Newhart - The Expectant Father.mp3",
+      "title": "The Expectant Father",
+      "duration_seconds": 478.589388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDA4X3c0MGRZ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Newhart - The Grace L. Ferguson Airline (And Storm Door C.mp3",
+      "title": "The Grace L. Ferguson Airline (and Storm Door Co.)",
+      "duration_seconds": 571.454694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDE1X3dUaTBj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Newhart - The Man Who Looked Like Hitler.mp3",
+      "title": "The Man Who Looked Like Hitler",
+      "duration_seconds": 322.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDE2X0FoZ0RR?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Newhart - The Siamese Cat.mp3",
+      "title": "The Siamese Cat",
+      "duration_seconds": 127.79102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDE4X2VpUnV0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Newhart - The Uncle Freddie Show.mp3",
+      "title": "The Uncle Freddie Show",
+      "duration_seconds": 488.907755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDIwX0JSVmFj?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Bob Newhart Button Down Concert - 01 - Greeting.mp3",
+      "title": "Greeting",
+      "duration_seconds": 60.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDIzX2dRNlhn?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Newhart Button Down Concert - 02 - Bob At The Unemploymen.mp3",
+      "title": "Bob At The Unemployment Office",
+      "duration_seconds": 53.603265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDI0X01panY0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Newhart Button Down Concert - 03 - Bus Driver's School.mp3",
+      "title": "Bus Driver's School",
+      "duration_seconds": 299.911837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDI3X3VZRjha?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Newhart Button Down Concert - 04 - King Kong.mp3",
+      "title": "King Kong",
+      "duration_seconds": 270.18449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDI2X0kwQmFT?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Newhart Button Down Concert - 05 - Driving Instructor.mp3",
+      "title": "Driving Instructor",
+      "duration_seconds": 473.443265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDMwX2ZUWXA2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Newhart Button Down Concert - 06 - The Grace L. Ferguson .mp3",
+      "title": "The Grace L. Ferguson Airline & Storm Door Company",
+      "duration_seconds": 381.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDMyX0N4cjJk?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Newhart Button Down Concert - 07 - Abe Lincoln Versus Mad.mp3",
+      "title": "Abe Lincoln Versus Madison Avenue",
+      "duration_seconds": 340.166531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDMzX2xBZjZq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Newhart Button Down Concert - 08 - The Cruise Of The U.S..mp3",
+      "title": "The Cruise Of The U.S.S. Codfish",
+      "duration_seconds": 309.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDM0X2h2cmlS?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Newhart Button Down Concert - 09 - The One-Eyed Bullfight.mp3",
+      "title": "The One-Eyed Bullfighter",
+      "duration_seconds": 54.569796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDM4X1RBYlZF?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Newhart Button Down Concert - 10 - Nobody Will Ever Play .mp3",
+      "title": "Nobody Will Ever Play Baseball",
+      "duration_seconds": 230.948571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDM5XzhFcTlv?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/R-1343341-1581553304-6778.jpg"
+  ]
+}

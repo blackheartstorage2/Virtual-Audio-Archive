@@ -1,0 +1,88 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - YOUR AVERAGE AUSTRALIAN YOBBO",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1860.05,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - Sunday Morning.mp3",
+      "title": "Sunday Morning",
+      "duration_seconds": 222.437958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQ2X1NleUtu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - I Gave Up Wanking.mp3",
+      "title": "I Gave Up Wanking",
+      "duration_seconds": 238.581625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQ1X2RMc2li?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - Cum Chin Mi Gurflen.mp3",
+      "title": "Cum Chin Mi Gurflen",
+      "duration_seconds": 99.192256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQ0X2tadE13?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - Arr Fuck (The Instrumental).mp3",
+      "title": "Arr Fuck (The Instrumental)",
+      "duration_seconds": 119.228167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQzX3piMWhj?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - Country Bumkin.mp3",
+      "title": "Country Bumkin",
+      "duration_seconds": 228.733458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQ4Xzk2VmFm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - That Fucking Cat's Back.mp3",
+      "title": "That Fucking Cat's Back",
+      "duration_seconds": 178.787378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQ3XzZ1V1VN?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - Stack The Fridge.mp3",
+      "title": "Stack The Fridge",
+      "duration_seconds": 152.560422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjQ5X1pYcjZT?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - Ailments Of The Eighties.mp3",
+      "title": "Ailments Of The Eighties",
+      "duration_seconds": 136.051044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjUxX0pXcXcz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - Wow, Did I Get Whacked!.mp3",
+      "title": "Wow, Did I Get Whacked!",
+      "duration_seconds": 141.249422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjUwX1Y0eDRq?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - The Festival Of Life.mp3",
+      "title": "The Festival Of Life",
+      "duration_seconds": 343.228167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjUzX3EyRVZV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

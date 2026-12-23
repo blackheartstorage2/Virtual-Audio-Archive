@@ -1,0 +1,182 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 09",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4281.05,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 09 - 01 - Perch Theatre  Corduroy Pants.mp3",
+      "title": "Corduroy Pants",
+      "duration_seconds": 145.844825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTI4X3pQWEFu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 09 - 02 - Bob Ricci  Ode To Playboy.mp3",
+      "title": "Ode To Playboy",
+      "duration_seconds": 189.547675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTM1X0ZHTDFr?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 09 - 03 - Johnson & Tofte  Bobbledy Breasts.mp3",
+      "title": "Bobbledy Breasts",
+      "duration_seconds": 78.7885,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTMyXzljUW11?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 09 - 04 - Barry & The Bookbinders  Inner Thoughts.mp3",
+      "title": "Inner Thoughts",
+      "duration_seconds": 193.100325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTM0XzA4T0dh?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 09 - 05 - Mr. Whitekeys & The Fabulous Spamtones  Martha Goes Camping.mp3",
+      "title": "Martha Goes Camping",
+      "duration_seconds": 197.906875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTQwX0hFVXFk?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 09 - 06 - The Dan Orr Project  Livin La Vida Broka.mp3",
+      "title": "Livin' La Vida Broka",
+      "duration_seconds": 139.810525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTM4XzJpcldM?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 09 - 07 - Wally Pleasant  Two For One Coupon.mp3",
+      "title": "Two For One Coupon",
+      "duration_seconds": 171.052975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTQyX3ZVaHBt?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 09 - 08 - Weird Al Yankovic  I Love Rocky Road (Demo).mp3",
+      "title": "I Love Rocky Road (Demo)",
+      "duration_seconds": 159.402375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTQ1XzRReFAx?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 09 - 09 - The Music Butchers (Rob Moitoza)  One Note Song.mp3",
+      "title": "One Note Song",
+      "duration_seconds": 155.53625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTQ3X2ZPNmF0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 09 - 10 - Cole Slaw & The Baked Bean Band  All My Favorite Drunks Have Given Up Drinkin.mp3",
+      "title": "All My Favorite Drunks Have Given Up Drinkin'",
+      "duration_seconds": 183.4089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTQ5X0dPYnpZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 09 - 11 - Darryl Rhoades  Papa Woody.mp3",
+      "title": "Papa Woody",
+      "duration_seconds": 215.9836,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTUwX0d5bXVP?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 09 - 12 - Carla Ulbrich  What If Your Girlfriend Was Gone.mp3",
+      "title": "What If Your Girlfriend Was Gone",
+      "duration_seconds": 119.9836,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTU0X29PU0M3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 09 - 13 - Poison Ivy  Everytime I See A Pig (I Think Of You).mp3",
+      "title": "Everytime I See A Pig (I Think Of You)",
+      "duration_seconds": 191.7681,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTU2X3ZjYkc5?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 09 - 14 - Bowser & Blue  Working Where The Sun Dont Shine.mp3",
+      "title": "Working Where The Sun Don't Shine",
+      "duration_seconds": 127.7942,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTU3X1VJQTVD?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 09 - 15 - Richie Phillips  Smokers March.mp3",
+      "title": "Smoker's March",
+      "duration_seconds": 104.937075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTYwX2hsSUdr?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 09 - 16 - Bill Frenzer  I Wanna Ride On Shanias Twain.mp3",
+      "title": "I Wanna Ride On Shania's Twain",
+      "duration_seconds": 181.084,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTYyX0NkOFha?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 09 - 17 - Throwing Toasters  Debbie.mp3",
+      "title": "Debbie",
+      "duration_seconds": 138.164825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTY0X09iZUtD?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 09 - 18 - Laurie Powell  The Stalker.mp3",
+      "title": "The Stalker",
+      "duration_seconds": 197.4889,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTY1X21XTnVp?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 09 - 19 - Stephen Lynch  HermAphrodite.mp3",
+      "title": "HermAphrodite",
+      "duration_seconds": 169.459525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTYzX2NpU3J4?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 09 - 20 - Baby Gramps  Medley Of Hearwarming Worm Songs.mp3",
+      "title": "Medley Of Heartwarming Worm Songs",
+      "duration_seconds": 171.5232,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTY3X0pnMnlx?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 09 - 21 - Travis Shredd & The Good Ol Homeboys  Nashville Drive-By.mp3",
+      "title": "Nashville Drive-By",
+      "duration_seconds": 189.6783,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTY4X0xqWm1W?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 09 - 22 - Christine Lavin  Piranha Women Of The Avocado Jungle Of Death.mp3",
+      "title": "Piranha Women Of The Avocado Jungle Of Death",
+      "duration_seconds": 264.362375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTcwX25HNEJV?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 09 - 23 - Thorndike Pickledish Pacifist Choir  Walter Wart, The Freaky Frog.mp3",
+      "title": "Walter Wart, The Freaky Frog",
+      "duration_seconds": 267.967275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTY5X01HaWN1?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Dr. Demento - Basement Tapes 09 - 24 - Mrs. Ackroyd Band  Will The Turtle Be Unbroken.mp3",
+      "title": "Will The Turtle Be Unbroken?",
+      "duration_seconds": 326.455425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTcxX1Z2b0JV?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

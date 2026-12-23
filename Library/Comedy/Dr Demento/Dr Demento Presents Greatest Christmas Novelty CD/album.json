@@ -1,0 +1,141 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr Demento Presents Greatest Christmas Novelty CD",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3637.76,
+  "tracks": [
+    {
+      "number": 2,
+      "filename": "02 - Nancy White - It's So Chic To Be Pregnant At Christmas.mp3",
+      "title": "It's So Chic To Be Pregnant At Christmas",
+      "duration_seconds": 148.976327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODk1X2lSeXBr?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Hollytones - Gridlock Christmas.mp3",
+      "title": "Gridlock Christmas",
+      "duration_seconds": 212.27102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODk3X0pMemVU?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The Bob & Tom Band - It's Christmas And I Wonder Where I Am.mp3",
+      "title": "It's Christmas And I Wonder Where I Am",
+      "duration_seconds": 122.096327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODk4X2xrbkMz?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Ray Stevens - Santa Claus Is Watching You.mp3",
+      "title": "Santa Claus Is Watching You",
+      "duration_seconds": 196.702041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODk2X1U3cHhG?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Father Guido Sarducci - Santa's Lament.mp3",
+      "title": "Santa's Lament",
+      "duration_seconds": 240.509388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODk5X0xuZE9X?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The Hollytones - Christmas Is Coming Twice This Year.mp3",
+      "title": "Christmas Is Coming Twice This Year",
+      "duration_seconds": 193.044898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTAxX0RoaElC?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Waitresses - Christmas Wrapping.mp3",
+      "title": "Christmas Wrapping",
+      "duration_seconds": 319.111837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTAyX3pWS0JW?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Joseph Spence - Santa Claus Is Comin' To Town.mp3",
+      "title": "Santa Claus Is Comin' To Town",
+      "duration_seconds": 174.915918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTAzX05QSjRV?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - James & Kling - A Terrorist Christmas.mp3",
+      "title": "A Terrorist Christmas",
+      "duration_seconds": 208.326531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTA0X2Z1djBq?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Jona Lewie - Stop The Cavalry.mp3",
+      "title": "Stop The Cavalry",
+      "duration_seconds": 174.367347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTA1X0xVck05?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Mona Abboud - The Pretty Little Dolly.mp3",
+      "title": "The Pretty Little Dolly",
+      "duration_seconds": 206.106122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTA3X054UDhh?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "13. Froo Froo The Talking Cat.mp3",
+      "title": ". Froo Froo The Talking Cat",
+      "duration_seconds": 367.098776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTA4X0VvTkFt?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Gefilte Joe & The Fish - Hanukkah Rocks.mp3",
+      "title": "Hanukkah Rocks",
+      "duration_seconds": 231.627755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTA5X1hlQXZn?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Doc Mo Shé - Hanukkah Homeboy.mp3",
+      "title": "Hanukkah Homeboy",
+      "duration_seconds": 272.718367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTEwX290ZTgy?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Spike Jones & His City Slickers - Happy New Year.mp3",
+      "title": "Happy New Year",
+      "duration_seconds": 206.811429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTEzX0hXeWlG?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Scary Gary Alan - New Year's Resolutions.mp3",
+      "title": "New Year's Resolutions",
+      "duration_seconds": 147.722449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTE1XzBsSUhI?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "The 12 Pains of Christmas by Bob Rivers.mp3",
+      "title": "The 12 Pains of Christmas by Bob Rivers",
+      "duration_seconds": 215.353469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzOTE2X0N0cmdx?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/R-15284548-1589178851-2369.jpg",
+    "Artwork/R-15284548-1589178852-9714.jpg",
+    "Artwork/R-15284548-1589178908-6314.jpg",
+    "Artwork/R-15284548-1589178939-2043.jpg",
+    "Artwork/R-15284548-1589178982-6461.jpg",
+    "Artwork/R-15284548-1589179008-8179.jpg",
+    "Artwork/R-15284548-1589179021-4333.jpg",
+    "Artwork/R-15284548-1589179042-5621.jpg",
+    "Artwork/R-15284548-1589179057-9957.jpg",
+    "Artwork/R-15284548-1589179088-8369.jpg"
+  ]
+}

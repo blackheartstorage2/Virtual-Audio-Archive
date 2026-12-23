@@ -1,0 +1,128 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "Up In Smoke",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2427.611,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Cheech y Chong - The Finkelstein Shit Kid.mp3",
+      "title": "The Finkelstein Shit Kid",
+      "duration_seconds": 14.471837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTE2X0ZCNGQ0?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "02 Up in Smoke.mp3",
+      "title": "Up in Smoke",
+      "duration_seconds": 145.763265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTE3X1B0cW9q?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 War - Low Rider.mp3",
+      "title": "Low Rider",
+      "duration_seconds": 193.776327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTE5X29Rbm1I?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Cheech y Chong - 1st Gear, 2nd Gear.mp3",
+      "title": "1st Gear, 2nd Gear",
+      "duration_seconds": 440.241633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTE4X3FKWmZj?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Cheech y Chong - Framed.mp3",
+      "title": "Framed",
+      "duration_seconds": 161.332245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTIwX3EwbWNz?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Cheech y Chong - Searchin'.mp3",
+      "title": "Searchin'",
+      "duration_seconds": 165.537959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTIyX1BwSk9k?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Cheech y Chong - The Ajax Lady.mp3",
+      "title": "The Ajax Lady",
+      "duration_seconds": 53.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTIzX0JsQjZO?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Yesca - Strawberry's.mp3",
+      "title": "Strawberry's",
+      "duration_seconds": 208.039184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTI0X3MxWXI5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Yesca - Here Come the Mounties to the Rescue.mp3",
+      "title": "Here Come the Mounties to the Rescue",
+      "duration_seconds": 177.71102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTI1X05HenpC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Cheech y Chong - Sometimes When You Gotta Go, You Can't.mp3",
+      "title": "Sometimes When You Gotta Go, You Can't",
+      "duration_seconds": 63.555918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTI2X3g2MkhQ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Yesca - Lost Due to Incompetence (Theme for a Big Green Van).mp3",
+      "title": "Lost Due to Incompetence (Theme for a Big Green Van)",
+      "duration_seconds": 224.757551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTI3X2wzUTE2?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Cheech y Chong - Lard Ass.mp3",
+      "title": "Lard Ass",
+      "duration_seconds": 87.849796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTI4XzQzZTN6?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Cheech y Chong - Rock Fight.mp3",
+      "title": "Rock Fight",
+      "duration_seconds": 185.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTI5X21lRkRQ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Cheech y Chong - I Didn't Know Your Name Was Alex.mp3",
+      "title": "I Didn't Know Your Name Was Alex",
+      "duration_seconds": 92.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTMwX1FtQXkx?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Alice Bowie - Earache My Eye.mp3",
+      "title": "Earache My Eye",
+      "duration_seconds": 157.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTMxX0NBVkRB?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Cheech y Chong - Up in Smoke (reprise).mp3",
+      "title": "Up in Smoke (reprise)",
+      "duration_seconds": 56.006531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTMyX1p1b2lh?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

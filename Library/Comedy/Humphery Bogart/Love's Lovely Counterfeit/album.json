@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Humphery Bogart",
+  "title": "Love's Lovely Counterfeit",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1783.014,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Humphrey Bogart - Suspense - Love's Lovely Counterfeit [yYOA62ChGMk].mp3",
+      "title": "Humphrey Bogart - Suspense - Love's Lovely Counterfeit [yYOA62ChGMk]",
+      "duration_seconds": 1783.013878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0NjcwX3g4cUFz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Jackpine savage By Da Yoopers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3177.192,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Johnny Peckanen.mp3",
+      "title": "- Johnny Peckanen",
+      "duration_seconds": 183.168,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTUwXzNoZW9Q?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Gimme My Allowance Eh.mp3",
+      "title": "- Gimme My Allowance Eh",
+      "duration_seconds": 107.16,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTUyXzVPNFlJ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Bowling And Beer.mp3",
+      "title": "- Bowling And Beer",
+      "duration_seconds": 142.296,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTUxXzdFMXJH?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - She Dont Make Good Pasties.mp3",
+      "title": "- She Dont Make Good Pasties",
+      "duration_seconds": 162.336,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTUzX281OVhl?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Yooper Snow Rocket.mp3",
+      "title": "- Yooper Snow Rocket",
+      "duration_seconds": 176.04,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTYxX2xCTUpL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - I Just Let Um Rip.mp3",
+      "title": "- I Just Let Um Rip",
+      "duration_seconds": 22.584,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTYzX0NmVDRC?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Jackpine Savage.mp3",
+      "title": "- Jackpine Savage",
+      "duration_seconds": 160.296,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTY1X2lXaDZn?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Yooper Cowboy Dan.mp3",
+      "title": "- Yooper Cowboy Dan",
+      "duration_seconds": 172.68,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTY2X1hCRkNV?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - If I Could Fart Like My Dad.mp3",
+      "title": "- If I Could Fart Like My Dad",
+      "duration_seconds": 91.128,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTY5X3RkQ040?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Football Fart Fandango.mp3",
+      "title": "- Football Fart Fandango",
+      "duration_seconds": 125.784,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTc0X1k5ajRn?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Arm Chair QuarterBack.mp3",
+      "title": "- Arm Chair QuarterBack",
+      "duration_seconds": 158.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTc1X25hNVU0?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Polka For Beer.mp3",
+      "title": "- Polka For Beer",
+      "duration_seconds": 123.528,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTc3X2lNNmN6?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Can't Find Da Truck.mp3",
+      "title": "- Can't Find Da Truck",
+      "duration_seconds": 187.632,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTgwXzk2R3Qw?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Where's Da Berries To.mp3",
+      "title": "- Where's Da Berries To",
+      "duration_seconds": 57.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTg0X24wVE1r?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Blueberry Pikin'.mp3",
+      "title": "- Blueberry Pikin'",
+      "duration_seconds": 180.768,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTg2X0dLWTBN?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Burt And Bunna.mp3",
+      "title": "- Burt And Bunna",
+      "duration_seconds": 217.344,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTg3X2NuUzFn?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Ooga Booga.mp3",
+      "title": "- Ooga Booga",
+      "duration_seconds": 176.832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTkwX1B3RU8x?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Ice Shackers In Paradise.mp3",
+      "title": "- Ice Shackers In Paradise",
+      "duration_seconds": 220.056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMTk0X25UNGxt?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Why Do Girls Think I'm Scary.mp3",
+      "title": "- Why Do Girls Think I'm Scary",
+      "duration_seconds": 196.488,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjAwX2Jzem9I?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Arnold & Arnie.mp3",
+      "title": "- Arnold & Arnie",
+      "duration_seconds": 132.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjAzX3VCVUlz?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Super Dooper Yooper Love Machine.mp3",
+      "title": "- Super Dooper Yooper Love Machine",
+      "duration_seconds": 182.688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjA0X2hoWVB2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

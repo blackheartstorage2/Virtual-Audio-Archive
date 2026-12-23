@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Livingston Marx, African Explorer",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1124.78,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Livingston Marx, African Explorer [tUBtQi7HeGc].mp3",
+      "title": "Marx Brothers - Livingston Marx, African Explorer [tUBtQi7HeGc]",
+      "duration_seconds": 1124.780408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNTg0X2NJVlNJ?inline=1"
+    }
+  ],
+  "artwork": []
+}

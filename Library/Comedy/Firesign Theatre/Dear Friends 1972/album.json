@@ -1,0 +1,22 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Dear Friends 1972",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4572.996,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Firesign Theater - Dear Friends (1972) (Complete Album).mp3",
+      "title": "Firesign Theater - Dear Friends (1972) (Complete Album)",
+      "duration_seconds": 4572.995918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mjg5X0Y4NEMy?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

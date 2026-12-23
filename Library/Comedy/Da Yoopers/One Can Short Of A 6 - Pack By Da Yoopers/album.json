@@ -1,0 +1,176 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "One Can Short Of A 6 - Pack By Da Yoopers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3487.199,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Da Beginning.mp3",
+      "title": "- Da Beginning",
+      "duration_seconds": 84.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjYxX055dlpm?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Mighty Manly Hunting Men.mp3",
+      "title": "- Mighty Manly Hunting Men",
+      "duration_seconds": 182.736,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjYzX1R3Z3hv?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Da Fishing Trip.mp3",
+      "title": "- Da Fishing Trip",
+      "duration_seconds": 199.752,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjY0X3lxVnE3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Talk Time.mp3",
+      "title": "- Talk Time",
+      "duration_seconds": 209.928,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjYyX1M0VTFu?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Condom City.mp3",
+      "title": "- Condom City",
+      "duration_seconds": 91.44,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjY5X2FUcDAw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Da Anniversary Song.mp3",
+      "title": "- Da Anniversary Song",
+      "duration_seconds": 213.552,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjc3X3NKZ3FT?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Doctor Baduchi.mp3",
+      "title": "- Doctor Baduchi",
+      "duration_seconds": 75.168,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjc4X0RocmVr?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Pick Of Da Litter.mp3",
+      "title": "- Pick Of Da Litter",
+      "duration_seconds": 204.672,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjgwX1diSjV4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Yoop News.mp3",
+      "title": "- Yoop News",
+      "duration_seconds": 77.592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjgyX1dsRlY2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Ring Dang Do.mp3",
+      "title": "- Ring Dang Do",
+      "duration_seconds": 201.888,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjgzX2djMUh5?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Burt And Ernie.mp3",
+      "title": "- Burt And Ernie",
+      "duration_seconds": 204.792,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjg2X1Z4ZmZI?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Don't Go Up Dere.mp3",
+      "title": "- Don't Go Up Dere",
+      "duration_seconds": 178.608,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjkyX1BiU3U4?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Meat Head.mp3",
+      "title": "- Meat Head",
+      "duration_seconds": 188.712,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjk0X2ZzUWhF?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - 40 LB Crappie.mp3",
+      "title": "- 40 LB Crappie",
+      "duration_seconds": 180.024,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjk3XzEzY0tn?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Wanna Buy An Organ.mp3",
+      "title": "- Wanna Buy An Organ",
+      "duration_seconds": 173.88,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjk5X3piMWdr?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Night Before Christmas.mp3",
+      "title": "- Night Before Christmas",
+      "duration_seconds": 157.727347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzA1X2VDNzVL?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Christmastime At My House.mp3",
+      "title": "- Christmastime At My House",
+      "duration_seconds": 184.416,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzA2X3ljZzNQ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Uncle Bruno's True Xmas Story.mp3",
+      "title": "- Uncle Bruno's True Xmas Story",
+      "duration_seconds": 195.648,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzEwX2RyZjlQ?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - One Day After Christmas.mp3",
+      "title": "- One Day After Christmas",
+      "duration_seconds": 225.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzEyX0dsbEk1?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "21 - Sign Off.mp3",
+      "title": "- Sign Off",
+      "duration_seconds": 37.968,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzE2X2xOZ1l6?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "22 - Packer Backer Anthem.mp3",
+      "title": "- Packer Backer Anthem",
+      "duration_seconds": 86.4,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzE5X2pQbHJY?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "23 - Da Yoopers - Grandpa Got Run Over by a Beer Truck on Christmas Day.mp3",
+      "title": "- Da Yoopers - Grandpa Got Run Over by a Beer Truck on Christmas Day",
+      "duration_seconds": 133.224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzIwX24xT1Ru?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg"
+  ]
+}

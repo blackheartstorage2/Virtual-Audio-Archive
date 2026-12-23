@@ -1,0 +1,158 @@
+{
+  "category": "Comedy",
+  "artist": "Doug Stanhope",
+  "title": "Die Laughing",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3757.767,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (7).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 125.701224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzg4X3lJYjZo?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 DUI_MADD.mp3",
+      "title": "DUI/MADD",
+      "duration_seconds": 303.621224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzkxX0pxOHFK?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Drugs Are for Kids.mp3",
+      "title": "Drugs Are for Kids",
+      "duration_seconds": 90.279184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzkwX0FNRG54?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Second Hand Bullshit.mp3",
+      "title": "Second Hand Bullshit",
+      "duration_seconds": 232.463673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzg5XzZnY2lL?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Hair in My Food.mp3",
+      "title": "Hair in My Food",
+      "duration_seconds": 101.407347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzkzX1hmc28z?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Get Off the Field, You Suck!.mp3",
+      "title": "Get Off the Field, You Suck!",
+      "duration_seconds": 196.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzk0X0ZOTWZv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 School Shootings.mp3",
+      "title": "School Shootings",
+      "duration_seconds": 335.986939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzk1X2R3WDJk?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Cowards.mp3",
+      "title": "Cowards",
+      "duration_seconds": 236.094694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzk2X2xkaEN0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Ants.mp3",
+      "title": "Ants",
+      "duration_seconds": 85.629388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzk4X1NEcnZC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Wisdom (1).mp3",
+      "title": "Wisdom",
+      "duration_seconds": 203.493878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzk5X0hXblZ5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Wisdom.mp3",
+      "title": "Wisdom",
+      "duration_seconds": 139.023673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODAwX1R0OVhF?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 12 Track 12 (3).mp3",
+      "title": "12 Track 12",
+      "duration_seconds": 288.20898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODAxX2d3Qlda?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Try Sodomy!.mp3",
+      "title": "Try Sodomy!",
+      "duration_seconds": 409.129796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODAzX0oxNXBO?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Pro Abortion.mp3",
+      "title": "Pro Abortion",
+      "duration_seconds": 105.456327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODA0X0pnbU91?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Lucky in Love.mp3",
+      "title": "Lucky in Love",
+      "duration_seconds": 161.645714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODA1X3ZoaGhz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Stuff I Should Have Edited Out But Didn't.mp3",
+      "title": "Stuff I Should Have Edited Out But Didn't",
+      "duration_seconds": 114.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODA2X2VzZU5V?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 The Upside of Sexual Abuse.mp3",
+      "title": "The Upside of Sexual Abuse",
+      "duration_seconds": 49.972245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODA3X3M1bEl0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 To Tell You the Truth.mp3",
+      "title": "To Tell You the Truth",
+      "duration_seconds": 226.612245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODA5X2VGRDB4?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Potty Mouth.mp3",
+      "title": "Potty Mouth",
+      "duration_seconds": 68.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODEwX0ZXOUNH?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 21 Track 21.mp3",
+      "title": "21 Track 21",
+      "duration_seconds": 282.958367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODExX254UE02?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

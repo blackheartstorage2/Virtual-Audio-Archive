@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "The Start Of The Marx Briothers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 364.957,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Marx Brothers - The Start of the Marx Brothers [ZG-tFoZp1LM].mp3",
+      "title": "The Marx Brothers - The Start of the Marx Brothers [ZG-tFoZp1LM]",
+      "duration_seconds": 364.956735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNzM4X2xINjV6?inline=1"
+    }
+  ],
+  "artwork": []
+}

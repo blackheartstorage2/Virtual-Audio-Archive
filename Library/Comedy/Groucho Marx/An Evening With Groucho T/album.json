@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Groucho Marx",
+  "title": "An Evening With Groucho T",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4238.916,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Grouch Marx - An Evening With Groucho [gtkXHTWV36w].mp3",
+      "title": "Grouch Marx - An Evening With Groucho [gtkXHTWV36w]",
+      "duration_seconds": 4238.915918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0NDExX2NzeEs1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

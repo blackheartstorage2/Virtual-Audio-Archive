@@ -1,0 +1,112 @@
+{
+  "category": "Comedy",
+  "artist": "Henry Phillips",
+  "title": "Why Haven't I Heard From You",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2126.341,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Alone Again.mp3",
+      "title": "Cover",
+      "duration_seconds": 231.131429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQxX1JMczVK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. [What Girls Shouldn-t Say During Sex].mp3",
+      "title": "Cover",
+      "duration_seconds": 64.365714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQ0X3lRbURa?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Hello, Michele.mp3",
+      "title": "Cover",
+      "duration_seconds": 140.643265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQyXzhuSVlj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Girlfriend.mp3",
+      "title": "Cover",
+      "duration_seconds": 186.827755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQzX2xtR3BD?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. The Worst Waffle Shack (in the Nation).mp3",
+      "title": "Cover",
+      "duration_seconds": 202.292245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQ1X2lMcTBX?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. The Bitch Song.mp3",
+      "title": "Cover",
+      "duration_seconds": 178.964898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQ2X3JDZ3BU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. resh Out of Blues.mp3",
+      "title": "Cover",
+      "duration_seconds": 145.110204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQ3X3NNSjRO?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. [a Message From Drew Hastings].mp3",
+      "title": "Cover",
+      "duration_seconds": 53.707755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQ4XzRaNWZW?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Some Things Will Never Change.mp3",
+      "title": "Cover",
+      "duration_seconds": 207.804082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQ5XzRlZXA1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Star F_cker.mp3",
+      "title": "Cover",
+      "duration_seconds": 189.622857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDUwX2hONE1Q?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. [the Pimp Story].mp3",
+      "title": "Cover",
+      "duration_seconds": 157.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDUxX1J0QjBt?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12. [skee Ball Kid].mp3",
+      "title": "Cover",
+      "duration_seconds": 42.631837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDUyX2VFT25m?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13. Maybe They Won-t Kill You.mp3",
+      "title": "Cover",
+      "duration_seconds": 170.109388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDUzX1M2RWgy?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14. I-m in Minneapolis (you-re in Hollywood).mp3",
+      "title": "Cover",
+      "duration_seconds": 155.977143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDU2X2NnTGUw?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

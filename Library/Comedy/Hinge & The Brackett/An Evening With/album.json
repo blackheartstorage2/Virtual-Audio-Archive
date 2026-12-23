@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Hinge & The Brackett",
+  "title": "An Evening With",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3281.894,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Hinge and Bracket - An Evening With Hinge and Bracket [7KqrZLH81v0].mp3",
+      "title": "Hinge and Bracket - An Evening With Hinge and Bracket [7KqrZLH81v0]",
+      "duration_seconds": 3281.893878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjMyNDE0X1Y0U2tO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

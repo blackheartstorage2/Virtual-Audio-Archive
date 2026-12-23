@@ -1,0 +1,26 @@
+{
+  "category": "Comedy",
+  "artist": "I'm Sorry I'll Read That Again",
+  "title": "The Album",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2256.901,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "I'm Sorry I'll Read That Again Full LP [LDUNJLUjgT8].mp3",
+      "title": "I'm Sorry I'll Read That Again Full LP [LDUNJLUjgT8]",
+      "duration_seconds": 2256.901224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0ODM5X3FaZEU1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

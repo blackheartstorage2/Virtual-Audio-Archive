@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1987 - Workin' 9 To 10",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2186.883,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - Workin' 9 to 10 (entire CD).mp3",
+      "title": "Workin' 9 to 10",
+      "duration_seconds": 2186.882878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTYzX1o4T0Z1?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.webp",
+    "Artwork/disc.webp"
+  ]
+}

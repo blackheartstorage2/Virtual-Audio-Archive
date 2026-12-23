@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Lewis Grizzard",
+  "title": "Standup Comedy - Lewis Grizzard - Don't Believe I'da Told That! [320mp3]",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2866.991,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Lewis Grizzard - 01 - Greetings From Atlanta.mp3",
+      "title": "Greetings From Atlanta",
+      "duration_seconds": 429.531429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjA5X29hVHZV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Lewis Grizzard - 02 - Trains.mp3",
+      "title": "Trains",
+      "duration_seconds": 279.875918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjA4X1dmcTNW?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Lewis Grizzard - 03 - Southern Language.mp3",
+      "title": "Southern Language",
+      "duration_seconds": 519.418776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjEwXzlwRGJa?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Lewis Grizzard - 04 - College Rivals.mp3",
+      "title": "College Rivals",
+      "duration_seconds": 233.717551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjA1X2NodU9Y?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Lewis Grizzard - 05 - Family.mp3",
+      "title": "Family",
+      "duration_seconds": 114.259592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjY4X0g5UE5H?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Lewis Grizzard - 06 - Grandma Willie's Yard.mp3",
+      "title": "Grandma Willie's Yard",
+      "duration_seconds": 181.812245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjc2XzNUdFRG?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Lewis Grizzard - 07 - Ministers.mp3",
+      "title": "Ministers",
+      "duration_seconds": 378.044082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNjkzXzByd2Ro?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Lewis Grizzard - 08 - Television.mp3",
+      "title": "Television",
+      "duration_seconds": 258.168163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNzE2X2RXVklq?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Lewis Grizzard - 09 - Damn Brother.mp3",
+      "title": "Damn Brother",
+      "duration_seconds": 132.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNzI1X2ZKcWxw?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Lewis Grizzard - 10 - Sex in Moreland, Georgia.mp3",
+      "title": "Sex in Moreland, Georgia",
+      "duration_seconds": 166.948571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNzU5X1p2WGNz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Lewis Grizzard - 11 - Mama's Old Brown Hymnal.mp3",
+      "title": "Mama's Old Brown Hymnal",
+      "duration_seconds": 172.59102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYyNzY1X3puWkwz?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

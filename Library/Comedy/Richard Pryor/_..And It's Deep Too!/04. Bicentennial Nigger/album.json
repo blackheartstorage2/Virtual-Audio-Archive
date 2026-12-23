@@ -1,0 +1,79 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "04. Bicentennial Nigger",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2404.232,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Hillbilly.mp3",
+      "title": "Hillbilly",
+      "duration_seconds": 134.765714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTQxX1BGc2Fy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Black and White Women.mp3",
+      "title": "Black and White Women",
+      "duration_seconds": 245.890612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTQyXzlETGQy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Our Gang.mp3",
+      "title": "Our Gang",
+      "duration_seconds": 168.385306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTQzXzZJWGNj?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "04 Bicentennial Prayer.mp3",
+      "title": "Bicentennial Prayer",
+      "duration_seconds": 402.076735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTU0X1M4RHF2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Black Hollywood.mp3",
+      "title": "Black Hollywood",
+      "duration_seconds": 324.519184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTU1X3A1WXI3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Mudbone Goes to Hollywood.mp3",
+      "title": "Mudbone Goes to Hollywood",
+      "duration_seconds": 611.004082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTU2X2JvZ293?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Chinese Restaurant.mp3",
+      "title": "Chinese Restaurant",
+      "duration_seconds": 78.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTU3X2VWODJj?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "08 Acid.mp3",
+      "title": "Acid",
+      "duration_seconds": 294.739592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTU4X1FLUGFO?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "09 Bicentennial Nigger.mp3",
+      "title": "Bicentennial Nigger",
+      "duration_seconds": 144.796735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTU5X2xRbkR4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

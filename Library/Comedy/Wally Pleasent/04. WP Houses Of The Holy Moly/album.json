@@ -1,0 +1,102 @@
+{
+  "category": "Comedy",
+  "artist": "Wally Pleasent",
+  "title": "04. WP Houses Of The Holy Moly",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2660.702,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Out On the Road [uorOP9t7DXk].mp3",
+      "title": ". Out On the Road [uorOP9t7DXk]",
+      "duration_seconds": 224.287347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjIwXzBXbjZU?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Post Graduate Overeducated Out of Work Blues [MoArWXQ0N7o].mp3",
+      "title": ". Post Graduate Overeducated Out of Work Blues [MoArWXQ0N7o]",
+      "duration_seconds": 182.125714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjIyXzBHb3Bu?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Stupid Day Job [Pr-MffdtoME].mp3",
+      "title": ". Stupid Day Job [Pr-MffdtoME]",
+      "duration_seconds": 243.931429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjI2X002VHBk?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Sons of Bob Dylan [sVQWbV6CwLA].mp3",
+      "title": ". Sons of Bob Dylan [sVQWbV6CwLA]",
+      "duration_seconds": 195.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjI3X1ZwYlg3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Dysfunctionally Yours [Fwrdq9akdBw].mp3",
+      "title": ". Dysfunctionally Yours [Fwrdq9akdBw]",
+      "duration_seconds": 294.922449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjI4XzQybEVH?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Alternateen [jdpTEJu2Msc].mp3",
+      "title": ". Alternateen [jdpTEJu2Msc]",
+      "duration_seconds": 236.382041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjI5X3phOVBj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Denny's At Four A.M. [ne2P65zeS1A].mp3",
+      "title": ". Denny's At Four A.M. [ne2P65zeS1A]",
+      "duration_seconds": 234.004898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjMxX1Zzek9Q?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Cat Came Back [YHaCch4CfMY].mp3",
+      "title": ". Cat Came Back [YHaCch4CfMY]",
+      "duration_seconds": 228.702041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjMyX3NKSllV?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. I'm Nice [Aw-Gp0Nv66g].mp3",
+      "title": ". I'm Nice [Aw-Gp0Nv66g]",
+      "duration_seconds": 192.339592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjM0X0JJd1N6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010. Toxic Waste Block Party [rmPCtptcukQ].mp3",
+      "title": ". Toxic Waste Block Party [rmPCtptcukQ]",
+      "duration_seconds": 136.019592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjE3X1gwMjZy?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0012. Wonderful Sex [1DQBpbuUlxg].mp3",
+      "title": ". Wonderful Sex [1DQBpbuUlxg]",
+      "duration_seconds": 215.562449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjE5X2dWTjln?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0013. Raindrops [9bZo1WHy0ug].mp3",
+      "title": ". Raindrops [9bZo1WHy0ug]",
+      "duration_seconds": 276.636735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjE4X2tqQVky?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

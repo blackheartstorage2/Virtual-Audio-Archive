@@ -1,0 +1,144 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2006 - O Christmas Bush (Holiday Release)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1741.863,
+  "tracks": [
+    {
+      "number": 5,
+      "filename": "The Capitol Steps - Away in the Manger.mp3",
+      "title": "Away in the Manger",
+      "duration_seconds": 128.413589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTIyX0lKalBv?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "The Capitol Steps - Christmas Wrapping.mp3",
+      "title": "Christmas Wrapping",
+      "duration_seconds": 101.313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTI0XzBMREZm?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "The Capitol Steps - Do Fear What I fear.mp3",
+      "title": "Do Fear What I fear?",
+      "duration_seconds": 169.573089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTIzXzlZOWkw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "The Capitol Steps - Frosty the Chairman.mp3",
+      "title": "Frosty the Chairman",
+      "duration_seconds": 90.358,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTI1X3pHRWpR?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "The Capitol Steps - Have Yourself a Condoleeza Christmas.mp3",
+      "title": "Have Yourself a Condoleeza Christmas",
+      "duration_seconds": 115.502333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTMxXzZEdFBh?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "The Capitol Steps - Here we come a waffling.mp3",
+      "title": "Here we come a waffling",
+      "duration_seconds": 82.767756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTM2X2h6SXBX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "The Capitol Steps - I'm Beginning to look alot like Santa.mp3",
+      "title": "I'm Beginning to look alot like Santa",
+      "duration_seconds": 86.993256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTM3X2c5Y3Np?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "The Capitol Steps - Juggle Bills.mp3",
+      "title": "Juggle Bills",
+      "duration_seconds": 90.592756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTM5X0FpSG1C?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "The Capitol Steps - Little Bomber Boy.mp3",
+      "title": "Little Bomber Boy",
+      "duration_seconds": 116.519589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQwX1lZb2Vp?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "The Capitol Steps - Mel's Christmas.mp3",
+      "title": "Mel's Christmas",
+      "duration_seconds": 110.911667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQxXzFPVlo3?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "The Capitol Steps - Rudolph the two faced Reindeer.mp3",
+      "title": "Rudolph the two faced Reindeer",
+      "duration_seconds": 72.882167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQ1X25yRmhL?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "The Capitol Steps - Santa Claus is coming by Ground.mp3",
+      "title": "Santa Claus is coming by Ground",
+      "duration_seconds": 63.466089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQ2X2NGQWVO?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "The Capitol Steps - The fright before Christmas.mp3",
+      "title": "The fright before Christmas",
+      "duration_seconds": 87.306256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQ3X2pqczdj?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "The Capitol Steps - Told You So.mp3",
+      "title": "Told You So",
+      "duration_seconds": 77.238089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQ4X2x0QVZP?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "The Capitol Steps - Up on the desktop.mp3",
+      "title": "Up on the desktop",
+      "duration_seconds": 103.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTQ5X1hOVXpq?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "The Capitol Steps - What Pests You Metrosexuals.mp3",
+      "title": "What Pests You Metrosexuals",
+      "duration_seconds": 96.591922,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTUwX3ViY2Jt?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "The Capitol Steps - White Christians.mp3",
+      "title": "White Christians",
+      "duration_seconds": 87.514922,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTUxXzJRdms1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "The Capitol Steps - Whys the Army Frisking Santa Claus.mp3",
+      "title": "Whys the Army Frisking Santa Claus?",
+      "duration_seconds": 60.414333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTUyX0kwUzJX?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

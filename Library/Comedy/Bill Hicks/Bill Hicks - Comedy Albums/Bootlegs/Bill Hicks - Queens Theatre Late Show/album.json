@@ -1,0 +1,129 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Queens Theatre Late Show",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5616.756,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Introduction.mp3",
+      "title": "01 - Introduction",
+      "duration_seconds": 108.612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODExX2tiTlcx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - All In How You Look At It.mp3",
+      "title": "02 - All In How You Look At It",
+      "duration_seconds": 320.868,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODE1X3A1N1dG?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Hooligans Are Loose.mp3",
+      "title": "03 - Hooligans Are Loose",
+      "duration_seconds": 241.308,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODEzX3R1eVI3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Heads And Chips!.mp3",
+      "title": "04 - Heads And Chips!",
+      "duration_seconds": 356.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODE0X2VoeTJS?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Sharon Stone's Pussy.mp3",
+      "title": "05 - Sharon Stone's Pussy",
+      "duration_seconds": 359.496,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODE3X0kwQUVM?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Blue Dot Money.mp3",
+      "title": "06 - Blue Dot Money",
+      "duration_seconds": 151.524,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODIwX3h5bmtL?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Christ's Bogus Adventure.mp3",
+      "title": "07 - Christ's Bogus Adventure",
+      "duration_seconds": 404.712,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODE5X3lLZ3FC?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - New York Would Be Oz.mp3",
+      "title": "08 - New York Would Be Oz",
+      "duration_seconds": 489.204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODE4X3BDTlJC?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Where's My Commercial.mp3",
+      "title": "09 - Where's My Commercial",
+      "duration_seconds": 577.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODIxXzNkZjdJ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Positive Drug Story.mp3",
+      "title": "10 - Positive Drug Story",
+      "duration_seconds": 283.068,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODIyX0Zwc3BG?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Suck Satan's Pecker.mp3",
+      "title": "11 - Suck Satan's Pecker",
+      "duration_seconds": 232.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODIzX293ZUVW?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - I'll Tell Ya What I Believe.mp3",
+      "title": "12 - I'll Tell Ya What I Believe",
+      "duration_seconds": 400.392,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODI0Xzduc3NM?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - That's America.mp3",
+      "title": "13 - That's America",
+      "duration_seconds": 371.808,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODI3X1ZOeHVV?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Go Back To The Goatboy Shit.mp3",
+      "title": "14 - Go Back To The Goatboy Shit",
+      "duration_seconds": 336.996,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODI4X3VJZUhy?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - I'll Review The Tape Later.mp3",
+      "title": "15 - I'll Review The Tape Later",
+      "duration_seconds": 323.532,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODI5X1ZtNHhW?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - More Snickers! More Coke!.mp3",
+      "title": "16 - More Snickers! More Coke!",
+      "duration_seconds": 504.54,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODMwXzlIajNV?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - I Need Help.mp3",
+      "title": "17 - I Need Help",
+      "duration_seconds": 153.792,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODMxX0xCSWJr?inline=1"
+    }
+  ],
+  "artwork": []
+}

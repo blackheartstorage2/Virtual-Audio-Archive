@@ -1,0 +1,97 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "On Relationships 1961 b",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2645.267,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Mort's Girlfriend, Ms. Kennedy.mp3",
+      "title": "- Mort's Girlfriend, Ms. Kennedy",
+      "duration_seconds": 59.574333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTMxX0JQUHow?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Magazines, Mort at Home, Hi-Fi.mp3",
+      "title": "- Magazines, Mort at Home, Hi-Fi",
+      "duration_seconds": 101.751083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTM0X3dZMms2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Closed Circuit TV, Otto Preminger.mp3",
+      "title": "- Closed Circuit TV, Otto Preminger",
+      "duration_seconds": 269.284333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTMyX0pRZU1o?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Post Office, Neutron Bomb, Self-Discipline.mp3",
+      "title": "- Post Office, Neutron Bomb, Self-Discipline",
+      "duration_seconds": 335.118667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTMzX0tJYkNr?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Writting a Letter to GE.mp3",
+      "title": "- Writting a Letter to GE",
+      "duration_seconds": 110.3325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTM1X0NkRHky?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - The Typist, The Fight.mp3",
+      "title": "- The Typist, The Fight",
+      "duration_seconds": 473.777667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTM2X295ZXhK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - The Typist (cont.), The Article, Sex and Math.mp3",
+      "title": "- The Typist (cont.), The Article, Sex and Math",
+      "duration_seconds": 235.584667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTM4XzJBQzRl?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Goldwater.mp3",
+      "title": "- Goldwater",
+      "duration_seconds": 40.872583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQwX0NMRVVm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - War Looms, Mort in London.mp3",
+      "title": "- War Looms, Mort in London",
+      "duration_seconds": 281.021833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQxXzh1NnYy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Russian Industrial Exhibit, Titov in Space.mp3",
+      "title": "- The Russian Industrial Exhibit, Titov in Space",
+      "duration_seconds": 158.169333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQyX1psRDhY?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - The Kennedys, Counter-Propaganda.mp3",
+      "title": "- The Kennedys, Counter-Propaganda",
+      "duration_seconds": 199.798333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQzX0RmbTNW?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Mort in Berlin, War of Words.mp3",
+      "title": "- Mort in Berlin, War of Words",
+      "duration_seconds": 379.982,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQ0X0RxOWFz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg"
+}

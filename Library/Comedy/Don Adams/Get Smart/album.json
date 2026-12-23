@@ -1,0 +1,137 @@
+{
+  "category": "Comedy",
+  "artist": "Don Adams",
+  "title": "Get Smart",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2893.923,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Washington 4 - Indians 3.mp3",
+      "title": "Washington 4 - Indians 3",
+      "duration_seconds": 310.804898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDQ1XzNDdTZH?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 School Days.mp3",
+      "title": "School Days",
+      "duration_seconds": 138.945306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDQ3X2FvWDNo?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Satan Place.mp3",
+      "title": "Satan Place",
+      "duration_seconds": 233.482449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDQ4XzhFemFP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Cone of Silence.mp3",
+      "title": "Cone of Silence",
+      "duration_seconds": 76.094694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDQ2X0ZScWdH?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Too Many Chiefs - Countersign.mp3",
+      "title": "Too Many Chiefs - Countersign",
+      "duration_seconds": 160.10449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDQ5XzZZNWg2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 The Latest Devices.mp3",
+      "title": "The Latest Devices",
+      "duration_seconds": 180.140408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDUwX1VldW1m?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 All in the Mind.mp3",
+      "title": "All in the Mind",
+      "duration_seconds": 156.316735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDU1X0tFMm9a?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 The Incredible Harry Hoo.mp3",
+      "title": "The Incredible Harry Hoo",
+      "duration_seconds": 417.541224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDU2X2VYdndD?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 I'm Only Human.mp3",
+      "title": "I'm Only Human",
+      "duration_seconds": 167.418776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDU3X2tSakZQ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Kisses for Kaos.mp3",
+      "title": "Kisses for Kaos",
+      "duration_seconds": 100.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDU4X3dSQWRP?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Plane Sequence.mp3",
+      "title": "Plane Sequence",
+      "duration_seconds": 167.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDU5X2tuc3dH?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Too Many Chiefs - Hotel Sequence.mp3",
+      "title": "Too Many Chiefs - Hotel Sequence",
+      "duration_seconds": 143.960816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDYwX2F4SjA2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Weekend Vampire.mp3",
+      "title": "Weekend Vampire",
+      "duration_seconds": 197.302857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDYxX3JRTXNI?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Sorry 'Bout That.mp3",
+      "title": "Sorry 'Bout That",
+      "duration_seconds": 69.407347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDY0X3JLR3RW?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Barbara Feldon - 99.mp3",
+      "title": "99",
+      "duration_seconds": 143.725714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDY1XzJHeWla?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Barbara Feldon - Max.mp3",
+      "title": "Max",
+      "duration_seconds": 171.911837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDY2X1NwTWxE?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Don Adams - Get Smart.mp3",
+      "title": "Get Smart",
+      "duration_seconds": 57.861224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDY3X0RtcDc1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/04.jpg"
+  ]
+}

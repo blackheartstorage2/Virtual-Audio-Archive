@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Wally Pleasent",
+  "title": "06 WP Songs For Ners And Perverts",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2244.963,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bad Kids Show Host [ykz8hen04p4].mp3",
+      "title": "Bad Kids Show Host [ykz8hen04p4]",
+      "duration_seconds": 165.773061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjYwX1FZbXZV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Chrysler Cordoba [nCl0znakIk8].mp3",
+      "title": "Chrysler Cordoba [nCl0znakIk8]",
+      "duration_seconds": 153.338776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjU5X3d0U3Jr?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Cleopatra [v6L2ACRVlP0].mp3",
+      "title": "Cleopatra [v6L2ACRVlP0]",
+      "duration_seconds": 271.098776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjYxX3Y4RXZB?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Folk Singer Manifesto [-mmnyCX986g].mp3",
+      "title": "Folk Singer Manifesto [-mmnyCX986g]",
+      "duration_seconds": 313.835102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjYyX0o0YzA4?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Home Sweet Home On Wheels [KJE1zg_ONXY].mp3",
+      "title": "Home Sweet Home On Wheels [KJE1zg_ONXY]",
+      "duration_seconds": 174.628571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjYzXzZQT0x0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Java Jonesin' [-BXSTKwFZ5w].mp3",
+      "title": "Java Jonesin' [-BXSTKwFZ5w]",
+      "duration_seconds": 98.377143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjY0X1dHQmhV?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "New Action Hero [OeC-uDiv0wk].mp3",
+      "title": "New Action Hero [OeC-uDiv0wk]",
+      "duration_seconds": 163.996735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjY2X0g1SjFu?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Scotch & Soda [e6blA228Um4].mp3",
+      "title": "Scotch & Soda [e6blA228Um4]",
+      "duration_seconds": 214.282449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjY3X0haTkp1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Stock Market Bop [NsP5ABpKiPg].mp3",
+      "title": "Stock Market Bop [NsP5ABpKiPg]",
+      "duration_seconds": 181.263673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjY4XzlxVnJn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Two for One Coupon [9TJRv7HGZv4].mp3",
+      "title": "Two for One Coupon [9TJRv7HGZv4]",
+      "duration_seconds": 173.453061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjY5X2YxcFVN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "VH1 Song [OvcycntArYU].mp3",
+      "title": "VH1 Song [OvcycntArYU]",
+      "duration_seconds": 182.93551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjcxX1c2QzFh?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Wreck of the Old 486 [TWMSZW7tD4I].mp3",
+      "title": "Wreck of the Old 486 [TWMSZW7tD4I]",
+      "duration_seconds": 151.980408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjczXzJ3T3Vw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

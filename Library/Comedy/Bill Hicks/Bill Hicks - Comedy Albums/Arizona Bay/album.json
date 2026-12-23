@@ -1,0 +1,179 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Arizona Bay",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5682.233,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Goodbye You Lizard Scum.mp3",
+      "title": "Goodbye You Lizard Scum",
+      "duration_seconds": 232.280816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njc5X2M4c2RI?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Step on the Gas (L.A. Riots).mp3",
+      "title": "Step on the Gas (L.A. Riots)",
+      "duration_seconds": 290.612245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjgyX2E2QTlC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Hooligans.mp3",
+      "title": "Hooligans",
+      "duration_seconds": 260.649796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjgwX1Zja21G?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Officer Nigger Hater.mp3",
+      "title": "Officer Nigger Hater",
+      "duration_seconds": 327.262041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjgxX1l6cDJr?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 The Show's Gonna Start Any Minute.mp3",
+      "title": "The Show's Gonna Start Any Minute",
+      "duration_seconds": 271.804082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjgzX25La2NX?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 As Long as We're Talking Shelf Life (Kennedy).mp3",
+      "title": "As Long as We're Talking Shelf Life (Kennedy)",
+      "duration_seconds": 300.355918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njg0X0hZR0c1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Oklahoma.mp3",
+      "title": "Oklahoma",
+      "duration_seconds": 328.411429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njg1X1NxR0h0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 The Elephant Is Dead (Bush).mp3",
+      "title": "The Elephant Is Dead (Bush)",
+      "duration_seconds": 117.890612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njg2X3hEbUdP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Assassination Pun.mp3",
+      "title": "Assassination Pun",
+      "duration_seconds": 223.503673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njg3XzB2M3JR?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Me & Saddam.mp3",
+      "title": "Me & Saddam",
+      "duration_seconds": 191.373061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njg4X0FTcVVR?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Bullies of the World.mp3",
+      "title": "Bullies of the World",
+      "duration_seconds": 82.416327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njg5X2NpS0Jo?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Shane's Song.mp3",
+      "title": "Shane's Song",
+      "duration_seconds": 122.827755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjkwX2p5R2NQ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Dinosaurs in the Bible.mp3",
+      "title": "Dinosaurs in the Bible",
+      "duration_seconds": 345.835102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjkxX2UzUURE?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Living God.mp3",
+      "title": "Living God",
+      "duration_seconds": 65.697959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjkyX3libHk5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Marketing & Advertising.mp3",
+      "title": "Marketing & Advertising",
+      "duration_seconds": 278.543673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjkzXzUyWWxH?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Don't Talk for Me.mp3",
+      "title": "Don't Talk for Me",
+      "duration_seconds": 100.545306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njk0X0hHeVEx?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Charlie Hodge.mp3",
+      "title": "Charlie Hodge",
+      "duration_seconds": 722.050612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njk1X1FOeVlH?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Clam Lappers & Sonic the HedgehogTM.mp3",
+      "title": "Clam Lappers & Sonic the HedgehogTM",
+      "duration_seconds": 181.942857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njk2X3BWZmJn?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 She's Got a Broken Heart.mp3",
+      "title": "She's Got a Broken Heart",
+      "duration_seconds": 68.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njk3X0JiNXJY?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16. Pussywhipped Satan.mp3",
+      "title": "Pussywhipped Satan",
+      "duration_seconds": 280.293878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njk4X2R3dzgw?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17. L.A. Falls.mp3",
+      "title": "L.A. Falls",
+      "duration_seconds": 234.24,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Njk5X3YzTDVr?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18. Elvis.mp3",
+      "title": "Elvis",
+      "duration_seconds": 484.832653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzAwX0FVZjZQ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "19 Come Back Shane.mp3",
+      "title": "Come Back Shane",
+      "duration_seconds": 169.874286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzAxX0RyemJB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

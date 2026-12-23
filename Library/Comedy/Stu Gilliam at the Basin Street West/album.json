@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Stu Gilliam at the Basin Street West",
+  "title": "Stu Gilliam at the Basin Street West",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1894.766,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Stu Gilliam at the Basin Street West.mp3",
+      "title": "At the Basin Street West",
+      "duration_seconds": 1894.765714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MjIxX0lxOGd5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

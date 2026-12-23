@@ -1,0 +1,156 @@
+{
+  "category": "Comedy",
+  "artist": "Ben Elton",
+  "title": "Ben Elton - Live 1989",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3983.491,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The Coverup Job.mp3",
+      "title": ". The Coverup Job",
+      "duration_seconds": 135.288163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjE5X1h0enJ2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. The Press Layer-3.mp3",
+      "title": ". The Press Layer-3",
+      "duration_seconds": 212.950204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjIwX0tTbERl?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. The Lazy Train.mp3",
+      "title": ". The Lazy Train",
+      "duration_seconds": 225.671837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjIxXzVsMEpq?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Hard Drugs.mp3",
+      "title": ". Hard Drugs",
+      "duration_seconds": 233.848163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjIyXzREWTh1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Wanking-Sex Layer-3.mp3",
+      "title": ". Wanking-Sex Layer-3",
+      "duration_seconds": 365.531429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjIzX2VyaDJ4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. The Miracle Economy.mp3",
+      "title": ". The Miracle Economy",
+      "duration_seconds": 260.571429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjI0XzQwNWlV?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 The Attitude.mp3",
+      "title": "The Attitude",
+      "duration_seconds": 114.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjI1X2VoendN?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Tampons.mp3",
+      "title": ". Tampons",
+      "duration_seconds": 210.259592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjI2X2xVZ0lv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. The Scum British Press.mp3",
+      "title": ". The Scum British Press",
+      "duration_seconds": 160.992653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjI4XzJVU01O?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Bloody Difficult Job.mp3",
+      "title": ". Bloody Difficult Job",
+      "duration_seconds": 89.364898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjMxXzFNeE1L?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. Normo Tebbs.mp3",
+      "title": ". Normo Tebbs",
+      "duration_seconds": 143.098776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjMyX29nczlt?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12. Ben's Fridge.mp3",
+      "title": ". Ben's Fridge",
+      "duration_seconds": 515.683265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjMzX2F5Rnh5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "12. Bouncers.mp3",
+      "title": ". Bouncers",
+      "duration_seconds": 85.446531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjM0X2VpRTZ2?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "13. Aerosol's.mp3",
+      "title": ". Aerosol's",
+      "duration_seconds": 80.352653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjM1X00zQXcw?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "14. North Sea.mp3",
+      "title": ". North Sea",
+      "duration_seconds": 61.074286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjM2X05sbDFR?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "15. Photo Synthesis - Why Newspapers Are Full Of Shit.mp3",
+      "title": ". Photo Synthesis - Why Newspapers Are Full Of Shit",
+      "duration_seconds": 406.857143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjM3X2pHY1Br?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "15. Swing-Top Bins.mp3",
+      "title": ". Swing-Top Bins",
+      "duration_seconds": 231.78449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjM4X2Z5QXE3?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "16. We Are So Uptight.mp3",
+      "title": ". We Are So Uptight",
+      "duration_seconds": 61.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjM5X3RWSzBi?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "17. The Invisible Bastard.mp3",
+      "title": ". The Invisible Bastard",
+      "duration_seconds": 157.022041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQwX24xOWtj?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "18. Bio-Diversity.mp3",
+      "title": ". Bio-Diversity",
+      "duration_seconds": 232.071837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQxXzZmeG96?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

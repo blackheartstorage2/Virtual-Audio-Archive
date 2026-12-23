@@ -1,0 +1,172 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2008 - Campaign and Suffering",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2567.393,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 76 Unknowns.mp3",
+      "title": "76 Unknowns",
+      "duration_seconds": 56.816327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTMyX1kzekdl?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Buy, Buy American Pie.mp3",
+      "title": "Buy, Buy American Pie",
+      "duration_seconds": 160.339592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTMwX2VDcWhs?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Huckabee.mp3",
+      "title": "Huckabee",
+      "duration_seconds": 39.444898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTMxX282TDZ2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Ten Pills and You're Fine.mp3",
+      "title": "Ten Pills and You're Fine",
+      "duration_seconds": 138.370612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTM0Xzhib3ZK?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 George Bush Speaks.mp3",
+      "title": "George Bush Speaks",
+      "duration_seconds": 136.385306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTM4X3d1Nzgz?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Brain-Mouth Connection.mp3",
+      "title": "Brain-Mouth Connection",
+      "duration_seconds": 118.543673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTQxXzE3MnlJ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 McCain's Campaign.mp3",
+      "title": "McCain's Campaign",
+      "duration_seconds": 141.818776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTQ2XzVYbWtq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Tap Three Times.mp3",
+      "title": "Tap Three Times",
+      "duration_seconds": 61.466122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTQ3XzZZTW80?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Obama Meets Osama.mp3",
+      "title": "Obama Meets Osama",
+      "duration_seconds": 110.942041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTQ5XzUzN3l3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 I'm So Pretty.mp3",
+      "title": "I'm So Pretty",
+      "duration_seconds": 29.413878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTUwXzNlMVI1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Help Me Fake It to the Right.mp3",
+      "title": "Help Me Fake It to the Right",
+      "duration_seconds": 53.995102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTUzX0wxYmtD?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 C-SPAN.mp3",
+      "title": "C-SPAN",
+      "duration_seconds": 107.859592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTU0X3FrTkNq?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Relying On Nine-Eleven.mp3",
+      "title": "Relying On Nine-Eleven",
+      "duration_seconds": 175.856327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTU1X094SXpY?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 The Lonely Leahy.mp3",
+      "title": "The Lonely Leahy",
+      "duration_seconds": 38.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTU2X21Ddlk1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Mad Attorney General.mp3",
+      "title": "Mad Attorney General",
+      "duration_seconds": 30.537143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTU3X0ZzTlB2?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Beverly Hills Candidate.mp3",
+      "title": "Beverly Hills Candidate",
+      "duration_seconds": 132.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTU4X1FFVGZB?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Hillary's Way.mp3",
+      "title": "Hillary's Way",
+      "duration_seconds": 198.791837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTU5X3FmTmhn?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Votin' Four to Five.mp3",
+      "title": "Votin' Four to Five",
+      "duration_seconds": 124.551837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTYwX05hV2g4?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Don Imus Is a Girl's Best Friend.mp3",
+      "title": "Don Imus Is a Girl's Best Friend",
+      "duration_seconds": 78.837551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTYxX1JFY0VZ?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 T.B. On a Jet Plane.mp3",
+      "title": "T.B. On a Jet Plane",
+      "duration_seconds": 132.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTYyX3pJVFZR?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Oh What a Beautiful Mormon.mp3",
+      "title": "Oh What a Beautiful Mormon",
+      "duration_seconds": 92.682449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTYzX21acDBh?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Lirty Dies_ Spaceball, Haris Pilt.mp3",
+      "title": "Lirty Dies: Spaceball, Haris Pilton, and Governor Titzer",
+      "duration_seconds": 407.353469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTMzX0s4bmdT?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

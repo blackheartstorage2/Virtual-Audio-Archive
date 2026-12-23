@@ -1,0 +1,129 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Chicago 91",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5486.904,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Confirmed Demon.mp3",
+      "title": "01 - Confirmed Demon",
+      "duration_seconds": 334.908,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTE5X042MlZF?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Pee Wee.mp3",
+      "title": "02 - Pee Wee",
+      "duration_seconds": 366.804,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTIyXzF6Y05w?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Well Laid Ted Turner.mp3",
+      "title": "03 - Well Laid Ted Turner",
+      "duration_seconds": 440.1,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTI1X1dCY21h?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Elite Republican Guards.mp3",
+      "title": "04 - Elite Republican Guards",
+      "duration_seconds": 164.988,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTIzX0FKTWpC?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Eternal Life Fantasy.mp3",
+      "title": "05 - Eternal Life Fantasy",
+      "duration_seconds": 221.472,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTI4X3VvZDF2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - I Just Can't Stop.mp3",
+      "title": "06 - I Just Can't Stop",
+      "duration_seconds": 350.784,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTMwX1RRbVpL?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Idle Thoughts.mp3",
+      "title": "07 - Idle Thoughts",
+      "duration_seconds": 243.108,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTMxX293VlZY?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Against The Law.mp3",
+      "title": "08 - Against The Law",
+      "duration_seconds": 223.2,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTMzX1UyeUNm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Artistic World.mp3",
+      "title": "09 - The Artistic World",
+      "duration_seconds": 411.192,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTM2X0hibjF4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Dirt For Sale.mp3",
+      "title": "10 - Dirt For Sale",
+      "duration_seconds": 275.148,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTM4X3FSVk5k?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Sex Phone Lines.mp3",
+      "title": "11 - Sex Phone Lines",
+      "duration_seconds": 245.952,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTQwX0ZUcUZK?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Double Standards.mp3",
+      "title": "12 - Double Standards",
+      "duration_seconds": 321.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTQxX2FGeXBC?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Did I Miss A Meeting.mp3",
+      "title": "13 - Did I Miss A Meeting",
+      "duration_seconds": 287.46,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTQ1X1ZNQktL?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Tommy.mp3",
+      "title": "14 - Tommy",
+      "duration_seconds": 388.476,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTQ3X0MyNkJH?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Clever Boy.mp3",
+      "title": "15 - Clever Boy",
+      "duration_seconds": 492.624,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTQ4X2VnZUh4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Thunk!.mp3",
+      "title": "16 - Thunk!",
+      "duration_seconds": 367.092,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTUxXzBmaGJE?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Horror Films.mp3",
+      "title": "17 - Horror Films",
+      "duration_seconds": 351.756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTUzXzhoT2Rm?inline=1"
+    }
+  ],
+  "artwork": []
+}

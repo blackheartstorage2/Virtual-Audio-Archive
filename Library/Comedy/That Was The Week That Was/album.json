@@ -1,0 +1,153 @@
+{
+  "category": "Comedy",
+  "artist": "That Was The Week That Was",
+  "title": "That Was The Week That Was",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2698.501,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. That Was the Week That Was [a0u4EpCa-Gw].mp3",
+      "title": ". That Was the Week That Was [a0u4EpCa-Gw]",
+      "duration_seconds": 218.279184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjQ0Xzl4UjlW?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. I've Heared of Politics but This Is Ridiculous [U_CPKXCNir4].mp3",
+      "title": ". I've Heared of Politics but This Is Ridiculous [U_CPKXCNir4]",
+      "duration_seconds": 148.767347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjQ2X3lMcm84?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Emergency Call [XnUClYa7n_U].mp3",
+      "title": ". Emergency Call [XnUClYa7n_U]",
+      "duration_seconds": 32.026122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjQzX0JRSE1r?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004.Lawrence of Arabia [jZdIg7LHcxs].mp3",
+      "title": ".Lawrence of Arabia [jZdIg7LHcxs]",
+      "duration_seconds": 111.386122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjQ1X3VzM2E3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. Regella [M2rBOV4Q9sY].mp3",
+      "title": ". Regella [M2rBOV4Q9sY]",
+      "duration_seconds": 144.953469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjQ4X3FFY3NS?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006.Party Line [2D1Lq_pUu4w].mp3",
+      "title": ".Party Line [2D1Lq_pUu4w]",
+      "duration_seconds": 23.04,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjQ5X3lzQnlw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Salvation Army [ne9atMJgqwI].mp3",
+      "title": ". Salvation Army [ne9atMJgqwI]",
+      "duration_seconds": 122.070204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjUwXzJHWXJh?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Dixon [c5Cb5X9eJQE].mp3",
+      "title": ". Dixon [c5Cb5X9eJQE]",
+      "duration_seconds": 68.153469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjUxX0p4T0JM?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009 Peter Cadbury [FwHFrBfiRvE].mp3",
+      "title": "Peter Cadbury [FwHFrBfiRvE]",
+      "duration_seconds": 303.307755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjUyX2U3aDBm?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. Engagement [jXMSIgDmIBM].mp3",
+      "title": ". Engagement [jXMSIgDmIBM]",
+      "duration_seconds": 72.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjUzX1NOU0U2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. If You're Game [FRjr1yobpgY].mp3",
+      "title": ". If You're Game [FRjr1yobpgY]",
+      "duration_seconds": 185.782857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjU0X3NVWDZM?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012. Safe Comedian [4AvtryLSwfE].mp3",
+      "title": ". Safe Comedian [4AvtryLSwfE]",
+      "duration_seconds": 307.09551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjU1X1R5SjZ0?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "013. Stop Press [4gKmTtV7ua8].mp3",
+      "title": ". Stop Press [4gKmTtV7ua8]",
+      "duration_seconds": 119.562449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjU2X2NDVkhk?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "014. Ad Nauseam [865bjrSi0Eo].mp3",
+      "title": ". Ad Nauseam [865bjrSi0Eo]",
+      "duration_seconds": 193.38449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjU3X2h6RTFD?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "015. Skybolt [dI6NBkRgFzA].mp3",
+      "title": ". Skybolt [dI6NBkRgFzA]",
+      "duration_seconds": 55.275102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjU4X2NyakEz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "016. Faith In This Nuclear Age [yMwFT4F6ymw].mp3",
+      "title": ". Faith In This Nuclear Age [yMwFT4F6ymw]",
+      "duration_seconds": 143.647347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjU5X1hFRWh2?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "017. Fly Buttons [NP0H_tXpK9s].mp3",
+      "title": ". Fly Buttons [NP0H_tXpK9s]",
+      "duration_seconds": 217.80898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjYxX3RpVDRk?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "018. Well I Must Admit ,Sir [dI6HTWNf4fw].mp3",
+      "title": ". Well I Must Admit ,Sir [dI6HTWNf4fw]",
+      "duration_seconds": 154.017959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjYyX2lzY3Ni?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "019. Closing Titles [mkbFQlXQQcM].mp3",
+      "title": ". Closing Titles [mkbFQlXQQcM]",
+      "duration_seconds": 77.609796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjYzX0NqSE0y?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/R-2260374-1760796643-4585.jpg"
+  ]
+}

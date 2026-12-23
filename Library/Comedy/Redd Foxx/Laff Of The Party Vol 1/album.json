@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Laff Of The Party Vol 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3833.678,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "REDD FOXX  Live And Funny , Volume One (full album).mp3",
+      "title": "Cover",
+      "duration_seconds": 1676.016327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjI5X2J6QW56?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Redd Foxx - Laff of the Party Volume 1 (1956).mp3",
+      "title": "Cover",
+      "duration_seconds": 2157.662041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjMxXzZtMHpF?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

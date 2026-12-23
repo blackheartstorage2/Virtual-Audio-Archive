@@ -1,0 +1,26 @@
+{
+  "category": "Comedy",
+  "artist": "Tony Hancock",
+  "title": "A Sunday Afternoon At Home",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1566.354,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Hancock - A Sunday Afternoon at Home [T2Ll4v1Q0Jg].mp3",
+      "title": "Hancock - A Sunday Afternoon at Home [T2Ll4v1Q0Jg]",
+      "duration_seconds": 1566.354286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjI1MDMzXzZyOVVr?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/disc 1.jpg",
+    "Artwork/disc 2.jpg",
+    "Artwork/disc 3.jpg"
+  ]
+}

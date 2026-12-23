@@ -1,0 +1,73 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1963 - Curb Your Tongue, Knave!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1930.565,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Curb Your Tongue, Knave! - 01 - Church Bells.mp3",
+      "title": "Church Bells",
+      "duration_seconds": 266.718189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzUyX3NBS3hM?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Curb Your Tongue, Knave! - 02 - American History - 1A.mp3",
+      "title": "American History - 1A",
+      "duration_seconds": 312.092878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzUzX1dWdWVQ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Curb Your Tongue, Knave! - 03 - Lonesome Traveler.mp3",
+      "title": "Lonesome Traveler",
+      "duration_seconds": 260.866756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzU0X0EyWWQy?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Curb Your Tongue, Knave! - 04 - Gnus.mp3",
+      "title": "Gnus",
+      "duration_seconds": 154.9925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzU1X09YVDk0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Curb Your Tongue, Knave! - 05 - The Incredible Jazz Banjoist.mp3",
+      "title": "The Incredible Jazz Banjoist",
+      "duration_seconds": 269.957378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzU2X2ppRWdv?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Curb Your Tongue, Knave! - 06 - I Talk to the Trees.mp3",
+      "title": "I Talk to the Trees",
+      "duration_seconds": 219.488813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzU3X0R4STlJ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Curb Your Tongue, Knave! - 07 - Flamenco.mp3",
+      "title": "Flamenco",
+      "duration_seconds": 172.7035,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzU4X1hZWjJW?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Curb Your Tongue, Knave! - 08 - Swiss Christmas.mp3",
+      "title": "Swiss Christmas",
+      "duration_seconds": 273.745125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzYwX0t1N3F1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/03.jpg"
+  ]
+}

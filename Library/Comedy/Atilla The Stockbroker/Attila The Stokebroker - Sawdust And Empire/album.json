@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Atilla The Stockbroker",
+  "title": "Attila The Stokebroker - Sawdust And Empire",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2251.337,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Attila The Stockbroker - March Of The Levellers.mp3",
+      "title": "March Of The Levellers",
+      "duration_seconds": 161.149388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzY3X1NlQ28z?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Attila The Stockbroker - Sawdust And Empire.mp3",
+      "title": "Sawdust And Empire",
+      "duration_seconds": 360.489796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzczX1p5T3pI?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Attila The Stockbroker - Alone In The Disco.mp3",
+      "title": "Alone In The Disco",
+      "duration_seconds": 178.99102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mzc2X3FrQ3hB?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Attila The Stockbroker - Recession.mp3",
+      "title": "Recession",
+      "duration_seconds": 188.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mzc3X3NLTDEw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Attila The Stockbroker - Dies Irae (world war 3).mp3",
+      "title": "Dies Irae (world war 3)",
+      "duration_seconds": 117.237551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzgxX2l3M2Jp?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Attila The Stockbroker - Spare A Thought.mp3",
+      "title": "Spare A Thought",
+      "duration_seconds": 245.681633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mzg0X08xZ05k?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Attila The Stockbroker - Nigel's Revenge....mp3",
+      "title": "Nigel's Revenge...",
+      "duration_seconds": 152.973061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mzg2X0V3M2hE?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Attila The Stockbroker - Holiday In Albania (gjirokastra folk festival version).mp3",
+      "title": "Holiday In Albania (gjirokastra folk festival version)",
+      "duration_seconds": 161.541224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mzg5X1VVZXpo?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Attila The Stockbroker - Boadicea Uber Alles.mp3",
+      "title": "Boadicea Uber Alles",
+      "duration_seconds": 156.995918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzkwX2daOUVl?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Attila The Stockbroker - Factory Gods.mp3",
+      "title": "Factory Gods",
+      "duration_seconds": 226.821224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzkzX1ljT3ls?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Attila The Stockbroker - Midas the Grand.mp3",
+      "title": "Midas the Grand",
+      "duration_seconds": 226.925714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzkxX042OWJT?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Attila The Stockbroker - Ghosts Of The Levellers.mp3",
+      "title": "Ghosts Of The Levellers",
+      "duration_seconds": 74.161633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mzk2X0d2R1BF?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

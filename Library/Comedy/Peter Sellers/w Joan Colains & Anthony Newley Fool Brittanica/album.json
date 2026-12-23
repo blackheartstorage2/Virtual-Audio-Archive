@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Peter Sellers",
+  "title": "w Joan Colains & Anthony Newley Fool Brittanica",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2533.12,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Peter Sellers, Joan Collins & Anthony Newley - Fool Britannia (Full Album) 1963 [S4gMC01bMgU].mp3",
+      "title": "Peter Sellers, Joan Collins & Anthony Newley - Fool Britannia (Full Album) 1963 [S4gMC01bMgU]",
+      "duration_seconds": 2533.12,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjM2XzAybnlr?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

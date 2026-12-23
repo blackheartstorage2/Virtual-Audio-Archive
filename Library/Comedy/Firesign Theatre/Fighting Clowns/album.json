@@ -1,0 +1,102 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Fighting Clowns",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2330.88,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - The Bozos Song - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 346.032,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjU1X1BsMUR0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - The Four Gobs - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 271.128,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjU0X2JXMlJX?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The 8 Shoes - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 104.256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjgzX3ZobFBH?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - In The Hot Tub - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 191.568,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjY3X0haWTB1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Hey, Reagan - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 218.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjQxX21zV3lN?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - In The War Zone - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 106.776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjQwX1VZeURn?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Oh, Afghanistan - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 241.752,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjUwX3RSNUda?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - In The Alley - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 94.968,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjQ5X3ZJa3px?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Violent Juvenile Freaks - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 261.912,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjY2XzVIdzhP?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - In The Hot Tub, Again - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 104.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjQyX2hLTjZw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - This Bus Won't Go To War - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 217.512,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjUxX1lFS1ZD?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Jimmy Carter - Firesign Theatre (1980).mp3",
+      "title": "Album cover",
+      "duration_seconds": 171.456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjM4X1JXRDhB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

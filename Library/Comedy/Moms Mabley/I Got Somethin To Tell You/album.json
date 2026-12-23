@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "I Got Somethin To Tell You",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2021.512,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "COMEDY MOMS MABLEY  I GOT SOMETHIN- TO TELL YOU.mp3",
+      "title": "Cover",
+      "duration_seconds": 2021.511837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDE4X01xNFZI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

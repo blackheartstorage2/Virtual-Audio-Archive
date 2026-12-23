@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Waiting for the Electrician or Someone Like Him 1968",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2529.62,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Firesign Theater - Waiting for the Electrician or Someone Like Him (1968) (Complete Album).mp3",
+      "title": "Firesign Theater - Waiting for the Electrician or Someone Like Him (1968) (Complete Album)",
+      "duration_seconds": 2529.619592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzY0X2U4Zmxj?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Second Movement from the Beer Barrel Polka",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 246.1,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Second Movement from the Beer Barrel Polka [PwfSuBvQMC4].mp3",
+      "title": "Marx Brothers - Second Movement from the Beer Barrel Polka [PwfSuBvQMC4]",
+      "duration_seconds": 246.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNjk1X3BWUW9B?inline=1"
+    }
+  ],
+  "artwork": []
+}

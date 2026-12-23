@@ -1,0 +1,228 @@
+{
+  "category": "Comedy",
+  "artist": "Woody Allen",
+  "title": "Woody Allen - 2015 - The Stand-Up Years",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 7248.823,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Woody Allen - The Stand-Up Years - 01 - Private Life.mp3",
+      "title": "Private Life",
+      "duration_seconds": 433.81551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTU1X2VzY0Vh?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Woody Allen - The Stand-Up Years - 02 - Brooklyn.mp3",
+      "title": "Brooklyn",
+      "duration_seconds": 205.191837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTU3X0x3MlhE?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Woody Allen - The Stand-Up Years - 03 - The Army.mp3",
+      "title": "The Army",
+      "duration_seconds": 86.961633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTU0XzM3VWo1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Woody Allen - The Stand-Up Years - 04 - Pets.mp3",
+      "title": "Pets",
+      "duration_seconds": 73.534694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTU2X1hxYk9X?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Woody Allen - The Stand-Up Years - 05 - My Grandfather.mp3",
+      "title": "My Grandfather",
+      "duration_seconds": 58.148571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTYyXzFPR3Bv?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Woody Allen - The Stand-Up Years - 06 - My Marriage.mp3",
+      "title": "My Marriage",
+      "duration_seconds": 352.731429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTY1X0NSS3F3?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Woody Allen - The Stand-Up Years - 07 - Bullet In My Breast Pocket.mp3",
+      "title": "Bullet In My Breast Pocket",
+      "duration_seconds": 49.893878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTY2X2NBWGJN?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Woody Allen - The Stand-Up Years - 08 - N.Y.U..mp3",
+      "title": "N.Y.U.",
+      "duration_seconds": 280.293878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTY3X2RseHJi?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Woody Allen - The Stand-Up Years - 09 - A Love Story.mp3",
+      "title": "A Love Story",
+      "duration_seconds": 297.508571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTY5X1pPb0pC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Woody Allen - The Stand-Up Years - 10 - The Police.mp3",
+      "title": "The Police",
+      "duration_seconds": 350.197551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTcxX1hDMXRZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Woody Allen - The Stand-Up Years - 11 - Summing Up.mp3",
+      "title": "Summing Up",
+      "duration_seconds": 49.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTc1X0RhVjNV?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Woody Allen - The Stand-Up Years - 12 - The Moose.mp3",
+      "title": "The Moose",
+      "duration_seconds": 173.374694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTc2XzRvTEZs?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Woody Allen - The Stand-Up Years - 13 - Kidnapped.mp3",
+      "title": "Kidnapped",
+      "duration_seconds": 177.084082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTc5XzI4bTRH?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Woody Allen - The Stand-Up Years - 14 - Unhappy Childhood.mp3",
+      "title": "Unhappy Childhood",
+      "duration_seconds": 331.075918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTgyX29sRGlS?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Woody Allen - The Stand-Up Years - 15 - The Science Fiction Film.mp3",
+      "title": "The Science Fiction Film",
+      "duration_seconds": 117.133061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTgzX2I2NzJu?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Woody Allen - The Stand-Up Years - 16 - Eggs Benedict.mp3",
+      "title": "Eggs Benedict",
+      "duration_seconds": 109.87102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTg1X090bXQ0?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Woody Allen - The Stand-Up Years - 17 - Oral Contraception.mp3",
+      "title": "Oral Contraception",
+      "duration_seconds": 35.056327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTg2X2JqWTB6?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Woody Allen - The Stand-Up Years - 18 - European Trip.mp3",
+      "title": "European Trip",
+      "duration_seconds": 433.005714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTg5XzJXc3Yx?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Woody Allen - The Stand-Up Years - 19 - The Lost Generation.mp3",
+      "title": "The Lost Generation",
+      "duration_seconds": 128.391837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTkwX1kxS21r?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Woody Allen - The Stand-Up Years - 20 - The Vodka Ad.mp3",
+      "title": "The Vodka Ad",
+      "duration_seconds": 356.101224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTkyX0R3aUlJ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Woody Allen - The Stand-Up Years - 21 - Vegas.mp3",
+      "title": "Vegas",
+      "duration_seconds": 115.121633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTk1X05jYWFN?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Woody Allen - The Stand-Up Years - 22 - Second Marriage.mp3",
+      "title": "Second Marriage",
+      "duration_seconds": 468.871837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MTk3X1BNeHRt?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Woody Allen - The Stand-Up Years - 23 - The Great Renaldo.mp3",
+      "title": "The Great Renaldo",
+      "duration_seconds": 137.142857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjAwX2FlMkFZ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Woody Allen - The Stand-Up Years - 24 - Mechanical Objects.mp3",
+      "title": "Mechanical Objects",
+      "duration_seconds": 360.097959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjAxX2dSalBa?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Woody Allen - The Stand-Up Years - 25 - Down South.mp3",
+      "title": "Down South",
+      "duration_seconds": 205.244082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjAyX2R1S2tB?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Woody Allen - The Stand-Up Years - 26 - Questions & Answers.mp3",
+      "title": "Questions and Answers",
+      "duration_seconds": 341.629388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjA1X0hQS21Z?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Woody Allen - The Stand-Up Years - 27 - Mort Sahl Changed the History of Comedy.mp3",
+      "title": "Mort Sahl - Changed the History of Comedy",
+      "duration_seconds": 345.678367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjA3XzByU2pF?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Woody Allen - The Stand-Up Years - 28 - The Rolls Royce Of Management.mp3",
+      "title": "The Rolls Royce of Management",
+      "duration_seconds": 320.365714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjA4X3VjQ1h6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Woody Allen - The Stand-Up Years - 29 - Loyalty.mp3",
+      "title": "Loyalty",
+      "duration_seconds": 269.322449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjExX0hZVlFi?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Woody Allen - The Stand-Up Years - 30 - The New Comic.mp3",
+      "title": "The New Comic",
+      "duration_seconds": 282.98449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjEzX20wQUpq?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Woody Allen - The Stand-Up Years - 31 - The Village.mp3",
+      "title": "The Village",
+      "duration_seconds": 303.490612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODQ5MjE4XzdKTFZ3?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg"
+}

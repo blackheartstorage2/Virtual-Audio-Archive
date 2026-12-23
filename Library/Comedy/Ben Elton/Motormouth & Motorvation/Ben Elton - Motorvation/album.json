@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "Ben Elton",
+  "title": "Ben Elton - Motorvation",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2762.945,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. In From The Bar Layer-3.mp3",
+      "title": ". In From The Bar Layer-3",
+      "duration_seconds": 95.869388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjU1X1ZxWFdy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "01. In From The Bar.mp3",
+      "title": ". In From The Bar",
+      "duration_seconds": 95.764898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjU2X0prV0Vw?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "02. Drinkers.mp3",
+      "title": ". Drinkers",
+      "duration_seconds": 230.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjU3X1JHNVRK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "03. Real Ale.mp3",
+      "title": ". Real Ale",
+      "duration_seconds": 120.764082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjU4X09GM1RC?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "04. Students Union Bar.mp3",
+      "title": ". Students Union Bar",
+      "duration_seconds": 121.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjU5X2cxOU95?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "05. Things I Thought I Owned.mp3",
+      "title": ". Things I Thought I Owned",
+      "duration_seconds": 313.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjYwX0MzNGtD?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "06. Real People.mp3",
+      "title": ". Real People",
+      "duration_seconds": 223.634286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjYxX0prbmpw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "07. Gareth And His Chums.mp3",
+      "title": ". Gareth And His Chums",
+      "duration_seconds": 116.035918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjYyXzFld0Rw?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "08. Royal Blind Date.mp3",
+      "title": ". Royal Blind Date",
+      "duration_seconds": 225.985306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjYzX0w1Y1RZ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "09. Paranoia Layer-3.mp3",
+      "title": ". Paranoia Layer-3",
+      "duration_seconds": 378.749388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjY0X3VPclB2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "10. Public Toilets Layer-3.mp3",
+      "title": ". Public Toilets Layer-3",
+      "duration_seconds": 538.044082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjY1X2J1cXVn?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "11. Smooching At The Disco.mp3",
+      "title": ". Smooching At The Disco",
+      "duration_seconds": 77.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjY2X3FpYW5C?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "16. Tits.mp3",
+      "title": ". Tits",
+      "duration_seconds": 226.324898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjY3X1R2eUpC?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

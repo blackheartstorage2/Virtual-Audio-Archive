@@ -1,0 +1,136 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "1965 - Essential Lenny Bruce, Politics",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2748.97,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Lenny Bruce - 01 - Johnson.mp3",
+      "title": "Johnson",
+      "duration_seconds": 74.34449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTYwX0VFcDBs?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Lenny Bruce - 01 - Johnson_1.mp3",
+      "title": "Johnson",
+      "duration_seconds": 74.34449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDc3X2NRd0R0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Lenny Bruce - 02 - Nixon.mp3",
+      "title": "Nixon",
+      "duration_seconds": 172.408163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTYxX3BXbk9a?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Lenny Bruce - 02 - Nixon_1.mp3",
+      "title": "Nixon",
+      "duration_seconds": 172.408163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDc4X2lUcEtv?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Lenny Bruce - 03 - Competitive System And Communism.mp3",
+      "title": "Competitive System And Communism",
+      "duration_seconds": 113.371429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTU5X3lOVlVS?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Lenny Bruce - 03 - Competitive System And Communism_1.mp3",
+      "title": "Competitive System And Communism",
+      "duration_seconds": 113.371429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDgyX0NVcmE4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Lenny Bruce - 04 - The American Image.mp3",
+      "title": "The American Image",
+      "duration_seconds": 170.13551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTU4X1lYck1M?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Lenny Bruce - 04 - The American Image_1.mp3",
+      "title": "The American Image",
+      "duration_seconds": 170.13551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDg1X2FmVHFw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Lenny Bruce - 05 - Black Democracy And Liberals.mp3",
+      "title": "Black Democracy And Liberals",
+      "duration_seconds": 245.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTYzX1puOWpU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Lenny Bruce - 05 - Black Democracy And Liberals_1.mp3",
+      "title": "Black Democracy And Liberals",
+      "duration_seconds": 245.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDg4XzVOaFk5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Lenny Bruce - 06 - Would You Sell Out Your Country.mp3",
+      "title": "Would You Sell Out Your Country",
+      "duration_seconds": 62.197551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTY0X3JSSjh4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Lenny Bruce - 06 - Would You Sell Out Your Country_1.mp3",
+      "title": "Would You Sell Out Your Country",
+      "duration_seconds": 62.197551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDkxX3c2RlhQ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Lenny Bruce - 07 - Law Enforcement And Demonstrations.mp3",
+      "title": "Law Enforcement And Demonstrations",
+      "duration_seconds": 222.772245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTY1X1llOWJj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Lenny Bruce - 07 - Law Enforcement And Demonstrations_1.mp3",
+      "title": "Law Enforcement And Demonstrations",
+      "duration_seconds": 222.772245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDk0X0hkM2dG?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Lenny Bruce - 08 - The Bomb And Political Bullshit.mp3",
+      "title": "The Bomb And Political Bullshit",
+      "duration_seconds": 235.232653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTY2X1dLeUNQ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Lenny Bruce - 08 - The Bomb And Political Bullshit_1.mp3",
+      "title": "The Bomb And Political Bullshit",
+      "duration_seconds": 235.232653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNDk3X21hdGcz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Lenny Bruce - 09 - Pot Will Be Legal.mp3",
+      "title": "Pot Will Be Legal",
+      "duration_seconds": 78.942041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1NTY3X0xlbDlv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Lenny Bruce - 09 - Pot Will Be Legal_1.mp3",
+      "title": "Pot Will Be Legal",
+      "duration_seconds": 78.942041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTAwXzZybFpV?inline=1"
+    }
+  ],
+  "artwork": []
+}

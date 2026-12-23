@@ -1,0 +1,98 @@
+{
+  "category": "Comedy",
+  "artist": "Jim Bruer",
+  "title": "Jim Breuer and the Loud & Rowdy - Songs from the Garage [2016]",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2452.349,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Thrash.mp3",
+      "title": "Thrash",
+      "duration_seconds": 270.497959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjY1X1E2SkVK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Raising Teenage Girls.mp3",
+      "title": "Raising Teenage Girls",
+      "duration_seconds": 211.226122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjY0XzlBR2JQ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Old School.mp3",
+      "title": "Old School",
+      "duration_seconds": 252.238367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjY3X29SWkN6?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Be a Dick 2nite.mp3",
+      "title": "Be a Dick 2nite",
+      "duration_seconds": 225.436735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjY2XzhDeXJp?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. My Rock n Roll Dream.mp3",
+      "title": "My Rock n Roll Dream",
+      "duration_seconds": 105.430204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjcxX1dBZmUy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Mr. Rock n Roll.mp3",
+      "title": "Mr. Rock n Roll",
+      "duration_seconds": 229.093878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1Mjg5X0NGcnFY?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Who's Better Than Us-!.mp3",
+      "title": "Who's Better Than Us?!",
+      "duration_seconds": 260.022857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjkwXzBZV0pM?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Family Warrior.mp3",
+      "title": "Family Warrior",
+      "duration_seconds": 207.098776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjkxX0M5UUJC?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Sugar Rush.mp3",
+      "title": "Sugar Rush",
+      "duration_seconds": 241.240816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1MjkyXzhZNHU1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Wannabe.mp3",
+      "title": "Wannabe",
+      "duration_seconds": 196.04898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1Mjk1X2diMWpE?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. The Unexplained.mp3",
+      "title": "The Unexplained",
+      "duration_seconds": 254.014694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg1Mjk4X3hEUFM3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/Cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

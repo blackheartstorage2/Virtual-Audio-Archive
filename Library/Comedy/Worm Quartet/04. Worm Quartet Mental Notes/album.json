@@ -1,0 +1,126 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "04. Worm Quartet Mental Notes",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2281.874,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. I'm Not a Girl [JH50-Wd6oNo].mp3",
+      "title": ". I'm Not a Girl [JH50-Wd6oNo]",
+      "duration_seconds": 324.780408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQzX2xvRlA2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. C Is for Lettuce [e39EK1Q3I24].mp3",
+      "title": ". C Is for Lettuce [e39EK1Q3I24]",
+      "duration_seconds": 204.173061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQ0X1lCMVcx?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. What Your Parents Think All Your Music Sounds Like [jzg11Tjwwm0].mp3",
+      "title": ". What Your Parents Think All Your Music Sounds Like [jzg11Tjwwm0]",
+      "duration_seconds": 186.540408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQ1X215WEh3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Your Bird Smells [xlrm5qZauj8].mp3",
+      "title": ". Your Bird Smells [xlrm5qZauj8]",
+      "duration_seconds": 135.78449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQ2X2FzOWRQ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Dandelions Suck [AyQlBNMpHeU].mp3",
+      "title": ". Dandelions Suck [AyQlBNMpHeU]",
+      "duration_seconds": 37.12,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQ3X2NmbWtn?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Gift Certificates and Intense Agonizing Throbbing Pain [q3Q0UVB075g].mp3",
+      "title": ". Gift Certificates and Intense Agonizing Throbbing Pain [q3Q0UVB075g]",
+      "duration_seconds": 149.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQ5X1NaOXV3?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. You Were Wrong Cabinet Sanchez [Q99WO3IZ-ro].mp3",
+      "title": ". You Were Wrong Cabinet Sanchez [Q99WO3IZ-ro]",
+      "duration_seconds": 124.604082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTUwXzI4RVVp?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Princess of Ohio [8QIuAnyrLAE].mp3",
+      "title": ". Princess of Ohio [8QIuAnyrLAE]",
+      "duration_seconds": 10.501224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTUxX0FkUnNm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. . Drugs and Masturbation [ZJFOf6-2sos].mp3",
+      "title": ". . Drugs and Masturbation [ZJFOf6-2sos]",
+      "duration_seconds": 121.730612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTUyX1E2SjFJ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010. Corn [3j7UYmyj8CE].mp3",
+      "title": ". Corn [3j7UYmyj8CE]",
+      "duration_seconds": 14.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTM2X0c0VGpr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011.. Adventures in Creative Nostril-swallowing (A Tribute to Plants T) [zKawcX56ZyQ].mp3",
+      "title": ".. Adventures in Creative Nostril-swallowing (A Tribute to Plants T) [zKawcX56ZyQ]",
+      "duration_seconds": 137.560816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTM3X2JVamhX?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. I've Got a Wife [lD4RRNx1kYo].mp3",
+      "title": ". I've Got a Wife [lD4RRNx1kYo]",
+      "duration_seconds": 144.770612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTM5X3R6cGdy?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. I Want to Be Taken Seriously As An Artist [8EGwHqBtuEI].mp3",
+      "title": ". I Want to Be Taken Seriously As An Artist [8EGwHqBtuEI]",
+      "duration_seconds": 209.580408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTM4X3JvV0dD?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "0014. You Will Go to the Moon [n-U_TA7EhUM].mp3",
+      "title": ". You Will Go to the Moon [n-U_TA7EhUM]",
+      "duration_seconds": 134.321633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQwXzRGQVJk?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "0015. Super-Secret Hidden Bonus Track [Y2NbOHJZj8c].mp3",
+      "title": ". Super-Secret Hidden Bonus Track [Y2NbOHJZj8c]",
+      "duration_seconds": 347.245714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTQyX2VMM1c0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

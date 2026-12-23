@@ -1,0 +1,235 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Flying Saucer Tour Vol 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4534.021,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Intro.mp3",
+      "title": "Intro",
+      "duration_seconds": 26.644898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzI3X2lpVnBu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Summertime.mp3",
+      "title": "Summertime",
+      "duration_seconds": 169.221224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzMwX1dVV0pE?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The F Word.mp3",
+      "title": "The F Word",
+      "duration_seconds": 42.396735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzI4X29qQUFz?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04.  Smoking.mp3",
+      "title": ".  Smoking",
+      "duration_seconds": 121.782857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzI5X1o5SW8z?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Yul Brynner.mp3",
+      "title": "Yul Brynner",
+      "duration_seconds": 85.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzMxXzI0RUJB?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Trying to Quit.mp3",
+      "title": "Trying to Quit",
+      "duration_seconds": 296.228571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzMyX2RUOUVE?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 The News.mp3",
+      "title": "The News",
+      "duration_seconds": 60.630204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzMzX0VoN3dz?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 The War.mp3",
+      "title": "The War",
+      "duration_seconds": 225.306122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzM0X2hjZFlY?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Worst Audience Ever.mp3",
+      "title": "Worst Audience Ever",
+      "duration_seconds": 63.529796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzM1X1ZWQjZk?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 More War.mp3",
+      "title": "More War",
+      "duration_seconds": 134.844082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzM2X0lrdnRN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Are You Guys Drug Dealers_.mp3",
+      "title": "Are You Guys Drug Dealers?",
+      "duration_seconds": 110.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzM3X3lsdDVT?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Praying for Nuclear Holocaust.mp3",
+      "title": "Praying for Nuclear Holocaust",
+      "duration_seconds": 70.452245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzM4X2J5U3V6?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Girl of Your Dreams.mp3",
+      "title": "Girl of Your Dreams",
+      "duration_seconds": 136.385306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzM5X296NUpU?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Young Lady.mp3",
+      "title": "Young Lady",
+      "duration_seconds": 86.961633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQwX3NCT1dW?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Vs. the Audience 1.mp3",
+      "title": "Vs. the Audience 1",
+      "duration_seconds": 51.173878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQxX2VCcnRk?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 What's Wrong_.mp3",
+      "title": "What's Wrong?",
+      "duration_seconds": 113.345306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQyXzlzT3Nm?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Vs. the Audience 2.mp3",
+      "title": "Vs. the Audience 2",
+      "duration_seconds": 280.816327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQzXzUwTEhT?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 School Days.mp3",
+      "title": "School Days",
+      "duration_seconds": 198.713469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQ0X0xHbVV3?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Vs. the Audience 3.mp3",
+      "title": "Vs. the Audience 3",
+      "duration_seconds": 76.564898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQ1X3ZGRlRL?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Working.mp3",
+      "title": "Working",
+      "duration_seconds": 75.128163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQ2X0xoYjhH?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Great Times on Drugs.mp3",
+      "title": "Great Times on Drugs",
+      "duration_seconds": 431.516735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQ3XzdDU01i?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Mandatory Marijuana.mp3",
+      "title": "Mandatory Marijuana",
+      "duration_seconds": 289.358367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQ4X3d2RnA0?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Penthouse Letters.mp3",
+      "title": "Penthouse Letters",
+      "duration_seconds": 168.437551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzQ5XzNFcFFJ?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Talking Car.mp3",
+      "title": "Talking Car",
+      "duration_seconds": 219.010612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzUxX1hxQ1Nn?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Summer Trip.mp3",
+      "title": "Summer Trip",
+      "duration_seconds": 140.146939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzUyX1R3bUhV?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Drugs Have Done Good Things.mp3",
+      "title": "Drugs Have Done Good Things",
+      "duration_seconds": 190.354286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzUzX3N1dk15?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Menu_.mp3",
+      "title": "Menu?",
+      "duration_seconds": 88.607347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzU0X1duRkRk?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Beelzebozo.mp3",
+      "title": "Beelzebozo",
+      "duration_seconds": 96.783673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzU1X3RmSTRv?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 Cause of Sexual Thought.mp3",
+      "title": "Cause of Sexual Thought",
+      "duration_seconds": 248.816327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzU2X1hzcDRI?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 Mechanics of Pornography.mp3",
+      "title": "Mechanics of Pornography",
+      "duration_seconds": 189.831837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzU3XzRrUHVj?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 Goodnight.mp3",
+      "title": "Goodnight",
+      "duration_seconds": 45.035102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzU4X3ZwNE1J?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/R-681080-1496707709-2296.jpg"
+  ]
+}

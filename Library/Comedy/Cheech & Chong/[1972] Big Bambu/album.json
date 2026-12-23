@@ -1,0 +1,89 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1972] Big Bambu",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2057.848,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Sister Mary Elephant.mp3",
+      "title": "Sister Mary Elephant",
+      "duration_seconds": 218.148571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDgxX2dRUkt4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Ralph And Herbie.mp3",
+      "title": "Ralph And Herbie",
+      "duration_seconds": 204.225306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDg5X3gzSWRh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Streets Of New York Or Los Angeles Or San Francisco Or....mp3",
+      "title": "Streets Of New York Or Los Angeles Or San Francisco Or...",
+      "duration_seconds": 154.488163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDg3X2Z4b2xp?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Rebuttal Speaker Ashley Roachclip.mp3",
+      "title": "Rebuttal: Speaker Ashley Roachclip",
+      "duration_seconds": 116.349388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDg0X3VwTHBI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Continuing Adventures Of Pedro De Pacas And Man.mp3",
+      "title": "The Continuing Adventures Of Pedro De Pacas And Man",
+      "duration_seconds": 382.302041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDkxX3oyaWh3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - The Bust.mp3",
+      "title": "The Bust",
+      "duration_seconds": 122.67102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTA3X0FaWWww?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Television Medley A) Tortured Old Man.mp3",
+      "title": "Television Medley: A) Tortured Old Man",
+      "duration_seconds": 188.551837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDk5X3pNVEUw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Television Medley B) Empire Hancock.mp3",
+      "title": "Television Medley: B) Empire Hancock",
+      "duration_seconds": 68.231837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTAyX2RheEpL?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Television Medley C) Let's Make A Dope Deal.mp3",
+      "title": "Television Medley: C) Let's Make A Dope Deal",
+      "duration_seconds": 237.322449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTEzX2hkeFdr?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Television Medley D) Unamerican Bandstand.mp3",
+      "title": "Television Medley: D) Unamerican Bandstand",
+      "duration_seconds": 365.557551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTE0X2JlSzdu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/00.jpg",
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

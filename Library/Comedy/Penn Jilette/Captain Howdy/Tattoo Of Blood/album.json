@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Penn Jilette",
+  "title": "Tattoo Of Blood",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2396.108,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Captain Howdy – Tattoo of Blood [FULL ALBUM - HQ SOUND].mp3",
+      "title": "The Captain Howdy – Tattoo of Blood [FULL ALBUM - HQ SOUND]",
+      "duration_seconds": 2396.107755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njg2X0tPMW91?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

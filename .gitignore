@@ -1,0 +1,8 @@
+*.bak
+*.backup
+*.before-*
+*.batch-new
+.album.json.batch-new
+__pycache__/
+.DS_Store
+Thumbs.db

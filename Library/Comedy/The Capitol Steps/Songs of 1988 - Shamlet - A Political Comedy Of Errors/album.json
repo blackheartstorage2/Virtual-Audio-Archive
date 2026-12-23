@@ -1,0 +1,160 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1988 - Shamlet - A Political Comedy Of Errors",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2370.819,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Just Like Ron.mp3",
+      "title": "Just Like Ron",
+      "duration_seconds": 105.4105,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTkxX2dISmts?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 On The Air.mp3",
+      "title": "On The Air",
+      "duration_seconds": 51.3109,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTkyX0tLdEZY?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Heavy Traffic.mp3",
+      "title": "Heavy Traffic",
+      "duration_seconds": 79.9672,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTkwX1ZmNGVT?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Panamaniac.mp3",
+      "title": "Panamaniac",
+      "duration_seconds": 77.6162,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTg5X2hxYmNn?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 The Woes.mp3",
+      "title": "The Woes",
+      "duration_seconds": 95.928056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTkzX2JIM0F3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Designer Candidate.mp3",
+      "title": "Designer Candidate",
+      "duration_seconds": 115.833356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTk2X3JHNGNH?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Ollie Would.mp3",
+      "title": "Ollie Would",
+      "duration_seconds": 111.523156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTk3X2ZTSDl6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Hartbreak Hotel.mp3",
+      "title": "Hartbreak Hotel",
+      "duration_seconds": 102.0668,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTk4X2owZHgz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Flight Fright.mp3",
+      "title": "Flight Fright",
+      "duration_seconds": 86.628456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTk5X01NRDRu?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 George's Revenge.mp3",
+      "title": "George's Revenge",
+      "duration_seconds": 128.1109,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjAwXzRHc2Jp?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Lirty Dies.mp3",
+      "title": "Lirty Dies",
+      "duration_seconds": 339.4676,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjAxX2xVWU81?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Little Doc Koop.mp3",
+      "title": "Little Doc Koop",
+      "duration_seconds": 95.954156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjAyXzJEQlF1?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 The Magic Reagan.mp3",
+      "title": "The Magic Reagan",
+      "duration_seconds": 123.748456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjAzX2Z3MXVY?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Put Up Your Duke.mp3",
+      "title": "Put Up Your Duke",
+      "duration_seconds": 22.863556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjA0XzdCaUlh?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Holy Rollercoaster.mp3",
+      "title": "Holy Rollercoaster",
+      "duration_seconds": 48.698656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjA1X0JHOWIz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Meese's Pieces.mp3",
+      "title": "Meese's Pieces",
+      "duration_seconds": 105.0709,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjA2X1VTWlFW?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Downside Story.mp3",
+      "title": "Downside Story",
+      "duration_seconds": 153.2668,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjA3X0FTVEJM?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Mario.mp3",
+      "title": "Mario",
+      "duration_seconds": 166.014556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjA4X0dialdX?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Shamlet.mp3",
+      "title": "Shamlet",
+      "duration_seconds": 237.4072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjA5X1JlSkI3?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Ducoccus.mp3",
+      "title": "Ducoccus",
+      "duration_seconds": 123.9313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjEwX2JDTWdy?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

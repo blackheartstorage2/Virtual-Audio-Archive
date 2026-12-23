@@ -1,0 +1,179 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1994 - Lord Of The Fries",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3637.986,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Euro Pest.mp3",
+      "title": "Euro Pest",
+      "duration_seconds": 197.9362,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTE5X3hCQVUz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Loonies Of The Right.mp3",
+      "title": "Loonies Of The Right",
+      "duration_seconds": 162.070056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTIwX2VLRzda?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 You Can Suture Yourself At Home.mp3",
+      "title": "You Can Suture Yourself At Home",
+      "duration_seconds": 193.9656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTIxX3NsSWdx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Sounds Of Suckin'.mp3",
+      "title": "Sounds Of Suckin'",
+      "duration_seconds": 205.146,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTE4XzJuNHE5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Ol' Whitewater.mp3",
+      "title": "Ol' Whitewater",
+      "duration_seconds": 154.572956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTIyX054NEV6?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Sneakin' Flowers Through The Wall.mp3",
+      "title": "Sneakin' Flowers Through The Wall",
+      "duration_seconds": 135.268456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTIzX0h4T1ly?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 'Atsa Lawyer.mp3",
+      "title": "'Atsa Lawyer",
+      "duration_seconds": 161.469256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTI1X3lEczlQ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 You Must Have Been A Biotech Baby.mp3",
+      "title": "You Must Have Been A Biotech Baby",
+      "duration_seconds": 134.458656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTI2X2cwZVF0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Quackety-Quack, Take Prozac.mp3",
+      "title": "Quackety-Quack, Take Prozac",
+      "duration_seconds": 99.6374,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTI3X2Y0Mnpj?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Time For Killin' Barney.mp3",
+      "title": "Time For Killin' Barney",
+      "duration_seconds": 81.1427,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTI4X1gxbEw5?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Middle-Aged Lady Named Janet Reno.mp3",
+      "title": "Middle-Aged Lady Named Janet Reno",
+      "duration_seconds": 125.0807,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTI5X3dMY3pt?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Snippity Bobbitt.mp3",
+      "title": "Snippity Bobbitt",
+      "duration_seconds": 168.7313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTMwX29MckdG?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Serb War.mp3",
+      "title": "Serb War",
+      "duration_seconds": 166.0407,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTMxX1ZMRlhJ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 It Don't Mean A Thing If We Trade.mp3",
+      "title": "It Don't Mean A Thing If We Trade With Beijing",
+      "duration_seconds": 101.413756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTMzX3VTOXA2?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Everyone Glows.mp3",
+      "title": "Everyone Glows",
+      "duration_seconds": 118.2105,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTM1X25HMDVq?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 U.S. Pistol Service.mp3",
+      "title": "U.S. Pistol Service",
+      "duration_seconds": 103.4774,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTM2X1R5WWxI?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Son-O-Gram.mp3",
+      "title": "Son-O-Gram",
+      "duration_seconds": 128.8423,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTM3X2ZWYzVy?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 There Is Nothin' Like The Ames.mp3",
+      "title": "There Is Nothin' Like The Ames",
+      "duration_seconds": 124.0358,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTM4XzFyV3hy?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Breakin' Knees Is Hard To Do.mp3",
+      "title": "Breakin' Knees Is Hard To Do",
+      "duration_seconds": 130.0178,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTM5XzczckdI?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 You'll Never Get A Loan.mp3",
+      "title": "You'll Never Get A Loan",
+      "duration_seconds": 73.5672,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTQwXzVBb2ow?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 You Don't Bring Me Floriculturall.mp3",
+      "title": "You Don't Bring Me Floriculturally Diverse Polyfragrant Soilistically Challenged Multipetaled Victims of Pesticidal Food Chain Chauvinism",
+      "duration_seconds": 291.689656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTQzX3FRaFpH?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 You Can Hide Those Giant Thighs.mp3",
+      "title": "You Can Hide Those Giant Thighs",
+      "duration_seconds": 109.119856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTQ0X2lqNkto?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Lirty Dies_ Copular Pulture.mp3",
+      "title": "Lirty Dies: Copular Pulture",
+      "duration_seconds": 472.0913,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTQ2X2hEekVT?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

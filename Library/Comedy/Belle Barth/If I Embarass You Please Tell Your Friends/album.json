@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Belle Barth",
+  "title": "If I Embarass You Please Tell Your Friends",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2572.382,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Belle Barth - If I embarrass you please Tell Your Friends Full Album [AZJ0sswbxVY].mp3",
+      "title": "Belle Barth - If I embarrass you please Tell Your Friends Full Album [AZJ0sswbxVY]",
+      "duration_seconds": 2572.382041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyNDgxXzAzR2Ji?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

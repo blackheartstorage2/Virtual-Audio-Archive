@@ -1,0 +1,26 @@
+{
+  "category": "Comedy",
+  "artist": "Smith And Jones",
+  "title": "Scratch And Sniff",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2416.379,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Smith And Jones - Scratch And Sniff (Full LP) [WJiJtg0aLq4].mp3",
+      "title": "Smith And Jones - Scratch And Sniff (Full LP) [WJiJtg0aLq4]",
+      "duration_seconds": 2416.378776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1MzE1X01MeGRw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

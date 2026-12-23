@@ -1,0 +1,107 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1986 - Thank God I'm A Contra Boy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1448.913,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Boys Just Wanna Have Guns.mp3",
+      "title": "Boys Just Wanna Have Guns",
+      "duration_seconds": 114.083156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQyX1p3M3Nh?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 A Suburban Drone.mp3",
+      "title": "A Suburban Drone",
+      "duration_seconds": 168.078256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQzXzY2Q0xk?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The Meesekateers.mp3",
+      "title": "The Meesekateers",
+      "duration_seconds": 95.066,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQ0X2pSRDVp?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 A Yale Degree.mp3",
+      "title": "A Yale Degree",
+      "duration_seconds": 81.064356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQxX0Q4aXpD?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 George Bush Now.mp3",
+      "title": "George Bush Now",
+      "duration_seconds": 109.0676,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQ1X3FZbnJ2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Mr. Rehnquist's Neighborhood.mp3",
+      "title": "Mr. Rehnquist's Neighborhood",
+      "duration_seconds": 95.066,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQ2X05tb2RX?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Burger To Go.mp3",
+      "title": "Burger To Go",
+      "duration_seconds": 90.0766,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQ3X2pFUmdE?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 We Circled France All Night.mp3",
+      "title": "We Circled France All Night",
+      "duration_seconds": 91.539456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQ4X1VPVnF6?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 While Reagan Sleeps Tonight _ Tha.mp3",
+      "title": "While Reagan Sleeps Tonight / Thank God I'm A Contra Boy",
+      "duration_seconds": 160.058656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTQ5XzlxMWI2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Constructive Engagement Rings.mp3",
+      "title": "Constructive Engagement Rings",
+      "duration_seconds": 70.0668,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTUwX3VkZk4y?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Libya, Oh Libya.mp3",
+      "title": "Libya, Oh Libya",
+      "duration_seconds": 90.0766,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTU0X1NUQmZB?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 The Frill Is Gone.mp3",
+      "title": "The Frill Is Gone",
+      "duration_seconds": 124.0619,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTU2X3Q3QTF3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Reganpackwoodrostenkowskitaxsimpl.mp3",
+      "title": "Reganpackwoodrostenkowskitaxsimplification",
+      "duration_seconds": 160.6072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTU3XzNmMTZS?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

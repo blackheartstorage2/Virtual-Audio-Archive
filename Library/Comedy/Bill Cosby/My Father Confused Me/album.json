@@ -1,0 +1,116 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Cosby",
+  "title": "My Father Confused Me",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2267.011,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The English Language.mp3",
+      "title": ". The English Language",
+      "duration_seconds": 208.666122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQxX25sZUZa?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Henry Kissinger.mp3",
+      "title": ". Henry Kissinger",
+      "duration_seconds": 41.012245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQyX1RZZUVH?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. UFO.mp3",
+      "title": ". UFO",
+      "duration_seconds": 95.059592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQ2X1ZUelJV?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. My Father Confused Me.mp3",
+      "title": ". My Father Confused Me",
+      "duration_seconds": 129.227755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQ1X1h6Vk1H?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. The Glazed Donut Monster.mp3",
+      "title": ". The Glazed Donut Monster",
+      "duration_seconds": 127.738776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQ5X0FNcE9D?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Mothers Enunciate.mp3",
+      "title": ". Mothers Enunciate",
+      "duration_seconds": 91.715918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjUwX2FrMXJY?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. The FCC And Mothers.mp3",
+      "title": ". The FCC And Mothers",
+      "duration_seconds": 178.364082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjUyX0RuZVFT?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Mothers Will Hit You For Nothing.mp3",
+      "title": ". Mothers Will Hit You For Nothing",
+      "duration_seconds": 80.561633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjU4X05OVGJh?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Fathers Are The Funniest People.mp3",
+      "title": ". Fathers Are The Funniest People",
+      "duration_seconds": 142.602449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjYyX0FtSThQ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Marriage And Duties.mp3",
+      "title": ". Marriage And Duties",
+      "duration_seconds": 104.803265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjYzXzlJUVJN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. New Husbands Kill Things.mp3",
+      "title": ". New Husbands Kill Things",
+      "duration_seconds": 180.558367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjY4XzI2VDFU?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12. The Lizard And The Mouse.mp3",
+      "title": ". The Lizard And The Mouse",
+      "duration_seconds": 174.18449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mjc0X29FOGhU?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13. Dudes On Dope.mp3",
+      "title": ". Dudes On Dope",
+      "duration_seconds": 160.339592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mjc1X25EWkY5?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14. The Dentist.mp3",
+      "title": ". The Dentist",
+      "duration_seconds": 552.176327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mjc3X0lwNmtt?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

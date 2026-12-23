@@ -1,0 +1,144 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Eat Or Be Eaten",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1924.248,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Firesign Theatre - Eat or Be Eaten - 01 Headball Classic.mp3",
+      "title": "Album cover",
+      "duration_seconds": 93.912,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjI3X1N5M1VK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Firesign Theatre - Eat or Be Eaten - 02 Wimpy's Software.mp3",
+      "title": "Album cover",
+      "duration_seconds": 112.176,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjA1X0k5TmNV?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Firesign Theatre - Eat or Be Eaten - 03 Kamikaze Recall.mp3",
+      "title": "Album cover",
+      "duration_seconds": 53.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjExX0ZTR2tu?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Firesign Theatre - Eat or Be Eaten - 04 Entering Labyrinth.mp3",
+      "title": "Album cover",
+      "duration_seconds": 76.56,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjIzX3NXSkF2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Firesign Theatre - Eat or Be Eaten - 05 Chi Chi.mp3",
+      "title": "Album cover",
+      "duration_seconds": 19.632,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjE0X3pqUEsx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Firesign Theatre - Eat or Be Eaten - 06 Johnny Piano.mp3",
+      "title": "Album cover",
+      "duration_seconds": 152.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjEzXzFsNHY1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Firesign Theatre - Eat or Be Eaten - 07 The National Toilet.mp3",
+      "title": "Album cover",
+      "duration_seconds": 59.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjA2X1Mzc3Q1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Firesign Theatre - Eat or Be Eaten - 08 Welcome to Barberia.mp3",
+      "title": "Album cover",
+      "duration_seconds": 118.368,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjA3X0tNY3pX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Firesign Theatre - Eat or Be Eaten - 09 Shoplifters Market.mp3",
+      "title": "Album cover",
+      "duration_seconds": 65.472,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjE1X0E0Qlk2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Firesign Theatre - Eat or Be Eaten - 10 Neighborhood Survival Gunstore.mp3",
+      "title": "Album cover",
+      "duration_seconds": 119.088,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjI5XzB4T1p1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Firesign Theatre - Eat or Be Eaten - 11 Getting In.mp3",
+      "title": "Album cover",
+      "duration_seconds": 100.152,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjE2X0U1cUsw?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Firesign Theatre - Eat or Be Eaten - 12 Bait And Switch.mp3",
+      "title": "Album cover",
+      "duration_seconds": 166.296,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjA4X2hEOTdF?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Firesign Theatre - Eat or Be Eaten - 13 Police Problems.mp3",
+      "title": "Album cover",
+      "duration_seconds": 148.512,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjEyX0tHQmxi?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Firesign Theatre - Eat or Be Eaten - 14 Dylan at the Met.mp3",
+      "title": "Album cover",
+      "duration_seconds": 46.032,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjI1X3Z3TEVL?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Firesign Theatre - Eat or Be Eaten - 15 Art Snob.mp3",
+      "title": "Album cover",
+      "duration_seconds": 68.256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjI0XzhqbE9u?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Firesign Theatre - Eat or Be Eaten - 16 Eat or Be Eaten.mp3",
+      "title": "Album cover",
+      "duration_seconds": 201.36,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjIwX0NJa0pi?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Firesign Theatre - Eat or Be Eaten - 17 Tonto's Cowboy Bank.mp3",
+      "title": "Album cover",
+      "duration_seconds": 108.936,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjE3X0FiRGhk?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Firesign Theatre - Eat or Be Eaten - 18 Getting Out.mp3",
+      "title": "Album cover",
+      "duration_seconds": 213.216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NjE5X0hJYlhC?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

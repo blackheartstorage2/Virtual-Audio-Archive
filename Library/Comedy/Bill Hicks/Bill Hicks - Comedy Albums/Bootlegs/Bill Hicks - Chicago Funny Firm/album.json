@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Chicago Funny Firm",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3596.904,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Pt 01.mp3",
+      "title": "Pt 01",
+      "duration_seconds": 88.00655,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTY3X2xJaFpy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Pt 02.mp3",
+      "title": "Pt 02",
+      "duration_seconds": 11.36325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTY5X0U2ZTRn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Pt 03.mp3",
+      "title": "Pt 03",
+      "duration_seconds": 42.86695,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTc0X3Fzc0xo?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Pt 04.mp3",
+      "title": "Pt 04",
+      "duration_seconds": 304.90125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTcyXzlXc1JJ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Pt 05.mp3",
+      "title": "Pt 05",
+      "duration_seconds": 169.0906,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTc2X3hjVm9s?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Pt 06.mp3",
+      "title": "Pt 06",
+      "duration_seconds": 343.22285,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTc3X0RZQ0FN?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Pt 07.mp3",
+      "title": "Pt 07",
+      "duration_seconds": 430.7853,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTc5X0dobEFN?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Pt 08.mp3",
+      "title": "Pt 08",
+      "duration_seconds": 501.02855,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTg2XzM4dzd6?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Pt 09.mp3",
+      "title": "Pt 09",
+      "duration_seconds": 69.74695,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTgyX1BOMWlJ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Pt 10.mp3",
+      "title": "Pt 10",
+      "duration_seconds": 216.8947,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTg0X3I5MTZo?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Pt 11.mp3",
+      "title": "Pt 11",
+      "duration_seconds": 177.9461,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTg5X2hLM0xw?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Pt 12.mp3",
+      "title": "Pt 12",
+      "duration_seconds": 101.51185,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTkyX2lZT2JR?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Pt 13.mp3",
+      "title": "Pt 13",
+      "duration_seconds": 236.7739,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTkxX0xORmpw?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Pt 14.mp3",
+      "title": "Pt 14",
+      "duration_seconds": 174.47185,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTk1X3NKNlk2?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Pt 15.mp3",
+      "title": "Pt 15",
+      "duration_seconds": 74.55345,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjAyX0laOXRB?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Pt 16.mp3",
+      "title": "Pt 16",
+      "duration_seconds": 264.5943,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTk2X3B5MnBl?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Pt 17.mp3",
+      "title": "Pt 17",
+      "duration_seconds": 91.87265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTk5X3ZoTlda?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Pt 18.mp3",
+      "title": "Pt 18",
+      "duration_seconds": 59.1151,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjA2XzZVMUp0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Pt 19.mp3",
+      "title": "Pt 19",
+      "duration_seconds": 238.15835,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjA4X3ljNTVK?inline=1"
+    }
+  ],
+  "artwork": []
+}

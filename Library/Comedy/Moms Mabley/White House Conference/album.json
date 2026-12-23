@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "White House Conference",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1930.58,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley - Full 1966 LP -  At The White House Conference.mp3",
+      "title": "Cover",
+      "duration_seconds": 1930.579592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDIwX1ZTdEpr?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

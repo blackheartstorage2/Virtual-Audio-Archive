@@ -1,0 +1,21 @@
+{
+  "category": "Comedy",
+  "artist": "Sean Hughes",
+  "title": "Live And Seriously Funny",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3467.494,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Sean Hughes Live and Seriously Funny.mp3",
+      "title": "Sean Hughes Live and Seriously Funny",
+      "duration_seconds": 3467.493878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDU5X3FKamRE?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

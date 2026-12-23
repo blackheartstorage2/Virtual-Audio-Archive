@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Godfrey Cambridge",
+  "title": "At The Hotel Aladdin",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2230.282,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Godfrey Cambridge at The Hotel Aladdin.mp3",
+      "title": "Godfrey Cambridge at The Hotel Aladdin",
+      "duration_seconds": 2230.282449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDUwXzlVM1pV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

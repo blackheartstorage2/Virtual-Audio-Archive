@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Doodoo Wah",
+  "title": "For Amusement Only",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2702.707,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The Big Five-O.mp3",
+      "title": "Cover",
+      "duration_seconds": 144.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTM5X211bU1t?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Nancy White - It's So Chic To Be Pregnant At Christmas.mp3",
+      "title": "It's So Chic To Be Pregnant At Christmas",
+      "duration_seconds": 148.976327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQxX1ZFNmIx?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "02. Long-a-Sing.mp3",
+      "title": "Cover",
+      "duration_seconds": 168.306939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQwX3RDeE9i?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "03. Bachelor Number Two.mp3",
+      "title": "Cover",
+      "duration_seconds": 164.336327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQyX3k2VXd0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "03. Ned's New Haircut Layer-3.mp3",
+      "title": ". Ned's New Haircut Layer-3",
+      "duration_seconds": 96.026122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQzX3pYVEV0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "04. Cole Music.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.981224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQ0X3hBMFJ3?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "05. The Dental Yodel.mp3",
+      "title": "Cover",
+      "duration_seconds": 175.621224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQ1X2RHcVVy?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "06. Kfat Family Reunion.mp3",
+      "title": "Cover",
+      "duration_seconds": 200.280816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQ2X2t0RXE1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "07. The Fiddlestix Beer Song.mp3",
+      "title": "Cover",
+      "duration_seconds": 223.268571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQ3X2xUbGJJ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "08. Copenhagen.mp3",
+      "title": "Cover",
+      "duration_seconds": 119.118367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQ4X1pkYmlP?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "09. Nixon in -96.mp3",
+      "title": "Cover",
+      "duration_seconds": 183.980408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTQ5X09UcHBC?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "10. To Morrow.mp3",
+      "title": "Cover",
+      "duration_seconds": 133.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTUwX3dRVWt1?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "11. Make a Pledge.mp3",
+      "title": "Cover",
+      "duration_seconds": 133.616327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTUxX0QwcEdN?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "12. Pardon Me, Mr. President.mp3",
+      "title": "Cover",
+      "duration_seconds": 135.836735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTUyX3FWRUNH?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "13. Hammond Shoes.mp3",
+      "title": "Cover",
+      "duration_seconds": 61.100408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTUzX0xmcllZ?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "14. Brother Jol.mp3",
+      "title": "Cover",
+      "duration_seconds": 201.116735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTU0X25UczFY?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "15. Flop-Eared Mule.mp3",
+      "title": "Cover",
+      "duration_seconds": 158.197551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTU1X1lGelln?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Nixon in -92 (Bonus Track).mp3",
+      "title": "Cover",
+      "duration_seconds": 192.339592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTU3X203VVcw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

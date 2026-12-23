@@ -1,0 +1,35 @@
+{
+  "category": "Comedy",
+  "artist": "Dennis Miller",
+  "title": "The White Album",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2772.349,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Part 1.mp3",
+      "title": "Part 1",
+      "duration_seconds": 1445.01551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODUzX21ZTzJ1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Part 2.mp3",
+      "title": "Part 2",
+      "duration_seconds": 1327.333878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODU0X2tHMTNG?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

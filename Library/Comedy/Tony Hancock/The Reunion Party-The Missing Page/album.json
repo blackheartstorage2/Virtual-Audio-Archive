@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Tony Hancock",
+  "title": "The Reunion Party-The Missing Page",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3819.024,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Missing Page [_7GGEEw_o7Q].mp3",
+      "title": "The Missing Page [_7GGEEw_o7Q]",
+      "duration_seconds": 1859.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mzg2X09ic01o?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "The Reunion Party [AkyBrR5w7kk].mp3",
+      "title": "The Reunion Party [AkyBrR5w7kk]",
+      "duration_seconds": 1959.706122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzkxX2Y3Tmt1?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/disc 1.jpg",
+    "Artwork/disc 2.jpg",
+    "Artwork/R-4115645-1642603227-4276.jpg"
+  ]
+}

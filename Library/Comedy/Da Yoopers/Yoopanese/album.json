@@ -1,0 +1,78 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Yoopanese",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1551.738,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Smeltin' U.S.A.mp3",
+      "title": "- Smeltin' U.S.A",
+      "duration_seconds": 186.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDkwX2hDSnZN?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Road To Gwinn.mp3",
+      "title": "- Road To Gwinn",
+      "duration_seconds": 135.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDkzX0F4WUts?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Cruisin And Boozin.mp3",
+      "title": "- Cruisin And Boozin",
+      "duration_seconds": 130.872,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDkxXzlqRWM2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Robot Girl.mp3",
+      "title": "- Robot Girl",
+      "duration_seconds": 158.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDkyX2ZQbEhD?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - My Shoes.mp3",
+      "title": "- My Shoes",
+      "duration_seconds": 168.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTAxXzB3VXc0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Three Months Late.mp3",
+      "title": "- Three Months Late",
+      "duration_seconds": 135.288,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTAyXzlFTkgx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Crawlin' Home Puker.mp3",
+      "title": "- Crawlin' Home Puker",
+      "duration_seconds": 229.272,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTA0X3dGUUxs?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. I Don't Wanna Glow.mp3",
+      "title": ". I Don't Wanna Glow",
+      "duration_seconds": 244.506122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTA3X3JXWnpX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09.  Critics Tune.mp3",
+      "title": ".  Critics Tune",
+      "duration_seconds": 162.672,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTEyX1hPbGx3?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

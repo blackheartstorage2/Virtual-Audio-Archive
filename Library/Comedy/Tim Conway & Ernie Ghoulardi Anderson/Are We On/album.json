@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Tim Conway & Ernie Ghoulardi Anderson",
+  "title": "Are We On",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2341.65,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Are We On.mp3",
+      "title": "Are We On?",
+      "duration_seconds": 2341.650438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MjUxX0xvd0Nh?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

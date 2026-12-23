@@ -1,0 +1,96 @@
+{
+  "category": "Comedy",
+  "artist": "Denis Leary",
+  "title": "No Cure For Cancer",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2735.125,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Asshole.mp3",
+      "title": ". Asshole",
+      "duration_seconds": 266.213878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzkyX2Z0bGw4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Drugs.mp3",
+      "title": "Drugs",
+      "duration_seconds": 504.842449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzk0X3VmbXl6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Rehab.mp3",
+      "title": "Rehab",
+      "duration_seconds": 243.278367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzkzXzJPT21o?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 More Drugs.mp3",
+      "title": "More Drugs",
+      "duration_seconds": 426.762449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzk1X1RtSVRp?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Smoke.mp3",
+      "title": "Smoke",
+      "duration_seconds": 328.228571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzk3X1g0dXNh?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Meat.mp3",
+      "title": "Meat",
+      "duration_seconds": 243.330612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzk2X2tUZmlU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Death.mp3",
+      "title": "Death",
+      "duration_seconds": 301.583673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzk4X3FTZkVG?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 The Downtrodden Song.mp3",
+      "title": "The Downtrodden Song",
+      "duration_seconds": 82.703673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzk5Xzg5WkpX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Traditional Irish Folk Song.mp3",
+      "title": "Traditional Irish Folk Song",
+      "duration_seconds": 119.562449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODAwX1JOWWhF?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Voices in My Head.mp3",
+      "title": "Voices in My Head",
+      "duration_seconds": 218.618776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODAxXzRSdXVD?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/R-25547650-1671822066-6199.jpg"
+  ]
+}

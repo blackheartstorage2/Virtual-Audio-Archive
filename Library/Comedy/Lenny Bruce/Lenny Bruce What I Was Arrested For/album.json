@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "Lenny Bruce What I Was Arrested For",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4547.892,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Lie.mp3",
+      "title": "The Lie",
+      "duration_seconds": 40.359184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODAyX0VMNjFY?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 I Just Do It and That's All.mp3",
+      "title": "I Just Do It and That's All",
+      "duration_seconds": 60.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODAzX2dwYnVP?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Hubert's Museum.mp3",
+      "title": "Hubert's Museum",
+      "duration_seconds": 120.32,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODA0X0FPOGNn?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 The Perverse Act.mp3",
+      "title": "The Perverse Act",
+      "duration_seconds": 268.225306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODA1Xzhaa3Bt?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Tits and Ass.mp3",
+      "title": "Tits and Ass",
+      "duration_seconds": 188.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODA3X2tZWkZk?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Completely Exposed.mp3",
+      "title": "Completely Exposed",
+      "duration_seconds": 48.718367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODA4X0RlaWt3?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 A Pretty Bizarre Show.mp3",
+      "title": "A Pretty Bizarre Show",
+      "duration_seconds": 66.481633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODA5X2lXTU9D?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Blah Blah Blah.mp3",
+      "title": "Blah Blah Blah",
+      "duration_seconds": 171.389388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODEwX0VNQmVp?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Ann's 440 _ A Pretty Bizarre Show.mp3",
+      "title": "Ann's 440 / A Pretty Bizarre Show",
+      "duration_seconds": 44.956735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODExX2dtMk54?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Dirty Toilet.mp3",
+      "title": "Dirty Toilet",
+      "duration_seconds": 164.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODEyXzZHSThR?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Would You Sell Out Your Country_.mp3",
+      "title": "Would You Sell Out Your Country?",
+      "duration_seconds": 66.115918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODEzX0NEUm9L?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 A White White Woman and a Black Black Man.mp3",
+      "title": "A White White Woman and a Black Black Man",
+      "duration_seconds": 163.134694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODE0X3p6NlU1?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Las Vegas Tits and Ass.mp3",
+      "title": "Las Vegas Tits and Ass",
+      "duration_seconds": 148.401633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODE1X05kNlJJ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "LENNY BRUCE  What I Was Arrested For  (full vinyl album, 1971).mp3",
+      "title": "Cover",
+      "duration_seconds": 1495.614694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODE5X0E2Tm00?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Lenny Bruce - What I Was Arrested For (Full Album).mp3",
+      "title": "Lenny Bruce - What I Was Arrested For (Full Album)",
+      "duration_seconds": 1500.604082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODE4X2l0c0c0?inline=1"
+    }
+  ],
+  "artwork": []
+}

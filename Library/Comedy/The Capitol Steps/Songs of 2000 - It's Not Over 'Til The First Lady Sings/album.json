@@ -1,0 +1,27 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2000 - It's Not Over 'Til The First Lady Sings",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3570.973,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "It's Not Over Until The First Lady Sings (entire cd).mp3",
+      "title": "It's Not Over Until The First Lady Sings",
+      "duration_seconds": 3570.972878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzcxX09sTWNz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

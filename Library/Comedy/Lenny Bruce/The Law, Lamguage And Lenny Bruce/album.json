@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "The Law, Lamguage And Lenny Bruce",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2047.176,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Law, Language and Lenny Bruce.mp3",
+      "title": "The Law, Language and Lenny Bruce",
+      "duration_seconds": 2047.176,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMzUxX1piUVpj?inline=1"
+    }
+  ],
+  "artwork": []
+}

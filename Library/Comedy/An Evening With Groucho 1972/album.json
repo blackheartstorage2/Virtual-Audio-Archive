@@ -1,0 +1,270 @@
+{
+  "category": "Comedy",
+  "artist": "An Evening With Groucho 1972",
+  "title": "An Evening With Groucho 1972",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3963.168,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "2nd-world-war-bond-tour-19xx-xx-xx.mp3",
+      "title": "2nd World War Bond Tour-19xx-xx-xx",
+      "duration_seconds": 71.10525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTEwX1hMTUps?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "annie-berger-19xx-xx-xx.mp3",
+      "title": "Annie Berger-19xx-xx-xx",
+      "duration_seconds": 162.95175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTE0X2FneHl6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "chico-at-klauber-horn-co-19xx-xx-xx.mp3",
+      "title": "Chico At Klauber Horn Co-19xx-xx-xx",
+      "duration_seconds": 138.81475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTEyX3BWWFNH?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "everybody-works-but-father-19xx-xx-xx.mp3",
+      "title": "Everybody Works But Father-19xx-xx-xx",
+      "duration_seconds": 104.0195,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTEzX1ZxZmhE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "fathers-day-19xx-xx-xx.mp3",
+      "title": "Fathers Day-19xx-xx-xx",
+      "duration_seconds": 115.0955,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTE3X0FkRzJl?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "heavens-above-19xx-xx-xx.mp3",
+      "title": "Heavens Above-19xx-xx-xx",
+      "duration_seconds": 55.3535,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTE5X0tidXhq?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "hello-i-must-be-going-19xx-xx-xx.mp3",
+      "title": "Hello I Must Be Going-19xx-xx-xx",
+      "duration_seconds": 59.298,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTIyX0NDbHNt?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "houdini-story-19xx-xx-xx.mp3",
+      "title": "Houdini Story-19xx-xx-xx",
+      "duration_seconds": 77.845,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTI0X3ltRllB?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "how-i-got-started-in-show-business-19xx-xx-xx.mp3",
+      "title": "How I Got Started In Show Business-19xx-xx-xx",
+      "duration_seconds": 55.1445,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTI2X004bTQy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "introduction-dick-cavett-19xx-xx-xx.mp3",
+      "title": "Introduction Dick Cavett-19xx-xx-xx",
+      "duration_seconds": 269.218,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTI3X1VzV3I0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "london-stories-churchill-and-2nd-world-war-19xx-xx-xx.mp3",
+      "title": "London Stories Churchill And 2nd World War-19xx-xx-xx",
+      "duration_seconds": 117.995,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTI5X0hBV2Ji?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "lydia-the-tattooed-lady-19xx-xx-xx.mp3",
+      "title": "Lydia The Tattooed Lady-19xx-xx-xx",
+      "duration_seconds": 253.38775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTMzX0pJM2Zs?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "margaret-dumont-the-dowager-in-our-films-19xx-xx-xx.mp3",
+      "title": "Margaret Dumont The Dowager In Our Films-19xx-xx-xx",
+      "duration_seconds": 59.06275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTM0X0ZJWllL?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "music-in-cocoanuts-stay-down-here-where-you-belong-19xx-xx-xx.mp3",
+      "title": "Music In Cocoanuts Stay Down Here Where You Belong-19xx-xx-xx",
+      "duration_seconds": 217.2865,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTQyX09Ib0xV?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "my-family-how-we-got-our-names-19xx-xx-xx.mp3",
+      "title": "My Family How We Got Our Names-19xx-xx-xx",
+      "duration_seconds": 92.65625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTQzX3J0d2ZK?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "oh-how-that-woman-could-cook-19xx-xx-xx.mp3",
+      "title": "Oh How That Woman Could Cook-19xx-xx-xx",
+      "duration_seconds": 138.42275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTQ0X0RuVlpj?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "otto-kahn-story-19xx-xx-xx.mp3",
+      "title": "Otto Kahn Story-19xx-xx-xx",
+      "duration_seconds": 46.00175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTQ2XzhMcWJ6?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "overture-medley-from-marx-brothers-films-19xx-xx-xx.mp3",
+      "title": "Overture Medley From Marx Brothers Films-19xx-xx-xx",
+      "duration_seconds": 182.204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTQ4X2x1a05l?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "palace-theatre-fanny-brice-swaynes-rats-and-cats-19xx-xx-xx.mp3",
+      "title": "Palace Theatre Fanny Brice Swaynes Rats And Cats-19xx-xx-xx",
+      "duration_seconds": 96.444,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTUxXzhTOUs2?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "poem-from-the-play-animal-crackers-19xx-xx-xx.mp3",
+      "title": "Poem From The Play Animal Crackers-19xx-xx-xx",
+      "duration_seconds": 139.076,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTU2X3R3OGsy?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "priests-stories-plaza-hotel-montreal-19xx-xx-xx.mp3",
+      "title": "Priests Stories Plaza Hotel Montreal-19xx-xx-xx",
+      "duration_seconds": 116.29725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTU4X2R4Vmx6?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "priests-stories-rome-19xx-xx-xx.mp3",
+      "title": "Priests Stories Rome-19xx-xx-xx",
+      "duration_seconds": 51.80075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTYxX2p2M0s3?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "sampson-and-delilah-story-19xx-xx-xx.mp3",
+      "title": "Sampson And Delilah Story-19xx-xx-xx",
+      "duration_seconds": 51.9315,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTYzX2hIOUdj?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "show-me-a-rose-19xx-xx-xx.mp3",
+      "title": "Show Me A Rose-19xx-xx-xx",
+      "duration_seconds": 170.50125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTY1X083Yktj?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "strange-relatives-uncle-julius-19xx-xx-xx.mp3",
+      "title": "Strange Relatives Uncle Julius-19xx-xx-xx",
+      "duration_seconds": 97.907,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTY0X2ZnV2RS?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "t-s-eliot-memorial-laurence-19xx-xx-xx.mp3",
+      "title": "T S Eliot Memorial Laurence-19xx-xx-xx",
+      "duration_seconds": 247.1445,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTY4XzdvZGJj?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "thalberg-story-garbo-19xx-xx-xx.mp3",
+      "title": "Thalberg Story Garbo-19xx-xx-xx",
+      "duration_seconds": 46.942,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTcwXzVMd3BJ?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "timbuctoo-19xx-xx-xx.mp3",
+      "title": "Timbuctoo-19xx-xx-xx",
+      "duration_seconds": 137.32575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTcyX3J3RVpv?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "toronto-song-19xx-xx-xx.mp3",
+      "title": "Toronto Song-19xx-xx-xx",
+      "duration_seconds": 95.347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTc3XzBkbWpN?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "tough-chicago-critic-story-19xx-xx-xx.mp3",
+      "title": "Tough Chicago Critic Story-19xx-xx-xx",
+      "duration_seconds": 159.60825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTc4X25Wc0R4?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "uncle-herman-chiropodist-19xx-xx-xx.mp3",
+      "title": "Uncle Herman Chiropodist-19xx-xx-xx",
+      "duration_seconds": 63.765,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTgzXzNzR2p1?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "violin-solo-jack-benny-tribute-19xx-xx-xx.mp3",
+      "title": "Violin Solo Jack Benny Tribute-19xx-xx-xx",
+      "duration_seconds": 41.84825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTg0X3laQ2RM?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "w-c-fields-baby-leroy-19xx-xx-xx.mp3",
+      "title": "W C Fields Baby Leroy-19xx-xx-xx",
+      "duration_seconds": 57.12975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTg2X1JHbnhq?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "w-c-fields-bee-bee-gun-prohibition-19xx-xx-xx.mp3",
+      "title": "W C Fields Bee Bee Gun Prohibition",
+      "duration_seconds": 77.7405,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTg3X1VrSGd4?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "will-rogers-baseball-in-baltimore-19xx-xx-xx.mp3",
+      "title": "Will Rogers Baseball In Baltimore-19xx-xx-xx",
+      "duration_seconds": 52.5845,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTg5XzE3RUww?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "world-war-one-vaudeville-in-toronto-19xx-xx-xx.mp3",
+      "title": "World War One Vaudeville In Toronto-19xx-xx-xx",
+      "duration_seconds": 43.91175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjAwNTkzX05sQ0JJ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Christmas in Dementia Disc One",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3153.383,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Promo.mp3",
+      "title": "Promo",
+      "duration_seconds": 24.220833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjI2XzQzcWFR?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Segment 1.mp3",
+      "title": "Segment 1",
+      "duration_seconds": 765.915544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjI5X2dTa2FR?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Segment 2.mp3",
+      "title": "Segment 2",
+      "duration_seconds": 555.943292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjI4X1N0M2Jh?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Segment 3.mp3",
+      "title": "Segment 3",
+      "duration_seconds": 277.1645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjI3X2VVRmRj?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Segment 4.mp3",
+      "title": "Segment 4",
+      "duration_seconds": 779.238,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjMwX21BTFFD?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Segment 5.mp3",
+      "title": "Segment 5",
+      "duration_seconds": 550.692667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjMyX25SM0FK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Segment 6.mp3",
+      "title": "Segment 6",
+      "duration_seconds": 200.207792,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MjMxX3VzQUlv?inline=1"
+    }
+  ],
+  "artwork": []
+}

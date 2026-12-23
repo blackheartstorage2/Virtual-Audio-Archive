@@ -1,0 +1,205 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "That's Not Funny, That's Sick",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2128.98,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Squalor Show.mp3",
+      "title": "The Squalor Show",
+      "duration_seconds": 17.423678,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTg3X29ad3cy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Confession.mp3",
+      "title": "Confession",
+      "duration_seconds": 61.2049,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTg4XzB6MGRu?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Dick Ballentine Phone Show #1.mp3",
+      "title": "Dick Ballentine Phone Show #1",
+      "duration_seconds": 123.193478,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTkwX1E5UFFY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Disco Hotline.mp3",
+      "title": "Disco Hotline",
+      "duration_seconds": 24.267778,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTg5X3dZTkxY?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Dick Ballentine Phone-In Show #2.mp3",
+      "title": "Dick Ballentine Phone-In Show #2",
+      "duration_seconds": 53.472678,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTk0XzBYRGRK?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Love Birds _ Flashanova.mp3",
+      "title": "Love Birds / Flashanova",
+      "duration_seconds": 97.906956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTk2X1RlenIx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Listener-Sponsored Radio #1.mp3",
+      "title": "Listener-Sponsored Radio #1",
+      "duration_seconds": 66.821225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTk3XzAxSVFq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 For $25,000.mp3",
+      "title": "For $25,000",
+      "duration_seconds": 49.3192,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjAzX21MR2Jj?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Gymnasty.mp3",
+      "title": "Gymnasty",
+      "duration_seconds": 68.493078,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjA3X0FHV3Bz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Dick Ballentine Phone-In Show #3.mp3",
+      "title": "Dick Ballentine Phone-In Show #3",
+      "duration_seconds": 77.792656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjEwXzFlM0k1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Yiddishco.mp3",
+      "title": "Yiddishco",
+      "duration_seconds": 26.122456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjExX1lFc09o?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Listener-Sponsored Radio #2.mp3",
+      "title": "Listener-Sponsored Radio #2",
+      "duration_seconds": 66.951856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjEyX1dzWkpr?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Pulp.mp3",
+      "title": "Pulp",
+      "duration_seconds": 70.817978,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjE4X2hybU1W?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 For $15,000.mp3",
+      "title": "For $15,000",
+      "duration_seconds": 21.812256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjI1X2VVNm92?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Rapeline.mp3",
+      "title": "Rapeline",
+      "duration_seconds": 17.371456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjI4X2M1M2E3?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Mr. Roberts #1.mp3",
+      "title": "Mr. Roberts #1",
+      "duration_seconds": 213.3943,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjI5XzlNcHRj?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Stereos and Such.mp3",
+      "title": "Stereos and Such",
+      "duration_seconds": 42.840825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjMwX3FITWlI?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Listener-Sponsored Radio #3.mp3",
+      "title": "Listener-Sponsored Radio #3",
+      "duration_seconds": 26.592678,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjM2X0RlUGdx?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Height Report Disco.mp3",
+      "title": "Height Report Disco",
+      "duration_seconds": 224.862056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjM3X1dWY2hE?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Mr. Roberts #2.mp3",
+      "title": "Mr. Roberts #2",
+      "duration_seconds": 165.3551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjQwX0U4VnRB?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Dial-A-Curse.mp3",
+      "title": "Dial-A-Curse",
+      "duration_seconds": 106.893078,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjQzXzA4S1l5?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Humpback Whales.mp3",
+      "title": "Humpback Whales",
+      "duration_seconds": 83.670225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjQ4X1BFcW51?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Listener-Sponsored Radio #4.mp3",
+      "title": "Listener-Sponsored Radio #4",
+      "duration_seconds": 30.9551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjUwXzFjRjhF?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 2,015 Year Old Man.mp3",
+      "title": "2,015 Year Old Man",
+      "duration_seconds": 56.006556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjUxX1dHanNo?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Fasten Your Seatbelts.mp3",
+      "title": "Fasten Your Seatbelts",
+      "duration_seconds": 213.655525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjUzX2dyWVJh?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Listener-Sponsored Radio #5.mp3",
+      "title": "Listener-Sponsored Radio #5",
+      "duration_seconds": 16.796756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjU0X3V4aERw?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Monolithic Oil.mp3",
+      "title": "Monolithic Oil",
+      "duration_seconds": 104.986125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MjU1XzZYRVdH?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

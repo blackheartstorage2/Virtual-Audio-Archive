@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "The All Star Cowboy Hour",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 223.451,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - The All Star Cowboy Hour [9EB51FVKG_Y].mp3",
+      "title": "Marx Brothers - The All Star Cowboy Hour [9EB51FVKG_Y]",
+      "duration_seconds": 223.451429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNzA0XzZ5SWtx?inline=1"
+    }
+  ],
+  "artwork": []
+}

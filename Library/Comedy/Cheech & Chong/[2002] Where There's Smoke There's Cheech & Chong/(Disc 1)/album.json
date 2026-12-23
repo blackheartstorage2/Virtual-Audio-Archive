@@ -1,0 +1,129 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "(Disc 1)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4547.422,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Dave.mp3",
+      "title": "Dave",
+      "duration_seconds": 84.871837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzgyX1N1OEsy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Blind Melon Chitlin'.mp3",
+      "title": "Blind Melon Chitlin'",
+      "duration_seconds": 261.22449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzg1X1V1bnBp?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Wink Dinkerson.mp3",
+      "title": "Wink Dinkerson",
+      "duration_seconds": 178.207347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzgzX1NHUThq?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Acupulco Gold Filters.mp3",
+      "title": "Acupulco Gold Filters",
+      "duration_seconds": 170.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzg2X2E3UG5E?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Cruisin' With Pedro de Pacas.mp3",
+      "title": "Cruisin' With Pedro De Pacas",
+      "duration_seconds": 236.59102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzg3XzA4MlRL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Trippin' In Court.mp3",
+      "title": "Trippin' In Court",
+      "duration_seconds": 357.903673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzg5X2xYd1Z2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Santa Claus And His Old Lady.mp3",
+      "title": "Santa Claus And His Old Lady",
+      "duration_seconds": 385.410612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzkxX3p6ekpm?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Sister Mary Elephant.mp3",
+      "title": "Sister Mary Elephant",
+      "duration_seconds": 215.928163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzkwX1ZtUkRD?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Ralph And Herbie.mp3",
+      "title": "Ralph And Herbie",
+      "duration_seconds": 204.852245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzkyX2pvdGNV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Continuing Adventures Of Pedro de Pacas And Man.mp3",
+      "title": "The Continuing Adventures Of Pedro De Pacas And Man",
+      "duration_seconds": 387.761633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzk0X0Y0NkN2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Let's Make A Dope Deal.mp3",
+      "title": "Let's Make A Dope Deal",
+      "duration_seconds": 239.986939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzk2X2xsd1hy?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Sargent Stadanko.mp3",
+      "title": "Sargent Stadanko",
+      "duration_seconds": 392.724898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDAyX2tMWjFQ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - The Strawberry Revival Festival.mp3",
+      "title": "The Strawberry Revival Festival",
+      "duration_seconds": 206.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDAwXzQyb1VF?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Evelyn Woodhead Speed Reading Course.mp3",
+      "title": "Evelyn Woodhead Speed Reading Course",
+      "duration_seconds": 38.60898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDA5X3BhRGg4?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - White World Of Sports.mp3",
+      "title": "White World Of Sports",
+      "duration_seconds": 177.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDEyXzNiN29x?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Basketball Jones (ft. Tyrone Shoelaces).mp3",
+      "title": "Basketball Jones (Feat. Tyrone Shoelaces)",
+      "duration_seconds": 246.491429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDEzX3JYeTlH?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Pedro And Man At The Drive-In.mp3",
+      "title": "Pedro And Man At The Drive-In",
+      "duration_seconds": 763.245714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDE1X2ZNYnJw?inline=1"
+    }
+  ],
+  "artwork": []
+}

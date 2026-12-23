@@ -1,0 +1,123 @@
+{
+  "category": "Comedy",
+  "artist": "Bo Burnham",
+  "title": "Bo Burnham - Words Words Words - (2010)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3532.199,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Words, Words, Words (Studio).mp3",
+      "title": "Words, Words, Words (Studio)",
+      "duration_seconds": 240.796735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjg3X1BIZmRk?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Oh Bo (Studio).mp3",
+      "title": "Oh Bo (Studio)",
+      "duration_seconds": 304.013061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjg5X1lvREx3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - What's Funny.mp3",
+      "title": "What's Funny",
+      "duration_seconds": 278.674286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjk2X0dqeThH?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Ex-Girlfriend_Racial Humor.mp3",
+      "title": "Ex-Girlfriend/Racial Humor",
+      "duration_seconds": 106.919184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjg4X284U1NB?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Men & Women.mp3",
+      "title": "Men & Women",
+      "duration_seconds": 187.193469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjkwX1BPQXk1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - One Man Shows.mp3",
+      "title": "One Man Shows",
+      "duration_seconds": 288.574694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjkxX1BiNlM2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Ironic.mp3",
+      "title": "Ironic",
+      "duration_seconds": 188.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjkzXzRYbGpU?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Binary Reality.mp3",
+      "title": "Binary Reality",
+      "duration_seconds": 161.462857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjkyXzNTb2Z5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Words, Words, Words.mp3",
+      "title": "Words, Words, Words",
+      "duration_seconds": 231.105306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjk1X3NvenFV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - A Prayer_How Do We Fix Africa_.mp3",
+      "title": "A Prayer/How Do We Fix Africa?",
+      "duration_seconds": 79.386122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjk3X1RHbDZr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Haikus_Sonnet_Shakespeare.mp3",
+      "title": "Haikus/Sonnet/Shakespeare",
+      "duration_seconds": 449.018776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjk4X0VVVnB2?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Rant.mp3",
+      "title": "Rant",
+      "duration_seconds": 216.293878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNzAzXzE0bzF2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Theoretical Dick Jokes_Statistics.mp3",
+      "title": "Theoretical Dick Jokes/Statistics",
+      "duration_seconds": 202.553469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNjk5X2phcmZK?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Art is Dead.mp3",
+      "title": "Art is Dead",
+      "duration_seconds": 152.920816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNzAwX3lHazUx?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Traditional Stand-Up.mp3",
+      "title": "Traditional Stand-Up",
+      "duration_seconds": 145.084082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNzAxX1Z3UlBI?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Oh Bo.mp3",
+      "title": "Oh Bo",
+      "duration_seconds": 299.284898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MjkyNzAyX3JaY0lK?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg"
+}

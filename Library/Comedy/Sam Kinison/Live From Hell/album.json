@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Sam Kinison",
+  "title": "Live From Hell",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3233.045,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Live From Hell.mp3",
+      "title": "Live From Hell",
+      "duration_seconds": 3233.044898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODAyXzk3Ykxv?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Superstar",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1983.347,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Superstar -- Side 1.mp3",
+      "title": "Superstar - side 1",
+      "duration_seconds": 944.352653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MzgxXzBUYnh0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Superstar -- Side 2.mp3",
+      "title": "Superstar - side 2",
+      "duration_seconds": 1038.994286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MzgyX3FXNTNM?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

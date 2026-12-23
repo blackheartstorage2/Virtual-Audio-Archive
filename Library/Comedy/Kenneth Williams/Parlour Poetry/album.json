@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Kenneth Williams",
+  "title": "Parlour Poetry",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2899.383,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Kenneth Williams - Parlour Poetry (Audio Only) [qYnwgUW4-EU].mp3",
+      "title": "Kenneth Williams - Parlour Poetry (Audio Only) [qYnwgUW4-EU]",
+      "duration_seconds": 2899.382857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY1ODQ3X0JhNklM?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

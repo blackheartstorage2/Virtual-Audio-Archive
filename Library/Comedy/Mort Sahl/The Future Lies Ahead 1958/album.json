@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "The Future Lies Ahead 1958",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3457.737,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Eisenhower and Nixon, Brubeck.mp3",
+      "title": "- Eisenhower and Nixon, Brubeck",
+      "duration_seconds": 285.06475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTcwX2hLazdT?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Magazines and Christ Complex, Cold War in Space.mp3",
+      "title": "- Magazines and Christ Complex, Cold War in Space",
+      "duration_seconds": 171.13275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTY5X2ZkcWxM?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Eisenhower, LA vs. San Francisco, McCarthy.mp3",
+      "title": "- Eisenhower, LA vs. San Francisco, McCarthy",
+      "duration_seconds": 231.046167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTcxX3BmUnRY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The Etzel and the Tucker.mp3",
+      "title": "- The Etzel and the Tucker",
+      "duration_seconds": 94.343417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTY4X0JPT2R3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Stevenson, Sunday in Prison, Russian Spy in New-York.mp3",
+      "title": "- Stevenson, Sunday in Prison, Russian Spy in New-York",
+      "duration_seconds": 754.40825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTcyX2dITTU5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Billy Graham Rally, Stealing 'Bread'.mp3",
+      "title": "- Billy Graham Rally, Stealing 'Bread'",
+      "duration_seconds": 194.033917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTczX2NVUGx6?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Civilian Defence Raid.mp3",
+      "title": "- Civilian Defence Raid",
+      "duration_seconds": 1036.369083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTc3X3pzTzdG?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The National Guard, World War 2.4.mp3",
+      "title": "- The National Guard, World War 2.4",
+      "duration_seconds": 342.213333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTc4X1ZoSGQ5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Veterans rob Bank.mp3",
+      "title": "- Veterans rob Bank",
+      "duration_seconds": 305.40975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTgwX0RGWlVO?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - A 58 Thunderbird at LeMans.mp3",
+      "title": "- A 58 Thunderbird at LeMans",
+      "duration_seconds": 43.715667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTg2X0VQR1ly?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "Lewis Black",
+  "title": "The End Of The Universe",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3641.809,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Atlanta.mp3",
+      "title": "Atlanta",
+      "duration_seconds": 379.167347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTkzX00yM3p0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 After September 11.mp3",
+      "title": "After September 11",
+      "duration_seconds": 211.983673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTk2X0ltaTVM?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Enviornmental Terrorism or Global Warming_.mp3",
+      "title": "Enviornmental Terrorism or Global Warming?",
+      "duration_seconds": 479.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTk1X0hXdjly?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Coke and Pepsi and the Super Bowl of 2001.mp3",
+      "title": "Coke and Pepsi and the Super Bowl of 2001",
+      "duration_seconds": 423.209796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTk0X05FVHJK?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Halftime at the Super Bowl 2001.mp3",
+      "title": "Halftime at the Super Bowl 2001",
+      "duration_seconds": 346.566531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTk3X3FvVVJL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 The End of the Universe.mp3",
+      "title": "The End of the Universe",
+      "duration_seconds": 230.974694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTk4X0hZalVD?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Tax Rebates and Common Sense.mp3",
+      "title": "Tax Rebates and Common Sense",
+      "duration_seconds": 296.594286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTk5X2hUcGRP?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Airport Security.mp3",
+      "title": "Airport Security",
+      "duration_seconds": 819.983673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjAwX21xV2NP?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 TV News and Jerry Falwell.mp3",
+      "title": "TV News and Jerry Falwell",
+      "duration_seconds": 243.983673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjAxX1JkR3l4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 What I've Learned.mp3",
+      "title": "What I've Learned",
+      "duration_seconds": 209.397551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjAyX0RaSkZj?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

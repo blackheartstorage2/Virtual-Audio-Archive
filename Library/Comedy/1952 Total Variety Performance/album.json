@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "1952 Total Variety Performance",
+  "title": "1952 Total Variety Performance",
+  "audio_source": "OpenDrive",
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "total_duration_seconds": 441.6,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Various Artists - Excerpts from The Royal Variety Performance 1952- Original 78 rpm.mp3",
+      "title": "Various Artists - Excerpts from The Royal Variety Performance 1952- Original 78 rpm",
+      "duration_seconds": 441.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY3OTkxX0EwU2p2?inline=1"
+    }
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Smith And Jones",
+  "title": "Bitter And Twisted",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2537.9,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Smith and Jones - Bitter and Twisted (Full LP) [OrmCD3KfW6E].mp3",
+      "title": "Smith and Jones - Bitter and Twisted (Full LP) [OrmCD3KfW6E]",
+      "duration_seconds": 2537.900408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1MjM1XzZ6ZkJX?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

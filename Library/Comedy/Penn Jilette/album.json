@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Penn Jilette",
+  "title": "Penn Jilette",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 373.838,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Penn Jillette - Fuck you, you-re an atheist.mp3",
+      "title": "Penn Jillette - Fuck you, you-re an atheist",
+      "duration_seconds": 373.838367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjY4X2d4a3R2?inline=1"
+    }
+  ],
+  "artwork": []
+}

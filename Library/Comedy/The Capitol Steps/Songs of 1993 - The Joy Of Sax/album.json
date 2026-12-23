@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1993 - The Joy Of Sax",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3304.689,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - The Joy of Sax (entire cd).mp3",
+      "title": "The Joy of Sax",
+      "duration_seconds": 3304.688625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MzA2X0VJZno0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

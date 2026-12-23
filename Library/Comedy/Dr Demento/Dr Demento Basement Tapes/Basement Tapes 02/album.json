@@ -1,0 +1,191 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 02",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4177.241,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 02 - 01 - Trout Fishing in America  When I Was A Dinosaur.mp3",
+      "title": "When I Was A Dinosaur",
+      "duration_seconds": 164.0783,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzgzX1hONVIw?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 02 - 02 - Weird Al Yankovic  Happy Birthday.mp3",
+      "title": "Happy Birthday",
+      "duration_seconds": 156.68565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDE5X3JUWnBU?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 02 - 03 - Barnes and Barnes  High School Gym.mp3",
+      "title": "High School Gym",
+      "duration_seconds": 134.01135,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mzg2XzRaZ2Nt?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 02 - 04 - Corky and the Juice Pigs  Eskimo.mp3",
+      "title": "Gay Eskimo",
+      "duration_seconds": 128.42115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mzg5XzA0M1Zx?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 02 - 05 - Dick Price  I Wanna Fried Pie.mp3",
+      "title": "I Wanna Fried Pie",
+      "duration_seconds": 133.88075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzkyX2Jkem5z?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 02 - 06 - Yuh-uh-uh-uhs  Dog With Plastic Stomach.mp3",
+      "title": "Dog With Plastic Stomach",
+      "duration_seconds": 133.332175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mzk1X2FCSzhv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 02 - 07 - Joe and Sharon Keefe  Giant Spiders.mp3",
+      "title": "Giant Spiders",
+      "duration_seconds": 143.3632,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mzk3X0pPQ2Vs?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 02 - 08 - The Defectives  We Eat Kitty Cats.mp3",
+      "title": "We Eat Kitty Cats",
+      "duration_seconds": 172.07175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDA1X2RjMkpE?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 02 - 09 - Rudy Schwartz Project  Strip Naked You Sweet Maggot.mp3",
+      "title": "Strip Naked You Sweet Maggot",
+      "duration_seconds": 135.4481,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDIyX3ZTOTl4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 02 - 10 - Doo-doo Wah  B.A.R.F Construction.mp3",
+      "title": "B.A.R.F Construction",
+      "duration_seconds": 155.484,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDI3X1UyOEF5?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 02 - 11 - Hersh & Chipkin  Disco Toilet.mp3",
+      "title": "Disco Toilet",
+      "duration_seconds": 154.36075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDA5X2dxSkdU?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 02 - 12 - Wally Pleasant  Bad Haircut.mp3",
+      "title": "Bad Haircut",
+      "duration_seconds": 136.5705,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDI5X0hqMnE3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 02 - 13 - Whimsical Will  A Trip to Jurassic Park.mp3",
+      "title": "A Trip to Jurassic Park",
+      "duration_seconds": 223.062775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDY5XzVJMXF1?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 02 - 14 - Rosetta Duncan  I Got A Code in My Dose.mp3",
+      "title": "I Got A Code in My Dose",
+      "duration_seconds": 204.51585,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDQ5X1FMdUxs?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 02 - 15 - Bouquet of Veal  Dwarf Tossin.mp3",
+      "title": "Dwarf Tossin'",
+      "duration_seconds": 138.504425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDMzX1FvampD?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 02 - 16 - Barry & The Bookbinders  18 Wheels Later.mp3",
+      "title": "18 Wheels Later",
+      "duration_seconds": 213.00565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDM2X2g5bmZz?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 02 - 17 - John Kunich  P.C. (Politically Correct).mp3",
+      "title": "P.C. (Politically Correct)",
+      "duration_seconds": 239.0236,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDU1X3pOcUVo?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 02 - 18 - Ace T. & the Hinderburg Ground Crew  Crazy.mp3",
+      "title": "Crazy",
+      "duration_seconds": 127.45375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDc4X0VxQ3hi?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 02 - 19 - Boogerman  The Rag Rag.mp3",
+      "title": "The Rag Rag",
+      "duration_seconds": 224.682375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDUzX2x2dzRz?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 02 - 20 - Da Yoopers  Beer Gut.mp3",
+      "title": "Beer Gut",
+      "duration_seconds": 164.3134,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDU4X2hONmIw?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 02 - 21 - Tim Cavanagh  Get Drunk With Dignity.mp3",
+      "title": "Get Drunk With Dignity",
+      "duration_seconds": 139.4187,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDYyX1BGbDho?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 02 - 22 - Modern Entertainment  Thorazine Shuffle.mp3",
+      "title": "Thorazine Shuffle",
+      "duration_seconds": 257.439925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDYzXzR2VXRr?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 02 - 23 - Sponge Awareness Foundation  An Axl Christmas.mp3",
+      "title": "An Axl Christmas",
+      "duration_seconds": 136.414625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDcwX0ozU2k5?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Dr. Demento - Basement Tapes 02 - 24 - Ivor Biggun  Lets All Get Demented.mp3",
+      "title": "Let's All Get Demented",
+      "duration_seconds": 187.692975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDc1X3lsbHY2?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Dr. Demento - Basement Tapes 02 - 25 - Haywire Mac  Aint We Crazy.mp3",
+      "title": "Ain't We Crazy",
+      "duration_seconds": 174.004825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NDc3XzVUR1dK?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

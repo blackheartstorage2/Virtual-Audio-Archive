@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "John Herouvim",
+  "title": "Prime Cuts",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3822.367,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "John Herouvim Prime Cuts radio series 1994.mp3",
+      "title": "John Herouvim Prime Cuts radio series 1994",
+      "duration_seconds": 3822.367347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM3NzU5MTA1X1RGdmY2?inline=1"
+    }
+  ],
+  "artwork": []
+}

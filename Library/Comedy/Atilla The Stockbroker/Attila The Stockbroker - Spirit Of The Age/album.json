@@ -1,0 +1,178 @@
+{
+  "category": "Comedy",
+  "artist": "Atilla The Stockbroker",
+  "title": "Attila The Stockbroker - Spirit Of The Age",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4760.232,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Attila The Stockbroker - My Poetic Licence [From Live In Norway 2007].mp3",
+      "title": "My Poetic Licence [From Live In Norway 2007]",
+      "duration_seconds": 195.36,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mjk3X1RxN3lZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Attila The Stockbroker - Supermodel [From Live In Norway 2007].mp3",
+      "title": "Supermodel [From Live In Norway 2007]",
+      "duration_seconds": 159.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mjk1XzFrVzZn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Attila The Stockbroker - Baghdad Ska [From Zero Tolerance 2004].mp3",
+      "title": "Baghdad Ska [From Zero Tolerance 2004]",
+      "duration_seconds": 264.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mjk0X3c0VXFM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Attila The Stockbroker - Comandante Joe [From Live In Norway 2007].mp3",
+      "title": "Comandante Joe [From Live In Norway 2007]",
+      "duration_seconds": 199.536,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mjk4XzRPRWxE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Attila The Stockbroker - This Is Free Europe [Written In 1992, From The Pen & The Sword 1999].mp3",
+      "title": "This Is Free Europe [Written In 1992, From The Pen & The Sword 1999]",
+      "duration_seconds": 174.216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4Mjk5X0JnelRr?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Attila The Stockbroker - Every Time I Eat Vegetables [Written In 1980, From Live In Norway 2007].mp3",
+      "title": "Every Time I Eat Vegetables [Written In 1980, From Live In Norway 2007]",
+      "duration_seconds": 171.264,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzAxX1lTRmVB?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Attila The Stockbroker - Guy Fawkes' Table [From Zero Tolerance 2004].mp3",
+      "title": "Guy Fawkes' Table [From Zero Tolerance 2004]",
+      "duration_seconds": 285.576,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzA0X1k4cklq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Attila The Stockbroker - Russians In The D.H.S.S [Written In 1980, From Live In Norway 2007].mp3",
+      "title": "Russians In The D.H.S.S [Written In 1980, From Live In Norway 2007]",
+      "duration_seconds": 157.344,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzA1X0Jkek1h?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Attila The Stockbroker - Scumball Pinochet [From Just One Life 2000].mp3",
+      "title": "Scumball Pinochet [From Just One Life 2000]",
+      "duration_seconds": 231.864,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzA4X1JZcGV4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Attila The Stockbroker - Asylum Seeking Daleks [From Live In Belfast 2003].mp3",
+      "title": "Asylum Seeking Daleks [From Live In Belfast 2003]",
+      "duration_seconds": 87.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzA5X3UwYk9M?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Attila The Stockbroker - March Of The Levellers , The Diggers' Song , The World Turned Upside Down [From The Siege Of Shoreham 1996].mp3",
+      "title": "March Of The Levellers , The Diggers' Song , The World Turned Upside Down [From The Siege Of Shoreham 1996]",
+      "duration_seconds": 489.96,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzExXzMwYmFC?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Attila The Stockbroker - Death Of A Salesman [From Zero Tolerance 2004].mp3",
+      "title": "Death Of A Salesman [From Zero Tolerance 2004]",
+      "duration_seconds": 197.928,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzEzX05Ca2lN?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Attila The Stockbroker - Old Teenagers [From The Siege Of Shoreham 1996].mp3",
+      "title": "Old Teenagers [From The Siege Of Shoreham 1996]",
+      "duration_seconds": 164.688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzE4X0hNY0tP?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Attila The Stockbroker - Maggots 1 Maggie 0 [From Live In Norway 2007].mp3",
+      "title": "Maggots 1 Maggie 0 [From Live In Norway 2007]",
+      "duration_seconds": 174.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzIxX3N5azEz?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Attila The Stockbroker - Haider! [From Just One Life 2000].mp3",
+      "title": "Haider! [From Just One Life 2000]",
+      "duration_seconds": 220.728,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzE2X2Nmemll?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Attila The Stockbroker - Punk Night At The Duck's Nuts [From Live In Norway 2007].mp3",
+      "title": "Punk Night At The Duck's Nuts [From Live In Norway 2007]",
+      "duration_seconds": 332.544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzIzX0hnc2Nh?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Attila The Stockbroker - Hey Celebrity [From Zero Tolerance 2004].mp3",
+      "title": "Hey Celebrity [From Zero Tolerance 2004]",
+      "duration_seconds": 137.16,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzI3X0VaSmMw?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Attila The Stockbroker - Andy Is A Corporatist , Mindless Violence.mp3",
+      "title": "Andy Is A Corporatist , Mindless Violence [Written,recorded 1983 With The Newtown Neurotics, Previously Unreleased By Me]",
+      "duration_seconds": 170.64,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzI1X29YclpS?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Attila The Stockbroker - A Bang & A Wimpy [Written In 1981, From My First E.P. Rough, Raw & Ranting 1981].mp3",
+      "title": "A Bang & A Wimpy [Written In 1981, From My First E.P. Rough, Raw & Ranting 1981]",
+      "duration_seconds": 103.896,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzI2XzhiTW9l?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Attila The Stockbroker - Tyler Smiles [From The Siege Of Shoreham 1996].mp3",
+      "title": "Tyler Smiles [From The Siege Of Shoreham 1996]",
+      "duration_seconds": 251.928,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzI4X1hKUER6?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Attila The Stockbroker - Libyan Students From Hell! [Written In 1986, From Live In Norway 2007].mp3",
+      "title": "Libyan Students From Hell! [Written In 1986, From Live In Norway 2007]",
+      "duration_seconds": 219.864,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzMxX1ViUFU2?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 - Attila The Stockbroker - Just One Life [From Just One Life 2000].mp3",
+      "title": "Just One Life [From Just One Life 2000]",
+      "duration_seconds": 221.256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzMwX3RCSkx3?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 - Attila The Stockbroker - Spirit Of The Age [From Live In Norway 2007].mp3",
+      "title": "Spirit Of The Age [From Live In Norway 2007]",
+      "duration_seconds": 148.464,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MzMyX0VXblJz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/04.jpg"
+  ]
+}

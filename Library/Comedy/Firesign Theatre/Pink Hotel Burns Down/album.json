@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Pink Hotel Burns Down",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4139.448,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Firesign Theatre's Pink Hotel Burns Down CDr 1998.mp3",
+      "title": "Album cover",
+      "duration_seconds": 4139.448,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTMwX3VPcE5t?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

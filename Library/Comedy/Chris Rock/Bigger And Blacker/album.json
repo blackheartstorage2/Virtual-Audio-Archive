@@ -1,0 +1,172 @@
+{
+  "category": "Comedy",
+  "artist": "Chris Rock",
+  "title": "Bigger And Blacker",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3232.47,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Clermont Lounge, Part 1.mp3",
+      "title": "Clermont Lounge, Part 1",
+      "duration_seconds": 55.536327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTM2X3c5aDdF?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Black Mall.mp3",
+      "title": "Black Mall",
+      "duration_seconds": 227.082449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTM5X1ZYbjJa?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 ODB - W.O.W., Part 1.mp3",
+      "title": "ODB - W.O.W., Part 1",
+      "duration_seconds": 15.882449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTM4X2l5MHN5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Monica Interview.mp3",
+      "title": "Monica Interview",
+      "duration_seconds": 118.543673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTM3X0RVU2R4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Porno PSA.mp3",
+      "title": "Porno PSA",
+      "duration_seconds": 92.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQwX09BRUNq?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 No Sex.mp3",
+      "title": "No Sex",
+      "duration_seconds": 262.373878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQxX1RtQW5J?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Taxes.mp3",
+      "title": "Taxes",
+      "duration_seconds": 117.942857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQyX3hSYU5y?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 ODB - W.O.W., Part 2.mp3",
+      "title": "ODB - W.O.W., Part 2",
+      "duration_seconds": 17.867755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQzXzFPUUI1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Savion Glover.mp3",
+      "title": "Savion Glover",
+      "duration_seconds": 63.007347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQ0X1NKdTRm?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Insurance.mp3",
+      "title": "Insurance",
+      "duration_seconds": 498.02449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQ1X2NXNkFT?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Clermont Lounge, Part 2.mp3",
+      "title": "Clermont Lounge, Part 2",
+      "duration_seconds": 58.514286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQ2X1dROVEy?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Nerd & Fly Girl.mp3",
+      "title": "Nerd & Fly Girl",
+      "duration_seconds": 178.233469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQ3X2hYdmsx?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Race.mp3",
+      "title": "Race",
+      "duration_seconds": 257.17551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQ4XzBPeWRz?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 NYPD.mp3",
+      "title": "NYPD",
+      "duration_seconds": 89.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTQ5X2Y5VDYz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 ODB - W.O.W., Part 3.mp3",
+      "title": "ODB - W.O.W., Part 3",
+      "duration_seconds": 19.069388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTUwX0JxbEgy?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Roger & Zapp.mp3",
+      "title": "Roger & Zapp",
+      "duration_seconds": 30.040816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTUxX2NRTGw2?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Two Women.mp3",
+      "title": "Two Women",
+      "duration_seconds": 247.457959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTUyXzBZTnNS?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 19 Track 19.mp3",
+      "title": "19 Track 19",
+      "duration_seconds": 149.942857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTUzX1paQnFF?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Snow Flake.mp3",
+      "title": "Snow Flake",
+      "duration_seconds": 190.249796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTU0X0tsdjRV?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Me & ODB.mp3",
+      "title": "Me & ODB",
+      "duration_seconds": 429.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTU1XzJSUm9U?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Clermont Lounge #1 [mLbsn3kfO20].mp3",
+      "title": "Clermont Lounge #1 [mLbsn3kfO20]",
+      "duration_seconds": 55.510204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDg2X0EydUx6?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Clermont Lounge #2 [zuhYd1t52tQ].mp3",
+      "title": "Clermont Lounge #2 [zuhYd1t52tQ]",
+      "duration_seconds": 58.488163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDg3X2EyZnJB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

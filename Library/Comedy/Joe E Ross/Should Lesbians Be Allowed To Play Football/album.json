@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Joe E Ross",
+  "title": "Should Lesbians Be Allowed To Play Football",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1803.311,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Joe E Ross.mp3",
+      "title": "Should Lesbians Be Allowed to Play Football?",
+      "duration_seconds": 1803.31102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDU1X1hoYTA0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

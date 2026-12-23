@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1980] Let's Make A New Dope Deal",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2669.401,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Queer Wars.mp3",
+      "title": "Queer Wars",
+      "duration_seconds": 258.612245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjc2X3ZvMVFy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Disco Disco.mp3",
+      "title": "Disco Disco",
+      "duration_seconds": 191.764898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjc3X01VMzlq?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - China Town.mp3",
+      "title": "China Town",
+      "duration_seconds": 354.45551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjgxX0dtaGMx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Rainbow Bar & Grill.mp3",
+      "title": "Rainbow Bar & Grill",
+      "duration_seconds": 160.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjc4X000ZnVH?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Bloat On.mp3",
+      "title": "Bloat On",
+      "duration_seconds": 294.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjgyX2dIdlRB?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Dork Radio.mp3",
+      "title": "Dork Radio",
+      "duration_seconds": 276.48,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjg4X1VOQXZP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Let's Make A New Dope Deal.mp3",
+      "title": "Let's Make A New Dope Deal",
+      "duration_seconds": 333.270204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjg1X0t0SU1n?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Acupuncture.mp3",
+      "title": "Acupuncture",
+      "duration_seconds": 302.393469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjkyXzYwN3Qy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Moe Money.mp3",
+      "title": "Moe Money",
+      "duration_seconds": 317.361633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjk0X2ZZZlpC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - 17th American Tour.mp3",
+      "title": "17th American Tour",
+      "duration_seconds": 180.244898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjk3XzFUdThF?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

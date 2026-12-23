@@ -1,0 +1,157 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 1",
+  "audio_source": "OpenDrive",
+  "artwork": [],
+  "total_duration_seconds": 3297.62,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 01 - Jack Benny Introduction.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 01 - Jack Benny Introduction",
+      "duration_seconds": 35.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTY2X2hpamtO?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 02 - The Ballad Of Harry Lewis.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 02 - The Ballad Of Harry Lewis",
+      "duration_seconds": 220.290612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTY3XzhYNUxU?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 03 - Shake Hands With Your Uncle Max.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 03 - Shake Hands With Your Uncle Max",
+      "duration_seconds": 160.052245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTY5X3BTNVJj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 04 - Sir Greenbaum's Madrigal.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 04 - Sir Greenbaum's Madrigal",
+      "duration_seconds": 219.167347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTY4X3JlQmVV?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 05 - My Zelda.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 05 - My Zelda",
+      "duration_seconds": 215.353469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTcwX0lUSTBF?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 06 - The Streets Of Miami.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 06 - The Streets Of Miami",
+      "duration_seconds": 320.862041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTcxXzBLdW1n?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 07 - Sarah Jackman [with Christine Nelson].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 07 - Sarah Jackman [with Christine Nelson]",
+      "duration_seconds": 148.218776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTcyX2t5bldY?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 08 - Jump Down, Spin Around (Pick A Dress O' Cotton).mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 08 - Jump Down, Spin Around (Pick A Dress O' Cotton)",
+      "duration_seconds": 135.026939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTczX1pRcnFn?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 09 - Seltzer Boy.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 09 - Seltzer Boy",
+      "duration_seconds": 209.057959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTc0X090bUV1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 10 - Oh Boy.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 10 - Oh Boy",
+      "duration_seconds": 244.37551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTc1X1pzbDNP?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 11 - Shticks And Stones.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 11 - Shticks And Stones",
+      "duration_seconds": 335.856327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTc2Xzk5OUFG?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 12 - My Fair Lady - Scene I (Outside The National Theatre, 2nd Ave., New York).mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 12 - My Fair Lady - Scene I (Outside The National Theatre, 2nd Ave., New York)",
+      "duration_seconds": 204.617143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTc3X2tBZjBQ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 13 - My Fair Lady - Wouldn't It Be Lovely.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 13 - My Fair Lady - Wouldn't It Be Lovely",
+      "duration_seconds": 85.342041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTc4X1c1MWhQ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 14 - My Fair Lady - Scene II (At The C & L Delicatessen, 76th St. & Broadway).mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 14 - My Fair Lady - Scene II (At The C & L Delicatessen, 76th St. & Broadway)",
+      "duration_seconds": 91.898776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTc5X0wzbTlu?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 15 - My Fair Lady - With A Little Bit Of Lox.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 15 - My Fair Lady - With A Little Bit Of Lox",
+      "duration_seconds": 146.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTgwX1FwZlo4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 16 - My Fair Lady - Scene III (At Grossinger's).mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 16 - My Fair Lady - Scene III (At Grossinger's)",
+      "duration_seconds": 24.293878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTgxX3h2Wk9F?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 17 - My Fair Lady - On The Streets Where We Live.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 17 - My Fair Lady - On The Streets Where We Live",
+      "duration_seconds": 122.226939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTgyX2JlR25y?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 18 - My Fair Lady - Scene IV (At His Home).mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 18 - My Fair Lady - Scene IV (At His Home)",
+      "duration_seconds": 144.692245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTgzX2xxUDR3?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 19 - My Fair Lady - I Got The Customers To Face.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 19 - My Fair Lady - I Got The Customers To Face",
+      "duration_seconds": 74.292245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTg0XzZwOXlS?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 20 - My Fair Lady - Scene V (In The Candy Store).mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 20 - My Fair Lady - Scene V (In The Candy Store)",
+      "duration_seconds": 64.757551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTg1X0pDUVlI?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Allan Sherman - My Son The Box (Disc 1) - 21 - My Fair Lady - Get Me To The Temple On Time.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 1) - 21 - My Fair Lady - Get Me To The Temple On Time",
+      "duration_seconds": 94.667755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTg2X3Y4UFo1?inline=1"
+    }
+  ]
+}

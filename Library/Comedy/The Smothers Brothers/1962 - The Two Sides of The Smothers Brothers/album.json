@@ -1,0 +1,89 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1962 - The Two Sides of The Smothers Brothers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1665.856,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Two Sides of The Smothers Brothers - 01 - Chocolate.mp3",
+      "title": "Chocolate",
+      "duration_seconds": 171.397378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQwX1IxdGxV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "The Two Sides of The Smothers Brothers - 02 - Hangman.mp3",
+      "title": "Hangman",
+      "duration_seconds": 55.283125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzM5X0tta0RF?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "The Two Sides of The Smothers Brothers - 03 - I Don't Care.mp3",
+      "title": "I Don't Care",
+      "duration_seconds": 41.177,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzM4X3haYUFW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "The Two Sides of The Smothers Brothers - 04 - Laredo.mp3",
+      "title": "Laredo",
+      "duration_seconds": 178.398189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQxX2MzNXFC?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "The Two Sides of The Smothers Brothers - 05 - Cabbage.mp3",
+      "title": "Cabbage",
+      "duration_seconds": 391.557378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQyXzdwWDZ3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "The Two Sides of The Smothers Brothers - 06 - Stella's Got a New Dress.mp3",
+      "title": "Stella's Got a New Dress",
+      "duration_seconds": 130.176189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQzXzVub3pK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "The Two Sides of The Smothers Brothers - 07 - Where the Lilac Grows (Greensleeves).mp3",
+      "title": "Where the Lilac Grows (Greensleeves)",
+      "duration_seconds": 176.412878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQ0X1NZQW5s?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "The Two Sides of The Smothers Brothers - 08 - The Four Winds and the Seven Seas.mp3",
+      "title": "The Four Winds and the Seven Seas",
+      "duration_seconds": 217.608,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQ1X1dhckdN?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "The Two Sides of The Smothers Brothers - 09 - Sailor's Lament.mp3",
+      "title": "Sailor's Lament",
+      "duration_seconds": 123.462689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQ3X1RBWlBk?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "The Two Sides of The Smothers Brothers - 10 - Apples, Peaches and Cherries.mp3",
+      "title": "Apples, Peaches and Cherries",
+      "duration_seconds": 180.3835,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzQ4X1VsUEx1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.gif",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/R-1787248-1563641305-8226.jpg"
+  ]
+}

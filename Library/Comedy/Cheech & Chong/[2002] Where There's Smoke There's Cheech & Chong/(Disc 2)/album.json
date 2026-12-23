@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "(Disc 2)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4784.091,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Earache My Eye (featuring Alice Bowie).mp3",
+      "title": "Earache My Eye (Feat. Alice Bowie)",
+      "duration_seconds": 320.940408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDI2XzBiV3NZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Championship Wrestling.mp3",
+      "title": "Championship Wrestling",
+      "duration_seconds": 411.324082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDM4XzVzaFVU?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Wake Up America.mp3",
+      "title": "Wake Up America",
+      "duration_seconds": 305.763265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDMzX05KWGh2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Black Lassie (A Great American Dog) (featuring Johnny Stash).mp3",
+      "title": "Black Lassie (A Great American Dog) (Feat. Johnny Stash)",
+      "duration_seconds": 230.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDM2X1BZcjUz?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Wake Up America (Conclusion).mp3",
+      "title": "Wake Up America (Conclusion)",
+      "duration_seconds": 72.829388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQwX1p0eXZn?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - (How I Spent My Summer Vacation) Or A Day At The Beach With Pedro And Man.mp3",
+      "title": "(How I Spent My Summer Vacation) Or A Day At The Beach With Pedro And Man",
+      "duration_seconds": 273.475918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQxX2MxM0tO?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - The Big Sniff (starring Ralph & Herbie).mp3",
+      "title": "The Big Sniff (Starring Ralph & Herbie)",
+      "duration_seconds": 297.743673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQyXzZqTDRK?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Pedro's Request.mp3",
+      "title": "Pedro's Request",
+      "duration_seconds": 224.992653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQzX0syTnRx?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Framed.mp3",
+      "title": "Framed",
+      "duration_seconds": 163.004082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQ2X1RPN015?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Up In Smoke.mp3",
+      "title": "Up In Smoke",
+      "duration_seconds": 197.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQ5X1ZkaEkw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Bloat On (featuring The Bloaters).mp3",
+      "title": "Bloat On (featuring The Bloaters)",
+      "duration_seconds": 299.493878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQ3X21KRXFh?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Let's Make A New Dope Deal.mp3",
+      "title": "Let's Make A New Dope Deal",
+      "duration_seconds": 333.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDQ4X0F2WHo2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Acupuncture.mp3",
+      "title": "Acupuncture",
+      "duration_seconds": 302.341224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDUwX2E2SUlE?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Moe Money-Rudolph The Red Nosed Reindeer.mp3",
+      "title": "Moe Money/Rudolph The Red Nosed Reindeer",
+      "duration_seconds": 319.477551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDUxX2Y4dnJ5?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Born In East L.A..mp3",
+      "title": "Born In East L.A.",
+      "duration_seconds": 294.008163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDUyX21vbTJw?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Up In Smoke Commercial (I) (featuring Horrendo Revolver).mp3",
+      "title": "Up In Smoke Commercial I (Feat. Horrendo Revolver)",
+      "duration_seconds": 65.750204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDUzX3JKVlhq?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Up In Smoke Commercial (II) (featuring Saydis Saydat).mp3",
+      "title": "Up In Smoke Commercial II (Feat. Saydis Saydat)",
+      "duration_seconds": 63.164082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDU0X1hQQ1cw?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Academy Of Music-NY Concert Commercial (featuring Tyrone Shoelaces).mp3",
+      "title": "Academy Of Music-NY Concert Commercial (Feat. Tyrone Shoelaces)",
+      "duration_seconds": 67.134694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDU2X1NyWXI5?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Old Man In The Park (Live).mp3",
+      "title": "Old Man In The Park (Live)",
+      "duration_seconds": 541.753469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczNDU3XzVRWFN5?inline=1"
+    }
+  ],
+  "artwork": []
+}

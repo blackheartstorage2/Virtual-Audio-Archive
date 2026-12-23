@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Two Ronnies",
+  "title": "Jehosophat and Jones",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2260.193,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Two Ronnies - Jehosophat and Jones (Full LP) [QaLaFk9RUX8].mp3",
+      "title": "The Two Ronnies - Jehosophat and Jones (Full LP) [QaLaFk9RUX8]",
+      "duration_seconds": 2260.192653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1NjA5XzJySnhL?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

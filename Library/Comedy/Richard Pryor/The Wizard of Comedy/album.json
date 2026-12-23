@@ -1,0 +1,130 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "The Wizard of Comedy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2018.038,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Touch Yourself.mp3",
+      "title": "Touch Yourself",
+      "duration_seconds": 47.777959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzUxXzhKb3VV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Kinky Hair.mp3",
+      "title": "Kinky Hair",
+      "duration_seconds": 84.793469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzUzX2dXZDgy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Hank's Place.mp3",
+      "title": "Hank's Place",
+      "duration_seconds": 169.404082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzUyX1ozU0JM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Black Irma.mp3",
+      "title": "Black Irma",
+      "duration_seconds": 55.666939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzU0XzNjb0ls?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 The Weasel.mp3",
+      "title": "The Weasel",
+      "duration_seconds": 104.568163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzU1X2RHeWdB?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Pimps.mp3",
+      "title": "Pimps",
+      "duration_seconds": 103.183673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzU2X2JXN08x?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Topsy the Cop.mp3",
+      "title": "Topsy the Cop",
+      "duration_seconds": 183.431837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzU3X2k4NVFR?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Churches.mp3",
+      "title": "Churches",
+      "duration_seconds": 95.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzU4X2dhRXJh?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Sweet Songs.mp3",
+      "title": "Sweet Songs",
+      "duration_seconds": 36.310204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzU5X0hQVEVM?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 White Protestants.mp3",
+      "title": "White Protestants",
+      "duration_seconds": 33.619592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzYwX3Vieng3?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Heart & Brain.mp3",
+      "title": "Heart & Brain",
+      "duration_seconds": 99.004082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzYxX1hjWUEy?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Rumplestiltskin.mp3",
+      "title": "Rumplestiltskin",
+      "duration_seconds": 395.885714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzYyX09vZTNT?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Worms.mp3",
+      "title": "Worms",
+      "duration_seconds": 160.809796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzY0X1ZUekVK?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Country & Western Show.mp3",
+      "title": "Country & Western Show",
+      "duration_seconds": 90.77551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzYzX2NCc0l3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Swagger Stick.mp3",
+      "title": "Swagger Stick",
+      "duration_seconds": 69.276735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzY1X04wOFp5?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Japanese Movies.mp3",
+      "title": "Japanese Movies",
+      "duration_seconds": 287.582041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzY2X2J2UlQy?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

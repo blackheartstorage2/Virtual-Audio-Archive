@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Milt Karmen",
+  "title": "Here's Mit Karmen",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2105.287,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Here's Milt Kamen!.mp3",
+      "title": "Here's Milt Kamen!",
+      "duration_seconds": 2105.286531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDUxX3ZVSlpL?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

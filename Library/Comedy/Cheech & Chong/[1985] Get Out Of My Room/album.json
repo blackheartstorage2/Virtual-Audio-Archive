@@ -1,0 +1,116 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1985] Get Out Of My Room",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2567.105,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Born In East L.A..mp3",
+      "title": "Born In East L.A.",
+      "duration_seconds": 292.91102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzM3X1k0RDBK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Dorm Radio I.mp3",
+      "title": "Dorm Radio I",
+      "duration_seconds": 161.854694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzQ0XzdldVFZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - I'm Not Home Right Now.mp3",
+      "title": "I'm Not Home Right Now",
+      "duration_seconds": 221.622857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzQyX2lkakhN?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Sushi Bar.mp3",
+      "title": "Sushi Bar",
+      "duration_seconds": 235.781224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzQwX0hwbXhQ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Dorm Radio II.mp3",
+      "title": "Dorm Radio II",
+      "duration_seconds": 131.108571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzM5X3c5UHRC?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Love Is Strange.mp3",
+      "title": "Love Is Strange",
+      "duration_seconds": 214.883265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzQ5X2VZVE40?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Dorm Radio III.mp3",
+      "title": "Dorm Radio III",
+      "duration_seconds": 70.739592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzQ1X3phdjhE?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - I'm A (Modern) Man.mp3",
+      "title": "I'm A (Modern) Man",
+      "duration_seconds": 337.319184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzQ2XzZLbFdR?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Music Lesson.mp3",
+      "title": "The Music Lesson",
+      "duration_seconds": 275.121633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzUxX3Z2bkJP?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Stupid Early Show.mp3",
+      "title": "The Stupid Early Show",
+      "duration_seconds": 47.386122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzU1X29CV1hM?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Warren Beatty.mp3",
+      "title": "Warren Beatty",
+      "duration_seconds": 31.817143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzU4X0h4QnF3?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Juan Coyote.mp3",
+      "title": "Juan Coyote",
+      "duration_seconds": 78.262857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzYxX2pPNzVF?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Radio News.mp3",
+      "title": "Radio News",
+      "duration_seconds": 221.675102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzYzX3UzdnRS?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Get Out Of My Room.mp3",
+      "title": "Get Out Of My Room",
+      "duration_seconds": 246.622041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzY3X21kV3M3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/R-968986-1746555325-9627.jpg"
+  ]
+}

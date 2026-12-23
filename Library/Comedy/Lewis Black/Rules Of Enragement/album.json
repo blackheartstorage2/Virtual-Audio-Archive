@@ -1,0 +1,103 @@
+{
+  "category": "Comedy",
+  "artist": "Lewis Black",
+  "title": "Rules Of Enragement",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3056.144,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Minnesota Winters.mp3",
+      "title": "Minnesota Winters",
+      "duration_seconds": 180.58449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTc3X0FrYU9h?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 The Settling of Minnesota.mp3",
+      "title": "The Settling of Minnesota",
+      "duration_seconds": 212.166531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTc4X2dWSGVQ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The Coldest Winter EVER!.mp3",
+      "title": "The Coldest Winter EVER!",
+      "duration_seconds": 186.017959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTgwX2FKOUhw?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 International Travel.mp3",
+      "title": "International Travel",
+      "duration_seconds": 207.725714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTgxX0FvRnZu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Health Clubs.mp3",
+      "title": "Health Clubs",
+      "duration_seconds": 180.506122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTg0X3dhNlRT?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Small Pox.mp3",
+      "title": "Small Pox",
+      "duration_seconds": 119.24898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTg1X0tQVEti?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Greed.mp3",
+      "title": "Greed",
+      "duration_seconds": 571.010612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTg2XzZCMWJr?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Who's F__king Who.mp3",
+      "title": "Who's F**king Who",
+      "duration_seconds": 288.470204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTg3XzhyWXRX?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Homeland Security.mp3",
+      "title": "Homeland Security",
+      "duration_seconds": 227.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTg5X1laRlFm?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Bringing Democracy to Iraq.mp3",
+      "title": "Bringing Democracy to Iraq",
+      "duration_seconds": 69.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTkwX1VZbDY5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 The War in Iraq.mp3",
+      "title": "The War in Iraq",
+      "duration_seconds": 645.146122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTkxX0FLZHph?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 A Sense of Humor.mp3",
+      "title": "A Sense of Humor",
+      "duration_seconds": 168.150204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTkyX3FzSGk3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

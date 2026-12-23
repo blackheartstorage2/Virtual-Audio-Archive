@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Cosby",
+  "title": "Inside The Mind Of Bill COsby",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2236.761,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The Invention Of Basketball Layer-3.mp3",
+      "title": ". The Invention Of Basketball Layer-3",
+      "duration_seconds": 257.436735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTc3X1MwcmV5?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Survival Layer-3.mp3",
+      "title": ". Survival Layer-3",
+      "duration_seconds": 192.052245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTc5X0tDMXQ0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Bill's Marriage Layer-3.mp3",
+      "title": ". Bill's Marriage Layer-3",
+      "duration_seconds": 124.891429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTc4XzV2M0sz?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Bedroom Slippers Layer-3.mp3",
+      "title": ". Bedroom Slippers Layer-3",
+      "duration_seconds": 403.356735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTgwXzJmOU92?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Football Layer-3.mp3",
+      "title": ". Football Layer-3",
+      "duration_seconds": 147.173878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTg4X3hDUnE5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Ennis' Toilet Layer-3.mp3",
+      "title": ". Ennis' Toilet Layer-3",
+      "duration_seconds": 98.35102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTkxX1JEckNO?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Froofie The Dog Layer-3.mp3",
+      "title": ". Froofie The Dog Layer-3",
+      "duration_seconds": 322.507755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTkzXzltaWtM?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. The Lower Tract.mp3",
+      "title": ". The Lower Tract",
+      "duration_seconds": 139.572245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTk0X0lTbzY1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Sulphur Fumes.mp3",
+      "title": ". Sulphur Fumes",
+      "duration_seconds": 53.733878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTk2X2RJY3dn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Slow Class.mp3",
+      "title": ". Slow Class",
+      "duration_seconds": 497.684898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTk3X1Fzc0pw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

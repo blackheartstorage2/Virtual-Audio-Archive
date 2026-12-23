@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Not Insane Not Insane or Anything You Want To  1972",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2604.173,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Not Insane.mp3",
+      "title": "Not Insane",
+      "duration_seconds": 1197.97551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzYwX1ZCbXRj?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Not Responsible.mp3",
+      "title": "Not Responsible",
+      "duration_seconds": 1406.197551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzYxX0RJRTA5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

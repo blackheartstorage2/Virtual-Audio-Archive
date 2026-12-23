@@ -1,0 +1,122 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Salvation (Oxford 1992)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 6874.383,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Intro.mp3",
+      "title": "01 - Intro",
+      "duration_seconds": 55.5102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjUxX0h5b0Vw?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "02 - Ding Dong.mp3",
+      "title": "02 - Ding Dong",
+      "duration_seconds": 621.9755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjQ0X0ZqTVpv?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "03 - Puppet People.mp3",
+      "title": "03 - Puppet People",
+      "duration_seconds": 793.6522,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjU0X1E0VUcy?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kennedy & The Warren Commission.mp3",
+      "title": "04 - Kennedy & The Warren Commission",
+      "duration_seconds": 190.2498,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjUwX2JjbURO?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "05 - Smoking.mp3",
+      "title": "05 - Smoking",
+      "duration_seconds": 224.2612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjU5XzZtMWR6?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "06 - Polls.mp3",
+      "title": "06 - Polls",
+      "duration_seconds": 239.7779,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjU3Xzd4Tmxq?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "07 - Dick Jokes.mp3",
+      "title": "07 - Dick Jokes",
+      "duration_seconds": 431.0465,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjYxX21LNG5u?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 8,
+      "filename": "08 - News, Movies, Religion.mp3",
+      "title": "08 - News, Movies, Religion",
+      "duration_seconds": 836.9894,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjYzX2VDaEpM?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "01 - Religion, Drugs.mp3",
+      "title": "01 - Religion, Drugs",
+      "duration_seconds": 1431.5363,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjg1X254cHJG?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "02 - Film.mp3",
+      "title": "02 - Film",
+      "duration_seconds": 183.7192,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjc5X1dIVFRs?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kids.mp3",
+      "title": "03 - Kids",
+      "duration_seconds": 300.7738,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjc4XzdnNlEx?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "04 - Fries.mp3",
+      "title": "04 - Fries",
+      "duration_seconds": 174.6808,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjgxX1pldUNK?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "05 - Backed Up.mp3",
+      "title": "05 - Backed Up",
+      "duration_seconds": 740.6498,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjg2X0c3cVVz?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "06 - Sleep & The Message.mp3",
+      "title": "06 - Sleep & The Message",
+      "duration_seconds": 649.5608,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjg3X1Y4aTA1?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": []
+}

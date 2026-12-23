@@ -1,0 +1,156 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2008.009,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 01 - An Introduction.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 24.301878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDMwX3FSdlJT?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 02 - Annie.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 8.393256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDMyX0NQSklE?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 03 - Firing Line.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 11.397378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDMxX0kwMm9m?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 04 - Cocaine.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 208.177756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDMzX0h5cVBJ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 05 - Jane Fonda Speaks Out.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 124.481438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDM0X3FLY2lP?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 06 - Firing Line 2.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 15.002256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDM1X2NnNUNS?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 07 - Sushi Riot.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 71.5835,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDM3X3hhRjRC?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 08 - Godspeak Suite Porkbucket Place.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 39.400625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDM4X2ZDUFFj?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 09 - Godspeak Suite Born Again Bob.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 156.977756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQwXzhZTDZn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 10 - Godspeak Suite Godspeak.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 83.286313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQxX2k1dk1w?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 11 - Godspeak Suite My Bod Is for God.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 128.086313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQyX1d0YXhL?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 12 - South Bronx Is Burning.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 131.090438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQ1X0hlVGkz?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 13 - Byz Talk.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 144.700189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQ2X3dRT2Vn?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 14 - Abe Shenckles Rock Show.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 80.595756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQ4X3VlS3VU?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 15 - Sidewinders.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 8.393256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDQ5X0JXTlRI?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 16 - Byz Talk 2.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 108.886313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDUwX21PT1oz?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 17 - A Walk In the Park.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 85.689625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDUxX2w1Nkho?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 18 - Best Friends.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 182.577756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDUyX3JkRjhH?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 19 - Mr. Reagans Neighborhood.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 133.493689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDUzX2Z2cjZV?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "National Lampoon - Sex, Drugs, Rock 'n' Roll and the End of the World - 20 - Apocalypso Now!.mp3",
+      "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+      "duration_seconds": 261.493689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDU0XzVWSGkw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

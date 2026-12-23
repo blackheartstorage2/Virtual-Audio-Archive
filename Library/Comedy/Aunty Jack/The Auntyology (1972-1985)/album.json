@@ -1,0 +1,185 @@
+{
+  "category": "Comedy",
+  "artist": "Aunty Jack",
+  "title": "The Auntyology (1972-1985)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3537.946,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Farewell Aunty Jack.mp3",
+      "title": "Farewell Aunty Jack",
+      "duration_seconds": 214.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjA0XzIyOTdj?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Doin' The Aunty Jack.mp3",
+      "title": "Doin' The Aunty Jack",
+      "duration_seconds": 142.132245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjA1X0R1RFNJ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Wollongong On My Mind.mp3",
+      "title": "Wollongong On My Mind",
+      "duration_seconds": 140.512653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjA5X2VWNU9V?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Pearl Pureheart.mp3",
+      "title": "Pearl Pureheart",
+      "duration_seconds": 168.803265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjAzX0t6ODlB?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Be Bop A Lula.mp3",
+      "title": "Be Bop A Lula",
+      "duration_seconds": 56.737959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjE3X0pHNzdZ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 A Football Opera.mp3",
+      "title": "A Football Opera",
+      "duration_seconds": 237.662041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjE5X1NsRERD?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Dear Scarlet.mp3",
+      "title": "Dear Scarlet",
+      "duration_seconds": 110.367347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjIyX2hLV2hB?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Herman The Brave.mp3",
+      "title": "Herman The Brave",
+      "duration_seconds": 208.692245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjIzX1lza2V3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Teenage Butcher.mp3",
+      "title": "Teenage Butcher",
+      "duration_seconds": 187.062857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjI0X0J2YUpW?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Do The Kev.mp3",
+      "title": "Do The Kev",
+      "duration_seconds": 211.09551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjI1X0tRdzR0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 La Kookaracha.mp3",
+      "title": "La Kookaracha",
+      "duration_seconds": 40.385306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjM3X2V0dG5z?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Honolulu Lulu.mp3",
+      "title": "Honolulu Lulu",
+      "duration_seconds": 67.970612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjM4X014eXI2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Norman Gunston's Second Dream.mp3",
+      "title": "Norman Gunston's Second Dream",
+      "duration_seconds": 155.376327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjM5XzdsM3Mx?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 You're Ugly.mp3",
+      "title": "You're Ugly",
+      "duration_seconds": 263.444898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQ0X0tRUlRU?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Flash Nick From Jindavik.mp3",
+      "title": "Flash Nick From Jindavik",
+      "duration_seconds": 90.77551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQ3X1dhUnIx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Ride Riley Ride.mp3",
+      "title": "Ride Riley Ride",
+      "duration_seconds": 139.41551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjQ4X0NHT3Bx?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Off Show Theme.mp3",
+      "title": "Off Show Theme",
+      "duration_seconds": 140.251429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjUzX0pxZUtx?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Leave It To Jesus.mp3",
+      "title": "Leave It To Jesus",
+      "duration_seconds": 45.923265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjU0X3lURzNO?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Away In A Major.mp3",
+      "title": "Away In A Major",
+      "duration_seconds": 67.108571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjU5X3N5Snh4?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Budgie Pizza.mp3",
+      "title": "Budgie Pizza",
+      "duration_seconds": 28.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjYxX21CWVI4?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Farewell Aunty Jack.mp3",
+      "title": "Farewell Aunty Jack",
+      "duration_seconds": 115.382857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjY2X21peFNS?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Queen Of The Gong.mp3",
+      "title": "Queen Of The Gong",
+      "duration_seconds": 130.246531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjcwX1FENUlR?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Greenhouse Blues.mp3",
+      "title": "Greenhouse Blues",
+      "duration_seconds": 176.509388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjcxX3k3MVJ5?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 News Free Zone.mp3",
+      "title": "News Free Zone",
+      "duration_seconds": 168.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjczX01rWFdw?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Please Respect Me.mp3",
+      "title": "Please Respect Me",
+      "duration_seconds": 231.026939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mjc2X281SFlG?inline=1"
+    }
+  ],
+  "artwork": []
+}

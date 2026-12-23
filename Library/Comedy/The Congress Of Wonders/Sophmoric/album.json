@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Congress Of Wonders",
+  "title": "Sophmoric",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2799.673,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Congress of Wonders - Sophomoric (Comedy) (1972) (Full Album).mp3",
+      "title": "The Congress of Wonders - Sophomoric (Comedy) (1972) (Full Album)",
+      "duration_seconds": 2799.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4NTg5XzAxM3Zl?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

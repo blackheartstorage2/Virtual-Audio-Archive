@@ -1,0 +1,32 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Redd Foxx - Fugg it (The Best Of) - 1998 [FLAC] [RLG]",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1793.254,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Redd Foxx 28 Minutes Of Bullshit.mp3",
+      "title": "Cover",
+      "duration_seconds": 1674.971429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjMzX2o0R25t?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Redd Foxx - The New Fugg.mp3",
+      "title": "Redd Foxx - The New Fugg",
+      "duration_seconds": 118.282449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjMyX3paZERh?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.png",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Wilfred Brambell",
+  "title": "Steptoe A La Cart",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3215.151,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Wilfrid Brambell And Harry H. Corbett – Steptoe À La Cart [JBukuMii910].mp3",
+      "title": "Wilfrid Brambell And Harry H. Corbett – Steptoe À La Cart [JBukuMii910]",
+      "duration_seconds": 3215.15102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjgxMzM2X015Nnh3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

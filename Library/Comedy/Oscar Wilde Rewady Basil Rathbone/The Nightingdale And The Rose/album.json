@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Oscar Wilde Rewady Basil Rathbone",
+  "title": "The Nightingdale And The Rose",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 815.02,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Oscar Wilde - The Nightingale and the Rose read by Basil Rathbone [lM-YmuG_5BY].mp3",
+      "title": "Oscar Wilde - The Nightingale and the Rose read by Basil Rathbone [lM-YmuG_5BY]",
+      "duration_seconds": 815.020408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0MTQ5XzZvT2ox?inline=1"
+    }
+  ],
+  "artwork": []
+}

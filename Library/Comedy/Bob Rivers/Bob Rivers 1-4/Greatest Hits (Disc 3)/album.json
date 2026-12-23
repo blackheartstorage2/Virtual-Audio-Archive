@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits (Disc 3)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2716.108,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- Ghosts In White Linen.mp3",
+      "title": "Ghosts In White Linen",
+      "duration_seconds": 76.042449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTI2X0lTa3Jj?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- Gilligans Island.mp3",
+      "title": "Gilligans Island",
+      "duration_seconds": 58.044082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTI3X3Jsc1dz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- Gimmie 12 Steps.mp3",
+      "title": "Gimmie 12 Steps",
+      "duration_seconds": 161.018776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTI5X2NFUDZl?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- Grandpa Got Run Over By A Beer Truck.mp3",
+      "title": "Grandpa Got Run Over By Beer Truck",
+      "duration_seconds": 144.195918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTI4X0h3ZlFp?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- Gropin' In The Classroom.mp3",
+      "title": "Gropin' In The Classroom",
+      "duration_seconds": 127.346939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTMxX2pJTkpL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- Hark! The Hair.mp3",
+      "title": "Hark! The Hair",
+      "duration_seconds": 57.312653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTMyX29yVUdL?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- Have Yourself An Ozzy Little Christmas.mp3",
+      "title": "Have Yourself An Ozzy Little Christmas",
+      "duration_seconds": 109.557551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTMzX01RTFNJ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- Heavin' On A Jet Plane.mp3",
+      "title": "Heavin' On A Jet Plane",
+      "duration_seconds": 96.809796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTM0X2tIdFJ4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- Hello, I Love You, Let's Get Tested For AIDS.mp3",
+      "title": "Hello, I Love You, Let's Get Tested, For AIDS",
+      "duration_seconds": 138.187755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTM1X0hSbTFR?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- Hey You! Get Off Of My House.mp3",
+      "title": "Hey You! Get Off Of My House",
+      "duration_seconds": 172.460408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTM2X3ZUVFFr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- Ho Ho Fucking Ho.mp3",
+      "title": "Ho Ho Fucking Ho",
+      "duration_seconds": 156.682449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTM3Xzl2N0hl?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- Holy Shit, It's Christmas.mp3",
+      "title": "Holy Shit, It's Christmas",
+      "duration_seconds": 184.21551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTM4X0kyRGlC?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- Homeless For The Holidays.mp3",
+      "title": "Homeless For The Holidays",
+      "duration_seconds": 172.408163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTM5X3ZxMjZH?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- I Am Santa Clause.mp3",
+      "title": "I Am Santa Claus",
+      "duration_seconds": 202.03102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQwX0RyZVla?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- I Can't Ski Babe.mp3",
+      "title": "i Can't Ski Babe",
+      "duration_seconds": 149.028571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQxX1Jqc1hJ?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- I Fought The Lawn.mp3",
+      "title": "I Fought The Lawn",
+      "duration_seconds": 90.435918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQyX3M1aGZ0?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- I Let an Intern Go Down On Me.mp3",
+      "title": "I Let An Intern Go Down On Me",
+      "duration_seconds": 125.257143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQzX2poN3Yz?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- I Like Big Tits.mp3",
+      "title": "I Like Big Tits",
+      "duration_seconds": 171.885714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQ0X0p6bjFp?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- I Love To Choke My Chicken With My Hand.mp3",
+      "title": "I Love To Choke My Chicken With My Hand",
+      "duration_seconds": 177.763265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQ1X2xoTjBt?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Bob Rivers- I Love Your Breasts The Way They Are.mp3",
+      "title": "I Love Your Breasts The Way They Are",
+      "duration_seconds": 145.423673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTQ2X202T3JE?inline=1"
+    }
+  ],
+  "artwork": []
+}

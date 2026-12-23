@@ -1,0 +1,286 @@
+{
+  "category": "Comedy",
+  "artist": "Dennis Miller",
+  "title": "I Rant Therefore I Am",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 8737.228,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "1-01 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 23.24898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODE3X0RzVWs1?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "1-02 Talk Shows.mp3",
+      "title": "Talk Shows",
+      "duration_seconds": 226.246531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODE4X0diVjVT?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "1-03 Work Obsessed People.mp3",
+      "title": "Work Obsessed People",
+      "duration_seconds": 205.818776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODIwX1h6YklU?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "1-04 The End of Privacy.mp3",
+      "title": "The End of Privacy",
+      "duration_seconds": 243.670204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODE5X2d1VTNh?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "1-05 Style vs. Substance.mp3",
+      "title": "Style vs. Substance",
+      "duration_seconds": 278.543673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODIxX1lwS0JY?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "1-06 Money and Greed.mp3",
+      "title": "Money and Greed",
+      "duration_seconds": 256.705306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODIyX2FLeFF4?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "1-07 Fear of Flying.mp3",
+      "title": "Fear of Flying",
+      "duration_seconds": 332.69551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODIzX3EyZlZU?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 8,
+      "filename": "1-08 Capital Punishment.mp3",
+      "title": "Capital Punishment",
+      "duration_seconds": 335.56898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODI0XzZIc2w4?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "1-09 The Republican Party.mp3",
+      "title": "The Republican Party",
+      "duration_seconds": 211.382857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODI1X1BlVDdk?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 10,
+      "filename": "1-10 Survival of the Fittest.mp3",
+      "title": "Survival of the Fittest",
+      "duration_seconds": 273.162449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODI2X3liejc3?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 11,
+      "filename": "1-11 The End of Accountability.mp3",
+      "title": "The End of Accountability",
+      "duration_seconds": 251.324082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODI3X1dTbmx0?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 12,
+      "filename": "1-12 Rock and Roll.mp3",
+      "title": "Rock and Roll",
+      "duration_seconds": 284.290612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODI4XzBlWEd1?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 13,
+      "filename": "1-13 The Need for Reason.mp3",
+      "title": "The Need for Reason",
+      "duration_seconds": 244.924082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODI5X1RGY3Jq?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 14,
+      "filename": "1-14 Skepticism.mp3",
+      "title": "Skepticism",
+      "duration_seconds": 248.398367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODMwX3hmV2tZ?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 15,
+      "filename": "1-15 The U.S. as Global Police, 4.9.99.mp3",
+      "title": "The U.S. as Global Police, 4.9.99",
+      "duration_seconds": 310.804898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODMxX2FjZk1y?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 16,
+      "filename": "1-16 Charity and Philanthropy.mp3",
+      "title": "Charity and Philanthropy",
+      "duration_seconds": 300.042449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODMyX004Ynow?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 17,
+      "filename": "1-17 College Life.mp3",
+      "title": "College Life",
+      "duration_seconds": 259.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODMzX200Q3RV?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "2-01 Doctors.mp3",
+      "title": "Doctors",
+      "duration_seconds": 311.875918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODM1X3pVQUYw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "2-02 Popularity and Charisma.mp3",
+      "title": "Popularity and Charisma",
+      "duration_seconds": 246.256327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODM4X1k3bVhF?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "2-03 Pets.mp3",
+      "title": "Pets",
+      "duration_seconds": 315.559184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODM3X0J2cTJP?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "2-04 Buying a House.mp3",
+      "title": "Buying a House",
+      "duration_seconds": 256.574694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODM2X3JLUHdR?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "2-05 Models.mp3",
+      "title": "Models",
+      "duration_seconds": 291.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODM5X3hvMHVu?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "2-06 Wrestling.mp3",
+      "title": "Wrestling",
+      "duration_seconds": 263.209796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQwXzFhdGty?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "2-07 Is Everything Getting Worse_.mp3",
+      "title": "Is Everything Getting Worse?",
+      "duration_seconds": 204.225306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQxX09ONGpV?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "2-08 Sex and Viagra.mp3",
+      "title": "Sex and Viagra",
+      "duration_seconds": 247.745306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQyX3Nkd0xC?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 9,
+      "filename": "2-09 America's Fascination With Rebels.mp3",
+      "title": "America's Fascination With Rebels",
+      "duration_seconds": 284.342857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQzX1JxakUw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 10,
+      "filename": "2-10 Taxes.mp3",
+      "title": "Taxes",
+      "duration_seconds": 281.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQ0X3FsaVVP?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 11,
+      "filename": "2-11 Paranoia.mp3",
+      "title": "Paranoia",
+      "duration_seconds": 254.72,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQ1X2lpT2Vm?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 12,
+      "filename": "2-12 Network News.mp3",
+      "title": "Network News",
+      "duration_seconds": 292.571429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQ2X3FyRWFN?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 13,
+      "filename": "2-13 Talk Radio.mp3",
+      "title": "Talk Radio",
+      "duration_seconds": 287.738776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQ3X3doMm52?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 14,
+      "filename": "2-14 The Space Program.mp3",
+      "title": "The Space Program",
+      "duration_seconds": 300.042449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQ4X3FHdVpn?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 15,
+      "filename": "2-15 The Backlash Against the Wealthy.mp3",
+      "title": "The Backlash Against the Wealthy",
+      "duration_seconds": 331.990204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODQ5X1hGdFdH?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 16,
+      "filename": "2-16 Where is the Presidency Headed_.mp3",
+      "title": "Where is the Presidency Headed?",
+      "duration_seconds": 255.921633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODUwX0tHZEVn?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 17,
+      "filename": "2-17 Closing.mp3",
+      "title": "Closing",
+      "duration_seconds": 25.39102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyODUxX1RlbnBT?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

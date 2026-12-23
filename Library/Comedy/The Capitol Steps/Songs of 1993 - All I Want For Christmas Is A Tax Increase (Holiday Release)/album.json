@@ -1,0 +1,241 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1993 - All I Want For Christmas Is A Tax Increase (Holiday Release)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2594.582,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 It's Time For Killing Barney.mp3",
+      "title": "It's Time For Killing Barney",
+      "duration_seconds": 57.8676,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjY5X00xR1I3?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Dumber Boy.mp3",
+      "title": "Dumber Boy",
+      "duration_seconds": 144.568056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjcwX2twaklh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Let Perot.mp3",
+      "title": "Let Perot",
+      "duration_seconds": 68.003156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjY4X0N6T2xJ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 We Need A Little Christophe.mp3",
+      "title": "We Need A Little Christophe",
+      "duration_seconds": 111.5754,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjcxXzV1UGJl?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Check My Calls From Wood Of Holly.mp3",
+      "title": "Check My Calls From Wood Of Holly",
+      "duration_seconds": 89.763156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjcyX0Y1Q0dR?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 All We Got For Christmas Is A Tax.mp3",
+      "title": "All We Got For X-mas Is A Tax Increase",
+      "duration_seconds": 90.938656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjczX2ZST0hn?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 O Fax Machine.mp3",
+      "title": "O Fax Machine",
+      "duration_seconds": 118.994156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjc1XzFUVVN2?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Doctor Bills.mp3",
+      "title": "Doctor Bills",
+      "duration_seconds": 102.589256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjc2X1VCbHI3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 It's Beginning To Look Like Warre.mp3",
+      "title": "It's Beginning To Look Like Warren Christopher",
+      "duration_seconds": 48.359056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjc3XzBlWVJt?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Gun Nuts Boasting They Can Open F.mp3",
+      "title": "Gun Nuts Boasting They Can Open Fire",
+      "duration_seconds": 128.4505,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjc4X09BVXNV?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Why's Madonna Kissing Santa Claus.mp3",
+      "title": "Why's Madonna Kissing Santa Claus?",
+      "duration_seconds": 66.017856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjgwX20wWlQ1?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Don't Ask, Don't Tell.mp3",
+      "title": "Don't Ask, Don't Tell",
+      "duration_seconds": 44.858656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjgxX1RKcEpo?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 The Twelve Days Of Clinton.mp3",
+      "title": "The Twelve Days Of Clinton",
+      "duration_seconds": 189.420256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjgyX211aTBo?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Jingo All The Way.mp3",
+      "title": "Jingo All The Way",
+      "duration_seconds": 44.074956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjgzX1l0VFdW?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Santo Claus's Budget Is Down.mp3",
+      "title": "Santo Claus's Budget Is Down",
+      "duration_seconds": 122.4423,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjg0Xzg4M2Vj?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Her Come Democrats.mp3",
+      "title": "Her Come Democrats",
+      "duration_seconds": 45.3027,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjg1X0ZQZzRR?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Do You Feel What I Feel_.mp3",
+      "title": "Do You Feel What I Feel?",
+      "duration_seconds": 114.814556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjg2X2VRemZi?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Puh-Leeze, Navy Dad.mp3",
+      "title": "Puh-Leeze, Navy Dad",
+      "duration_seconds": 65.7305,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjg3XzgweXJI?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Ozone Has A Hole On High.mp3",
+      "title": "Ozone Has A Hole On High",
+      "duration_seconds": 93.394156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjg4X1ZXaEpG?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Golly, Stephanopoulos.mp3",
+      "title": "Golly, Stephanopoulos",
+      "duration_seconds": 32.0064,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjg5XzlDMUtH?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Mommy's Spoiled-Child.mp3",
+      "title": "Mommy's Spoiled-Child",
+      "duration_seconds": 116.538656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjkwX3J0eHdy?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 George Is Home This Christmas.mp3",
+      "title": "George Is Home This X-mas",
+      "duration_seconds": 50.945156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjkxX2lQbElp?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Clinton Blunderland.mp3",
+      "title": "Clinton Blunderland",
+      "duration_seconds": 73.4627,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjkyX0g1N1li?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Over The River, They Cut The Wood.mp3",
+      "title": "Over The River, They Cut The Woods",
+      "duration_seconds": 39.634156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjk0X2ZVaVlK?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Now CBS Has Letterman.mp3",
+      "title": "Now CBS Has Letterman",
+      "duration_seconds": 68.8913,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjk1X0lEN3lL?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Rosty, The Chairman.mp3",
+      "title": "Rosty, The Chairman",
+      "duration_seconds": 58.3117,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjk2XzdUZ2VI?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Whose Child Was This_.mp3",
+      "title": "Whose Child Was This?",
+      "duration_seconds": 43.5525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjk3X0Q4T2pV?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Here We Go A-Lobbying.mp3",
+      "title": "Here We Go A-Lobbying",
+      "duration_seconds": 88.404756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjk4X0pyVThr?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 Good Thing Princess Di.mp3",
+      "title": "Good Thing Princess Di",
+      "duration_seconds": 42.3509,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Mjk5X2tCUU1w?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 Have Yourself A Very Little Chris.mp3",
+      "title": "Have Yourself A Very Little X-mas",
+      "duration_seconds": 116.904356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MzAwX0JjUHN3?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 O Little Rock Of Arkansas.mp3",
+      "title": "O Little Rock Of Arkansas",
+      "duration_seconds": 93.4725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MzAxX1VSRlFo?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "32 Can't Wish You A Merry Christmas.mp3",
+      "title": "Can't Wish You A Merry X-mas",
+      "duration_seconds": 22.9419,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MzAyX1pUQUxq?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

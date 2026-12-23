@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Queens Theatre Early Show",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4654.8,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - My Town Burned Down.mp3",
+      "title": "01 - My Town Burned Down",
+      "duration_seconds": 204.552,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzkwX3pTMkZz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Magic Baton Theory.mp3",
+      "title": "02 - Magic Baton Theory",
+      "duration_seconds": 189.036,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzkxX0lwY1dD?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Jackie's Ass.mp3",
+      "title": "03 - Jackie's Ass",
+      "duration_seconds": 121.716,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzkzX0RQNW45?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The Future Enemy.mp3",
+      "title": "04 - The Future Enemy",
+      "duration_seconds": 279.252,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzkyX0VpbjZ1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Children Of The Goat.mp3",
+      "title": "05 - Children Of The Goat",
+      "duration_seconds": 352.728,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzk0X050M1ZN?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - You Don't Boil Pizza!.mp3",
+      "title": "06 - You Don't Boil Pizza!",
+      "duration_seconds": 419.076,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzk4XzVNZmZ2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Let's Get To The Dick Jokes.mp3",
+      "title": "07 - Let's Get To The Dick Jokes",
+      "duration_seconds": 393.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzk2X3BTMUtY?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - An Important Lesson.mp3",
+      "title": "08 - An Important Lesson",
+      "duration_seconds": 462.42,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzk5X2FKSWZ2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - A Dead Guy Covered In Urine.mp3",
+      "title": "09 - A Dead Guy Covered In Urine",
+      "duration_seconds": 520.02,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODAwX2xpOWd5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Stop Your Internal Dialog.mp3",
+      "title": "10 - Stop Your Internal Dialog",
+      "duration_seconds": 360.324,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODAxXzZnN09G?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - How Tall Are You.mp3",
+      "title": "11 - How Tall Are You",
+      "duration_seconds": 283.464,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODAyX0dQR09r?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Here's Tom With Snooker Highlights.mp3",
+      "title": "12 - Here's Tom With Snooker Highlights",
+      "duration_seconds": 253.116,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODAzX2c4b1Bi?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Rock Against Drugs.mp3",
+      "title": "13 - Rock Against Drugs",
+      "duration_seconds": 145.116,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODA1X0RTcVhN?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Masturbation Record.mp3",
+      "title": "14 - Masturbation Record",
+      "duration_seconds": 235.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODA0X3BIV0FY?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Watching An Empty Stage.mp3",
+      "title": "15 - Watching An Empty Stage",
+      "duration_seconds": 435.132,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODA3X09qVXhW?inline=1"
+    }
+  ],
+  "artwork": []
+}

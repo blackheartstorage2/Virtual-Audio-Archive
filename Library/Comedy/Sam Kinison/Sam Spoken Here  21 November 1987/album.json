@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Sam Kinison",
+  "title": "Sam Spoken Here  21 November 1987",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3793.936,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 01 Track 1.mp3",
+      "title": "Track 1",
+      "duration_seconds": 33.185563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTE2X1dhZ0NP?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 02 Track 2.mp3",
+      "title": "Track 2",
+      "duration_seconds": 363.293188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTE4X1pLblBJ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 03 Track 3.mp3",
+      "title": "Track 3",
+      "duration_seconds": 241.086125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTIwX2hMWDlL?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 04 Track 4.mp3",
+      "title": "Track 4",
+      "duration_seconds": 212.704063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTE3XzVNNXd3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 05 Track 5.mp3",
+      "title": "Track 5",
+      "duration_seconds": 282.760063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTE5X3MxckZW?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 06 Track 6.mp3",
+      "title": "Track 6",
+      "duration_seconds": 216.352813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTIxX0RaNm9Q?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 07 Track 7.mp3",
+      "title": "Track 7",
+      "duration_seconds": 198.369688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTIyX3JpOGVv?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 08 Track 8.mp3",
+      "title": "Track 8",
+      "duration_seconds": 325.398313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTIzXzBEYnhj?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 09 Track 9.mp3",
+      "title": "Track 9",
+      "duration_seconds": 842.1395,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTI3X3hPdFBr?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 10 Track 10.mp3",
+      "title": "Track 10",
+      "duration_seconds": 243.926938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTI0X1NvWmd1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 11 Track 11.mp3",
+      "title": "Track 11",
+      "duration_seconds": 452.55725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTI2X3h4VWFu?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Unknown artist Unknown album (20-06-2021 10-01-51 AM) 12 Track 12.mp3",
+      "title": "Track 12",
+      "duration_seconds": 382.162438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTI1X3c4ald2?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,268 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "05. Worm Quartet Stupid Video Game Music",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3135.164,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Initial Introductory Prelude What Comes Before The Rest Of The S [8xk6PYjAPXg].mp3",
+      "title": ". Initial Introductory Prelude What Comes Before The Rest Of The S [8xk6PYjAPXg]",
+      "duration_seconds": 48.065306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTgwX2FJNnp0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Dear God [7pP9aP4c2F0].mp3",
+      "title": ". Dear God [7pP9aP4c2F0]",
+      "duration_seconds": 136.672653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTgyX3Rxczd3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Mommy's Broken [py8su4G3ZWM].mp3",
+      "title": ". Mommy's Broken [py8su4G3ZWM]",
+      "duration_seconds": 5.433469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTgzX1JnYXY5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Boning Away On The Ottoman [-bRmCe_-r9k].mp3",
+      "title": ". Boning Away On The Ottoman [-bRmCe_-r9k]",
+      "duration_seconds": 47.934694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTg0X3hzdDFk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Frank's Not In The Band Anymore [b6e0c8gV8yw].mp3",
+      "title": ". Frank's Not In The Band Anymore [b6e0c8gV8yw]",
+      "duration_seconds": 218.566531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTg1X3RhMUE2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Ode To Phil [-mjubRzsAYU].mp3",
+      "title": ". Ode To Phil [-mjubRzsAYU]",
+      "duration_seconds": 4.728163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTg2X2RQMTZM?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Mommy's Broken (Underwater Version) [XXpZGeU3uL0].mp3",
+      "title": ". Mommy's Broken (Underwater Version) [XXpZGeU3uL0]",
+      "duration_seconds": 5.459592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTg3XzBuTzAw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Pac-Man Is Naked And So Should You [I76XWTtK8mY].mp3",
+      "title": ". Pac-Man Is Naked And So Should You [I76XWTtK8mY]",
+      "duration_seconds": 99.709388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTg4X25YTTRv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Deodorant [CETAar9dcMA].mp3",
+      "title": ". Deodorant [CETAar9dcMA]",
+      "duration_seconds": 28.682449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTg5X1Y5NGVs?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. I Hate Syracuse .mp3",
+      "title": ". I Hate Syracuse ",
+      "duration_seconds": 15.046531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTgxX2FkZWt2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011. Get A Real Dog [MPtLX5jLa4I].mp3",
+      "title": ". Get A Real Dog [MPtLX5jLa4I]",
+      "duration_seconds": 133.616327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTU1X2hJUjR4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. Mommy's Broken (Dance Remix) [1488K9Ur77w].mp3",
+      "title": ". Mommy's Broken (Dance Remix) [1488K9Ur77w]",
+      "duration_seconds": 6.008163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTUzX1RoclJp?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. Long Story Short [XGqXsIQZzGg].mp3",
+      "title": ". Long Story Short [XGqXsIQZzGg]",
+      "duration_seconds": 15.333878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTU0X2IyN0ls?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "0014. Minuet In G [fnkyTC_hgIE].mp3",
+      "title": ". Minuet In G [fnkyTC_hgIE]",
+      "duration_seconds": 24.894694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTU2X0xHaml1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "0015. Thermometer Of Doom [GCuXHmtLd3Y].mp3",
+      "title": ". Thermometer Of Doom [GCuXHmtLd3Y]",
+      "duration_seconds": 22.465306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTU3X3NBYzU4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "0016. Too Fat For The Pit [hRkhZ4U6898].mp3",
+      "title": ". Too Fat For The Pit [hRkhZ4U6898]",
+      "duration_seconds": 165.485714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTU4XzhEc2Q1?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "0017. Mommy's Broken (French Version) [CtlEODrvGDU].mp3",
+      "title": ". Mommy's Broken (French Version) [CtlEODrvGDU]",
+      "duration_seconds": 7.523265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTU5X3p4aHl4?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "0018. Done [DQrFM0Ot8cE].mp3",
+      "title": ". Done [DQrFM0Ot8cE]",
+      "duration_seconds": 9.822041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTYwXzQ1alV2?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "0019. Ice Cream Has No Bones [8tmGFhBQZpo].mp3",
+      "title": ". Ice Cream Has No Bones [8tmGFhBQZpo]",
+      "duration_seconds": 107.937959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTYxX1VISURx?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "0020. It's A Mad Mad Mad Mad Mad Mad Mad Mad Lib [MLsarz70TO4].mp3",
+      "title": ". It's A Mad Mad Mad Mad Mad Mad Mad Mad Lib [MLsarz70TO4]",
+      "duration_seconds": 144.53551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTYyX2NydWhL?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "0021. Mommy's Broken (Backwards Version) [PiLGeR-hnxk].mp3",
+      "title": ". Mommy's Broken (Backwards Version) [PiLGeR-hnxk]",
+      "duration_seconds": 5.146122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTYzXzQwSFV1?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "0022. I Wanna Poop In Diane Sawyer's Mailbox [h0JlaB3tPQI].mp3",
+      "title": ". I Wanna Poop In Diane Sawyer's Mailbox [h0JlaB3tPQI]",
+      "duration_seconds": 44.355918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTY0X0RtbFJF?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "0023. Deadanimals [ODj91UGhBl4].mp3",
+      "title": ". Deadanimals [ODj91UGhBl4]",
+      "duration_seconds": 27.08898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTY1X1FvMmcz?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "0024. Call Me Jennifer And Steal My Stapler [UNDC7e5CUks].mp3",
+      "title": ". Call Me Jennifer And Steal My Stapler [UNDC7e5CUks]",
+      "duration_seconds": 214.961633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTY2X2dqdlps?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "0025. That Better Not Be A Fucking Raisin In My Cookie [2UdOo58hlco].mp3",
+      "title": ". That Better Not Be A Fucking Raisin In My Cookie [2UdOo58hlco]",
+      "duration_seconds": 53.263673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTY3X3pWRVpk?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "0026, Mommy's Broken (1992 Live Import Alternate Bonus Bootleg Demo) [ti0Eg4nxWGY].mp3",
+      "title": ", Mommy's Broken (1992 Live Import Alternate Bonus Bootleg Demo) [ti0Eg4nxWGY]",
+      "duration_seconds": 101.537959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTY4X2o1eUJL?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "0027. Road Bliss [FjdWmYWnjAg].mp3",
+      "title": ". Road Bliss [FjdWmYWnjAg]",
+      "duration_seconds": 305.240816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTY5X1VUeWhx?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "0028. Get A Real Dog (Rin Tin Tinnitus Mix by The Gothsicles) [XCfndLOYOXY].mp3",
+      "title": ". Get A Real Dog (Rin Tin Tinnitus Mix by The Gothsicles) [XCfndLOYOXY]",
+      "duration_seconds": 112.300408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTcwXzd4M3lH?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "0029. Mommy's Broken - Live Unplugged (Feat. Eric Coleman) [mmJ2lYYiQ2A].mp3",
+      "title": ". Mommy's Broken - Live Unplugged (Feat. Eric Coleman) [mmJ2lYYiQ2A]",
+      "duration_seconds": 26.174694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTcxX0l2ajBM?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "0030. Long Story Short (Live) [AXsBy18RSQo].mp3",
+      "title": ". Long Story Short (Live) [AXsBy18RSQo]",
+      "duration_seconds": 29.779592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTcyX3FmZVlG?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "0031. Dear God (Old Mix That Phil Likes For Some Reason) [tPSzzYJmPnc].mp3",
+      "title": ". Dear God (Old Mix That Phil Likes For Some Reason) [tPSzzYJmPnc]",
+      "duration_seconds": 136.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTczX1Y3dDd3?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "0032. Mommy's Broken - Super Spiffy Guest Star Version [6_NkGBf8Zho].mp3",
+      "title": ". Mommy's Broken - Super Spiffy Guest Star Version [6_NkGBf8Zho]",
+      "duration_seconds": 16.404898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTc0X2t6WExz?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "0033. Pac-Man Is Naked And So Should You (Live Feat. the great L) [_YjLWmVLs-s].mp3",
+      "title": ". Pac-Man Is Naked And So Should You (Live Feat. the great L) [_YjLWmVLs-s]",
+      "duration_seconds": 135.78449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTc1X2kyc1BS?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "0034. Too Fat For The Pit (Live) [jAfwesfJncE].mp3",
+      "title": ". Too Fat For The Pit (Live) [jAfwesfJncE]",
+      "duration_seconds": 181.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTc2XzdCMFJ5?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "0035.Mommy's Broken (David Tanny Mega-Mix) [cfD1oWdxJPk].mp3",
+      "title": ".Mommy's Broken (David Tanny Mega-Mix) [cfD1oWdxJPk]",
+      "duration_seconds": 230.086531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTc5X2wzaUpO?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "9936. Super Hidden Bonus Track That You'll Never Find [hKamAD4v6Ck].mp3",
+      "title": ". Super Hidden Bonus Track That You'll Never Find [hKamAD4v6Ck]",
+      "duration_seconds": 267.023673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTkwX0ZQSWJT?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

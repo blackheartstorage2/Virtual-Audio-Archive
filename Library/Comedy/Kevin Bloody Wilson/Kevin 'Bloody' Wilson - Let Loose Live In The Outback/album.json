@@ -1,0 +1,158 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - Let Loose Live In The Outback",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3995.352,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Lllito - Kbw - She's The Sorta Sheila.mp3",
+      "title": "She's The Sorta Sheila",
+      "duration_seconds": 200.051044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTYxX3llYmox?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Lllito - Kbw - Pc Free Zone.mp3",
+      "title": "Pc Free Zone",
+      "duration_seconds": 37.073089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTYwX2VQcUhG?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Lllito - Kbw - The Local.mp3",
+      "title": "The Local",
+      "duration_seconds": 162.016756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTYyX3dwUHBZ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Lllito - Kbw - Outback Education.mp3",
+      "title": "Outback Education",
+      "duration_seconds": 261.073089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTY1X0ZGN3VI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Lllito - Kbw - Banjo Country.mp3",
+      "title": "Banjo Country",
+      "duration_seconds": 103.633089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTYzX1pVMGgw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Lllito - Kbw - She's A Good 'un.mp3",
+      "title": "She's A Good 'un",
+      "duration_seconds": 208.462458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTY0X2VuOTVw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Lllito - Kbw - Grandad's Got A Bone.mp3",
+      "title": "Grandad's Got A Bone",
+      "duration_seconds": 263.972667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTY3X1dtTHZ3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Lllito - Kbw - The Apprentice.mp3",
+      "title": "The Apprentice",
+      "duration_seconds": 173.693458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTY2X040VVVs?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Lllito - Kbw - Fuckin' Ferals.mp3",
+      "title": "Fuckin' Ferals",
+      "duration_seconds": 196.289422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTY5X2F4c3Q3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Lllito - Kbw - Take It Like A Man.mp3",
+      "title": "Take It Like A Man",
+      "duration_seconds": 238.947378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTcxX3ZPeGRS?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Lllito - Kbw - D.I.L.L.I.G.A.F.mp3",
+      "title": "D.I.L.L.I.G.A.F",
+      "duration_seconds": 131.662458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTY4X3BjMjZi?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Lllito - Kbw - Pussy Tricks.mp3",
+      "title": "Pussy Tricks",
+      "duration_seconds": 206.869,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTcwX2Q5YjhX?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Lllito - Kbw - Nigel~fuckin' Legend.mp3",
+      "title": "Nigel~fuckin' Legend",
+      "duration_seconds": 491.603667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTc1X1RrUWJE?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Lllito - Kbw - Missing You.mp3",
+      "title": "Missing You",
+      "duration_seconds": 188.478792,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTcyXzhKbkky?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Lllito - Kbw - Kev's Courtin' Song.mp3",
+      "title": "Kev's Courtin' Song",
+      "duration_seconds": 192.606125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTczX2lZSGJr?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Lllito - Kbw - You Can't Say Cunt In Canada.mp3",
+      "title": "You Can't Say Cunt In Canada",
+      "duration_seconds": 176.227378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTc3X1hCOEJW?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Lllito - Kbw - Australian Anthems.mp3",
+      "title": "Australian Anthems",
+      "duration_seconds": 94.777544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTc0X3BnbEQ4?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Lllito - Kbw - The Browneye Melody.mp3",
+      "title": "The Browneye Melody",
+      "duration_seconds": 275.492667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTc2X1RxNW1J?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Lllito - Kbw - My Grandfathers Cock.mp3",
+      "title": "My Grandfathers Cock",
+      "duration_seconds": 168.390625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTc4X3M5RDh0?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Lllito - Kbw - Absolute Cunt Of A Day.mp3",
+      "title": "Absolute Cunt Of A Day",
+      "duration_seconds": 224.031422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTc5X1VnQ1Fu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Belzer",
+  "title": "Another Lone Nut",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3496.398,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 01 Track 1.mp3",
+      "title": "Track 1",
+      "duration_seconds": 130.033813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDYzX2l0ZWt2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 02 Track 2.mp3",
+      "title": "Track 2",
+      "duration_seconds": 105.61325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDYyX0lhUkd6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 03 Track 3.mp3",
+      "title": "Track 3",
+      "duration_seconds": 107.437625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDY2X3doRlZi?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 04 Track 4.mp3",
+      "title": "Track 4",
+      "duration_seconds": 56.329063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDY4X0FjcEsw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 05 Track 5.mp3",
+      "title": "Track 5",
+      "duration_seconds": 112.936813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDY1X0lSblJ6?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 06 Track 6.mp3",
+      "title": "Track 6",
+      "duration_seconds": 202.643938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDY3X00xTnJr?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 07 Track 7.mp3",
+      "title": "Track 7",
+      "duration_seconds": 27.712438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDcwX2tDbWVa?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 08 Track 8.mp3",
+      "title": "Track 8",
+      "duration_seconds": 154.454375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDY5X2FDMVQ3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 09 Track 9.mp3",
+      "title": "Track 9",
+      "duration_seconds": 114.448438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDczX3h2M1Ew?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 10 Track 10.mp3",
+      "title": "Track 10",
+      "duration_seconds": 35.687563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDcxX01XOXps?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 11 Track 11.mp3",
+      "title": "Track 11",
+      "duration_seconds": 53.931313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDcyX0pIaGJr?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 12 Track 12.mp3",
+      "title": "Track 12",
+      "duration_seconds": 386.071813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDc0X3cwZFN5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 13 Track 13.mp3",
+      "title": "Track 13",
+      "duration_seconds": 152.030563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDc1X2ZqTGI0?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 14 Track 14.mp3",
+      "title": "Track 14",
+      "duration_seconds": 552.42875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDc3X3B5cVVW?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 15 Track 15.mp3",
+      "title": "Track 15",
+      "duration_seconds": 95.7095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDc2X014eW1k?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 16 Track 16.mp3",
+      "title": "Track 16",
+      "duration_seconds": 107.046688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDc4X3MwVGtp?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 17 Track 17.mp3",
+      "title": "Track 17",
+      "duration_seconds": 263.056813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDc5X0czdkVX?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 18 Track 18.mp3",
+      "title": "Track 18",
+      "duration_seconds": 32.143063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDgzX21LemJk?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 19 Track 19.mp3",
+      "title": "Track 19",
+      "duration_seconds": 145.3325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDgwX3RzYzdu?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 20 Track 20.mp3",
+      "title": "Track 20",
+      "duration_seconds": 141.344938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDgxX3Y0UFhw?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 21 Track 21.mp3",
+      "title": "Track 21",
+      "duration_seconds": 145.801625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDgyX2twdWV2?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 22 Track 22.mp3",
+      "title": "Track 22",
+      "duration_seconds": 89.089625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDg0X1dEY2JO?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 23 Track 23.mp3",
+      "title": "Track 23",
+      "duration_seconds": 23.959438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDg1X1Q2TmJT?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Unknown artist Unknown album (26-05-2021 5-32-15 PM) 24 Track 24.mp3",
+      "title": "Track 24",
+      "duration_seconds": 261.15425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDg2X0Y2Y296?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

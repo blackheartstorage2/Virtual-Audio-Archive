@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Coleridge Read",
+  "title": "Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3332.284,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville [U14G-r9r_LA].mp3",
+      "title": "Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville [U14G-r9r_LA]",
+      "duration_seconds": 3332.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYzNzMwX1RCRlZV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

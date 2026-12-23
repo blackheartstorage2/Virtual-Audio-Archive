@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Howie Nave",
+  "title": "I Can't Believe I Sang That",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2954.774,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Howie Nave I Can't Believe I Sang That 01 It's Hard to Be a Jewish Cowboy.mp3",
+      "title": "It's Hard to Be a Jewish Cowboy",
+      "duration_seconds": 224.354,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTA0X3NkYTda?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Howie Nave I Can't Believe I Sang That 02 My Dog Smels.mp3",
+      "title": "My Dog Smels",
+      "duration_seconds": 197.718125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTAxXzRVZG1X?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Howie Nave I Can't Believe I Sang That 03 Generic Driver.mp3",
+      "title": "Generic Driver",
+      "duration_seconds": 281.821813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTAyX0pZcFhW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Howie Nave I Can't Believe I Sang That 04 I Wanna Be Catholic.mp3",
+      "title": "I Wanna Be Catholic",
+      "duration_seconds": 232.0685,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTAzX2RoNFVk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Howie Nave I Can't Believe I Sang That 05 Do Walrus' Wear Undies at Night.mp3",
+      "title": "Do Walrus' Wear Undies at Night",
+      "duration_seconds": 93.650563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTA1X3YxMmFh?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Howie Nave I Can't Believe I Sang That 06 Fat Funk.mp3",
+      "title": "Fat Funk",
+      "duration_seconds": 234.909313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTA2X3J0cUE2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Howie Nave I Can't Believe I Sang That 07 It Ain't Easy Being Male.mp3",
+      "title": "It Ain't Easy Being Male",
+      "duration_seconds": 149.9195,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTA3XzBvYmJ3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Howie Nave I Can't Believe I Sang That 08 Piece of Shade, (Lookin' For A).mp3",
+      "title": "Piece of Shade, (Lookin' For A)",
+      "duration_seconds": 191.93225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTA4X2lWUFVM?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Howie Nave I Can't Believe I Sang That 09 Walls of China.mp3",
+      "title": "Walls of China",
+      "duration_seconds": 184.21775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTA5X2xqeVBk?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Howie Nave I Can't Believe I Sang That 10 Walking in the Rain.mp3",
+      "title": "Walking in the Rain",
+      "duration_seconds": 277.1045,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTEwX0tjdDdZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Howie Nave I Can't Believe I Sang That 11 I Want a Part Time Girl For Chirstmas.mp3",
+      "title": "I Want a Part Time Girl For Chirstmas",
+      "duration_seconds": 218.568125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTExX1RDalZ3?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Howie Nave I Can't Believe I Sang That 12 Your Father Was Once My Mother.mp3",
+      "title": "Your Father Was Once My Mother",
+      "duration_seconds": 264.359938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTE0X0JTRWxB?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Howie Nave I Can't Believe I Sang That 13 Working on Love.mp3",
+      "title": "Working on Love",
+      "duration_seconds": 129.79925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTEyXzBUMU5l?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Howie Nave I Can't Believe I Sang That 14 Buff.mp3",
+      "title": "Buff",
+      "duration_seconds": 51.716,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTEzXzVOSFl3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Howie Nave I Can't Believe I Sang That 15 Who's a Clown.mp3",
+      "title": "Who's a Clown",
+      "duration_seconds": 222.633875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTE1X1ZuenFm?inline=1"
+    }
+  ],
+  "artwork": []
+}

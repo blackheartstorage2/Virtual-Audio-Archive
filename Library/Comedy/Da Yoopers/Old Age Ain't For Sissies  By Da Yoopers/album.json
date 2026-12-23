@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Old Age Ain't For Sissies  By Da Yoopers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1924.704,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - They All Stopped Drinking.mp3",
+      "title": "- They All Stopped Drinking",
+      "duration_seconds": 220.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjIxX041eDRL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Retirement Ain't For Sissies.mp3",
+      "title": "- Retirement Ain't For Sissies",
+      "duration_seconds": 163.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjIzXzhuSkJt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - She Said.mp3",
+      "title": "- She Said",
+      "duration_seconds": 192.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjI0X0Z3M0pC?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - I'm Falling Apart.mp3",
+      "title": "- I'm Falling Apart",
+      "duration_seconds": 114.984,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjIyXzI5a0lh?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Coffee Wit' Da Boys.mp3",
+      "title": "- Coffee Wit' Da Boys",
+      "duration_seconds": 141.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjMwX0RMUzA2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - You Can Never Have Too Much Fun.mp3",
+      "title": "- You Can Never Have Too Much Fun",
+      "duration_seconds": 107.112,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjMzX3UzUU1W?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - I Tried to be a Yooper Man.mp3",
+      "title": "- I Tried to be a Yooper Man",
+      "duration_seconds": 156.096,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjM2X0FUUkw1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Big Foot Drank Da Beer.mp3",
+      "title": "- Big Foot Drank Da Beer",
+      "duration_seconds": 160.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjM4X0JMYVdD?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Da Dickey-Do Song.mp3",
+      "title": "- Da Dickey-Do Song",
+      "duration_seconds": 146.088,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjQxX0k2WEZn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Can't Party with Da Big Boys No More.mp3",
+      "title": "- Can't Party with Da Big Boys No More",
+      "duration_seconds": 197.112,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjQyX2RRV0M0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - I'm Old.mp3",
+      "title": "- I'm Old",
+      "duration_seconds": 158.088,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjQ3X0RJejl5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Living in Yooper Paradise.mp3",
+      "title": "- Living in Yooper Paradise",
+      "duration_seconds": 168.096,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMjQ5X2tGY1Yx?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

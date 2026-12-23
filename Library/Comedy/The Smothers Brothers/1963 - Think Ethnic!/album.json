@@ -1,0 +1,80 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1963 - Think Ethnic!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2039.157,
+  "tracks": [
+    {
+      "number": 3,
+      "filename": "Think Ethnic! - 03 - The Fox.mp3",
+      "title": "The Fox",
+      "duration_seconds": 370.189256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzY1X2F2S0pi?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Think Ethnic! - 04 - I Never Will Marry.mp3",
+      "title": "I Never Will Marry",
+      "duration_seconds": 181.688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzY0XzhmM0JZ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Think Ethnic! - 05 - Venezuelan Rain Dance.mp3",
+      "title": "Venezuelan Rain Dance",
+      "duration_seconds": 403.859456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzYzXzJtcVhZ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Think Ethnic! - 06 - Daniel Boone.mp3",
+      "title": "Daniel Boone",
+      "duration_seconds": 77.800625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzY2X3dsMkdI?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Think Ethnic! - 07 - My Old Man.mp3",
+      "title": "My Old Man",
+      "duration_seconds": 191.405556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzY3X1M5SFdP?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Think Ethnic! - 08 - The Wreck of the Old 49.mp3",
+      "title": "The Wreck of the Old 49",
+      "duration_seconds": 130.411256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzY4X2dTQnlT?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Think Ethnic! - 09 - Santa Claus Is Coming To Town.mp3",
+      "title": "Santa Claus Is Coming To Town",
+      "duration_seconds": 25.242313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzY5XzhiTGRs?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Think Ethnic! - 10 - The Saga of John Henry.mp3",
+      "title": "The Saga of John Henry",
+      "duration_seconds": 534.385667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzcwX0Z5R2J6?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Think Ethnic! - 11 - Mary Was Pretty.mp3",
+      "title": "Mary Was Pretty",
+      "duration_seconds": 124.175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzcxX2JDTk9P?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/03.jpg"
+  ]
+}

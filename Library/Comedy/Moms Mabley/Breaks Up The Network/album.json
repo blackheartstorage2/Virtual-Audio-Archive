@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "Breaks Up The Network",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2111.347,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley - Breaks Up The Network - Full 1968 Vinyl LP.mp3",
+      "title": "Cover",
+      "duration_seconds": 2111.346939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDMyX1c4YXJJ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "category": "Comedy",
+  "artist": "Doug Stanhope",
+  "title": "Stanhope A Little Something To Take he Edge Off",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3382.82,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 01 Track 1.mp3",
+      "title": "Track 1",
+      "duration_seconds": 392.457125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjA5X2pLRGhW?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 02 Track 2.mp3",
+      "title": "Track 2",
+      "duration_seconds": 175.330438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjA1X2tMcTF6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 03 Track 3.mp3",
+      "title": "Track 3",
+      "duration_seconds": 66.701938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjAzX2xPVmpW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 04 Track 4.mp3",
+      "title": "Track 4",
+      "duration_seconds": 173.636375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjA0X3k3NlZn?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 05 Track 5.mp3",
+      "title": "Track 5",
+      "duration_seconds": 64.147813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjA2X1ZsdUdB?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 06 Track 6.mp3",
+      "title": "Track 6",
+      "duration_seconds": 207.309125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjA3XzN5VzZC?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 07 Track 7.mp3",
+      "title": "Track 7",
+      "duration_seconds": 319.247563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjA4XzUwVkJs?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 08 Track 8.mp3",
+      "title": "Track 8",
+      "duration_seconds": 64.695125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjEwXzVZQUgz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 09 Track 9.mp3",
+      "title": "Track 9",
+      "duration_seconds": 87.004625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjExX0c2Slh0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 10 Track 10.mp3",
+      "title": "Track 10",
+      "duration_seconds": 105.40475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjEzX3NJM1Y2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 11 Track 11.mp3",
+      "title": "Track 11",
+      "duration_seconds": 80.38475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjE0X1RXeTFr?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 12 Track 12.mp3",
+      "title": "Track 12",
+      "duration_seconds": 144.472438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjEyXzU0Zllk?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 13 Track 13.mp3",
+      "title": "Track 13",
+      "duration_seconds": 106.525438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjE1X0p3Qnk1?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 14 Track 14.mp3",
+      "title": "Track 14",
+      "duration_seconds": 50.595313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjE2X250YVpo?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 15 Track 15.mp3",
+      "title": "Track 15",
+      "duration_seconds": 302.150563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjE3X1doOEE1?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 16 Track 16.mp3",
+      "title": "Track 16",
+      "duration_seconds": 88.438063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjE4X2dpcmdk?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 17 Track 17.mp3",
+      "title": "Track 17",
+      "duration_seconds": 200.48075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjE5X2pjMGQy?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 18 Track 18.mp3",
+      "title": "Track 18",
+      "duration_seconds": 146.818063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjIwXzhJb3Vj?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 19 Track 19.mp3",
+      "title": "Track 19",
+      "duration_seconds": 45.096125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjIzX3FaUjdN?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 20 Track 20.mp3",
+      "title": "Track 20",
+      "duration_seconds": 106.890313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjIxX2lwbTZJ?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-48-21 AM) 21 Track 21.mp3",
+      "title": "Track 21",
+      "duration_seconds": 455.033188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjIyX0hKbFNH?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

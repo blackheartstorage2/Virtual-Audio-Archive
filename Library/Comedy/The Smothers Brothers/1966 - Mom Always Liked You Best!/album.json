@@ -1,0 +1,116 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1966 - Mom Always Liked You Best!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2109.096,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Mom Always Liked You Best! - 01 - Mom Always Liked You Best.mp3",
+      "title": "Mom Always Liked You Best",
+      "duration_seconds": 282.464,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDIyX1J0ek1I?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Mom Always Liked You Best! - 02 - Impersonation.mp3",
+      "title": "Impersonation",
+      "duration_seconds": 82.267567,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDIxX2sybTNj?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Mom Always Liked You Best! - 03 - The Three Song.mp3",
+      "title": "The Three Song",
+      "duration_seconds": 154.816625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDI0X09DV3o3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Mom Always Liked You Best! - 04 - Little Known Song And Dance.mp3",
+      "title": "Little Known Song And Dance",
+      "duration_seconds": 166.408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDIzX1BwMlhN?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Mom Always Liked You Best! - 05 - The World I Used To Know.mp3",
+      "title": "The World I Used To Know",
+      "duration_seconds": 211.913313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDI1X2dYWlRy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Mom Always Liked You Best! - 06 - My Favorite Holiday.mp3",
+      "title": "My Favorite Holiday",
+      "duration_seconds": 58.861878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDI2X29USjlJ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Mom Always Liked You Best! - 07 - You Can Call Me Stupid.mp3",
+      "title": "You Can Call Me Stupid",
+      "duration_seconds": 161.802667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDI3X2dYZFJM?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Mom Always Liked You Best! - 08 - We Love Us.mp3",
+      "title": "We Love Us",
+      "duration_seconds": 149.062689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDI4X2pWeFY0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Mom Always Liked You Best! - 09 - Longtime Blues.mp3",
+      "title": "Longtime Blues",
+      "duration_seconds": 199.557378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDI5X1NhTUFE?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Mom Always Liked You Best! - 10 - The Tattoo Song.mp3",
+      "title": "The Tattoo Song",
+      "duration_seconds": 210.953813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDMwX3ZsdENU?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Mom Always Liked You Best! - 11 - Santa Claus.mp3",
+      "title": "Santa Claus",
+      "duration_seconds": 34.202313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDMxX1RGcHlv?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Mom Always Liked You Best! - 12 - The Last Great Waltz.mp3",
+      "title": "The Last Great Waltz",
+      "duration_seconds": 240.670125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDMyX1FRZ0pQ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Mom Always Liked You Best! - 13 - Reminiscences.mp3",
+      "title": "Reminiscences",
+      "duration_seconds": 156.115756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDMzX2hhTnZ3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg"
+  ]
+}

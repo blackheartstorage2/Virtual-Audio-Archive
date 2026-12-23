@@ -1,0 +1,31 @@
+{
+  "category": "Comedy",
+  "artist": "Not The Nine O'Clock News",
+  "title": "Not The Nine O'Clock News",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 13245.074,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Not the 9 O'Clock News - Self titled Full Album [ZlSt4xhVG_A].mp3",
+      "title": "Not the 9 O'Clock News - Self titled Full Album [ZlSt4xhVG_A]",
+      "duration_seconds": 3087.177143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3NTM2X0V5TnB3?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Not The Nine O'Clock News - The Memory Lingers Not In Front of the Audience Full Albums [oW5NGIBZrmw].mp3",
+      "title": "Not The Nine O'Clock News - The Memory Lingers Not In Front of the Audience Full Albums [oW5NGIBZrmw]",
+      "duration_seconds": 7304.385306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3NTM4X2xrbFZ0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Not the Nine O'Clock News Hedgehog Sandwich [4NzrL8pKeLA].mp3",
+      "title": "Not the Nine O'Clock News Hedgehog Sandwich [4NzrL8pKeLA]",
+      "duration_seconds": 2853.511837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3NTM3X3pnM1RY?inline=1"
+    }
+  ],
+  "artwork": []
+}

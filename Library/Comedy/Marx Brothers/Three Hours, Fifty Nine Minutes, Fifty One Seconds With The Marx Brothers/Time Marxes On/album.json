@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Time Marxes On",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 520.124,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Time Marxes On! [Pf7qM9izCGk].mp3",
+      "title": "Marx Brothers - Time Marxes On! [Pf7qM9izCGk]",
+      "duration_seconds": 520.124082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNzUzX1F0dThq?inline=1"
+    }
+  ],
+  "artwork": []
+}

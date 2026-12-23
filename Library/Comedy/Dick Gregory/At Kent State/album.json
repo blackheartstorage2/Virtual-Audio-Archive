@@ -1,0 +1,27 @@
+{
+  "category": "Comedy",
+  "artist": "Dick Gregory",
+  "title": "At Kent State",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5386.475,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dick Gregory ‎– At Kent State (1971) Poppy ‎– PYS 5600 - Political, Racial, Humor.mp3",
+      "title": "Cover",
+      "duration_seconds": 5386.475102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTMzNjc2X1BqZEhu?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/R-3276547-1379316388-4828.jpg",
+    "Artwork/R-3276547-1379316398-1285.jpg",
+    "Artwork/R-3276547-1379316408-8781.jpg",
+    "Artwork/R-3276547-1379316421-3042.jpg",
+    "Artwork/R-3276547-1379316429-5002.jpg",
+    "Artwork/R-3276547-1379316438-3448.jpg",
+    "Artwork/R-3276547-1379316448-3473.jpg",
+    "Artwork/R-3276547-1379316458-4412.jpg"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "category": "Comedy",
+  "artist": "Rev. Billy C. Wirtz",
+  "title": "Turn for the Wirtz- Confessions of a Hillbilly Love-God",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2355.807,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 01 Room 309.mp3",
+      "title": "Room 309",
+      "duration_seconds": 270.145813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTQ3X2Q1UHpK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 02 Last Date.mp3",
+      "title": "Last Date",
+      "duration_seconds": 193.105063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTQ5X3FmWk1O?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 03 Food Chain of Fools.mp3",
+      "title": "Food Chain of Fools",
+      "duration_seconds": 223.181188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTUwX24yb1NW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 04 Hold the Mayo.mp3",
+      "title": "Hold the Mayo",
+      "duration_seconds": 196.232563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTUxX2NRNWpn?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 05 Can't Put My Finger on It.mp3",
+      "title": "Can't Put My Finger on It",
+      "duration_seconds": 210.462688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTU0X3FBR2VO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 06 Just Can't Seem to Get the Blues [Live].mp3",
+      "title": "Just Can't Seem to Get the Blues [Live]",
+      "duration_seconds": 311.2985,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTUyX0hOcjVi?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 07 Billy's New Piano [Live].mp3",
+      "title": "Billy's New Piano [Live]",
+      "duration_seconds": 81.922438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTUzX1FvVVZk?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 08 Brenda [Live].mp3",
+      "title": "Brenda [Live]",
+      "duration_seconds": 238.245313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTU1X2RIcW00?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 09 The Miracle Blessed Prayer Cloth [Live].mp3",
+      "title": "The Miracle Blessed Prayer Cloth [Live]",
+      "duration_seconds": 77.752438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTU2X2xXTm1t?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 10 The Secrets of Country Music [Live].mp3",
+      "title": "The Secrets of Country Music [Live]",
+      "duration_seconds": 56.381188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTU3X21LSUtv?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 11 Folks Call Him Jim [Live].mp3",
+      "title": "Folks Call Him Jim [Live]",
+      "duration_seconds": 211.453063,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTU5X3JzNUFH?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Billy C. Wirtz Turn for the Wirtz- Confessions of a Hillbilly Love-God 12 Mr. Wiggly [Live].mp3",
+      "title": "Mr. Wiggly [Live]",
+      "duration_seconds": 285.626938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTU4XzZLMHN3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

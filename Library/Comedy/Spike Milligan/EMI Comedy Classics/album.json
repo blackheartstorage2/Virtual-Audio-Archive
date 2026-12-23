@@ -1,0 +1,158 @@
+{
+  "category": "Comedy",
+  "artist": "Spike Milligan",
+  "title": "EMI Comedy Classics",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3637.969,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Spike Milligan - The Q5 Piano Tune.mp3",
+      "title": "The Q5 Piano Tune",
+      "duration_seconds": 143.804082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzkzX0dTM0ZN?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "02.  Ning Nang Nong.mp3",
+      "title": "Ning Nang Nong",
+      "duration_seconds": 169.691429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzk1X3Rrd3JS?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. The Python.mp3",
+      "title": ". The Python",
+      "duration_seconds": 88.737959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzk0X1hZcHJK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Silly Old Baboon.mp3",
+      "title": ". Silly Old Baboon",
+      "duration_seconds": 159.634286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzk2Xzh6QWpN?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Call Up.mp3",
+      "title": "Call Up",
+      "duration_seconds": 367.386122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzk3XzdDWEpo?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Purple Aeroplane.mp3",
+      "title": "Purple Aeroplane",
+      "duration_seconds": 179.539592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzk4X0xqY2p5?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Another Lot.mp3",
+      "title": "Another Lot",
+      "duration_seconds": 270.733061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzk5X25rMm1x?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. The Sewers of the Strand.mp3",
+      "title": ". The Sewers of the Strand",
+      "duration_seconds": 176.901224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODAwX0JSeFpV?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Frank J Itchikutchi.mp3",
+      "title": "Frank J Itchikutchi",
+      "duration_seconds": 226.716735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODAxX1EzWlV5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 10 Track 10 (18).mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 88.790204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODAyX0oydVRH?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 My Darling Little Baby.mp3",
+      "title": "My Darling Little Baby",
+      "duration_seconds": 62.876735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODAzX1MzOGVC?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Nothing at All.mp3",
+      "title": "Nothing at All",
+      "duration_seconds": 222.667755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODA0X1RTN2gw?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 I've Got a Photograph of You.mp3",
+      "title": "I've Got a Photograph of You",
+      "duration_seconds": 137.116735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODA1X2p1RnZC?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Postman's Knock.mp3",
+      "title": "Postman's Knock",
+      "duration_seconds": 160.626939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODA2XzFPOEF2?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Sex Food and a Pig.mp3",
+      "title": "Sex Food and a Pig",
+      "duration_seconds": 295.601633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODA3X21BVHZt?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Wormwood Scrubs Tango.mp3",
+      "title": "Wormwood Scrubs Tango",
+      "duration_seconds": 153.521633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODA4X0Y2Zkwy?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Cougher Royal.mp3",
+      "title": "Cougher Royal",
+      "duration_seconds": 174.367347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODA5X1pXMlF1?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Morning in Puckoon.mp3",
+      "title": "Morning in Puckoon",
+      "duration_seconds": 220.212245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODEwX2NNWU5i?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Tower Bridge.mp3",
+      "title": "Tower Bridge",
+      "duration_seconds": 180.68898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODExX2pIb0ky?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 20 Track 20 (2).mp3",
+      "title": "20 Track 20",
+      "duration_seconds": 158.354286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODEyX2VybExk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

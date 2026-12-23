@@ -1,0 +1,107 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1966 - The Smothers Brothers Play It Straight",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2461.126,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Smothers Brothers Play It Straight - 01 - Lark Day.mp3",
+      "title": "Lark Day",
+      "duration_seconds": 170.300256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDM4X2JYcEJs?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "The Smothers Brothers Play It Straight - 02 - The First Time (Ever I Saw Your Face).mp3",
+      "title": "The First Time (Ever I Saw Your Face)",
+      "duration_seconds": 195.247189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDM3X0NkbmZU?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "The Smothers Brothers Play It Straight - 03 - Yesterday.mp3",
+      "title": "Yesterday",
+      "duration_seconds": 155.175378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDM2X2p5bEtO?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "The Smothers Brothers Play It Straight - 04 - Little Sacka Sugar.mp3",
+      "title": "Little Sacka Sugar",
+      "duration_seconds": 118.473313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDM5X2VQSTdS?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "The Smothers Brothers Play It Straight - 05 - Someone To Talk My Troubles To.mp3",
+      "title": "Someone To Talk My Troubles To",
+      "duration_seconds": 188.690438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQwXzlHRXRk?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "The Smothers Brothers Play It Straight - 06 - Wanderlove.mp3",
+      "title": "Wanderlove",
+      "duration_seconds": 255.433313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQxX2FKdkN1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "The Smothers Brothers Play It Straight - 07 - Hound Dog Blues.mp3",
+      "title": "Hound Dog Blues",
+      "duration_seconds": 164.736189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQyX2hVVUU0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "The Smothers Brothers Play It Straight - 08 - Down In The Valley.mp3",
+      "title": "Down In The Valley",
+      "duration_seconds": 238.767189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQzX3FKcktz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "The Smothers Brothers Play It Straight - 09 - The Write Of Songs.mp3",
+      "title": "The Write Of Songs",
+      "duration_seconds": 166.120625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQ1X3ZzR2g1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "The Smothers Brothers Play It Straight - 10 - Silver Threads And Golden Needles.mp3",
+      "title": "Silver Threads And Golden Needles",
+      "duration_seconds": 146.476567,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQ2X3NvSEJv?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "The Smothers Brothers Play It Straight - 11 - People Change.mp3",
+      "title": "People Change",
+      "duration_seconds": 165.781067,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQ3X0pNNUFB?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "The Smothers Brothers Play It Straight - 12 - They Are Gone.mp3",
+      "title": "They Are Gone",
+      "duration_seconds": 156.664313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQ4XzBpZ2do?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "The Smothers Brothers Play It Straight - 13 - Almost.mp3",
+      "title": "Almost",
+      "duration_seconds": 339.260256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDQ5X2l2ZE9n?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

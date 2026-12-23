@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "At Last The 1948 Show",
+  "title": "At Last The 1948 Show",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2829.767,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "At Last the 1948 Show (Full Album) [ff3m-Q8KD9I].mp3",
+      "title": "At Last the 1948 Show (Full Album) [ff3m-Q8KD9I]",
+      "duration_seconds": 2829.766531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODM5X29PckxM?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

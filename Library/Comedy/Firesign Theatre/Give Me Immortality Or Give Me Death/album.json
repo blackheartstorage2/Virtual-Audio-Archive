@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Give Me Immortality Or Give Me Death",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2798.304,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Firesign Theatre -- Give Me Immortality Or Give Me Death.mp3",
+      "title": "Album cover",
+      "duration_seconds": 2798.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NzA5X0d0UG9l?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

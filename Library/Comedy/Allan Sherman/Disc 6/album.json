@@ -1,0 +1,283 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 6",
+  "audio_source": "OpenDrive",
+  "artwork": [],
+  "total_duration_seconds": 4359.445,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 01 - Odd Ball [Single Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 01 - Odd Ball [Single Version]",
+      "duration_seconds": 107.154286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjgxX2hsQXg2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 02 - His Own Little Island [Single Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 02 - His Own Little Island [Single Version]",
+      "duration_seconds": 120.711837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjgzXzZZd3J3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 03 - Makin' Coffee.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 03 - Makin' Coffee",
+      "duration_seconds": 190.82449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjgyX2IwVmla?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 04 - Vending Machines.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 04 - Vending Machines",
+      "duration_seconds": 178.886531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjg0X05saWVq?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 05 - There Are Cups.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 05 - There Are Cups",
+      "duration_seconds": 127.764898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjg1XzdvWTlO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 06 - That's How The Change Is Made.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 06 - That's How The Change Is Made",
+      "duration_seconds": 139.467755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjg2X05zbFRS?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 07 - The Wonderful Tree In The Forrest.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 07 - The Wonderful Tree In The Forrest",
+      "duration_seconds": 212.297143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjg3X2t3Yk9u?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 08 - Scott Cups.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 08 - Scott Cups",
+      "duration_seconds": 149.159184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjg4X0dFREJ3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 09 - Westchester Hadassah.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 09 - Westchester Hadassah",
+      "duration_seconds": 121.887347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjg5X2w0MGFn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 10 - Strange Things In My Soup.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 10 - Strange Things In My Soup",
+      "duration_seconds": 140.016327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjkwX014cGRv?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 11 - Turn Back The Clock.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 11 - Turn Back The Clock",
+      "duration_seconds": 155.454694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjkxX0dqM0lZ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 12 - Signs.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 12 - Signs",
+      "duration_seconds": 141.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjkyX0RyUFJ2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 13 - Down The Drain.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 13 - Down The Drain",
+      "duration_seconds": 201.952653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjkzXzhxc2Vu?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 14 - Plan Ahead.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 14 - Plan Ahead",
+      "duration_seconds": 126.432653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjk0X054V0FM?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 15 - Togetherness.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 15 - Togetherness",
+      "duration_seconds": 100.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjk2X1d5SU00?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 16 - Spanish Flea.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 16 - Spanish Flea",
+      "duration_seconds": 97.724082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjk3Xzc3WnpI?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 17 - My Aunt Minnie.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 17 - My Aunt Minnie",
+      "duration_seconds": 134.086531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjk4X3N6TDFQ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 18 - If I Were A Tishman.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 18 - If I Were A Tishman",
+      "duration_seconds": 167.444898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjk5X3ZQSmZn?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 19 - There's No Governor Like Our New Governor.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 19 - There's No Governor Like Our New Governor",
+      "duration_seconds": 129.750204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzAwX0w4MTRO?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 20 - Dum Dum Song.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 20 - Dum Dum Song",
+      "duration_seconds": 146.808163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzAxX0x5V3hU?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 21 - Somewhere.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 21 - Somewhere",
+      "duration_seconds": 268.329796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzAyX0pkZmJ2?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 22 - Westchester Hadassah [Alternate Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 22 - Westchester Hadassah [Alternate Version]",
+      "duration_seconds": 120.633469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzAzX0NHN2FW?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 23 - Turn Back The Clock [Takes 1 & 2].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 23 - Turn Back The Clock [Takes 1 & 2]",
+      "duration_seconds": 78.262857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzA0X2Y2SDVy?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 24 - Down The Drain [Take 1].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 24 - Down The Drain [Take 1]",
+      "duration_seconds": 57.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzA1X21ycG02?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 25 - Plan Ahead [Take 1].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 25 - Plan Ahead [Take 1]",
+      "duration_seconds": 81.893878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzA2XzBmRGpy?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 26 - Togetherness [Alternate Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 26 - Togetherness [Alternate Version]",
+      "duration_seconds": 43.023673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzA3X3pGTHBL?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 27 - Spanish Flea [Alternate Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 27 - Spanish Flea [Alternate Version]",
+      "duration_seconds": 96.522449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzA4X0J3ZUhV?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 28 - If I Were A Tishman [Alternate Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 28 - If I Were A Tishman [Alternate Version]",
+      "duration_seconds": 169.900408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzA5X2tKbkhx?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 29 - There's No Governor Like Our New Governer [Takes 2 & 3].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 29 - There's No Governor Like Our New Governer [Takes 2 & 3]",
+      "duration_seconds": 47.804082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzEwX3AzbFJX?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 30 - Introduction.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 30 - Introduction",
+      "duration_seconds": 32.548571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzEyX0ZjcTIz?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 31 - Encron Is A Brand New Fiber.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 31 - Encron Is A Brand New Fiber",
+      "duration_seconds": 37.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzEzX3hxREpO?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 32 - Put Them All Together, They Spell Encron.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 32 - Put Them All Together, They Spell Encron",
+      "duration_seconds": 36.466939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzE0X1VjNUJp?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 33 - There's A Fiber Called Encron.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 33 - There's A Fiber Called Encron",
+      "duration_seconds": 37.302857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzE1X2tSME94?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 34 - Encron Alive, Alive-O.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 34 - Encron Alive, Alive-O",
+      "duration_seconds": 37.459592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzE2XzlHTFNZ?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 35 - Encron's The Name.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 35 - Encron's The Name",
+      "duration_seconds": 37.537959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzE3X1JWVEFh?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 36 - Why They Call It Encron.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 36 - Why They Call It Encron",
+      "duration_seconds": 37.642449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzE5X3NYS2VH?inline=1"
+    },
+    {
+      "number": 37,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 37 - Encron, Encron.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 37 - Encron, Encron",
+      "duration_seconds": 36.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzIwX3B5d3NR?inline=1"
+    },
+    {
+      "number": 38,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 38 - Encron Is A Great New Fiber.mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 38 - Encron Is A Great New Fiber",
+      "duration_seconds": 39.810612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzIxX2RRY1Zq?inline=1"
+    },
+    {
+      "number": 39,
+      "filename": "Allan Sherman - My Son The Box (Disc 6) - 39 - Hello Muddah, Hello Fadduh! (A Letter From Camp) [Live Version].mp3",
+      "title": "Allan Sherman - My Son The Box (Disc 6) - 39 - Hello Muddah, Hello Fadduh! (A Letter From Camp) [Live Version]",
+      "duration_seconds": 172.068571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzIyX1pxQkJ4?inline=1"
+    }
+  ]
+}

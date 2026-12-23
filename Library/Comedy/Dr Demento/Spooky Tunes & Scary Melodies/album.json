@@ -1,0 +1,83 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Spooky Tunes & Scary Melodies",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1961.665,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Warren Zevon - Werewolves of London.mp3",
+      "title": "Werewolves of London",
+      "duration_seconds": 207.725714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODE4XzlkV2la?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 DJ Jazzy Jeff & The Fresh Prince - A Nightmare on My Street.mp3",
+      "title": "A Nightmare on My Street",
+      "duration_seconds": 293.485714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODIwX3VCM0ps?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "03 Whodini - The Haunted House of Rock.mp3",
+      "title": "The Haunted House of Rock",
+      "duration_seconds": 229.172245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODE5X043Tkp4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "04. Attack of the Fifty Foot Woman.mp3",
+      "title": "Attack of the Fifty Foot Woman",
+      "duration_seconds": 276.218776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODIxXzJMb3NJ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. The Johnny Otis Show - Castin' My Spell.mp3",
+      "title": "Castin' My Spell",
+      "duration_seconds": 132.440816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODIyX3VGVEpQ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "06. Lambert, Hendricks & Ross - The Halloween Spooks.mp3",
+      "title": "The Halloween Spooks",
+      "duration_seconds": 140.669388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODI0X0FkU1li?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Bo Meets the Monster.mp3",
+      "title": ". Bo Meets the Monster",
+      "duration_seconds": 186.122449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODI1X0x4RGVX?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Allan Sherman - My Son, The Vampire.mp3",
+      "title": ". Allan Sherman - My Son, The Vampire",
+      "duration_seconds": 144.74449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODI2X1lZT2J1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 _Weird Al_ Yankovic - Nature Trail to Hell.mp3",
+      "title": "Nature Trail to Hell",
+      "duration_seconds": 351.085714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODI3XzZlcGJB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

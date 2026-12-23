@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Nichols & May",
+  "title": "An Evening With",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1900.826,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "An Evening with Mike Nichols and Elaine May full LP [mtL_zsy8jhg].mp3",
+      "title": "An Evening with Mike Nichols and Elaine May full LP [mtL_zsy8jhg]",
+      "duration_seconds": 1900.826122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczOTg2X0V0S3pu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

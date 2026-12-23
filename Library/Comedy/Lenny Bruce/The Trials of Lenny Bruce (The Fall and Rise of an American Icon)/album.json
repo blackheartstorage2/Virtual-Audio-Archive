@@ -1,0 +1,347 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "The Trials of Lenny Bruce (The Fall and Rise of an American Icon)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4626.756,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Lie.mp3",
+      "title": "The Lie",
+      "duration_seconds": 40.359184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNjc5X2VWSlhz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 68.571429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDk4X09iM3NS?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 A National Forum.mp3",
+      "title": "A National Forum",
+      "duration_seconds": 24.058776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNjc4XzBzak41?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 _What Offends Me_.mp3",
+      "title": "\"What Offends Me\"",
+      "duration_seconds": 34.586122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTAwX0RGVEJu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Lenny's Medium.mp3",
+      "title": "Lenny's Medium",
+      "duration_seconds": 43.546122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTAyX1pxb3J5?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Sex and Religion _ Who Killed Christ.mp3",
+      "title": "Sex and Religion / Who Killed Christ",
+      "duration_seconds": 120.372245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTA1X05WOVVw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Free Speech in North Beach.mp3",
+      "title": "Free Speech in North Beach",
+      "duration_seconds": 51.591837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTA3X0pLWEJ0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Ann's 440 _ A Pretty Bizarre Show.mp3",
+      "title": "Ann's 440 / A Pretty Bizarre Show",
+      "duration_seconds": 44.956735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNjgyX2oyWTR0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Lawrence Ferlinghetti.mp3",
+      "title": "Lawrence Ferlinghetti",
+      "duration_seconds": 52.662857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTEwX0oyV1hl?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The Jazz Workshop.mp3",
+      "title": "The Jazz Workshop",
+      "duration_seconds": 22.177959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTEyXzI1Z1I2?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 To Is a Preposition.mp3",
+      "title": "To Is a Preposition",
+      "duration_seconds": 141.087347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNjg2X01IUlhn?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Busted in San Francisco _ Axelrod's Warning _ Not Guilty.mp3",
+      "title": "Busted in San Francisco / Axelrod's Warning / Not Guilty",
+      "duration_seconds": 178.416327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTE1X2xhdmZK?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Albert Bendich.mp3",
+      "title": "Albert Bendich",
+      "duration_seconds": 113.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTE3X2x0YW5M?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Blah Blah Blah.mp3",
+      "title": "Blah Blah Blah",
+      "duration_seconds": 169.926531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTIwX09qWjJX?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Las Vegas Tits and Ass.mp3",
+      "title": "Las Vegas Tits and Ass",
+      "duration_seconds": 148.401633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNjQ5X3NDTUNE?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Thank You Mask Man.mp3",
+      "title": "Thank You Mask Man",
+      "duration_seconds": 225.697959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTI2X2dNelNU?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 The Troubadour _ Richard Hecht.mp3",
+      "title": "The Troubadour / Richard Hecht",
+      "duration_seconds": 173.165714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTI4X3RqbXFQ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "19. The Break Up.mp3",
+      "title": ". The Break Up",
+      "duration_seconds": 134.321633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTMwX3JURUtu?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Ronald Ross.mp3",
+      "title": "Ronald Ross",
+      "duration_seconds": 70.661224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTMxX2gxRUF4?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20. The Closing.mp3",
+      "title": ". The Closing",
+      "duration_seconds": 81.972245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTMzXzNFSlhw?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 The Unicorn.mp3",
+      "title": "The Unicorn",
+      "duration_seconds": 77.165714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTM0X250ZzIy?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Beverly Hills Trial.mp3",
+      "title": "Beverly Hills Trial",
+      "duration_seconds": 154.958367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTM2X0thYnIw?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Hung Jury.mp3",
+      "title": "Hung Jury",
+      "duration_seconds": 24.189388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTM4X1U4UDcx?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Religions, Inc..mp3",
+      "title": "Religions, Inc.",
+      "duration_seconds": 247.14449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTQwXzVvamUx?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 _Chicago Is So Corrupt, It's Thrilling_.mp3",
+      "title": "\"Chicago Is So Corrupt, It's Thrilling\"",
+      "duration_seconds": 24.189388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTQyX09sQzFp?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 The Gate of Horn.mp3",
+      "title": "The Gate of Horn",
+      "duration_seconds": 42.997551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTQ0X3JnYVc1?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Christ and Moses.mp3",
+      "title": "Christ and Moses",
+      "duration_seconds": 285.64898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTQ2X1lBbUlK?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Adolf Eichmann.mp3",
+      "title": "Adolf Eichmann",
+      "duration_seconds": 109.270204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTQ4X2toakd3?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 The Bust.mp3",
+      "title": "The Bust",
+      "duration_seconds": 112.692245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTUwX2plM2Zl?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 George Carlin Arrested _ _Schmuck_.mp3",
+      "title": "George Carlin Arrested / \"Schmuck\"",
+      "duration_seconds": 157.753469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTU0X1dNblNL?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 A Comedy of Errors.mp3",
+      "title": "A Comedy of Errors",
+      "duration_seconds": 135.967347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTU2X0RUMUll?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "32 Ralph Gleason.mp3",
+      "title": "Ralph Gleason",
+      "duration_seconds": 88.920816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTU4X2lVc254?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "33 The Ash Wednesday Trial.mp3",
+      "title": "The Ash Wednesday Trial",
+      "duration_seconds": 65.854694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTYwX2F0N2ZQ?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "34 New York_ Last Safe Haven.mp3",
+      "title": "New York: Last Safe Haven",
+      "duration_seconds": 23.536327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTYyX1BMbktC?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "35 Jackie Kennedy _ Hauling Ass to Save Her Ass.mp3",
+      "title": "Jackie Kennedy / Hauling Ass to Save Her Ass",
+      "duration_seconds": 72.75102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTY0X0psTWVm?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "36 The Café Au Go Go Arrest _ Lenny Reads the Complaint.mp3",
+      "title": "The Café Au Go Go Arrest / Lenny Reads the Complaint",
+      "duration_seconds": 88.502857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTY1XzJvQUlQ?inline=1"
+    },
+    {
+      "number": 37,
+      "filename": "37 Martin Garbus.mp3",
+      "title": "Martin Garbus",
+      "duration_seconds": 43.964082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTY4X2h5RnRC?inline=1"
+    },
+    {
+      "number": 38,
+      "filename": "38 Richard Kuh Cross-Examines Richard Gilman.mp3",
+      "title": "Richard Kuh Cross-Examines Richard Gilman",
+      "duration_seconds": 199.183673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTcwX3NkblJO?inline=1"
+    },
+    {
+      "number": 39,
+      "filename": "39 Kuh Questions Dorothy Kilgallen.mp3",
+      "title": "Kuh Questions Dorothy Kilgallen",
+      "duration_seconds": 83.617959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTcyX1ltdmFw?inline=1"
+    },
+    {
+      "number": 40,
+      "filename": "40 Kuh Rails Against Rev. Forrest Johnson.mp3",
+      "title": "Kuh Rails Against Rev. Forrest Johnson",
+      "duration_seconds": 108.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTc0X0J0U1NU?inline=1"
+    },
+    {
+      "number": 41,
+      "filename": "41 Conviction _ Thurgood Marshall.mp3",
+      "title": "Conviction / Thurgood Marshall",
+      "duration_seconds": 112.692245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTc2X2tRdDJm?inline=1"
+    },
+    {
+      "number": 42,
+      "filename": "42 Victory in Illinois _ Rikers Island.mp3",
+      "title": "Victory in Illinois / Rikers Island",
+      "duration_seconds": 36.963265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTc4X2tOa1Rs?inline=1"
+    },
+    {
+      "number": 43,
+      "filename": "43 Lenny's Death _ Free Speech Zones.mp3",
+      "title": "Lenny's Death / Free Speech Zones",
+      "duration_seconds": 30.040816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTgwXzhoeDNU?inline=1"
+    },
+    {
+      "number": 44,
+      "filename": "44 Paul Krassner.mp3",
+      "title": "Paul Krassner",
+      "duration_seconds": 69.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTgyX1ZNaVNi?inline=1"
+    },
+    {
+      "number": 45,
+      "filename": "45 George Carlin.mp3",
+      "title": "George Carlin",
+      "duration_seconds": 74.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTg0X1lhNm9P?inline=1"
+    },
+    {
+      "number": 46,
+      "filename": "46 Hugh Hefner.mp3",
+      "title": "Hugh Hefner",
+      "duration_seconds": 99.657143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTg2X0lhdFZP?inline=1"
+    },
+    {
+      "number": 47,
+      "filename": "47 Margaret Cho.mp3",
+      "title": "Margaret Cho",
+      "duration_seconds": 75.781224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTg4XzNJeGRu?inline=1"
+    },
+    {
+      "number": 48,
+      "filename": "48 The Force of His Own Voice.mp3",
+      "title": "The Force of His Own Voice",
+      "duration_seconds": 40.724898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTkwX2cxd0Fw?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg"
+}

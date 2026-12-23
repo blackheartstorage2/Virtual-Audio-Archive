@@ -1,0 +1,190 @@
+{
+  "category": "Comedy",
+  "artist": "Robert Klein",
+  "title": "Child of the '50s",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3343.151,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Civil Defense (No Talking).mp3",
+      "title": "Civil Defense (No Talking)",
+      "duration_seconds": 185.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzg1XzlPN0kx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Public School.mp3",
+      "title": "Public School",
+      "duration_seconds": 114.599184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzg3XzB0YzNy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 School Lunch.mp3",
+      "title": "School Lunch",
+      "duration_seconds": 110.759184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzg4X1RKeUFa?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 The Sex Impulse.mp3",
+      "title": "The Sex Impulse",
+      "duration_seconds": 240.822857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzg2X2tabUZ4?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Fabulous 50's.mp3",
+      "title": "Fabulous 50's",
+      "duration_seconds": 165.511837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzg5XzltOGNt?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Substitute School Teacher.mp3",
+      "title": "Substitute School Teacher",
+      "duration_seconds": 119.614694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzkwX2RKQXpy?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Starting Your Car.mp3",
+      "title": "Starting Your Car",
+      "duration_seconds": 51.591837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzkyX0VVcHNr?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 F.M. Disc Jockey.mp3",
+      "title": "F.M. Disc Jockey",
+      "duration_seconds": 178.729796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzk5X25CUkh0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 New York City Animals.mp3",
+      "title": "New York City Animals",
+      "duration_seconds": 80.013061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODAwX1IwaXlW?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 All Night Groceries.mp3",
+      "title": "All Night Groceries",
+      "duration_seconds": 58.331429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODAxXzdzWnBr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The Panhandler.mp3",
+      "title": "The Panhandler",
+      "duration_seconds": 80.248163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODA0XzFZRUdm?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12.  The Foreigner.mp3",
+      "title": "The Foreigner",
+      "duration_seconds": 26.592653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODA1X3oxenB0?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Public Service Commercials.mp3",
+      "title": "Public Service Commercials",
+      "duration_seconds": 93.64898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODA2X3lRbXp3?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 My Little Margie.mp3",
+      "title": "My Little Margie",
+      "duration_seconds": 117.472653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODA3X29aampC?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Commercials.mp3",
+      "title": "Commercials",
+      "duration_seconds": 382.014694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODA4XzY3QzhL?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Our Gang.mp3",
+      "title": "Our Gang",
+      "duration_seconds": 222.302041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODA5X2JnWFJq?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Musical Instruments.mp3",
+      "title": "Musical Instruments",
+      "duration_seconds": 127.921633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODEwX2pUVHZ5?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Athletics.mp3",
+      "title": "Athletics",
+      "duration_seconds": 323.213061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODExX2JtcVd6?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Words.mp3",
+      "title": "Words",
+      "duration_seconds": 138.710204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODE3X3pGOFpY?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 My Last Movie.mp3",
+      "title": "My Last Movie",
+      "duration_seconds": 22.804898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODI4X2xwRk05?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Childhood Myth.mp3",
+      "title": "Childhood Myth",
+      "duration_seconds": 65.697959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODMxX0U5OGlk?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Middle Class Educated Blues.mp3",
+      "title": "Middle Class Educated Blues",
+      "duration_seconds": 197.276735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODM4X0V3RzRs?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 School Assembly.mp3",
+      "title": "School Assembly",
+      "duration_seconds": 172.69551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODQ0X3h2bkRL?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 James Abram Garfield.mp3",
+      "title": "James Abram Garfield",
+      "duration_seconds": 66.873469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODQ1X1RtdjNu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg"
+  ]
+}

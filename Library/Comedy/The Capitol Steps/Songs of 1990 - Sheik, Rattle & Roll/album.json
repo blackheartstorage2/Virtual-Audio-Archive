@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1990 - Sheik, Rattle & Roll",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2835.469,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - Sheik, Rattle & Roll (entire CD).mp3",
+      "title": "Sheik, Rattle & Roll",
+      "duration_seconds": 2835.468567,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0ODYxX3V2aXRj?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

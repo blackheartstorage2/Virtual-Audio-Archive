@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Woody Allen",
+  "title": "The Third Woody Allen Album 1968",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2197.394,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Third Woody Allen Album 1968 Comedy FULL ALBUM.mp3",
+      "title": "Cover",
+      "duration_seconds": 2197.394286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjMxMjI4XzJld0hJ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

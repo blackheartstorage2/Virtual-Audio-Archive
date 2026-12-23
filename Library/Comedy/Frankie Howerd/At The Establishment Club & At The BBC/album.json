@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Frankie Howerd",
+  "title": "At The Establishment Club & At The BBC",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2834.887,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Frankie Howerd - At The Establishment & At The B.B.C. Full Album [f8doK48CdaU].mp3",
+      "title": "Frankie Howerd - At The Establishment & At The B.B.C. Full Album [f8doK48CdaU]",
+      "duration_seconds": 2834.886531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0MzE5X0lxRkJ1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

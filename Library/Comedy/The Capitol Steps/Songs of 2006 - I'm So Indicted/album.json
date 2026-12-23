@@ -1,0 +1,189 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2006 - I'm So Indicted",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4056.16,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Here's To You, Reverend Robertson.mp3",
+      "title": "Here's to You, Reverend Robertson - Jamie Zemarel",
+      "duration_seconds": 111.758256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODgyX2hLYTZJ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 George Bush Speaks.mp3",
+      "title": "George Bush Speaks",
+      "duration_seconds": 198.2758,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODg0X1ZFcHkz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 I'm So Indicted.mp3",
+      "title": "I'm So Indicted - Richard Paul, Mike Tilford",
+      "duration_seconds": 248.7705,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODgxX0dPdGY2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 What A Difference Delay Makes.mp3",
+      "title": "What a Difference Delay Makes - Janet Davidson Gordon, Richard Paul",
+      "duration_seconds": 109.590056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODgzX0xuUzk3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Three Little Kurds From School.mp3",
+      "title": "Three Little Kurds from School - Mike Tilford, Jamie Zemarel",
+      "duration_seconds": 146.1354,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODg1X3Q4WkVW?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Government Lessons For Little Chi.mp3",
+      "title": "Government Lessons for Little Children: Chicken Little",
+      "duration_seconds": 180.460256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODg2XzJtcE54?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Can't Get To A Church.mp3",
+      "title": "Can't Get to a Church - Richard Paul, Jamie Zemarel",
+      "duration_seconds": 116.9827,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODg4X2VUYW5a?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 GOP-BS.mp3",
+      "title": "GOP-BS - Nancy Dolliver, Morgan Duncan, Mike Thornton",
+      "duration_seconds": 275.990056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODg3X1BqRzJG?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Sam Alito.mp3",
+      "title": "Sam Alito",
+      "duration_seconds": 83.128056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODkxX3EyMGFp?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 How Do You Solve A Problem Like K.mp3",
+      "title": "How Do You Solve a Problem Like Korea? - Elaina Newport, Brad Van Grack",
+      "duration_seconds": 98.749256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODkzX1JsTFl1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 In The Metro.mp3",
+      "title": "In the Metro - Janet Davidson Gordon, Jack Rowles, Mike Tilford",
+      "duration_seconds": 166.0407,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODk1XzA0TU81?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Rolling Kidney Stones.mp3",
+      "title": "Rolling Kidney Stones - Brian Ash, Morgan Duncan",
+      "duration_seconds": 233.097,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTAwX1EwYW5J?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Dubai Dubai Doo.mp3",
+      "title": "Dubai Dubai Doo - Michael Forrest",
+      "duration_seconds": 179.8856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTAxX0F4U3Va?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 This is the House That Jack Bribe.mp3",
+      "title": "This Is the House That Jack Bribed - Elaina Newport",
+      "duration_seconds": 107.9966,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTAyX3FoSzF4?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 FU Airlines.mp3",
+      "title": "Fu Airlines - Nancy Dolliver,",
+      "duration_seconds": 205.0415,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTAzX1p2N2hy?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Living Will.mp3",
+      "title": "Living Will",
+      "duration_seconds": 189.864356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTA0XzJ6QkN2?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Old Finger.mp3",
+      "title": "Old Finger - Ann Johnson",
+      "duration_seconds": 86.497856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTA3Xzk1T244?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Rafael Palmeiro's Greatest Hits.mp3",
+      "title": "Rafael Palmeiro's Greatest Hits - Mike Tilford",
+      "duration_seconds": 130.174556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTA4X1J6bmJE?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 John Bolton Goes To The U.N..mp3",
+      "title": "John Bolton Goes to the U.N. - Mark Eaton",
+      "duration_seconds": 121.3713,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTA5XzhkM1Bs?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Michael Brown.mp3",
+      "title": "Michael Brown - Brian Ash, Mike Carruthers,",
+      "duration_seconds": 90.7558,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTEwX29IY3Nk?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Deep Throat.mp3",
+      "title": "Deep Throat - Andy Clemence",
+      "duration_seconds": 163.4807,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTExX1dxVFhF?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 When I'm 84.mp3",
+      "title": "When I'm 84 - Bari Biern, Anne Willis Hill",
+      "duration_seconds": 128.4766,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTEyX2w0bFFj?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 God Bless My SUV.mp3",
+      "title": "God Bless My SUV",
+      "duration_seconds": 135.4513,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTEzXzJUSDVC?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Lirty Dies_ Ecret Sagents, Ack Ja.mp3",
+      "title": "Lirty Dies: Ecret Sagents, Ack Jabramoff, Chick Daney, Yublle-Doo ... - Bill Strauss",
+      "duration_seconds": 548.186,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTE0X3JsTkdk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

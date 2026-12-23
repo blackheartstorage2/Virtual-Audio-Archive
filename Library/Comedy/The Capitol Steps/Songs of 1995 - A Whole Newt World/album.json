@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1995 - A Whole Newt World",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3334.564,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - A Whole Newt World (entire CD).mp3",
+      "title": "A Whole Newt World",
+      "duration_seconds": 3334.564189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NTUwX01UdnBu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

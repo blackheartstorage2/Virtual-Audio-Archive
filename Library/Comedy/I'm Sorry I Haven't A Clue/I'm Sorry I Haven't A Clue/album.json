@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "I'm Sorry I Haven't A Clue",
+  "title": "I'm Sorry I Haven't A Clue",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 12.748,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Throbbing Gristle Name Checked on I'm Sorry I Haven't a clue [VNn_CVbT8Zk].mp3",
+      "title": "Throbbing Gristle Name Checked on I'm Sorry I Haven't a clue [VNn_CVbT8Zk]",
+      "duration_seconds": 12.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0ODM0XzdPMzBz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

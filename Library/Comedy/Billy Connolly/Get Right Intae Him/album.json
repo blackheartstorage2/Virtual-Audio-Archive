@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Billy Connolly",
+  "title": "Get Right Intae Him",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3788.434,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Billy Connolly - Get RIGHT Intae Him (Full LP) [-kDQYHBjB0M].mp3",
+      "title": "Billy Connolly - Get RIGHT Intae Him (Full LP) [-kDQYHBjB0M]",
+      "duration_seconds": 3788.434286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyOTM2X29KYUlC?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

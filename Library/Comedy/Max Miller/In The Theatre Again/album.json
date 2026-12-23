@@ -1,0 +1,32 @@
+{
+  "category": "Comedy",
+  "artist": "Max Miller",
+  "title": "In The Theatre Again",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2203.768,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Live at the Holborn Empire.mp3",
+      "title": "Cover",
+      "duration_seconds": 1069.97551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTExX0RwZ2Yz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Max Miller in the Theatre Again, (Holborn Empire, 7th October, 1938) (Second House) _ Mary from....mp3",
+      "title": "Max Miller in the Theatre Again, (Holborn Empire, 7th October, 1938) (Second House) _ Mary from...",
+      "duration_seconds": 1133.792653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTIzX2QxcUJW?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

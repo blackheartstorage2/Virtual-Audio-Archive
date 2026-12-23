@@ -1,0 +1,102 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1981] Cheech & Chong's Greatest Hit",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3262.067,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Dave.mp3",
+      "title": "Dave",
+      "duration_seconds": 39.209796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzA1X2RVcjZB?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Earache My Eye.mp3",
+      "title": "Earache My Eye",
+      "duration_seconds": 150.569796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzAxXzRVdjFB?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Let's Make a Dope Deal.mp3",
+      "title": "Let's Make a Dope Deal",
+      "duration_seconds": 238.759184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzExX2t4elJX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Basketball Jones.mp3",
+      "title": "Basketball Jones",
+      "duration_seconds": 242.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzA4X1FuVEh5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Blind Melon Chitlin'.mp3",
+      "title": "Blind Melon Chitlin'",
+      "duration_seconds": 264.777143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzE1X0NicU9C?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Sister Mary Elephant.mp3",
+      "title": "Sister Mary Elephant",
+      "duration_seconds": 211.09551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzE3X0luZ3Yy?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Sargent Stadanko.mp3",
+      "title": "Sargent Stadanko",
+      "duration_seconds": 381.701224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzE5X1ZFSHh2?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Dave Continued.mp3",
+      "title": "Dave (Continued)",
+      "duration_seconds": 18.912653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzIwX2Y5UHRn?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Cruisin' With Pedro de Pacas.mp3",
+      "title": "Cruisin' With Pedro De Pacas",
+      "duration_seconds": 231.57551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzIyX0NYdEtF?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Continuing Adventures of Pedro de Pacas.mp3",
+      "title": "The Continuing Adventures Of Pedro De Pacas",
+      "duration_seconds": 363.075918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzIxX2RhbEY1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Pedro and Man At the Drive-Inn.mp3",
+      "title": "Pedro And Man At The Drive-Inn",
+      "duration_seconds": 764.133878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzIzX0N1dDJK?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Trippin' In Court.mp3",
+      "title": "Trippin' In Court",
+      "duration_seconds": 355.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMzI0X3FzbnZk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/R-4299713-1361144002-1780.jpg"
+  ]
+}

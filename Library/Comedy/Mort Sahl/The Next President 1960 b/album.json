@@ -1,0 +1,88 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "The Next President 1960 b",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2076.494,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kennedy vs Nixon, Nixon's Defense.mp3",
+      "title": "- Kennedy vs Nixon, Nixon's Defense",
+      "duration_seconds": 198.728917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzU3X2RsdGp0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Moon Shot, Candidates (cont.).mp3",
+      "title": "- Moon Shot, Candidates (cont.)",
+      "duration_seconds": 124.234917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzU1X2lESkFm?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Student Protests, Newport Jazz Festival.mp3",
+      "title": "- Student Protests, Newport Jazz Festival",
+      "duration_seconds": 88.318167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzUyXzBJVllE?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - World's Fair, Mort's Last Movie.mp3",
+      "title": "- World's Fair, Mort's Last Movie",
+      "duration_seconds": 127.730083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzU0X2dweURB?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Debate with Cuba, Mort on Time's Cover.mp3",
+      "title": "- Debate with Cuba, Mort on Time's Cover",
+      "duration_seconds": 120.609333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzcwX0FScmg5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Beat Generation, Lusting for Women.mp3",
+      "title": "- Beat Generation, Lusting for Women",
+      "duration_seconds": 143.27575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzgzX3A0eFph?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - The Conventions (Part 1).mp3",
+      "title": "- The Conventions (Part 1)",
+      "duration_seconds": 280.343667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzg1X1ViTDQw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The Conventions (Part 2).mp3",
+      "title": "- The Conventions (Part 2)",
+      "duration_seconds": 752.425917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzg2XzE4UWVN?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The King of Thailand in the US.mp3",
+      "title": "- The King of Thailand in the US",
+      "duration_seconds": 102.220583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Nzg4X2U1ZWlx?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Prince Rainier and Onasis.mp3",
+      "title": "- Prince Rainier and Onasis",
+      "duration_seconds": 138.606833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NzkwX1RjNDVO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

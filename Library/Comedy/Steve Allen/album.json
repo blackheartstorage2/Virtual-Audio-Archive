@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Steve Allen",
+  "title": "Steve Allen",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2674.913,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Steve Allen - How To Think - 1962 - Side A.mp3",
+      "title": "Cover",
+      "duration_seconds": 1236.741224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3Nzk3ODY5X1NYQWl0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Steve Allen - How To Think - 1962 - Side B.mp3",
+      "title": "Cover",
+      "duration_seconds": 1438.171429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3Nzk3ODcwX2FvWDI4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

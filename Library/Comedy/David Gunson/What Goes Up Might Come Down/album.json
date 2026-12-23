@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "David Gunson",
+  "title": "What Goes Up Might Come Down",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3004.473,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "David Gunson - What Goes Up Might Come Down [ovNzuptOTwc].mp3",
+      "title": "David Gunson - What Goes Up Might Come Down [ovNzuptOTwc]",
+      "duration_seconds": 3004.473469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0MTYxX3ZWNWxw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/ccover.jpg"
+  ]
+}

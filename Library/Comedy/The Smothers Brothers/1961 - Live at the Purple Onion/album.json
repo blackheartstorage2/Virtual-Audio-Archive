@@ -1,0 +1,79 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1961 - Live at the Purple Onion",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2191.955,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "At The Purple Onion! - 01 - Pretoria.mp3",
+      "title": "Pretoria",
+      "duration_seconds": 271.237378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzI5X01RT1hP?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "At The Purple Onion! - 02 - Dance, Boatman, Dance.mp3",
+      "title": "Dance, Boatman, Dance",
+      "duration_seconds": 357.363125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzMwXzV0ekZt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "At The Purple Onion! - 03 - Down In The Valley.mp3",
+      "title": "Down In The Valley",
+      "duration_seconds": 263.949256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzI4X2w2OXlL?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "At The Purple Onion! - 04 - Tzena, Tzena, Tzena, Tzena.mp3",
+      "title": "Tzena, Tzena, Tzena, Tzena",
+      "duration_seconds": 133.258625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzMxX0t0TTFt?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "At The Purple Onion! - 05 - I Wish I Wuz In Peoria.mp3",
+      "title": "I Wish I Wuz In Peoria",
+      "duration_seconds": 103.139438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzMzX1JUeU1I?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "At The Purple Onion! - 06 - They Call The Wind Maria.mp3",
+      "title": "They Call The Wind Maria",
+      "duration_seconds": 265.177,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzM0X1lweFA4?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "At The Purple Onion! - 07 - Jezebel.mp3",
+      "title": "Jezebel",
+      "duration_seconds": 338.763938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzM1X3pldDFv?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "At The Purple Onion! - 08 - I Never Will Marry.mp3",
+      "title": "I Never Will Marry",
+      "duration_seconds": 173.095378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzM2X1ZkNWFZ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "At The Purple Onion! - 09 - Tom Dooley.mp3",
+      "title": "Tom Dooley",
+      "duration_seconds": 285.970438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzM3X1Q5cktU?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

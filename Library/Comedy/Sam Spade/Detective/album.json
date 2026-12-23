@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Sam Spade",
+  "title": "Detective",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3338.945,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Sam Spade Detective Full Album [z0BQzlY42pY].mp3",
+      "title": "Sam Spade Detective Full Album [z0BQzlY42pY]",
+      "duration_seconds": 3338.945306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0OTQyXzA0aHh0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

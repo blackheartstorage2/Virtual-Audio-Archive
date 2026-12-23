@@ -1,0 +1,80 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Juddmental",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2086.504,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "24 - She's Inflatable.mp3",
+      "title": "She's Inflatable",
+      "duration_seconds": 140.643265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzkwX1F0dFhE?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "25 - Coronary Life.mp3",
+      "title": "Coronary Life",
+      "duration_seconds": 259.761633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzk0X3luR2xm?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "26 - Ricky Tidwell's Mama Is Gonna Play....mp3",
+      "title": "Ricky Tidwell's Mama Is Gonna Play...",
+      "duration_seconds": 204.120816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzkzX0Y5UnAw?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "27 - Christ-Mas.mp3",
+      "title": "Christ-Mas",
+      "duration_seconds": 197.302857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzkyX0NQV015?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "28 - Cledus The Karaoke King.mp3",
+      "title": "Cledus The Karaoke King",
+      "duration_seconds": 181.263673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzk1X2d0U0J2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "29 - Shania I'm Broke.mp3",
+      "title": "Shania I'm Broke",
+      "duration_seconds": 246.752653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODA1X29PUEV1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "30 - Where The Grass Don't Grow.mp3",
+      "title": "Where The Grass Don't Grow",
+      "duration_seconds": 203.467755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODA2X2xabG12?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "31 - Hillbilly Honeymoon.mp3",
+      "title": "Hillbilly Honeymoon",
+      "duration_seconds": 257.018776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODA3X0NHRjJ3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "32 - In Another Size.mp3",
+      "title": "In Another Size",
+      "duration_seconds": 189.701224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODA4X2M5QkJr?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "33 - Livin' Like John Travolta.mp3",
+      "title": "Livin' Like John Travolta",
+      "duration_seconds": 206.471837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODA5X3hQZzVl?inline=1"
+    }
+  ],
+  "artwork": []
+}

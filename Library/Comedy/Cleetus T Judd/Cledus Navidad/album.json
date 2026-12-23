@@ -1,0 +1,83 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Cledus Navidad",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1786.88,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Cledus' Christmas Ball.mp3",
+      "title": "Cledus' Christmas Ball",
+      "duration_seconds": 175.934694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTk2X0tudFVp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Stephon The Alternative Lifestyle Reindeer.mp3",
+      "title": "Stephon The Alternative Lifestyle Reindeer",
+      "duration_seconds": 195.291429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTk4X0tndU1I?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "04 - Hazel's Homemade Hallelujah Punch.mp3",
+      "title": "Hazel's Homemade Hallelujah Punch",
+      "duration_seconds": 177.737143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTk3X1VrZGN0?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "05 - Grandma Got Run Over By A Reindeer.mp3",
+      "title": "Grandma Got Run Over By A Reindeer",
+      "duration_seconds": 241.110204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTk5X2ladWZX?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "07 - Tree's On Fire.mp3",
+      "title": "Tree's On Fire",
+      "duration_seconds": 154.357551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjIyX0RKd1RU?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "08 - Don't Serve Beans.mp3",
+      "title": "Don't Serve Beans",
+      "duration_seconds": 215.405714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjMxX3lsUTlt?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "09 - Merry Christmas From The Whole Fam Damily.mp3",
+      "title": "Merry Christmas From The Whole Fam Damily",
+      "duration_seconds": 254.51102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjMyX0dhOGZD?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "10 - Santa Claus Is Watchin' You.mp3",
+      "title": "Santa Claus Is Watchin' You",
+      "duration_seconds": 192.574694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjY1X3Boczll?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "11 - All I Want For Christmas Is Two Gold Front Teef.mp3",
+      "title": "All I Want For Christmas Is Two Gold Front Teef",
+      "duration_seconds": 179.957551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjY5X2xsVEdJ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

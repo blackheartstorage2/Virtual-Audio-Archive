@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Humor Of Rowan and Martin",
+  "title": "The Humor Of Rowan and Martin",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1808.3,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Humor of Rowan and Martin.mp3",
+      "title": "The Humor of Rowan and Martin",
+      "duration_seconds": 1808.300408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODM4Nzk3X056bHoz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "George Carlin",
+  "title": "Live In New York 27th July 1997",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5173.32,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "George Carlin live in New York 07 27 1997 [vSCywBPhWmI].mp3",
+      "title": "George Carlin live in New York 07 27 1997 [vSCywBPhWmI]",
+      "duration_seconds": 5173.32,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMjM0NTM2X3BCNURq?inline=1"
+    }
+  ],
+  "artwork": []
+}

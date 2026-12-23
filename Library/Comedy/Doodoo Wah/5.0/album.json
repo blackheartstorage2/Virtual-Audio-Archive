@@ -1,0 +1,134 @@
+{
+  "category": "Comedy",
+  "artist": "Doodoo Wah",
+  "title": "5.0",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2351.882,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. Introduction.mp3",
+      "title": "Cover",
+      "duration_seconds": 14.001633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDc1X0VQOTZs?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Western Auto in Coalinga.mp3",
+      "title": "Cover",
+      "duration_seconds": 62.145306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDc4X1F5ZFFI?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Hanky Panky in the White House.mp3",
+      "title": "Cover",
+      "duration_seconds": 124.003265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDc2X09CT2Fq?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Caltrans.mp3",
+      "title": "Cover",
+      "duration_seconds": 141.139592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDc3X0VOOUpJ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. Sierra Veterinary Care.mp3",
+      "title": "Cover",
+      "duration_seconds": 64.444082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDc5X09sZW0z?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. Spanish Pipedream.mp3",
+      "title": "Cover",
+      "duration_seconds": 130.481633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDgwX3Bzd3hi?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Design-It.mp3",
+      "title": "Cover",
+      "duration_seconds": 60.682449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDgxX2J0QzVK?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Leavin- Home (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 245.133061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDgyX0tNbFlX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. You-re on Hold.mp3",
+      "title": "Cover",
+      "duration_seconds": 129.436735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDgzXzRrU1FM?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. One Last Finger.mp3",
+      "title": "Cover",
+      "duration_seconds": 175.124898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDg0XzcyNVdI?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Cover of a Weekender (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 359.105306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDg1X3RDTlh6?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012. Calaveras Enterprise.mp3",
+      "title": "Cover",
+      "duration_seconds": 61.022041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDg2X3dlY2NO?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "013. Golden Slippers (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 350.040816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDg3X2dPOHBo?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "014. The Jody & Lisa Internet Renaissance Wedding Song.mp3",
+      "title": "Cover",
+      "duration_seconds": 137.508571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDg4XzBKTjYy?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "015. The Copy Desk Song.mp3",
+      "title": "Cover",
+      "duration_seconds": 131.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDg5XzY4VElu?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "016. The Y2K Bug.mp3",
+      "title": "Cover",
+      "duration_seconds": 140.512653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDkwX0RlaEJj?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "017. Laughter (Outtake).mp3",
+      "title": "Cover",
+      "duration_seconds": 25.782857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMDkxXzdmUFlL?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

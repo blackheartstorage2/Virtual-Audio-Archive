@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Vivian Stanshall",
+  "title": "Sir Henry At Niddi's Kraal",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3122.782,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Vivian Stanshall – Sir Henry At Ndidi's Kraal [PlNJqen5h3M].mp3",
+      "title": "Vivian Stanshall – Sir Henry At Ndidi's Kraal [PlNJqen5h3M]",
+      "duration_seconds": 3122.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc3MTkxX0c0UlF2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

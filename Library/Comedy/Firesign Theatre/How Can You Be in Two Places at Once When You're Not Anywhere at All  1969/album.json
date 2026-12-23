@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "How Can You Be in Two Places at Once When You're Not Anywhere at All  1969",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1685.943,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "How Can You Be In Two Places At Once When Youre Not Anywhere At All Side 1 ~ Firesign Theatre.mp3",
+      "title": "How Can You Be In Two Places At Once When Youre Not Anywhere At All Side 1 ~ Firesign Theatre",
+      "duration_seconds": 1685.942857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzU2XzkxYjBt?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

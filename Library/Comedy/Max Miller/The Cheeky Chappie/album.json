@@ -1,0 +1,45 @@
+{
+  "category": "Comedy",
+  "artist": "Max Miller",
+  "title": "The Cheeky Chappie",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5935.282,
+  "tracks": [
+    {
+      "number": 2,
+      "filename": "07 The Cheekie Chappie 01.mp3",
+      "title": "Track 02",
+      "duration_seconds": 1414.217167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MDIyX0piakVj?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "08 The Cheekie Chappie 02.mp3",
+      "title": "Track 03",
+      "duration_seconds": 1568.574708,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MDMxX3RsUm9B?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Max Miller - The Cheeky Chappie! [05_LDmwyi8I].mp3",
+      "title": "Max Miller - The Cheeky Chappie! [05_LDmwyi8I]",
+      "duration_seconds": 2952.489796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczODkzX3JXSGtS?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "category": "Comedy",
+  "artist": "David Cross",
+  "title": "Shut Up You Fi'ng  Baby",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 7411.122,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "1-01 Lunch With Frankenstein.mp3",
+      "title": "Lunch With Frankenstein",
+      "duration_seconds": 91.010612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjk3X1dyQUda?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "1-02 Austin Powers Saying _Yeah Baby_.mp3",
+      "title": "Austin Powers Saying \"Yeah Baby\"",
+      "duration_seconds": 670.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzAxX2ZDbVU4?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "1-03 _You Go, Girl!_.mp3",
+      "title": "\"You Go, Girl!\"",
+      "duration_seconds": 148.506122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzAwXzlyM1JK?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "1-04 Phone Call From a Cranky Terrorist.mp3",
+      "title": "Phone Call From a Cranky Terrorist",
+      "duration_seconds": 301.374694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjk5X2RFQXZZ?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "1-05 Sex on the Internet!_.mp3",
+      "title": "Sex on the Internet!?",
+      "duration_seconds": 485.485714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzAyX1FvUzJT?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "1-06 Spiderman vs. Batman vs. Wonder Woman on the Rag.mp3",
+      "title": "Spiderman vs. Batman vs. Wonder Woman on the Rag",
+      "duration_seconds": 294.478367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzAzX1EycU0z?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "1-07 Shaving the Pope's Pussy.mp3",
+      "title": "Shaving the Pope's Pussy",
+      "duration_seconds": 248.21551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzA1X0xrNDhY?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 8,
+      "filename": "1-08 Monica Lewinsky and the Three Bears.mp3",
+      "title": "Monica Lewinsky and the Three Bears",
+      "duration_seconds": 303.333878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzA3X0VvVUF4?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "1-09 Fake Tits_Real Beer.mp3",
+      "title": "Fake Tits/Real Beer",
+      "duration_seconds": 392.594286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzA4X2t3VnJa?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "2-01 My Wife's Crazy!.mp3",
+      "title": "My Wife's Crazy!",
+      "duration_seconds": 232.280816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzExX2tjOGdw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "2-02 Flying on a Mexican Plane.mp3",
+      "title": "Flying on a Mexican Plane",
+      "duration_seconds": 580.310204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzEzXzdNZ3pa?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "2-03 Abortion Doctor From Hell!.mp3",
+      "title": "Abortion Doctor From Hell!",
+      "duration_seconds": 445.54449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzE0X1d5QXRv?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "2-04 Socks and Shoes.mp3",
+      "title": "Socks and Shoes",
+      "duration_seconds": 232.385306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzEyXzQ5SW9z?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "2-05 My Daughter's First Date.mp3",
+      "title": "My Daughter's First Date",
+      "duration_seconds": 315.271837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzE2X3prVEpz?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "2-06 Diarrhea Moustache.mp3",
+      "title": "Diarrhea Moustache",
+      "duration_seconds": 963.108571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzE3X2VXUThm?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "2-07 If Baseballs Had AIDS on Them.mp3",
+      "title": "If Baseballs Had AIDS on Them",
+      "duration_seconds": 1364.950204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzE5X2ZIbktS?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "2-08 Goodnight Assholes!.mp3",
+      "title": "Goodnight Assholes!",
+      "duration_seconds": 341.786122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNzIxX3N4UFly?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/disc 01.jpg",
+    "Artwork/disc 02.jpg"
+  ]
+}

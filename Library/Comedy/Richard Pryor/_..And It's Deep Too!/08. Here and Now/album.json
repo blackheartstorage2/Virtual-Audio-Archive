@@ -1,0 +1,121 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "08. Here and Now",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4516.571,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Here And Now.mp3",
+      "title": ". Here And Now",
+      "duration_seconds": 193.436735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQzX09VazA1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Southern Hospitality.mp3",
+      "title": "Southern Hospitality",
+      "duration_seconds": 97.985306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQ0X1NzOFhp?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Slavery.mp3",
+      "title": "Slavery",
+      "duration_seconds": 75.049796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQ2X1FLVURk?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Motherland.mp3",
+      "title": "Motherland",
+      "duration_seconds": 397.609796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQ1X21TSWti?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 I Met the President.mp3",
+      "title": "I Met the President",
+      "duration_seconds": 254.955102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQ3X21wd0NO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Fire Exit.mp3",
+      "title": "Fire Exit",
+      "duration_seconds": 46.471837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQ4X1V6WVVp?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Mudbone, Part 1.mp3",
+      "title": "Mudbone, Part 1",
+      "duration_seconds": 384.235102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjQ5X3EyQWti?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Mudbone, Part 2.mp3",
+      "title": "Mudbone, Part 2",
+      "duration_seconds": 280.346122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjUwX1FzNGVj?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Inebriated.mp3",
+      "title": "Inebriated",
+      "duration_seconds": 354.142041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjUxX3lQVXdo?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 One Night Stands.mp3",
+      "title": "One Night Stands",
+      "duration_seconds": 173.583673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjUyX2lWYVlU?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 One Day at a Time.mp3",
+      "title": "One Day at a Time",
+      "duration_seconds": 296.986122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjUzXzU1ZkNk?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "12 I Like Women.mp3",
+      "title": "I Like Women",
+      "duration_seconds": 381.910204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjU0X0lsMElB?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Being Famous.mp3",
+      "title": "Being Famous",
+      "duration_seconds": 120.555102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjU1X1lKWFBY?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 I Remember.mp3",
+      "title": "I Remember",
+      "duration_seconds": 95.843265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjU2X0lFUTBr?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Interview.mp3",
+      "title": "Interview",
+      "duration_seconds": 1363.461224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjU3XzlpQkQy?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Smith And Jones",
+  "title": "Alas Smith And Jones",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2730.58,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Alas Smith and Jones (Full LP) [pjYGvofTM7I].mp3",
+      "title": "Alas Smith and Jones (Full LP) [pjYGvofTM7I]",
+      "duration_seconds": 2730.579592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1MTUxX2cyS3Fw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

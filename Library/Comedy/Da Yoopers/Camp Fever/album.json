@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Camp Fever",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2502.768,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Gas Attack.mp3",
+      "title": "- Gas Attack",
+      "duration_seconds": 114.984,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5NzY1X0RUM244?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Talk Time.mp3",
+      "title": "- Talk Time",
+      "duration_seconds": 456.696,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5NzY4X2c0SlZM?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Bingo Fever.mp3",
+      "title": "- Bingo Fever",
+      "duration_seconds": 207.024,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5NzY2X1F0emV1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Rev. Send Me Money.mp3",
+      "title": "- Rev. Send Me Money",
+      "duration_seconds": 206.016,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5NzY3X011dEZT?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Cow Pie Song.mp3",
+      "title": "- Cow Pie Song",
+      "duration_seconds": 167.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5Nzc4X1hnN3gz?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - I-500.mp3",
+      "title": "- I-500",
+      "duration_seconds": 164.976,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5Nzg1XzhKcTdk?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Beer Run.mp3",
+      "title": "- Beer Run",
+      "duration_seconds": 290.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5Nzg2XzRZS2s1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Are You Shooting.mp3",
+      "title": "- Are You Shooting",
+      "duration_seconds": 23.832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5Nzk3X0hHWW16?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Hunters Bar In Ralph.mp3",
+      "title": "- Hunters Bar In Ralph",
+      "duration_seconds": 49.944,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODAwX3d5bDJp?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Camp Fever.mp3",
+      "title": "- Camp Fever",
+      "duration_seconds": 157.992,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODA2X0lKdE9m?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Deer Hunters Widow.mp3",
+      "title": "- Deer Hunters Widow",
+      "duration_seconds": 235.56,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODExX2JlUHJZ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "13 - Sauna Song.mp3",
+      "title": "- Sauna Song",
+      "duration_seconds": 207.144,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODE2X0oxaWh5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "14 - Butcher Town.mp3",
+      "title": "- Butcher Town",
+      "duration_seconds": 92.376,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODM2XzRPdzlh?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "15 - Deer Hunting Son Of A Gun.mp3",
+      "title": "- Deer Hunting Son Of A Gun",
+      "duration_seconds": 128.616,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODM3Xzc1eGky?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

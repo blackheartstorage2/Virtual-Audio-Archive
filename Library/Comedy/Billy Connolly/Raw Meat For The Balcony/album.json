@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Billy Connolly",
+  "title": "Raw Meat For The Balcony",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3932.421,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Billy Connolly - Raw Meat for the Balcony (Full LP) [voQLh9q_RZ4].mp3",
+      "title": "Billy Connolly - Raw Meat for the Balcony (Full LP) [voQLh9q_RZ4]",
+      "duration_seconds": 3932.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYzMDU1X29Ld1hH?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

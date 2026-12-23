@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Wally Pleasent",
+  "title": "02. WP Songs ABout Stuff",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2455.223,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Small Time Drug Dealer [M7mayEhENTw].mp3",
+      "title": ". Small Time Drug Dealer [M7mayEhENTw]",
+      "duration_seconds": 95.529796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTgyX2ZkRjg3?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Bad Haircut [N03luweBbRw].mp3",
+      "title": ". Bad Haircut [N03luweBbRw]",
+      "duration_seconds": 128.626939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTgzX0ZGQkZV?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. That's Evolution [_nEDjAmRSxg].mp3",
+      "title": ". That's Evolution [_nEDjAmRSxg]",
+      "duration_seconds": 199.340408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTg0XzMwcDlM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Ode to Detroit [GJwzgEnUWo8].mp3",
+      "title": ". Ode to Detroit [GJwzgEnUWo8]",
+      "duration_seconds": 150.700408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTg1X084ZzJU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. First Love [6nNXinhQ1HI].mp3",
+      "title": ". First Love [6nNXinhQ1HI]",
+      "duration_seconds": 134.112653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTg3X29vdk83?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Lost Weekend Las Vegas [Th06quvw1KI].mp3",
+      "title": ". Lost Weekend Las Vegas [Th06quvw1KI]",
+      "duration_seconds": 282.279184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTg5XzVyeG82?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. She's in Love With a Geek [ozcc2vUxIUg].mp3",
+      "title": ". She's in Love With a Geek [ozcc2vUxIUg]",
+      "duration_seconds": 204.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTkxX1RzN1Jj?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Cool Guy With a Car [OSOkPV_hObA].mp3",
+      "title": ". Cool Guy With a Car [OSOkPV_hObA]",
+      "duration_seconds": 120.398367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTkyX0FCcFp0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Psycho Roomate [MQ-Ix5OcaPQ].mp3",
+      "title": ". Psycho Roomate [MQ-Ix5OcaPQ]",
+      "duration_seconds": 163.996735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTk0X2VNa3NH?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010. Hippies Lament [8e1aGEb2R90].mp3",
+      "title": ". Hippies Lament [8e1aGEb2R90]",
+      "duration_seconds": 210.834286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTc2X2J4Z3dG?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011. [I Wanna Be a] Pop Star [jLwvxICIpNE].mp3",
+      "title": ". [I Wanna Be a] Pop Star [jLwvxICIpNE]",
+      "duration_seconds": 218.357551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTc3X09telZ4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. If I Were [Gztc5zNTGww].mp3",
+      "title": ". If I Were [Gztc5zNTGww]",
+      "duration_seconds": 145.893878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTc4X1p1SE1L?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. Restless College Years [Eb1vPlYZgzM].mp3",
+      "title": ". Restless College Years [Eb1vPlYZgzM]",
+      "duration_seconds": 153.286531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTc1X3BDWHo2?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "0014. Dead Rock n Roll Stars [i81MxL3BNEE].mp3",
+      "title": ". Dead Rock n Roll Stars [i81MxL3BNEE]",
+      "duration_seconds": 247.118367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTgxX1R4amVQ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2004 - Papa's Got A Brand New Baghdad",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3353.765,
+  "tracks": [
+    {
+      "number": 8,
+      "filename": "Capitol Steps - Papa's Got A Brand New Baghdad.mp3",
+      "title": "Papa's Got A Brand New Baghdad",
+      "duration_seconds": 3353.764689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODQ2X0w1MHlq?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

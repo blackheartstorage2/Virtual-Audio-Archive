@@ -1,0 +1,178 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "Vintage Comedy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 21796.441,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Lenny Bruce Memorial Service Judson Memorial Church New York City August 12, 1966.mp3",
+      "title": "Cover",
+      "duration_seconds": 4569.469388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMjEyX3BOVlU5?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Lenny Bruce-Vintage Comedy-Adolf Hitler.mp3",
+      "title": "Adolf Hitler",
+      "duration_seconds": 89.129796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODY1X3pZT3Iy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Lenny Bruce-Vintage Comedy-Airplane Glue.mp3",
+      "title": "Airplane Glue",
+      "duration_seconds": 105.012245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODY0XzRaSFVL?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Lenny Bruce-Vintage Comedy-Christians & Jews.mp3",
+      "title": "Christians & Jews",
+      "duration_seconds": 994.142041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODY3X1JaUG1s?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Lenny Bruce-Vintage Comedy-Critics.mp3",
+      "title": "Critics",
+      "duration_seconds": 1465.208163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODY4X2VhSnNr?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Lenny Bruce-Vintage Comedy-Eichmann.mp3",
+      "title": "Eichmann",
+      "duration_seconds": 1444.205714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODcwX2l2ZUFK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Lenny Bruce-Vintage Comedy-Fantasy With The Judge.mp3",
+      "title": "Fantasy With The Judge",
+      "duration_seconds": 1441.28,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODY5X1REV2RK?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Lenny Bruce-Vintage Comedy-Fat Boy.mp3",
+      "title": "Fat Boy",
+      "duration_seconds": 499.513469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODcyX3l0elZt?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Lenny Bruce-Vintage Comedy-Father Flotski's Triumph.mp3",
+      "title": "Father Flotski's Triumph",
+      "duration_seconds": 277.55102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODcxX2x2QmZY?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Lenny Bruce-Vintage Comedy-How the Negro and the Jew Got.mp3",
+      "title": "How the Negro and the Jew Got",
+      "duration_seconds": 127.085714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODczX2xob282?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Lenny Bruce-Vintage Comedy-Jail.mp3",
+      "title": "Jail",
+      "duration_seconds": 1468.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODc0X01JWXls?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Lenny Bruce-Vintage Comedy-Lenny Bruce Is Out Again.mp3",
+      "title": "Lenny Bruce Is Out Again",
+      "duration_seconds": 1250.115918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODc2XzFHSEU1?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Lenny Bruce-Vintage Comedy-Nuns & Paul Robeson.mp3",
+      "title": "Nuns & Paul Robeson",
+      "duration_seconds": 417.567347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODc3X0tGbDJl?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Lenny Bruce-Vintage Comedy-Relax Your Coloured Friends.mp3",
+      "title": "Relax Your Coloured Friends",
+      "duration_seconds": 140.016327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODc4XzEwTDZM?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Lenny Bruce-Vintage Comedy-Religions Inc..mp3",
+      "title": "Religions Inc.",
+      "duration_seconds": 185.756735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODc5X2l1OENM?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Lenny Bruce-Vintage Comedy-Shirley Beck.mp3",
+      "title": "Shirley Beck",
+      "duration_seconds": 1445.564082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODgwX090NGVG?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Lenny Bruce-Vintage Comedy-Southerners.mp3",
+      "title": "Southerners",
+      "duration_seconds": 126.563265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODgxX3dRWjNZ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Lenny Bruce-Vintage Comedy-Thank You Masked Man.mp3",
+      "title": "Thank You Masked Man",
+      "duration_seconds": 468.506122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODgyX2VWUE9i?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Lenny Bruce-Vintage Comedy-The Law, Language & Lenny.mp3",
+      "title": "The Law, Language & Lenny",
+      "duration_seconds": 2069.55102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODgzXzFaTDhp?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Lenny Bruce-Vintage Comedy-The Lie.mp3",
+      "title": "The Lie",
+      "duration_seconds": 1499.585306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODg0X0hGMmlM?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Lenny Bruce-Vintage Comedy-The Palladium.mp3",
+      "title": "The Palladium",
+      "duration_seconds": 1205.733878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODg1X1FKVVpR?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Lenny Bruce-Vintage Comedy-White Collar Drunks.mp3",
+      "title": "White Collar Drunks",
+      "duration_seconds": 342.726531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODg5XzhsaTNQ?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Lenny Bruce-Vintage Comedy-White Woman & Black Woman.mp3",
+      "title": "White Woman & Black Woman",
+      "duration_seconds": 163.239184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODg2X2Jzc09F?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01 (2).jpg",
+    "Artwork/02.jpg"
+  ]
+}

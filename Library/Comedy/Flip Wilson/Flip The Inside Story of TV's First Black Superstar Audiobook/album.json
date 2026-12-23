@@ -1,0 +1,70 @@
+{
+  "category": "Comedy",
+  "artist": "Flip Wilson",
+  "title": "Flip The Inside Story of TV's First Black Superstar Audiobook",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 29115.19,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Flip-Part01.mp3",
+      "title": "Kevin Cook's Flip - Part 01",
+      "duration_seconds": 2282.882875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDI0X2RIemFm?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Flip-Part02.mp3",
+      "title": "Kevin Cook's Flip - Part 02",
+      "duration_seconds": 3336.976,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDI3X0wydmUz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Flip-Part03.mp3",
+      "title": "Kevin Cook's Flip - Part 03",
+      "duration_seconds": 3259.470625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDI1X096aGt1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Flip-Part04.mp3",
+      "title": "Kevin Cook's Flip - Part 04",
+      "duration_seconds": 4550.442,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDI2X01BSmJX?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Flip-Part05.mp3",
+      "title": "Kevin Cook's Flip - Part 05",
+      "duration_seconds": 3684.4045,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDI4X28za3dW?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Flip-Part06.mp3",
+      "title": "Kevin Cook's Flip - Part 06",
+      "duration_seconds": 4354.4715,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDI5X0FIM0NE?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Flip-Part07.mp3",
+      "title": "Kevin Cook's Flip - Part 07",
+      "duration_seconds": 4010.987375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDMwXzFuTGNz?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Flip-Part08.mp3",
+      "title": "Kevin Cook's Flip - Part 08",
+      "duration_seconds": 3635.5555,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTM0NDMxX2RFc2tB?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

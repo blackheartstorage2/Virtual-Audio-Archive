@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Captain Howdy",
+  "title": "Tattoo Of Blood",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2396.108,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Captain Howdy – Tattoo of Blood [FULL ALBUM - HQ SOUND].mp3",
+      "title": "The Captain Howdy – Tattoo of Blood [FULL ALBUM - HQ SOUND]",
+      "duration_seconds": 2396.107755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3Mjk4ODA4X3kxR1Q1?inline=1"
+    }
+  ],
+  "artwork": []
+}

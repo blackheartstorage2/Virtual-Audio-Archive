@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Lewis Grizzard",
+  "title": "On The Roat With Lewis Grizzard",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3415.066,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "On The Road With Lewis Grizzard Full.mp3",
+      "title": "Cover",
+      "duration_seconds": 3415.066122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1ODkxX0JLcWNL?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/R-7697792-1477949126-2084.jpg",
+    "Artwork/R-7697792-1477949496-3244.jpg",
+    "Artwork/R-7697792-1575531248-9309.jpg",
+    "Artwork/Untitleduncdisc.jpg"
+  ]
+}

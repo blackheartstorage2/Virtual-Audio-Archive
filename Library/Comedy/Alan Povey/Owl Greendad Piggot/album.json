@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Alan Povey",
+  "title": "Owl Greendad Piggot",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3006.563,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Alan Povey - Owd Geandad Piggott Full Album [H7rfqdQ55lQ].mp3",
+      "title": "Alan Povey - Owd Geandad Piggott Full Album [H7rfqdQ55lQ]",
+      "duration_seconds": 3006.563265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyMTE5X0k5a1BQ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

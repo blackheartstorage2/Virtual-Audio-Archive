@@ -1,0 +1,96 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1971] Cheech And Chong",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2277.146,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Blind Melon Chitlin'.mp3",
+      "title": "Blind Melon Chitlin'",
+      "duration_seconds": 261.093878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDQwX0pjZGtp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Wink Dinkerson.mp3",
+      "title": "Wink Dinkerson",
+      "duration_seconds": 178.808163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDI0X0ltWWc4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Cheech And Chong - Acapulco Gold Filters.mp3",
+      "title": "Cheech And Chong - Acapulco Gold Filters",
+      "duration_seconds": 170.03102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDM4X2RUT29T?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Vietnam.mp3",
+      "title": "Vietnam",
+      "duration_seconds": 187.872653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDM1XzY1Y1N2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Trippin' In Court.mp3",
+      "title": "Trippin' In Court",
+      "duration_seconds": 356.545306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDQyX1RaSWk0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Dave.mp3",
+      "title": "Dave",
+      "duration_seconds": 83.435102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDQ4X3dSV21J?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Emergency Ward.mp3",
+      "title": "Emergency Ward",
+      "duration_seconds": 214.256327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDUwX2lTeGRF?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Welcome To Mexico.mp3",
+      "title": "Welcome To Mexico",
+      "duration_seconds": 168.724898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDU0X1lzcFZ0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Pope Live At The Vatican.mp3",
+      "title": "The Pope: Live At The Vatican",
+      "duration_seconds": 115.278367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDYwXzZkRTRG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Cruisin With Pedro De Pacas.mp3",
+      "title": "Cruisin With Pedro De Pacas",
+      "duration_seconds": 236.068571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDY4X2ZBMlAx?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Waiting For Dave.mp3",
+      "title": "Waiting For Dave",
+      "duration_seconds": 305.031837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMDY1X1UwNERI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-870767-1783385414-1807.jpg",
+    "Artwork/R-870774-1231822771.jpg",
+    "Artwork/R-870774-1231822790.jpg"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "category": "Comedy",
+  "artist": "Judy Tenuta",
+  "title": "The Power Of Judyism",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3593.247,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Introduction.mp3",
+      "title": ". Introduction",
+      "duration_seconds": 217.338776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTgzX2JRMVpL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Incarnations.mp3",
+      "title": ". Incarnations",
+      "duration_seconds": 164.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTgwX3BVUnc5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Nuns And Father Shanky.mp3",
+      "title": ". Nuns And Father Shanky",
+      "duration_seconds": 134.60898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTgxX1RMVjRD?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Song - Love Slave.mp3",
+      "title": ". Song - Love Slave",
+      "duration_seconds": 230.713469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTgyXzNFRlVG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Astral Projecting.mp3",
+      "title": ". Astral Projecting",
+      "duration_seconds": 143.542857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTg0X3AzODRI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Letters To The Goddess.mp3",
+      "title": ". Letters To The Goddess",
+      "duration_seconds": 108.329796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTg1X0I0WVg4?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Dogma On Comedy.mp3",
+      "title": ". Dogma On Comedy",
+      "duration_seconds": 105.116735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTg2X3ZqQTg1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "09. Purgatory Dancing.mp3",
+      "title": ". Purgatory Dancing",
+      "duration_seconds": 221.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTg3X2d1bkxa?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "10. Pig Club.mp3",
+      "title": ". Pig Club",
+      "duration_seconds": 135.627755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTg4X3h6aDhq?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "11. I'm OK You're A Fat Cow Weight Loss Plan.mp3",
+      "title": ". I'm OK You're A Fat Cow Weight Loss Plan",
+      "duration_seconds": 412.760816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTg5X1RHeFIz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "12. More Letters To The Goddess.mp3",
+      "title": ". More Letters To The Goddess",
+      "duration_seconds": 62.563265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTkwXzlOZWxa?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "13. Diets.mp3",
+      "title": ". Diets",
+      "duration_seconds": 308.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTkxX1FJb0Fp?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "14. Goddessize.mp3",
+      "title": ". Goddessize",
+      "duration_seconds": 39.601633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3OTk2X1RYejlU?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "15. Letter 56 Yr Old.mp3",
+      "title": ". Letter 56 Yr Old",
+      "duration_seconds": 34.586122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDAzX3VPc25k?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "16. Where Not To Mate.mp3",
+      "title": ". Where Not To Mate",
+      "duration_seconds": 199.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDA2X1FJcVJq?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "17. Pet Peeves.mp3",
+      "title": ". Pet Peeves",
+      "duration_seconds": 210.651429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDA3X2QxeTFk?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "18. Sports.mp3",
+      "title": ". Sports",
+      "duration_seconds": 254.641633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDA4X0JjVXhz?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "19. How To Harness Cosmic Power Through Your Crotch.mp3",
+      "title": ". How To Harness Cosmic Power Through Your Crotch",
+      "duration_seconds": 233.482449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDEwX3NLUlZy?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "20. Predictions And Iniation.mp3",
+      "title": ". Predictions And Iniation",
+      "duration_seconds": 198.008163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDA5XzZnaTVI?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "21. Song - Party In Your Pants.mp3",
+      "title": ". Song - Party In Your Pants",
+      "duration_seconds": 176.195918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDEyX01ZbGJx?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

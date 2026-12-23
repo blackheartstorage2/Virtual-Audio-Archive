@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Jimmy Lynch",
+  "title": "That Funky Tramp In A Nightclub",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2025.9,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jimmy Lynch- That Funky Tramp in a Nightclub.mp3",
+      "title": "That Funky Tramp in a Nightclub",
+      "duration_seconds": 2025.900408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDU0X25sNHFD?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

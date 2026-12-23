@@ -1,0 +1,258 @@
+{
+  "category": "Comedy",
+  "artist": "Jackie Martling",
+  "title": "The Joke Man",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 8800.967,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Chubby and Chan.mp3",
+      "title": "Chubby and Chan",
+      "duration_seconds": 230.974694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDcyX2ZZenN2?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "01 Chubby and Chan_1.mp3",
+      "title": "Chubby and Chan",
+      "duration_seconds": 231.131429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDczX1lVTkNn?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Parrots and Peroxide.mp3",
+      "title": "Parrots and Peroxide",
+      "duration_seconds": 123.428571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDc0XzFUaksz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Parrots and Peroxide_1.mp3",
+      "title": "Parrots and Peroxide",
+      "duration_seconds": 123.559184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDc1X3JBNEVi?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Grammies and Goobers.mp3",
+      "title": "Grammies and Goobers",
+      "duration_seconds": 328.724898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDc2X1F6U2I2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Mammals and Morons.mp3",
+      "title": "Mammals and Morons",
+      "duration_seconds": 237.97551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDc3XzFqSnpv?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Mammals and Morons_1.mp3",
+      "title": "Mammals and Morons",
+      "duration_seconds": 238.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDc4XzJHWDlO?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Taxis and O'Tooles.mp3",
+      "title": "Taxis and O'Tooles",
+      "duration_seconds": 194.612245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDc5X3RhTWJ4?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Taxis and O'Tooles_1.mp3",
+      "title": "Taxis and O'Tooles",
+      "duration_seconds": 194.716735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDgwX1NIVGY2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Chimps and Chugs.mp3",
+      "title": "Chimps and Chugs",
+      "duration_seconds": 282.331429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDgxXzdNa3du?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Chimps and Chugs_1.mp3",
+      "title": "Chimps and Chugs",
+      "duration_seconds": 282.435918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDgyX3BhWDZM?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Mismatches and Memories.mp3",
+      "title": "Mismatches and Memories",
+      "duration_seconds": 186.200816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDgzX1Q4ZUo1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Mismatches and Memories_1.mp3",
+      "title": "Mismatches and Memories",
+      "duration_seconds": 186.305306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDg0X2pjNm5W?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Fingers and Floors.mp3",
+      "title": "Fingers and Floors",
+      "duration_seconds": 362.684082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDg1X1lHQ1hu?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Fingers and Floors_1.mp3",
+      "title": "Fingers and Floors",
+      "duration_seconds": 362.814694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDg2X3NGTGVy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Boats and Bowels.mp3",
+      "title": "Boats and Bowels",
+      "duration_seconds": 220.473469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDg3X2JVdFNL?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Boats and Bowels_1.mp3",
+      "title": "Boats and Bowels",
+      "duration_seconds": 220.577959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDg4X2ZXN3Fx?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Furry Facefuls and the Frugal.mp3",
+      "title": "Furry Facefuls and the Frugal",
+      "duration_seconds": 231.079184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDg5X2NxdUZ4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Furry Facefuls and the Frugal_1.mp3",
+      "title": "Furry Facefuls and the Frugal",
+      "duration_seconds": 231.157551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDkwX3VMd2U2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Freaks and Families.mp3",
+      "title": "Freaks and Families",
+      "duration_seconds": 268.460408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDkxX09WZEV2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Freaks and Families_1.mp3",
+      "title": "Freaks and Families",
+      "duration_seconds": 268.59102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDkyX3N0aHk4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Plungers and Poets.mp3",
+      "title": "Plungers and Poets",
+      "duration_seconds": 323.813878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDkzX0JsQXB6?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Plungers and Poets_1.mp3",
+      "title": "Plungers and Poets",
+      "duration_seconds": 323.996735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDk0X2tMQXpU?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Small Snakes and Sphincters.mp3",
+      "title": "Small Snakes and Sphincters",
+      "duration_seconds": 327.88898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDk1X3hzMlpN?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Small Snakes and Sphincters_1.mp3",
+      "title": "Small Snakes and Sphincters",
+      "duration_seconds": 328.045714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDk2X1d4UkJ6?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Bushes and Brides.mp3",
+      "title": "Bushes and Brides",
+      "duration_seconds": 290.716735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDk3X1hrdG53?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Bushes and Brides_1.mp3",
+      "title": "Bushes and Brides",
+      "duration_seconds": 290.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDk4XzRidUdq?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Marriage Jokes and Other True Stories.mp3",
+      "title": "Marriage Jokes and Other True Stories",
+      "duration_seconds": 290.011429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDk5X1JKVnZo?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Marriage Jokes and Other True Stories_1.mp3",
+      "title": "Marriage Jokes and Other True Stories",
+      "duration_seconds": 290.142041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTAwX0d5Mk04?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Potency and Pigs.mp3",
+      "title": "Potency and Pigs",
+      "duration_seconds": 311.301224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTAxX0lERFRx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Potency and Pigs_1.mp3",
+      "title": "Potency and Pigs",
+      "duration_seconds": 311.405714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTAyX0JVNndK?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Craters and Crappers.mp3",
+      "title": "Craters and Crappers",
+      "duration_seconds": 230.034286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTAzX3ozYUF4?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Craters and Crappers_1.mp3",
+      "title": "Craters and Crappers",
+      "duration_seconds": 230.138776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTA0X0U2U3Fj?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Holes, Holes, Holes.mp3",
+      "title": "Holes, Holes, Holes",
+      "duration_seconds": 246.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTA1X2VxRVo0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/jmic.jpg"
+  ]
+}

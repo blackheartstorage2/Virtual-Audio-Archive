@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Krapp's Last Tape",
+  "title": "A play by Samuel Beckett with Donald Davis",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2260.846,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Krapp's Last Tape a play by Samuel Beckett with Donald Davis (Audio Only) [_MtbQtiQLyM].mp3",
+      "title": "Krapp's Last Tape a play by Samuel Beckett with Donald Davis (Audio Only) [_MtbQtiQLyM]",
+      "duration_seconds": 2260.845714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY5OTIyX0xIV1NC?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

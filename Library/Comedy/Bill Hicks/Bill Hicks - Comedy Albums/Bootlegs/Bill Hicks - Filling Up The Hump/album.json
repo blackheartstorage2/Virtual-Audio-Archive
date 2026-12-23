@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Filling Up The Hump",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3922.272,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Fevered Egos.mp3",
+      "title": "01 - Fevered Egos",
+      "duration_seconds": 361.476,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjYyXzRNRU5t?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Heather's Two Mommies.mp3",
+      "title": "02 - Heather's Two Mommies",
+      "duration_seconds": 269.892,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjY5X3M1a3k5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Ya Gotta Peek.mp3",
+      "title": "03 - Ya Gotta Peek",
+      "duration_seconds": 173.124,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjcxX0ZZQ3g1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - People who hate people.mp3",
+      "title": "04 - People who hate people",
+      "duration_seconds": 347.148,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjY3XzBLTmpL?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Prolife Nonsmoker.mp3",
+      "title": "05 - Prolife Nonsmoker",
+      "duration_seconds": 250.056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njc3X0F4YUNq?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - I'm Jack The Ripper.mp3",
+      "title": "06 - I'm Jack The Ripper",
+      "duration_seconds": 284.976,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njc2X1B3V0F3?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Jesus The Bunny.mp3",
+      "title": "07 - Jesus The Bunny",
+      "duration_seconds": 114.984,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njc4X0dQWWpH?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Time For A Confession.mp3",
+      "title": "08 - Time For A Confession",
+      "duration_seconds": 439.272,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjgxXzFZR3A1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Dick Joke Island.mp3",
+      "title": "09 - Dick Joke Island",
+      "duration_seconds": 351.972,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njg0X283OVVU?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Waco Debacle.mp3",
+      "title": "10 - Waco Debacle",
+      "duration_seconds": 287.244,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njg5X0w3R2Vj?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Red Haired Man.mp3",
+      "title": "11 - Red Haired Man",
+      "duration_seconds": 257.328,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njg2X0VWRmtq?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Time To Evolve Ideas.mp3",
+      "title": "12 - Time To Evolve Ideas",
+      "duration_seconds": 342.396,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjkxX0NzMUZw?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Row Row Row Your Boat.mp3",
+      "title": "13 - Row Row Row Your Boat",
+      "duration_seconds": 227.34,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjkzX1R2TUI1?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - 200 Million Sperm (featuring Rage Against The Machine).mp3",
+      "title": "14 - 200 Million Sperm (featuring Rage Against The Machine)",
+      "duration_seconds": 215.064,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Njk2XzJuNlpK?inline=1"
+    }
+  ],
+  "artwork": []
+}

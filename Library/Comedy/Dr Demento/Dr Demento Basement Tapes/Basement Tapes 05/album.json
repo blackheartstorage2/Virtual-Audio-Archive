@@ -1,0 +1,176 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 05",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3821.814,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 05 - 01 - The Four Postmen  Four Years of High School Spanish.mp3",
+      "title": "Four Years of High School Spanish",
+      "duration_seconds": 118.8081,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjQxX05lNlFa?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 05 - 02 - The Beastly Boys  Squirrels.mp3",
+      "title": "Squirrels",
+      "duration_seconds": 139.83665,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjQ1X1VrekhL?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 05 - 03 - The Poxy Boggards  Inbred Locals.mp3",
+      "title": "Inbred Locals",
+      "duration_seconds": 156.555025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjQ4X1ZMdE1Z?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 05 - 04 - The Lemon Sisters  In My Country.mp3",
+      "title": "In My Country",
+      "duration_seconds": 110.0832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjQ2X3ZTNXVj?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 05 - 05 - Kenny Young and the Eggplants  Eddies Apartment.mp3",
+      "title": "Eddie's Apartment",
+      "duration_seconds": 245.397475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjUyXzRIaGZk?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 05 - 06 - The Vestibules  Youre A Hamburger.mp3",
+      "title": "You're A Hamburger",
+      "duration_seconds": 117.815425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjU0XzI5cXJV?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 05 - 07 - Rob Paravonian  The Harley Song.mp3",
+      "title": "The Harley Song",
+      "duration_seconds": 163.21625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjQ5X3ZjdjNi?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 05 - 08 - Weird Al Yankovic  Bonus Track.mp3",
+      "title": "Bonus Track",
+      "duration_seconds": 191.219525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjU2X1pEamRJ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 05 - 09 - Cali Rose  Its A P.M.S. Kind of Day.mp3",
+      "title": "It's A P.M.S. Kind of Day",
+      "duration_seconds": 159.95095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjYxXzRLNTR0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 05 - 10 - Dan Chopin  Get Off The Phone and Drive.mp3",
+      "title": "Get Off The Phone and Drive",
+      "duration_seconds": 107.36645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjY0XzZ5dFBJ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 05 - 11 - Faust & Lewis  Save the Beer.mp3",
+      "title": "Save the Beer",
+      "duration_seconds": 228.287275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjY2X09ndG1W?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 05 - 12 - Snot Roquemore  Backwards XYZs.mp3",
+      "title": "Backwards XYZ's",
+      "duration_seconds": 122.0734,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjcxX2hnN2k4?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 05 - 13 - The Dead Alewives  Dungeons and Dragons.mp3",
+      "title": "Dungeons and Dragons",
+      "duration_seconds": 209.0089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njc4X0lCeGZV?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 05 - 14 - Happy Schnapps Combp  Pull My Finger.mp3",
+      "title": "Pull My Finger",
+      "duration_seconds": 245.110125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjczX1owU0d0?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 05 - 15 - Scrooz Lewis  Duck Butter.mp3",
+      "title": "Duck Butter",
+      "duration_seconds": 203.8889,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njc2X0RCU1BS?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 05 - 16 - Tao Z.. Jonz  Fred, the Chicken Queen.mp3",
+      "title": "Fred, the Chicken Queen",
+      "duration_seconds": 243.412175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njc3X3BxUUNx?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 05 - 17 - Too Live Nurse  Doin the Incontinence Rag.mp3",
+      "title": "Doin' the Incontinence Rag",
+      "duration_seconds": 220.1893,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjgyX3c0QVF0?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 05 - 18 - Tim Cavanagh with Gretchen Bonaduce  Janet Reno.mp3",
+      "title": "Janet Reno",
+      "duration_seconds": 94.5142,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njg2XzQ1ZFBq?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 05 - 19 - Twang Bang  Id Love My Baby If She Had Two Heads.mp3",
+      "title": "I'd Love My Baby If She Had Two Heads",
+      "duration_seconds": 171.60155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njg5X0l4aG43?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 05 - 20 - George Burns & Gracie Allen  Do You Believe Me I Do.mp3",
+      "title": "Do You Believe Me? I Do",
+      "duration_seconds": 155.77135,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjkyX0dybUZV?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 05 - 21 - Arnie Ardvark  I Want A Blow Up Doll For Christmas.mp3",
+      "title": "I Want A Blow Up Doll For Christmas",
+      "duration_seconds": 129.257075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njk1X25ZM09B?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 05 - 22 - The Therapy Sisters  Happy Whatever Youre Having.mp3",
+      "title": "Happy Whatever You're Having",
+      "duration_seconds": 110.004825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njk3X3RPa0U4?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 05 - 23 - Nat M. Wills  No News, or What Killed The Dog.mp3",
+      "title": "No News, or What Killed The Dog",
+      "duration_seconds": 178.44565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Njk4X1FmSktH?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "category": "Comedy",
+  "artist": "WC Fields",
+  "title": "Temperance Lecture",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2006.491,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "02. The Day I Drank A Glass Of Water (1946).mp3",
+      "title": ". The Day I Drank A Glass Of Water (1946)",
+      "duration_seconds": 355.134694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk5NDU2X0dEWTFk?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "W.C.  Fields - Temperance Lecture [0TJ6Dnfm1Jk].mp3",
+      "title": "W.C.  Fields - Temperance Lecture [0TJ6Dnfm1Jk]",
+      "duration_seconds": 996.205714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjgwODQ2X2UwR3pZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "W.C. Fields Temperance Lecture.mp3",
+      "title": "W.C. Fields Temperance Lecture",
+      "duration_seconds": 655.15102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk5ODc1X2lSUVBY?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

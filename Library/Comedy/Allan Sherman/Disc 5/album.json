@@ -1,0 +1,185 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 5",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3362.56,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 01 - Crazy Downtown [Extended Version].mp3",
+      "title": "Crazy Downtown [Extended Version]",
+      "duration_seconds": 177.293061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjU2XzR6Q0F1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 02 - Hello Muddah, Hello Fadduh! (A Letter From Camp) [New 1964 Version] (Alternate Version).mp3",
+      "title": "Hello Muddah, Hello Fadduh! (A Letter From Camp) [New 1964 Version] (Alternate Version)",
+      "duration_seconds": 154.592653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjU3X0JZRzNh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 03 - Where Do You Come From Tex.mp3",
+      "title": "Where Do You Come From Tex",
+      "duration_seconds": 184.842449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjU5X29lV2d5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 04 - Between 18th & 19th On Chestnut Street.mp3",
+      "title": "Between 18th & 19th On Chestnut Street",
+      "duration_seconds": 147.30449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjU4X0NISTNI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 05 - Christmas '65 (Draft Cards).mp3",
+      "title": "Christmas '65 (Draft Cards)",
+      "duration_seconds": 113.998367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjYwX3VFZGhF?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 06 - Intro To Allan Sherman Record.mp3",
+      "title": "Introduction; Short Songs (Hello Muddah, Nevada Style; A Song Written By Elizabeth Taylor)",
+      "duration_seconds": 112.666122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjYxX29CS1JB?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 08 - Taking Lessons.mp3",
+      "title": "Taking Lessons",
+      "duration_seconds": 173.479184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjYyX0l3ZXdv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 09 - A Waste Of Money.mp3",
+      "title": "A Waste Of Money",
+      "duration_seconds": 136.124082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjYzX3RPQzc1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 10 - How Van Nuys Got It's Name.mp3",
+      "title": "How Van Nuys Got It's Name",
+      "duration_seconds": 65.645714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjY0X0drVFo4?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 11 - Smog Gets In Your Eyes.mp3",
+      "title": "Smog Gets In Your Eyes",
+      "duration_seconds": 83.121633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjY1X1ZPUnBl?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 12 - Scotch And-Or Water.mp3",
+      "title": "Scotch And-Or Water",
+      "duration_seconds": 31.399184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjY2X2JMcUxO?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 13 - Sorry 'Bout That.mp3",
+      "title": "Sorry 'Bout That",
+      "duration_seconds": 147.382857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjY3X3VKWHpG?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 14 - The Learner's Brassiere.mp3",
+      "title": "The Learner's Brassiere",
+      "duration_seconds": 98.037551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjY4X1BrdVZ1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 15 - Mononeucleosis.mp3",
+      "title": "Mononeucleosis",
+      "duration_seconds": 116.297143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjY5X1BVOWJz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 16 - In Which I Finally Admit That I Won World War II Single-Handed.mp3",
+      "title": "In Which I Finally Admit That I Won World War II Single-Handed",
+      "duration_seconds": 57.861224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjcwX1FheEFx?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 17 - Dodgin' The Draft.mp3",
+      "title": "Dodgin' The Draft",
+      "duration_seconds": 135.653878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjcxX3hzWnd3?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 18 - The Rebel.mp3",
+      "title": "The Rebel",
+      "duration_seconds": 222.328163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjcyX21HaEl2?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 19 - Warning To Those Who Have A Low Threshold Of Sex.mp3",
+      "title": "Warning To Those Who Have A Low Threshold Of Sex",
+      "duration_seconds": 71.706122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjczX1dGSTRI?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 20 - When I'm In The Mood For Love (You're In The Mood For Herring).mp3",
+      "title": "When I'm In The Mood For Love (You're In The Mood For Herring)",
+      "duration_seconds": 135.340408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjc0X3JUdFhE?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 21 - Second Hand Nose.mp3",
+      "title": "Second Hand Nose",
+      "duration_seconds": 133.433469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjc1XzJMYjFi?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 22 - A Few Words About Chinese New Year.mp3",
+      "title": "A Few Words About Chinese New Year",
+      "duration_seconds": 76.094694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjc2X3huVFJm?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 23 - Sam You Made The Pants Too Long.mp3",
+      "title": "Sam You Made The Pants Too Long",
+      "duration_seconds": 165.825306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjc3X3UzV1JK?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 24 - If I Could Play Piano.mp3",
+      "title": "If I Could Play Piano",
+      "duration_seconds": 130.716735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjc4X3VnYUlv?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 25 - Son Of Peyton Place.mp3",
+      "title": "Son Of Peyton Place",
+      "duration_seconds": 376.032653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjc5X0pUWm8x?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Allan Sherman - My Son The Box (Disc 5) - 26 - His Own Little Island.mp3",
+      "title": "His Own Little Island",
+      "duration_seconds": 115.382857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjgwXzdmU3dZ?inline=1"
+    }
+  ],
+  "artwork": []
+}

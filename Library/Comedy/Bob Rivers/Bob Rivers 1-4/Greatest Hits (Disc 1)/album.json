@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits (Disc 1)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2944.34,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- 50 Plates To Feed My Brother.mp3",
+      "title": "50 Plates To Feed My Brother",
+      "duration_seconds": 101.642449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTA2X05Ma2tZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- 50 Ways To Eat Your Lover.mp3",
+      "title": "50 Ways To Eat Your Lover",
+      "duration_seconds": 96.444082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTA5X1VobEpB?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- A 'Poor Boy's' 12 Days of Christmas.mp3",
+      "title": "A \"Poor Boy's\" 12 Days of Christmas",
+      "duration_seconds": 284.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTA3X2dLenp2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- A Letter To Santa.mp3",
+      "title": "A Letter To Santa",
+      "duration_seconds": 160.026122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTA4X0RQUkI5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- Ally Mcbeal.mp3",
+      "title": "Ally Mcbeal",
+      "duration_seconds": 107.467755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTEwX2NjZVdD?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- American Pie Eulogy.mp3",
+      "title": "American Pie Eulogy",
+      "duration_seconds": 176.927347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTExX29kdVFZ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- Another Kick In The Balls.mp3",
+      "title": "Another Kick In The Balls",
+      "duration_seconds": 95.712653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTEyX0JlSnVl?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- As Beers Go By.mp3",
+      "title": "As Beers Go By",
+      "duration_seconds": 137.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTEzX0pVMmJM?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- Asshole Son.mp3",
+      "title": "Asshole Son",
+      "duration_seconds": 142.106122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTE0XzlOamND?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- Be Claus I Got High.mp3",
+      "title": "Be Claus I Got High",
+      "duration_seconds": 207.098776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTE1X3o5OXpT?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- Biker's Christmas Carol.mp3",
+      "title": "Biker's Christmas Carol",
+      "duration_seconds": 174.315102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTE2X3dsM0RO?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- Bin Laden And The Jets.mp3",
+      "title": "Bin Laden And The Jets",
+      "duration_seconds": 106.579592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTE3XzZyOVVr?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- Bobbit Song My Ding-a-ling.mp3",
+      "title": "Bobbit Song My Ding-a-ling.",
+      "duration_seconds": 178.155102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTE4X0dSd3J3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- Born To Be Mild.mp3",
+      "title": "Born To Be Mild",
+      "duration_seconds": 112.117551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTE5X3E3dGY4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- Bowel Moves.mp3",
+      "title": "Bowel Moves",
+      "duration_seconds": 156.943673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTIwX1RRVFY4?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- Burned On The Barbeque.mp3",
+      "title": "Burned On The Barbeque",
+      "duration_seconds": 148.009796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTIxX3YwZVVq?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- Butch The Gay Santa Claus.mp3",
+      "title": "Butch The Gay Santa Claus",
+      "duration_seconds": 97.410612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTIyX29JZHd4?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- Buttcracker Suite.mp3",
+      "title": "Buttcracker Suite",
+      "duration_seconds": 244.009796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTIzX1pCM1Vl?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Bob Rivers- Carol Of The Bartenders.mp3",
+      "title": "Carol Of The Bartenders",
+      "duration_seconds": 98.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTI0Xzl4ZHFH?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- Porky Pig's Blue Christmas.mp3",
+      "title": "Porky Pig's Blue Christmas",
+      "duration_seconds": 119.457959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTI1X1c1Yjdo?inline=1"
+    }
+  ],
+  "artwork": []
+}

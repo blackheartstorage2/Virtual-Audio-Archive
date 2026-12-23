@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Chicago 1989",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3044.988,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Concert in Chicago 1989.mp3",
+      "title": "Concert in Chicago 1989",
+      "duration_seconds": 3044.988,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDQ3XzVQWW55?inline=1"
+    }
+  ],
+  "artwork": []
+}

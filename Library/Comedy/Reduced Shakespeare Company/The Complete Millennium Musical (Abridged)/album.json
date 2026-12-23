@@ -1,0 +1,163 @@
+{
+  "category": "Comedy",
+  "artist": "Reduced Shakespeare Company",
+  "title": "The Complete Millennium Musical (Abridged)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2824.561,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 01 History Ain't What It Used to Be.mp3",
+      "title": "History Ain't What It Used to Be",
+      "duration_seconds": 250.181938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTI1X1NGdlVD?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 02 Four Norsemen of the Apocalypse.mp3",
+      "title": "Four Norsemen of the Apocalypse",
+      "duration_seconds": 125.811688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTI4XzVvYnAx?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 03 Magna Carta.mp3",
+      "title": "Magna Carta",
+      "duration_seconds": 47.832688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTIzX0lMMTNP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 04 Blame it on the Lord.mp3",
+      "title": "Blame it on the Lord",
+      "duration_seconds": 163.133188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTI2X1hWN1c0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 05 Rats!.mp3",
+      "title": "Rats!",
+      "duration_seconds": 130.450813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTI0X1d6OTFE?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 06 New Way of Seeing.mp3",
+      "title": "New Way of Seeing",
+      "duration_seconds": 139.624813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTI3X2dmWjRn?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 07 Heavenly Bodies.mp3",
+      "title": "Heavenly Bodies",
+      "duration_seconds": 221.617438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTI5X3hkMTdM?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 08 Let 'Em Swing.mp3",
+      "title": "Let 'Em Swing",
+      "duration_seconds": 163.967188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTMwX3RiSDZD?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 09 Gay!.mp3",
+      "title": "Gay!",
+      "duration_seconds": 186.407,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTMxX3h1Z1pa?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 10 Born Great.mp3",
+      "title": "Born Great",
+      "duration_seconds": 199.5425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTMyX3lGVHVM?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 11 Ether.mp3",
+      "title": "Ether",
+      "duration_seconds": 46.347125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTMzX1NydFRj?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 12 Flush Your Troubles Away.mp3",
+      "title": "Flush Your Troubles Away",
+      "duration_seconds": 125.290438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTM0XzZHMUJW?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 13 Everybody Hates the French.mp3",
+      "title": "Everybody Hates the French",
+      "duration_seconds": 182.054563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTM1X2FMV3pL?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 14 A Damn Scotsman.mp3",
+      "title": "A Damn Scotsman",
+      "duration_seconds": 28.285813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTM2X1Fuandl?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 15 Do Let's Be Frank (About The Muslims).mp3",
+      "title": "Do Let's Be Frank (About The Muslims)",
+      "duration_seconds": 155.966,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTM3X1Axc01t?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 16 Hitler-Khan Love Duet.mp3",
+      "title": "Hitler/Khan Love Duet",
+      "duration_seconds": 157.73825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTQzX2V3OUU0?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 17 The Unsung Song.mp3",
+      "title": "The Unsung Song",
+      "duration_seconds": 65.78975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTM4X0h0UlVY?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 18 Another Damn Scotsman.mp3",
+      "title": "Another Damn Scotsman",
+      "duration_seconds": 29.536813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTM5X2pJTE1V?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 19 Ain't It Crazy How Love Works-.mp3",
+      "title": "Ain't It Crazy How Love Works?",
+      "duration_seconds": 185.859688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTQwX2NmTVNJ?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 20 Deja Vu (All Over Again).mp3",
+      "title": "Deja Vu (All Over Again)",
+      "duration_seconds": 168.241438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTQxX2hsa3pP?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Reduced Shakespeare Company The Complete Millennium Musical (Abridged) 21 Three Spacemen in the Apollo Ship.mp3",
+      "title": "Three Spacemen in the Apollo Ship",
+      "duration_seconds": 50.882,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTQyX2tWMEtj?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

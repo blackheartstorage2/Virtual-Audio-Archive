@@ -1,0 +1,52 @@
+{
+  "category": "Comedy",
+  "artist": "Sam Kinison",
+  "title": "Leader of the Banned",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2719.347,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Live Stand Up Bellys.mp3",
+      "title": "Detox This / Shopping for Pets / Sex, Videotape, and Zoo Animals/ Jerry's Bastard Kid / Lenny Bruce's Mom / Casual Users of Terrorism / Old People Must Die / Grilled Cheese Sandwich / Phone Call From Hell",
+      "duration_seconds": 1980.473469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MjAzX3Fwa291?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Gonna Raise Hell.mp3",
+      "title": "Gonna Raise Hell",
+      "duration_seconds": 257.541224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MjAxX3FFNmY4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Mississippi Queen.mp3",
+      "title": "Mississippi Queen",
+      "duration_seconds": 245.707755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MjA0X3R4OGx1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "04. Highway to Hell.mp3",
+      "title": "Highway to Hell",
+      "duration_seconds": 235.62449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MjAyXzdPaEtB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg"
+  ]
+}

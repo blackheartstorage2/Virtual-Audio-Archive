@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Tony Capstick",
+  "title": "Capstrick Comes Home",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2374.661,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Tony Capstick - Capstick Comes Home Full Album [FPzAT0M3An0].mp3",
+      "title": "Tony Capstick - Capstick Comes Home Full Album [FPzAT0M3An0]",
+      "duration_seconds": 2374.661224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc2OTA2X3NxNUp5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

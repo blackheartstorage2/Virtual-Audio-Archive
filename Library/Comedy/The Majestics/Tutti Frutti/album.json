@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Majestics",
+  "title": "Tutti Frutti",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1842.286,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Majestics  - Tutti Fruitti Full album [JDRg8kNmTvw].mp3",
+      "title": "The Majestics  - Tutti Fruitti Full album [JDRg8kNmTvw]",
+      "duration_seconds": 1842.285714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjA4ODI4X2tEVUlS?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

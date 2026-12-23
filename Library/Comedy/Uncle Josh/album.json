@@ -1,0 +1,59 @@
+{
+  "category": "Comedy",
+  "artist": "Uncle Josh",
+  "title": "Uncle Josh",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 9172.82,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "UNCLE JOSH AT A BARBER SHOP_ CAL STEWART EARLY COMEDY RECORD.mp3",
+      "title": "UNCLE JOSH AT A BARBER SHOP_ CAL STEWART EARLY COMEDY RECORD",
+      "duration_seconds": 204.69551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk2MzYyXzVHb096?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "UNCLE JOSH AT A CHINESE LAUNDRY_ CAL STEWART OLD TIME COMEDY RECORD.mp3",
+      "title": "UNCLE JOSH AT A CHINESE LAUNDRY_ CAL STEWART OLD TIME COMEDY RECORD",
+      "duration_seconds": 180.68898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk2NjI3Xzdobk9s?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "UNCLE JOSH COMMENTS ON THE SPANISH QUESTION_ CAL STEWART 1998 RECORDING.mp3",
+      "title": "UNCLE JOSH COMMENTS ON THE SPANISH QUESTION_ CAL STEWART 1998 RECORDING",
+      "duration_seconds": 223.268571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk2ODkwX3pqWWlD?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "UNCLE JOSH ON BYCYCLE_ CAL STEWART COMEDY RECORD.mp3",
+      "title": "UNCLE JOSH ON BYCYCLE_ CAL STEWART COMEDY RECORD",
+      "duration_seconds": 151.066122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk3MTc5XzVpam9k?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "UNCLE JOSH WEATHERSBY PUNKIN CENTER STORIES - CAL STEWART - EARLY COMEDY RECORDS.mp3",
+      "title": "UNCLE JOSH WEATHERSBY PUNKIN CENTER STORIES - CAL STEWART - EARLY COMEDY RECORDS",
+      "duration_seconds": 8413.100408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3MTk3Mzk2X01SSUg1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/dlsme.jpg",
+    "Artwork/dowlodtbc.jpg",
+    "Artwork/R-13877131-1563118172-8221.jpg",
+    "Artwork/R-18656956-1620578447-4752.jpg",
+    "Artwork/R-18656956-1620578447-7140.jpg",
+    "Artwork/R-36955836-1775161916-1069.jpg",
+    "Artwork/R-36955836-1775161916-8124.jpg"
+  ]
+}

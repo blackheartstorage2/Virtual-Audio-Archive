@@ -1,0 +1,136 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1979] Up In Smoke",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2421.656,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - The Finkelstein Shit Kid.mp3",
+      "title": "Mr. Stoner / The Finkelstein Shit Kid",
+      "duration_seconds": 14.001633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjM1X0MzbFlv?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Up In Smoke.mp3",
+      "title": "Cheech & Chong / Up In Smoke",
+      "duration_seconds": 145.737143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjQwX1ZHQ0p5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Low Rider.mp3",
+      "title": "War / Low Rider",
+      "duration_seconds": 192.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjQyX0RuZmht?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - 1st Gear 2nd Gear.mp3",
+      "title": "Pedro & Man / 1st Gear, 2nd Gear",
+      "duration_seconds": 440.633469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjM3X095Z3hP?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Framed.mp3",
+      "title": "Cheech & Chong / Framed",
+      "duration_seconds": 161.17551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjQ2X0ZLS3c3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 -Searchin'.mp3",
+      "title": "Search Boys / Searchin'",
+      "duration_seconds": 163.813878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjQ5X05qeWdX?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - The Ajax Lady.mp3",
+      "title": "Man And The Ajax Lady / The Ajax Lady",
+      "duration_seconds": 53.420408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjUwX2VJcm9O?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Strawberry's.mp3",
+      "title": "Yesca / Strawberry's",
+      "duration_seconds": 205.244082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjUxX0hlUktl?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Here come The Mounties To The Rescue.mp3",
+      "title": "Yesca  / Here Come The Mounties To The Rescue Ye",
+      "duration_seconds": 177.893878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjUyX2JsN0pn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Sometimes When You Gotta Go You Can't.mp3",
+      "title": "Pedro & Sgt. Stedenko / Sometimes When You Gotta Go, You Can't",
+      "duration_seconds": 63.686531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjU0X2xUdXJu?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Lost Due To Incompetence(Theme For A Big Green Van).mp3",
+      "title": "Yesca / Lost Due To Incompetence (Theme For A Big Green Van)",
+      "duration_seconds": 224.287347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjU2X2p2Q203?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Lard Ass.mp3",
+      "title": "Pedro & Sgt. Stedenko / Lard Ass",
+      "duration_seconds": 88.450612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjU1X203QXNS?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Rock Fight.mp3",
+      "title": "Cheech & Chong / Rock Fight",
+      "duration_seconds": 185.260408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjU4X3NRQ3JZ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 -I Didn't Know Your Name Was Alex.mp3",
+      "title": "Man, Jade East, Pedro / I Didn't Know Your Name Was Alex",
+      "duration_seconds": 92.943673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjU3X2pOY1g5?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 -Earache My Eye.mp3",
+      "title": "Alice Bowie  / Earache My Eye",
+      "duration_seconds": 157.178776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjYwX0dXV3JC?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 -Up In Smoke (Reprise).mp3",
+      "title": "Cheech & Chong  / Up In Smoke (Reprise)",
+      "duration_seconds": 55.928163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjYxX2pycUR2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/R-2412936-1525704109-1134.jpg",
+    "Artwork/R-2412936-1525704525-8790.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Peter Cook",
+  "title": "The Misty Mr Wisty",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3227.037,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Peter Cook Presents The Misty Mr. Wisty [pnunBaJLzIg].mp3",
+      "title": "Peter Cook Presents The Misty Mr. Wisty [pnunBaJLzIg]",
+      "duration_seconds": 3227.036735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjM0X01ZeGJs?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

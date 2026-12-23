@@ -1,0 +1,109 @@
+{
+  "category": "Comedy",
+  "artist": "Ben Elton",
+  "title": "Ben Elton - Motormouth",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4277.577,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Audience Participation.mp3",
+      "title": ". Audience Participation",
+      "duration_seconds": 140.90449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQyX0V1cGFT?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Above All It's A Rover.mp3",
+      "title": ". Above All It's A Rover",
+      "duration_seconds": 148.48,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQ1X25NZnVZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Norman Tebbitt Layer-3.mp3",
+      "title": ". Norman Tebbitt Layer-3",
+      "duration_seconds": 333.244082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQ0X3ZMVWZx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Farties.mp3",
+      "title": ". Farties",
+      "duration_seconds": 872.777143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQzX2pkN1c0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Ads.mp3",
+      "title": ". Ads",
+      "duration_seconds": 286.328163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQ2XzRLZ3FI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Pubic Hairs Layer-3.mp3",
+      "title": ". Pubic Hairs Layer-3",
+      "duration_seconds": 339.173878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQ3X0FsbXIw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Crap Things.mp3",
+      "title": ". Crap Things",
+      "duration_seconds": 99.186939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQ4X1hmbnVs?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Adverts Layer-3.mp3",
+      "title": ". Adverts Layer-3",
+      "duration_seconds": 689.240816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjQ5X0wyYlJT?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Nobs On The Beach.mp3",
+      "title": ". Nobs On The Beach",
+      "duration_seconds": 371.931429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjUwX1pJRkVj?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Nobs On The Beach - Part 2.mp3",
+      "title": ". Nobs On The Beach - Part 2",
+      "duration_seconds": 114.912653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjUxX2VQOFdD?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. Opinions Layer-3.mp3",
+      "title": ". Opinions Layer-3",
+      "duration_seconds": 116.035918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjUyXzZacURm?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "13. Yappy The Dog.mp3",
+      "title": ". Yappy The Dog",
+      "duration_seconds": 346.644898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjUzX1hzR3Uz?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "14. Fast Food.mp3",
+      "title": ". Fast Food",
+      "duration_seconds": 418.716735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjU0X08zUVdR?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

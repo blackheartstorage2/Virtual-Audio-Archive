@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Doctor People Are Double and Take it Truth or Ignorance it Pays to be Information",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 617.091,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Doctor People Are Double and Take it Truth or Ignorance it Pays to be Information [Um4-SVDzyXE].mp3",
+      "title": "Marx Brothers - Doctor People Are Double and Take it Truth or Ignorance it Pays to be Information [Um4-SVDzyXE]",
+      "duration_seconds": 617.090612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNTI5X3QyVFBE?inline=1"
+    }
+  ],
+  "artwork": []
+}

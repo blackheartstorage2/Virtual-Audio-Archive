@@ -1,0 +1,52 @@
+{
+  "category": "Comedy",
+  "artist": "Rodney Rude",
+  "title": "Rodney Rude A Legend",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1990.165,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Rude.mp3",
+      "title": "Rude",
+      "duration_seconds": 534.595958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwNTgzXzZXRmw2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Quite Rude.mp3",
+      "title": "Quite Rude",
+      "duration_seconds": 474.749417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwNTgwX01BU2tz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Getting Ruder.mp3",
+      "title": "Getting Ruder",
+      "duration_seconds": 243.25225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwNTg0X2tMclRx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Really Rather Rude.mp3",
+      "title": "Really Rather Rude",
+      "duration_seconds": 317.988583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwNTgxX1hxVTRY?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Very Rude.mp3",
+      "title": "Very Rude",
+      "duration_seconds": 340.53225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwNjIxX1hZQjBG?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Far to Rude.mp3",
+      "title": "Far to Rude",
+      "duration_seconds": 79.046542,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwNjM0X2dBRG5D?inline=1"
+    }
+  ],
+  "artwork": []
+}

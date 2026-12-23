@@ -1,0 +1,170 @@
+{
+  "category": "Comedy",
+  "artist": "Bruce McCulloch",
+  "title": "Shame Based Man",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3064.816,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "40 Housewives [zRu3EQtphxU].mp3",
+      "title": "Housewives [zRu3EQtphxU]",
+      "duration_seconds": 156.708571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODUxX1dGZGNu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Acid Radio [9M0V0eGuHH0].mp3",
+      "title": "Acid Radio [9M0V0eGuHH0]",
+      "duration_seconds": 61.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODQ4X1VwbDJL?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Al Miller [txXdQiso9uI].mp3",
+      "title": "Al Miller [txXdQiso9uI]",
+      "duration_seconds": 148.323265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODQ5X2ZvaFh2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Answering Machine [rH8e2YzN3FE].mp3",
+      "title": "Answering Machine [rH8e2YzN3FE]",
+      "duration_seconds": 188.395102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODUwX2pIS1FU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Baby Jesus (Radio) [R0QHwztw_vA].mp3",
+      "title": "Baby Jesus (Radio) [R0QHwztw_vA]",
+      "duration_seconds": 60.16,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODUyXzl6QkZE?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Daddy's on the Drink [DfkYfmxXRSM].mp3",
+      "title": "Daddy's on the Drink [DfkYfmxXRSM]",
+      "duration_seconds": 188.290612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODUzX3NNeTl2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Daves I Know [uOdWcE0votM].mp3",
+      "title": "Daves I Know [uOdWcE0votM]",
+      "duration_seconds": 139.075918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODU0X05qSjVP?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Doors [ZAvYUbtB3ro].mp3",
+      "title": "Doors [ZAvYUbtB3ro]",
+      "duration_seconds": 221.44,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODU1X2xyWmU0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Eraserhead [ufzq3ROuW5M].mp3",
+      "title": "Eraserhead [ufzq3ROuW5M]",
+      "duration_seconds": 189.074286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODU2X0lHWllv?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Grade 8 [fhLAM2Dbazg].mp3",
+      "title": "Grade 8 [fhLAM2Dbazg]",
+      "duration_seconds": 177.841633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODU3X3lzZUI2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "He Said, She Said [10HocYlDywQ].mp3",
+      "title": "He Said, She Said [10HocYlDywQ]",
+      "duration_seconds": 86.073469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODYwX08yMFlC?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Heroin Pig [2Ox1Z675we4].mp3",
+      "title": "Heroin Pig [2Ox1Z675we4]",
+      "duration_seconds": 39.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODYxX3N3a1o2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Lift Me Lord [H2NDQZ5hrkY].mp3",
+      "title": "Lift Me Lord [H2NDQZ5hrkY]",
+      "duration_seconds": 52.68898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODYyX2pkU2lT?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Lift Me Up [egSlRlSTFvk].mp3",
+      "title": "Lift Me Up [egSlRlSTFvk]",
+      "duration_seconds": 213.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODYzX1hHRmJI?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Lonely People [1PeeIn1vM5c].mp3",
+      "title": "Lonely People [1PeeIn1vM5c]",
+      "duration_seconds": 70.948571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODY0X2F3UzNq?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Not Happy [VFUux1kMWgA].mp3",
+      "title": "Not Happy [VFUux1kMWgA]",
+      "duration_seconds": 255.033469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODY1X1djdW0w?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Our Love [z_d7SmxvV3A].mp3",
+      "title": "Our Love [z_d7SmxvV3A]",
+      "duration_seconds": 152.450612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODY2X2RvblBr?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Stalking [84H01hFxmVw].mp3",
+      "title": "Stalking [84H01hFxmVw]",
+      "duration_seconds": 129.750204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODY3XzBHZHJJ?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "That's America [YQAqqGcxDYQ].mp3",
+      "title": "That's America [YQAqqGcxDYQ]",
+      "duration_seconds": 151.118367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODY4X1dUSU5I?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Vigil [Be5wbZLjbUM].mp3",
+      "title": "Vigil [Be5wbZLjbUM]",
+      "duration_seconds": 246.151837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODY5X0swTDNK?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "When You're Fat [n3DQcctEsyY].mp3",
+      "title": "When You're Fat [n3DQcctEsyY]",
+      "duration_seconds": 136.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODcwX0tPc2lI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/R-4597882-1552240820-4065.jpg"
+  ]
+}

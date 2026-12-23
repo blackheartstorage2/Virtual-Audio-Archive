@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1992 - Fools On the Hill",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2952.106,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - Fools On The Hill (entire cd).mp3",
+      "title": "Fools on the Hill",
+      "duration_seconds": 2952.106378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1MjUzXzlRRzB4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

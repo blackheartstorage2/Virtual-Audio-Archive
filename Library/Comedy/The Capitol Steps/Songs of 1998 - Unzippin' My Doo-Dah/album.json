@@ -1,0 +1,207 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1998 - Unzippin' My Doo-Dah",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3431.905,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Unzippin' My Doo-Dah.mp3",
+      "title": "Unzippin' My Doo-Dah",
+      "duration_seconds": 65.3125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzIwX2JmRzZm?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 My Pants Go Down.mp3",
+      "title": "My Pants Go Down",
+      "duration_seconds": 130.8276,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzIyX05valZZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The Bimbo Collection.mp3",
+      "title": "The Bimbo Collection",
+      "duration_seconds": 111.2619,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzIxXzJwTklw?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 You Better Sleep Around.mp3",
+      "title": "You Better Sleep Around",
+      "duration_seconds": 98.409656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzE3X2NaNnJP?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Happy Monica.mp3",
+      "title": "Happy Monica",
+      "duration_seconds": 102.954956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzIzX1Rac1E4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 The Linda Is A Tripp.mp3",
+      "title": "The Linda Is A Tripp",
+      "duration_seconds": 94.9876,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzI0X1ZqNWkx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Castro Convertible.mp3",
+      "title": "Castro Convertible",
+      "duration_seconds": 114.0309,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzI1X0RpV0o4?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Hello Dalai.mp3",
+      "title": "Hello Dalai",
+      "duration_seconds": 149.4007,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzI2XzVJRFdw?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 To Steer On Mir.mp3",
+      "title": "To Steer On Mir",
+      "duration_seconds": 175.3664,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzI3X29Bb3gz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Hava No Deala.mp3",
+      "title": "Hava No Deala",
+      "duration_seconds": 102.0668,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzMwX09EZ0lU?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 When IRS Guys Are Smilin'.mp3",
+      "title": "When IRS Guys Are Smilin'",
+      "duration_seconds": 70.824356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzMxX0pwUkpT?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 How Do You Solve A Problem Like K.mp3",
+      "title": "How Do You Solve A Problem Like Korea?",
+      "duration_seconds": 80.594156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzM0X093ZlVz?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 It's Just The Way You Look Too Ti.mp3",
+      "title": "It's Just The Way You Look Too Tight",
+      "duration_seconds": 134.9027,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzM1XzFYeDRm?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Hold The Phones.mp3",
+      "title": "Hold The Phones",
+      "duration_seconds": 91.9313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzM2XzFoOEFC?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 A Tisket, A Casket.mp3",
+      "title": "A Tisket, A Casket",
+      "duration_seconds": 81.978656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzM3XzA0UWIx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 God Bless The U.F.O..mp3",
+      "title": "God Bless The U.F.O.",
+      "duration_seconds": 124.506,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzM4X245UFZB?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 101 Damnations.mp3",
+      "title": "101 Damnations",
+      "duration_seconds": 171.9705,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzM5XzhpTDBz?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Pardon Me Miss, Is That The Chap.mp3",
+      "title": "Pardon Me Miss, Is That The Chap Who Tried To Chew You?",
+      "duration_seconds": 116.9566,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQwX05GU1Rn?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 The Unabomber Song.mp3",
+      "title": "The Unabomber Song",
+      "duration_seconds": 103.5558,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQxX2s4TnNX?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 I Enjoy Being Al Gore.mp3",
+      "title": "I Enjoy Being Al Gore",
+      "duration_seconds": 90.572956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQyX2lOV3Ex?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 How The Gates Stole Christmas.mp3",
+      "title": "How The Gates Stole Christmas",
+      "duration_seconds": 121.6064,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQzX2RTZFFx?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Golden State Chokers.mp3",
+      "title": "Golden State Chokers",
+      "duration_seconds": 47.1313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQ0X2dwaHZ2?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Texas Steak-Out.mp3",
+      "title": "Texas Steak-Out",
+      "duration_seconds": 88.509256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQ1XzJrYlNt?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 My Swell E-Coli Baby.mp3",
+      "title": "My Swell E-Coli Baby",
+      "duration_seconds": 108.728056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQ2X3luMkpt?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Mama Don't Let Your Babies Grow U.mp3",
+      "title": "Mama Don't Let Your Babies Grow Up Like The Cowboys",
+      "duration_seconds": 109.7468,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQ3X28wTWJJ?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Ol' Man Zipper.mp3",
+      "title": "Ol' Man Zipper",
+      "duration_seconds": 158.700256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQ4XzkwUkdz?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Lirty Dies_ Imbos In The Boffice,.mp3",
+      "title": "Lirty Dies: Imbos In The Boffice, Trinda Lipp, And Marmy Smarv",
+      "duration_seconds": 585.0709,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzQ5XzZGbUJr?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "John Bird",
+  "title": "The Collected Broadcasts Of Idi Amin",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2023.053,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "John Bird The Collected Broadcasts of Idi Amin Full Album [O-V7TBYubGc].mp3",
+      "title": "John Bird The Collected Broadcasts of Idi Amin Full Album [O-V7TBYubGc]",
+      "duration_seconds": 2023.053061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY1MDk5XzNVTUNm?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

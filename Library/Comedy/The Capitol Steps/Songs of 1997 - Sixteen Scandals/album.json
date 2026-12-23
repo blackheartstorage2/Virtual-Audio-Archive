@@ -1,0 +1,180 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1997 - Sixteen Scandals",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3551.169,
+  "tracks": [
+    {
+      "number": 20,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Always a Women's Room Line.mp3",
+      "title": "Always a Women's Room Line",
+      "duration_seconds": 112.717589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njg3X1ZSUll2?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Bomb Iraq.mp3",
+      "title": "Bomb Iraq",
+      "duration_seconds": 90.990544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njg4X1lSNTVt?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Boris Alive!.mp3",
+      "title": "Boris Alive!",
+      "duration_seconds": 148.680333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njg5X2RuamZ5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Don't Cry for Me, Judge Scalia.mp3",
+      "title": "Don't Cry for Me, Judge Scalia",
+      "duration_seconds": 158.592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjkwX2dGS2tS?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Euro Pest.mp3",
+      "title": "Euro Pest",
+      "duration_seconds": 207.080922,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjkxX2VzWlht?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Hill-Liar-Y.mp3",
+      "title": "Hill-Liar-Y",
+      "duration_seconds": 94.5835,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjkyX1NEcUxp?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Hooked On Ebonics.mp3",
+      "title": "Hooked On Ebonics",
+      "duration_seconds": 77.655422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjkzX1lYemxw?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - I Want a Man With a Slow Pulse.mp3",
+      "title": "I Want a Man With a Slow Pulse",
+      "duration_seconds": 122.414422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njk3X1VtbldJ?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - In Drag Net.mp3",
+      "title": "In Drag Net",
+      "duration_seconds": 209.167589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njk4XzNVNTB5?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - It's Not Easy Bein' Mean.mp3",
+      "title": "It's Not Easy Bein' Mean",
+      "duration_seconds": 148.367333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njk5X0xKQTBr?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Lirty Dies  Mick Dorris, Graberdeen, Lathy Kee.mp3",
+      "title": "Lirty Dies: Mick Dorris, Graberdeen, Lathy Kee",
+      "duration_seconds": 503.551044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzAwX21XQ3BP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Loonies of the Right.mp3",
+      "title": "Loonies of the Right",
+      "duration_seconds": 143.046333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzAxX0xIMWxB?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Master Debaters.mp3",
+      "title": "Master Debaters",
+      "duration_seconds": 154.575167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzAyX1M4Z29m?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - My Fungus Valentine.mp3",
+      "title": "My Fungus Valentine",
+      "duration_seconds": 128.022333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzAzX2lidHd2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Right Wing Striking Again.mp3",
+      "title": "Right Wing Striking Again",
+      "duration_seconds": 185.0405,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzA0X0xtdHVM?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Secret Asian Man.mp3",
+      "title": "Secret Asian Man",
+      "duration_seconds": 119.9365,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzA1X2JTb0gw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Send in the Clones.mp3",
+      "title": "Send in the Clones",
+      "duration_seconds": 205.281167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzA2X3RoeGFK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Sheik to Sheik.mp3",
+      "title": "Sheik to Sheik",
+      "duration_seconds": 102.617167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzA4X25DSUdv?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - The Gandhi Man.mp3",
+      "title": "The Gandhi Man",
+      "duration_seconds": 118.142292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzA5X09jamNZ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - The Hallelujah, It's Over, Chorus.mp3",
+      "title": "The Hallelujah, It's Over, Chorus",
+      "duration_seconds": 115.267589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzEwX0tXR0Jp?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - We Like That Old Timer Robert Dole.mp3",
+      "title": "We Like That Old Timer Robert Dole",
+      "duration_seconds": 150.067833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzExX3JXdFhu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - White House Hotel.mp3",
+      "title": "White House Hotel",
+      "duration_seconds": 88.897333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzEyX2ZNRDZF?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Sixteen Scandals - 1997 - Capitol Steps - Who's on First.mp3",
+      "title": "Who's on First?",
+      "duration_seconds": 166.474089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzEzXzR5M01p?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

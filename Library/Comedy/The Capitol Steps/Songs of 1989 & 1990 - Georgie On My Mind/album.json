@@ -1,0 +1,206 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1989 & 1990 - Georgie On My Mind",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2846.057,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Drugs _Czar_ Us.mp3",
+      "title": "Drugs \"Czar\" Us",
+      "duration_seconds": 41.018656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjEyX1B2WTJw?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Under The Goalpost.mp3",
+      "title": "Under The Goalpost",
+      "duration_seconds": 96.5811,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjEzXzFzSzlh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 SuperFranticUnproductiveNothingLe.mp3",
+      "title": "SuperFranticUnproductiveNothingLegislation",
+      "duration_seconds": 142.608856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjE0X05lTEls?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Braneater (Haulin' Oats).mp3",
+      "title": "Braneater (Haulin' Oats)",
+      "duration_seconds": 172.0227,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjE1X0pDS29N?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Night-Mayor On M Street.mp3",
+      "title": "Night-Mayor On M Street",
+      "duration_seconds": 58.9125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjE2XzBVakxE?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 We Need A Little Isthmus.mp3",
+      "title": "We Need A Little Isthmus",
+      "duration_seconds": 96.4766,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjE4X1pLTjlU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Yes, We Have No-Riega.mp3",
+      "title": "Yes, We Have No-Riega",
+      "duration_seconds": 61.368056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjE5X0ZWNkFm?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Talk Like A Dan.mp3",
+      "title": "Talk Like A Dan",
+      "duration_seconds": 154.1811,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjIwX1VXSG9Y?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 The House That HUD Built.mp3",
+      "title": "The House That HUD Built",
+      "duration_seconds": 104.2872,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjIxX0lPMWJ1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Cab Away.mp3",
+      "title": "Cab Away",
+      "duration_seconds": 112.594156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjIyX3RoWGpt?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 What's The Matter With Reds Today.mp3",
+      "title": "What's The Matter With Reds Today?",
+      "duration_seconds": 110.034156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjIzXzFvM1Z5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Snack Tonight.mp3",
+      "title": "Snack Tonight",
+      "duration_seconds": 111.888856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjI1X1JLMmdE?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Federal Excess.mp3",
+      "title": "Federal Excess",
+      "duration_seconds": 55.5427,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjI2X0p6bkxh?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 The Case Of The Frozen Son.mp3",
+      "title": "The Case Of The Frozen Son",
+      "duration_seconds": 124.5321,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjI3XzZIbHVq?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Don't Think Twice, Speaker Wright.mp3",
+      "title": "Don't Think Twice, Speaker Wright",
+      "duration_seconds": 96.659456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjI4XzVwM1Nv?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 The Vatican Flag.mp3",
+      "title": "The Vatican Flag",
+      "duration_seconds": 80.1762,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjI5X3doNzFx?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Sequels.mp3",
+      "title": "Sequels",
+      "duration_seconds": 162.305156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjMwX1JqbGNV?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Prison Buddies.mp3",
+      "title": "Prison Buddies",
+      "duration_seconds": 101.074156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjMxXzRlSGlo?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Oily In The Morning.mp3",
+      "title": "Oily In The Morning",
+      "duration_seconds": 77.0676,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjMyX0V3elF5?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Get Out, We're Dockin' The Boat.mp3",
+      "title": "Get Out, We're Dockin' The Boat",
+      "duration_seconds": 63.719056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjMzX3B0bGhy?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Summit Time.mp3",
+      "title": "Summit Time",
+      "duration_seconds": 88.5354,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjM0X3hwZUlT?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Your Statue Needs A Tu-Tu.mp3",
+      "title": "Your Statue Needs A Tu-Tu",
+      "duration_seconds": 102.1713,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjM1X2NCeFJr?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 On The Sony Side Of The Street.mp3",
+      "title": "On The Sony Side Of The Street",
+      "duration_seconds": 89.580256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjM2X2hTMWNu?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Maxwell's Silver Stammer.mp3",
+      "title": "Maxwell's Silver Stammer",
+      "duration_seconds": 124.297,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjM3X1VMVlBn?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Chewing The Fat.mp3",
+      "title": "Chewing The Fat",
+      "duration_seconds": 125.733756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjM4X05GT0RO?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 You Light Up My Flag.mp3",
+      "title": "You Light Up My Flag",
+      "duration_seconds": 132.812956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjQwX0R3d3Ex?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 I'm So Indicted!.mp3",
+      "title": "I'm So Indicted!",
+      "duration_seconds": 159.8758,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjM5X3ljMVRq?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

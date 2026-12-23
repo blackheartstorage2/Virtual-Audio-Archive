@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Dark Poet",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3896.764,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Human Fellowship.mp3",
+      "title": "Human Fellowship",
+      "duration_seconds": 180.349417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjE4X04ydmZE?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - The Comedy Of Hate.mp3",
+      "title": "The Comedy Of Hate",
+      "duration_seconds": 203.807333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjI0X1NPQ0p0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Settle In For This One.mp3",
+      "title": "Settle In For This One",
+      "duration_seconds": 178.677583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjI3X1NnRG1H?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Willy's Balance.mp3",
+      "title": "Willy's Balance",
+      "duration_seconds": 364.826083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjIyXzkzbzFE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - It's All A Dream.mp3",
+      "title": "It's All A Dream",
+      "duration_seconds": 371.46125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjI5X29kVndm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Little Satan Boy.mp3",
+      "title": "Little Satan Boy",
+      "duration_seconds": 322.19425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjMwX1NHTWRN?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - A Man Of Taste And Decency.mp3",
+      "title": "A Man Of Taste And Decency",
+      "duration_seconds": 298.3445,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjMyX0ZPTjZz?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Mystery In My Trousers.mp3",
+      "title": "Mystery In My Trousers",
+      "duration_seconds": 217.077583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjM1X3ZMaWpj?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Cancer! Cancer!.mp3",
+      "title": "Cancer! Cancer!",
+      "duration_seconds": 284.551833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjM4Xzg3NDRz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Irony of Pure Hatred.mp3",
+      "title": "The Irony of Pure Hatred",
+      "duration_seconds": 366.524083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjQwX2NlNndR?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Gee There Was a Lot of Blood.mp3",
+      "title": "Gee There Was a Lot of Blood",
+      "duration_seconds": 175.30775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjUxX1VDYldU?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - The God Of Comedy.mp3",
+      "title": "The God Of Comedy",
+      "duration_seconds": 316.290583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjQzX2pzYXFT?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - I'm Talking to Myself.mp3",
+      "title": "I'm Talking to Myself",
+      "duration_seconds": 352.1045,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjQ1X0s0TGlH?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - That is Cleverness.mp3",
+      "title": "That is Cleverness",
+      "duration_seconds": 265.247333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NjQ3X2djYXI3?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,96 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Cleetus T Judd - No Relation",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2156.304,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Boomerang (Jesus Coming Back).mp3",
+      "title": "Boomerang (Jesus Coming Back)",
+      "duration_seconds": 185.234286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjg0XzllM1JO?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Indian In-Laws.mp3",
+      "title": "Indian In-Laws",
+      "duration_seconds": 180.140408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjg1X1RvYUU5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "06 - Motel California.mp3",
+      "title": "Motel California",
+      "duration_seconds": 310.622041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjg3X2ZNZWYx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "07 - Please Take The Girl.mp3",
+      "title": "Please Take The Girl",
+      "duration_seconds": 242.02449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjg2X24yRlVk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "10 - Stinkin' Problem.mp3",
+      "title": "Stinkin' Problem",
+      "duration_seconds": 170.24,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzAzX3ZwZEZ5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "81 - Katie Bar The Door.mp3",
+      "title": "Katie Bar The Door",
+      "duration_seconds": 178.964898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjkzX3BrZ01n?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "82 - Swingin'.mp3",
+      "title": "Swingin'",
+      "duration_seconds": 315.820408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjk0X2dpUW9E?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "83 - Refried Beans.mp3",
+      "title": "Refried Beans",
+      "duration_seconds": 155.062857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNjk2X2pqQ1lP?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "84 - We Own The World.mp3",
+      "title": "We Own The World",
+      "duration_seconds": 255.503673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzA4X3BMUU9y?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "85 - Shade Tree Mechanic.mp3",
+      "title": "Shade Tree Mechanic",
+      "duration_seconds": 162.690612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzE1X1pkM2dV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/R-1893400-1463372598-5030.jpg",
+    "Artwork/R-1893400-1463372608-5698.jpg"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "category": "Comedy",
+  "artist": "Andrew Dice Clay",
+  "title": "Andreew Dice Clay - 40 Too Long",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3231.112,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Dice Goes to the Mall.mp3",
+      "title": "Dice Goes to the Mall",
+      "duration_seconds": 215.275102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTE2X3FMYVRh?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Dice Talks to the Salesman.mp3",
+      "title": "Dice Talks to the Salesman",
+      "duration_seconds": 60.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTE4X0xMY2px?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Dice Buys a Suit.mp3",
+      "title": "Dice Buys a Suit",
+      "duration_seconds": 216.581224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTE3X0NielZF?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Dice on Disasters.mp3",
+      "title": "Dice on Disasters",
+      "duration_seconds": 111.438367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTE5XzJmeWtu?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Dice on Nutrition.mp3",
+      "title": "Dice on Nutrition",
+      "duration_seconds": 98.246531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTIyX0ZIMm9Z?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Dice Just Says No Leno.mp3",
+      "title": "Dice Just Says No Leno",
+      "duration_seconds": 108.094694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTIzX1FOdmhq?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Dice on Redheads.mp3",
+      "title": "Dice on Redheads",
+      "duration_seconds": 101.041633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTI2X0JTN1BW?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Dice on Lasting Relationships.mp3",
+      "title": "Dice on Lasting Relationships",
+      "duration_seconds": 174.001633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTI3X2g4OVdJ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Dice the Advocate.mp3",
+      "title": "Dice the Advocate",
+      "duration_seconds": 154.253061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTI4X1JiMXF2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Dice Stops for Gas.mp3",
+      "title": "Dice Stops for Gas",
+      "duration_seconds": 149.394286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTI5X2FFWHRF?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Dice on Reading Material.mp3",
+      "title": "Dice on Reading Material",
+      "duration_seconds": 67.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTMyX21ud3Ex?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Dice on Orgasms.mp3",
+      "title": "Dice on Orgasms",
+      "duration_seconds": 126.406531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTMzXzNjZHNR?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Dice's Checklist.mp3",
+      "title": "Dice's Checklist",
+      "duration_seconds": 101.590204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTM0X3ZFSU1C?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Dice on Redheaded Men.mp3",
+      "title": "Dice on Redheaded Men",
+      "duration_seconds": 42.866939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTM1X25xNnFO?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Dice Knows When to Say When.mp3",
+      "title": "Dice Knows When to Say When",
+      "duration_seconds": 166.713469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTM4X1VLbGVW?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Dice on Complaints.mp3",
+      "title": "Dice on Complaints",
+      "duration_seconds": 85.159184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTM5X2NNNEgx?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Dice and Truckdrivers.mp3",
+      "title": "Dice and Truckdrivers",
+      "duration_seconds": 23.066122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQwX3dyYWhh?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Dice Jerks Off.mp3",
+      "title": "Dice Jerks Off",
+      "duration_seconds": 145.998367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQxX25SZElG?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Dice on Manners.mp3",
+      "title": "Dice on Manners",
+      "duration_seconds": 79.908571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQyX2lMaHVy?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Dice Vs. Pee-Wee.mp3",
+      "title": "Dice Vs. Pee-Wee",
+      "duration_seconds": 30.876735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQzX0xVNXZI?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Dice at the Drive Thru.mp3",
+      "title": "Dice at the Drive Thru",
+      "duration_seconds": 63.712653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQ0XzJ6eW1w?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Dice Gets Creative in Bed.mp3",
+      "title": "Dice Gets Creative in Bed",
+      "duration_seconds": 307.461224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQ1X0JXbUhn?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Dice Learns to Mambo.mp3",
+      "title": "Dice Learns to Mambo",
+      "duration_seconds": 189.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQ2X2VrMmFm?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Dice on Bodybuilders.mp3",
+      "title": "Dice on Bodybuilders",
+      "duration_seconds": 73.691429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQ3X1NYTlJP?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Dice Does It Like Dis.mp3",
+      "title": "Dice Does It Like Dis",
+      "duration_seconds": 60.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQ4X1FuUFEz?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Dice Has Random Thoughts.mp3",
+      "title": "Dice Has Random Thoughts",
+      "duration_seconds": 98.35102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTQ5X0R6S1Fv?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Dice Greeting Cards.mp3",
+      "title": "Dice Greeting Cards",
+      "duration_seconds": 43.546122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTUwX1hBODZx?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 Dice Rewrites History.mp3",
+      "title": "Dice Rewrites History",
+      "duration_seconds": 135.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTUxX212Rjd1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "category": "Comedy",
+  "artist": "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)",
+  "title": "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2271.864,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dirty Work.mp3",
+      "title": "Dirty Work",
+      "duration_seconds": 172.512,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTU5X0l6ZndC?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Exercise With Adrian.mp3",
+      "title": "Exercise With Adrian",
+      "duration_seconds": 231.552,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTYwX1pra0Ey?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Exotic Adrian.mp3",
+      "title": "Exotic Adrian",
+      "duration_seconds": 201.024,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTYyX1A1U0hI?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "King & Queen Of The U.S.A..mp3",
+      "title": "King & Queen Of The U.S.A.",
+      "duration_seconds": 163.104,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTYxXzVVZjBE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Mutilation Mambo.mp3",
+      "title": "Mutilation Mambo",
+      "duration_seconds": 203.04,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTU3XzlBc0Z1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Naughty But Nice.mp3",
+      "title": "Naughty But Nice",
+      "duration_seconds": 189.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTQ2XzBWMzdB?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "On Behalf Of The Lads.mp3",
+      "title": "On Behalf Of The Lads",
+      "duration_seconds": 186.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTYzX3dlMUlp?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Prehistoric Puffter.mp3",
+      "title": "Prehistoric Puffter",
+      "duration_seconds": 225.576,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTQ3X1R5OGU2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Service With A Smile.mp3",
+      "title": "Service With A Smile",
+      "duration_seconds": 207.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTQ4XzdybFVL?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Some Party.mp3",
+      "title": "Some Party",
+      "duration_seconds": 171.216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTU1X2Nwdndn?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "The Grid Iron Boys.mp3",
+      "title": "The Grid Iron Boys",
+      "duration_seconds": 150.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTU2X2xaM1Y4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "The Macho Trucker Song.mp3",
+      "title": "The Macho Trucker Song",
+      "duration_seconds": 171.552,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0ODM5NTQ1X3pQNDJP?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

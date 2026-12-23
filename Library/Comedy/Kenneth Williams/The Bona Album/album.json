@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Kenneth Williams",
+  "title": "The Bona Album",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3735.223,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Bona Album of Julian and Sandy Full album Vinyl Rip [BwrGSS7um24].mp3",
+      "title": "The Bona Album of Julian and Sandy Full album Vinyl Rip [BwrGSS7um24]",
+      "duration_seconds": 3735.222857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY1NDIzX2Nxa3Zw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

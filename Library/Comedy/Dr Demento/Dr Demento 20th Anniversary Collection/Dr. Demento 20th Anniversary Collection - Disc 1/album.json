@@ -1,0 +1,153 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr. Demento 20th Anniversary Collection - Disc 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3356.035,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Delicious!.MP3",
+      "title": "Delicious!",
+      "duration_seconds": 189.704425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTIyX1VyWVQw?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - The Scotsman.MP3",
+      "title": "The Scotsman",
+      "duration_seconds": 147.255425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTE5X1A3SDhm?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Junk Food Junkie.MP3",
+      "title": "Junk Food Junkie",
+      "duration_seconds": 185.524825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTIwX3NzWm9v?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Eat It.MP3",
+      "title": "Eat It",
+      "duration_seconds": 200.8587,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTA5XzBLU0d1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Does Your Chewing Gum Lose Its Flavour (On The Bedpost Overnight).MP3",
+      "title": "Does Your Chewing Gum Lose Its Flavour (On The Bedpost Overnight)",
+      "duration_seconds": 150.050525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTEyX2kwaEcw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Wet Dream.MP3",
+      "title": "Wet Dream",
+      "duration_seconds": 308.927275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTExX3JSYTFj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Hello Muddah, Hello Fadduh! (A Letter From Camp).MP3",
+      "title": "Hello Muddah, Hello Fadduh! (A Letter From Camp)",
+      "duration_seconds": 169.0938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTE0X0l2TmVq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Wappin'.MP3",
+      "title": "Wappin'",
+      "duration_seconds": 182.99095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTIxX2kxalBO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Purple People Eater.MP3",
+      "title": "The Purple People Eater",
+      "duration_seconds": 135.9183,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTIzXzd1RWlr?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Monster Mash.MP3",
+      "title": "Monster Mash",
+      "duration_seconds": 193.570525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTE3X2tuVHU0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Cocktails For Two.MP3",
+      "title": "Cocktails For Two",
+      "duration_seconds": 178.184425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTI2X1N5V3ZQ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Transfusion.MP3",
+      "title": "Transfusion",
+      "duration_seconds": 147.2032,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTI1XzM2QzBN?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Beep Beep.MP3",
+      "title": "Beep Beep",
+      "duration_seconds": 167.134625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTE1X0xrM05I?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - St. George And The Dragonet.MP3",
+      "title": "St. George And The Dragonet",
+      "duration_seconds": 206.866875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTE4X3pEaTgy?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Witch Doctor.MP3",
+      "title": "Witch Doctor",
+      "duration_seconds": 141.56075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTI0X3lYVVhM?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Gitarzan.MP3",
+      "title": "Gitarzan",
+      "duration_seconds": 196.02605,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTEwX3F2Um9J?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Earache My Eye.MP3",
+      "title": "Earache My Eye",
+      "duration_seconds": 322.7983,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTEzX3hTWVlK?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Dead Puppies.MP3",
+      "title": "Dead Puppies",
+      "duration_seconds": 132.36565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTE2X1dhM3Z0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12..jpg"
+  ]
+}

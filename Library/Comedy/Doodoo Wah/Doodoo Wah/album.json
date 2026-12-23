@@ -1,0 +1,88 @@
+{
+  "category": "Comedy",
+  "artist": "Doodoo Wah",
+  "title": "Doodoo Wah",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1785.548,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Since My Baby Turned Gay (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 152.633469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTI3XzU5WVhW?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Homegrown Tomaters.mp3",
+      "title": "Cover",
+      "duration_seconds": 162.168163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTMwX2I5Sld4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Doo Doo Wah - Barf Construction.mp3",
+      "title": "Cover",
+      "duration_seconds": 155.611429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTI5XzRycTZO?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Doncha Bitch at Me.mp3",
+      "title": "Cover",
+      "duration_seconds": 143.15102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTI4X2ZUZXd6?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Odor in the Court.mp3",
+      "title": "Cover",
+      "duration_seconds": 166.008163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTMxX0NET1FY?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. I Quit.mp3",
+      "title": "Cover",
+      "duration_seconds": 107.833469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTMyX2dOWGs2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Birthday Every Day.mp3",
+      "title": "Cover",
+      "duration_seconds": 157.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTMzX2NtY1lM?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Proposition 103.mp3",
+      "title": "Cover",
+      "duration_seconds": 212.114286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTM0X3NRSDZk?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Alimony (Sally Honey, Keeps Me Thinking of You).mp3",
+      "title": "Cover",
+      "duration_seconds": 183.771429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTM1X3NhRjR3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Men-s Crisis Center.mp3",
+      "title": "Cover",
+      "duration_seconds": 183.275102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTM2X2JraHMz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. We-re All Workin- for the Japanese (Live).mp3",
+      "title": "Cover",
+      "duration_seconds": 161.828571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTM3X2sxR05P?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg"
+}

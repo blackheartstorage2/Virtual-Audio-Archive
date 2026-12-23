@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Tony Hancock",
+  "title": "Pieces Of Hancock",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3385.443,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Tony Hancock - Pieces of Hancock Full album [MVcSQYHhU5E].mp3",
+      "title": "Tony Hancock - Pieces of Hancock Full album [MVcSQYHhU5E]",
+      "duration_seconds": 3385.443265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjI1MDM0X002cjE1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

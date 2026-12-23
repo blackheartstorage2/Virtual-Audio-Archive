@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Read Patrick Garland",
+  "title": "Ready By Patrick Garland",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2747.768,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Shelly  Read By Patrick Garland, Gary Watson LP [KFwVYbiyURM].mp3",
+      "title": "Shelly  Read By Patrick Garland, Gary Watson LP [KFwVYbiyURM]",
+      "duration_seconds": 2747.768163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1MDQ5X3VxZnpY?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

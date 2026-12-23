@@ -1,0 +1,36 @@
+{
+  "category": "Comedy",
+  "artist": "The HeeBeeGeeBees",
+  "title": "439 Golden Greats",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2620.029,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The HeeBeeGeeBees - 439 Golden Greats - Never Mind The Originals Here's The HeeBeeGeeBee [xrqy7tLU898].mp3",
+      "title": "The HeeBeeGeeBees - 439 Golden Greats - Never Mind The Originals Here's The HeeBeeGeeBee [xrqy7tLU898]",
+      "duration_seconds": 2620.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1NTI5X001SnlI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/R-2186533-1316640230.jpg"
+  ]
+}

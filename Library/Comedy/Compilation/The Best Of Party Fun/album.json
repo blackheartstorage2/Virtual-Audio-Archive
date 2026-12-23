@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Compilation",
+  "title": "The Best Of Party Fun",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1578.344,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Best Of Party Fun Redd Foxx, Sloppy Daniels, Dave Turner, George Kirby - 1959 Comedy Vinyl Album.mp3",
+      "title": "Cover",
+      "duration_seconds": 1578.34449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc0ODc5X1dXSU5B?inline=1"
+    }
+  ],
+  "artwork": []
+}

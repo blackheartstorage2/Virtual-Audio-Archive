@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Tim Conway & Ernie Ghoulardi Anderson",
+  "title": "Bull",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1884.16,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bull.mp3",
+      "title": "Bull",
+      "duration_seconds": 1884.16,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY4MjU4X0lTS2pK?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

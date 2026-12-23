@@ -1,0 +1,129 @@
+{
+  "category": "Comedy",
+  "artist": "Dick Gregory",
+  "title": "DICK GREGORY -- The Light Side _ The Dark Side",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5540.916,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 46.7885,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQyX25LR1NG?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Black Progress.mp3",
+      "title": "Black Progress",
+      "duration_seconds": 211.25545,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQzXzRuZEpW?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Young Moral dedication.mp3",
+      "title": "Young Moral dedication",
+      "duration_seconds": 313.446475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQxX2JJM2Vk?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 823.774625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQ0X2xoNVo2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Assissinations.mp3",
+      "title": "Assissinations",
+      "duration_seconds": 56.584425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzUwX1NjZ0hn?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Propery Rights_Human Rights.mp3",
+      "title": "Propery Rights/Human Rights",
+      "duration_seconds": 569.681575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQ4X3k0VzlW?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Draft Resisters.mp3",
+      "title": "Draft Resisters",
+      "duration_seconds": 220.137075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQ3XzMyR2hh?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Learing to Live.mp3",
+      "title": "Learing to Live",
+      "duration_seconds": 446.044025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQ2X2pmTXhw?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 White Racist Institutions.mp3",
+      "title": "White Racist Institutions",
+      "duration_seconds": 455.5787,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzQ5X0c2Rnhs?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Black Rioters.mp3",
+      "title": "Black Rioters",
+      "duration_seconds": 398.739125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzUxX2lQZ1c0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 American History.mp3",
+      "title": "American History",
+      "duration_seconds": 219.379525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzUyX3d1SDlK?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Black Attitudes.mp3",
+      "title": "Black Attitudes",
+      "duration_seconds": 1006.5273,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzU1X2wwY1Js?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Black Progress.mp3",
+      "title": "Black Progress",
+      "duration_seconds": 168.91095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzU0X21ZRHhS?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Concerned Honky Law, The.mp3",
+      "title": "Concerned Honky Law, The",
+      "duration_seconds": 318.6187,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzU2X2J1bU9I?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Atmosphere of Trust.mp3",
+      "title": "Atmosphere of Trust",
+      "duration_seconds": 114.6285,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzU3X1hob2Y0?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Presidential Campaign.mp3",
+      "title": "Presidential Campaign",
+      "duration_seconds": 65.7534,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzU4X29pMGxE?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 White Brother.mp3",
+      "title": "White Brother",
+      "duration_seconds": 105.0677,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM3NzU5X3BRTmU4?inline=1"
+    }
+  ],
+  "artwork": []
+}

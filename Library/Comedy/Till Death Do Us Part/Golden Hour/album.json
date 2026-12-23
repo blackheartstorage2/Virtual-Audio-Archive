@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Till Death Do Us Part",
+  "title": "Golden Hour",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3784.15,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Till Death Us Do Part Golden Hour Full album [flzCgIgh3Ic].mp3",
+      "title": "Till Death Us Do Part Golden Hour Full album [flzCgIgh3Ic]",
+      "duration_seconds": 3784.150204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc2MzIwX09rMlJ6?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

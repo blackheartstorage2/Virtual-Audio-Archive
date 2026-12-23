@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Gerard Hoffnung",
+  "title": "At The Oxford Union",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1580.487,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Gerard Hoffnung – Hoffnung At The Oxford Union [D6pddnhKGcA].mp3",
+      "title": "Gerard Hoffnung – Hoffnung At The Oxford Union [D6pddnhKGcA]",
+      "duration_seconds": 1580.486531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMjc4OTg0X0xCMHg4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

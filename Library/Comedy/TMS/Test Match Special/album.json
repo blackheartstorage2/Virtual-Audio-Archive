@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "TMS",
+  "title": "Test Match Special",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 266.24,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Last Shipping Forecast on Test Match Special LW [kwlLzpXoXoY].mp3",
+      "title": "Last Shipping Forecast on Test Match Special LW [kwlLzpXoXoY]",
+      "duration_seconds": 266.24,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc2OTA0X2Q1cVli?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

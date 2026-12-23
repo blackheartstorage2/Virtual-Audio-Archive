@@ -1,0 +1,122 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "The Performance Film",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3261.205,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Thank You Mask Man.mp3",
+      "title": ". Thank You Mask Man",
+      "duration_seconds": 435.487347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDc4X3hQUTZB?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Dirty Lenny.mp3",
+      "title": ". Dirty Lenny",
+      "duration_seconds": 5.982041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDc5X2MzQ3Zy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Eye Of The Beholder.mp3",
+      "title": ". Eye Of The Beholder",
+      "duration_seconds": 49.449796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDg2X3NOanp1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "05. New York Trial.mp3",
+      "title": ". New York Trial",
+      "duration_seconds": 725.577143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDgwX1M0R0Jr?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "06. Tits And Ass.mp3",
+      "title": ". Tits And Ass",
+      "duration_seconds": 158.354286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDgxXzQ0MTJw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "07. Kennedy Assasination.mp3",
+      "title": ". Kennedy Assasination",
+      "duration_seconds": 178.442449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDgyX2h4WHhU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "08. Ruby's Shot.mp3",
+      "title": ". Ruby's Shot",
+      "duration_seconds": 179.461224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDgzXzVPU3Y0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "09. Cheating.mp3",
+      "title": ". Cheating",
+      "duration_seconds": 164.519184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDg1X2h3eW5L?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "10. Pissing In The Sink.mp3",
+      "title": ". Pissing In The Sink",
+      "duration_seconds": 197.590204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDg0X0ZMdmRB?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "11. Flashers.mp3",
+      "title": ". Flashers",
+      "duration_seconds": 67.578776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDg3X1Rzck9w?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "12. The Performance.mp3",
+      "title": ". The Performance",
+      "duration_seconds": 361.586939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDg4X2t5WkM5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "14. Shelly Berman.mp3",
+      "title": ". Shelly Berman",
+      "duration_seconds": 135.836735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDkyX25GUThE?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "15. Crime & Drugs.mp3",
+      "title": ". Crime & Drugs",
+      "duration_seconds": 208.457143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDkxX1dlZjls?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "16. Father Flotski.mp3",
+      "title": ". Father Flotski",
+      "duration_seconds": 342.752653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDg5X3dNeUtJ?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "17. Homosexuals.mp3",
+      "title": ". Homosexuals",
+      "duration_seconds": 50.12898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDkwXzhob215?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/1.jpg",
+    "Artwork/2.jpg",
+    "Artwork/3.jpg"
+  ]
+}

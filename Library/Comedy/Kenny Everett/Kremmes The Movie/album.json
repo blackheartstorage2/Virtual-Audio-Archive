@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Kenny Everett",
+  "title": "Kremmes The Movie",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2027.729,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Kenny Everett - Kremmen The Movie Full LP Audio only [Aop-WRXxsNw].mp3",
+      "title": "Kenny Everett - Kremmen The Movie Full LP Audio only [Aop-WRXxsNw]",
+      "duration_seconds": 2027.72898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY4MDg4X0g3d2dV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

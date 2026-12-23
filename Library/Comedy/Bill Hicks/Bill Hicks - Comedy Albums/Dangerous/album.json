@@ -1,0 +1,80 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Dangerous",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3273.273,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Modern Bummer.mp3",
+      "title": "Modern Bummer",
+      "duration_seconds": 393.952653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzA4X3lqRmlL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Smoking.mp3",
+      "title": "Smoking",
+      "duration_seconds": 330.213878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzA5X0h1N0NY?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The War on Drugs.mp3",
+      "title": "The War on Drugs",
+      "duration_seconds": 554.44898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzEwX1JuVGVY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 I Love My Job.mp3",
+      "title": "I Love My Job",
+      "duration_seconds": 93.988571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzExX0JJczFN?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Please Do Not Disturb.mp3",
+      "title": "Please Do Not Disturb",
+      "duration_seconds": 422.452245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzEyX082ckpU?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Flying Saucer Tour.mp3",
+      "title": "Flying Saucer Tour",
+      "duration_seconds": 201.822041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzEzX1pQNmFM?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 We Live in a World....mp3",
+      "title": "We Live in a World...",
+      "duration_seconds": 651.180408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzE0X1ZsaU9G?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Burning Issues.mp3",
+      "title": "Burning Issues",
+      "duration_seconds": 240.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzE1X1lOYVFR?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 My Parents.mp3",
+      "title": "My Parents",
+      "duration_seconds": 326.60898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzE2X0VmcmlL?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. The Vision.mp3",
+      "title": "The Vision",
+      "duration_seconds": 58.331429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NzE3X3lubUdl?inline=1"
+    }
+  ],
+  "artwork": []
+}

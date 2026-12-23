@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Jasper Carrott",
+  "title": "The Stun Carrott Tells All",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2472.202,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jasper Carrott - The Stun (Carrott Tells All) [hJhMEMySXRk].mp3",
+      "title": "Jasper Carrott - The Stun (Carrott Tells All) [hJhMEMySXRk]",
+      "duration_seconds": 2472.202449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0OTA5XzZxNXU5?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/disc.png"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "category": "Comedy",
+  "artist": "Radio Free Vestibule",
+  "title": "Sketches Songs and Shoes",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2436.415,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The Grunge Song Layer-3.mp3",
+      "title": ". The Grunge Song Layer-3",
+      "duration_seconds": 104.777143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njg5X0hEU2FC?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. I Don't Want To Go To Toronto.mp3",
+      "title": ". I Don't Want To Go To Toronto",
+      "duration_seconds": 123.820408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjkwX2VYVHFD?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "04. Exclusive Interview With Mr Dressup Layer-3.mp3",
+      "title": ". Exclusive Interview With Mr Dressup Layer-3",
+      "duration_seconds": 158.693878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjkxX09wWWpm?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "05. You're A Hamburger Layer-3.mp3",
+      "title": ". You're A Hamburger Layer-3",
+      "duration_seconds": 116.976327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjkyX0R3dWJw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "06. Something's Wrong With Gilligan's Island Layer-3.mp3",
+      "title": ". Something's Wrong With Gilligan's Island Layer-3",
+      "duration_seconds": 178.259592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjkzX1BYMGZI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "07. The Ballad Of Marshal McLuhan Layer-3.mp3",
+      "title": ". The Ballad Of Marshal McLuhan Layer-3",
+      "duration_seconds": 148.793469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njk0XzFWcGFt?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "08. Christmas On Acid Layer-3.mp3",
+      "title": ". Christmas On Acid Layer-3",
+      "duration_seconds": 0.10449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njk1X0g4TU1D?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "09. Hits Of The Future Layer-3.mp3",
+      "title": ". Hits Of The Future Layer-3",
+      "duration_seconds": 56.476735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njk2X3NHQXBL?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "10. A.A. On A Field Trip Layer-3.mp3",
+      "title": ". A.A. On A Field Trip Layer-3",
+      "duration_seconds": 20.976327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njk3X3RWVGxj?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "11. Laurence Olivier For Diet Coke Layer-3.mp3",
+      "title": ". Laurence Olivier For Diet Coke Layer-3",
+      "duration_seconds": 72.097959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njk4X3drd3Jt?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "12. The Sound Store Layer-3.mp3",
+      "title": ". The Sound Store Layer-3",
+      "duration_seconds": 27.637551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njk5X29TZHR6?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "14. Beethoven Backing Up His Truck Layer-3.mp3",
+      "title": ". Beethoven Backing Up His Truck Layer-3",
+      "duration_seconds": 27.245714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzAwX2prNkVQ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "15. Atonal Music Layer-3.mp3",
+      "title": ". Atonal Music Layer-3",
+      "duration_seconds": 82.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzAxX1VkcDJr?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "16. Fortune Teller Layer-3.mp3",
+      "title": ". Fortune Teller Layer-3",
+      "duration_seconds": 105.560816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzAyX0xKTzB1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "17. Zalgon 26 McGee Layer-3.mp3",
+      "title": ". Zalgon 26 McGee Layer-3",
+      "duration_seconds": 104.150204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzAzX3RTUTFH?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "18. How Many Times Has This Happened To You Layer-3.mp3",
+      "title": ". How Many Times Has This Happened To You Layer-3",
+      "duration_seconds": 54.909388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzA0X2ExWXkw?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "19. Kevin And God Layer-3.mp3",
+      "title": ". Kevin And God Layer-3",
+      "duration_seconds": 327.079184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzA1X2JZRVdh?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "20. The Sound Of... Layer-3.mp3",
+      "title": ". The Sound Of... Layer-3",
+      "duration_seconds": 14.863673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzA2XzA4YlI0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "21. Bulbous Bouffant Layer-3.mp3",
+      "title": ". Bulbous Bouffant Layer-3",
+      "duration_seconds": 254.61551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzA3X2dPWDFX?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "22. Phillipa And Denina Layer-3.mp3",
+      "title": ". Phillipa And Denina Layer-3",
+      "duration_seconds": 113.606531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzA4X0xFTXFV?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "23. The Car Alarm Layer-3.mp3",
+      "title": ". The Car Alarm Layer-3",
+      "duration_seconds": 108.146939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzA5X1V2VlRo?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "24. Looking For A Job In Quebec Layer-3.mp3",
+      "title": ". Looking For A Job In Quebec Layer-3",
+      "duration_seconds": 234.840816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NzEwX1VDYTU2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

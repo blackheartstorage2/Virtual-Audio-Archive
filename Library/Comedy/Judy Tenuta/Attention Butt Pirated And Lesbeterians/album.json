@@ -1,0 +1,33 @@
+{
+  "category": "Comedy",
+  "artist": "Judy Tenuta",
+  "title": "Attention Butt Pirated And Lesbeterians",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3108.31,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Attention Butt Pirates and Lesbetarians.mp3",
+      "title": "Attention Butt Pirates and Lesbetarians",
+      "duration_seconds": 2889.195102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTY2XzZ6SFlZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 I Like Boys.mp3",
+      "title": "I Like Boys",
+      "duration_seconds": 219.115102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTY3XzFiaGVk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

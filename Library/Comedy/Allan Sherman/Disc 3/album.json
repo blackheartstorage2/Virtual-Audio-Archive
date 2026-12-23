@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 3",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3341.949,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 01 - Hello Muddah, Hello Faddah! (A Letter From Camp).mp3",
+      "title": "Hello Muddah, Hello Faddah! (A Letter From Camp)",
+      "duration_seconds": 174.733061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjA5XzQ5WWdq?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 02 - One Hippopotami.mp3",
+      "title": "One Hippopotami",
+      "duration_seconds": 215.170612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjExX2pvblp5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 03 - Ratt Fink.mp3",
+      "title": "Ratt Fink",
+      "duration_seconds": 144.065306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjEyXzVtQUlq?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 04 - You're Getting To Be A Rabbit With Me.mp3",
+      "title": "You're Getting To Be A Rabbit With Me",
+      "duration_seconds": 113.423673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjEwX1ZIeVE5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 05 - Eight Foot Two, Solid Blue.mp3",
+      "title": "Eight Foot Two, Solid Blue",
+      "duration_seconds": 144.64,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjE0XzN4bkxP?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 06 - Hail To Thee, Fat Person.mp3",
+      "title": "Hail To Thee, Fat Person",
+      "duration_seconds": 104.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjE1Xzl4N1Y1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 07 - Sue Me [with Debbie Reynolds].mp3",
+      "title": "Sue Me [with Debbie Reynolds]",
+      "duration_seconds": 153.077551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjE2X0dLSFR6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 08 - The Twelve Gifts Of Christmas [Unedited Single Version].mp3",
+      "title": "The Twelve Gifts Of Christmas [Unedited Single Version]",
+      "duration_seconds": 207.542857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjE3X0MxQXFT?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 09 - Skin.mp3",
+      "title": "Skin",
+      "duration_seconds": 150.360816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjE4XzFnSjlh?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 10 - Lotsa Luck.mp3",
+      "title": "Lotsa Luck",
+      "duration_seconds": 178.912653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjE5XzZyY0hH?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 11 - Green Stamps.mp3",
+      "title": "Green Stamps",
+      "duration_seconds": 162.66449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjIwX21HU0VI?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 12 - Holiday For States.mp3",
+      "title": "Holiday For States",
+      "duration_seconds": 96.20898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjIxX2FBbWRD?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 13 - You Need An Analyst.mp3",
+      "title": "You Need An Analyst",
+      "duration_seconds": 203.859592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjIyX0pmRm5B?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 14 - The Drop-Outs March.mp3",
+      "title": "The Drop-Outs March",
+      "duration_seconds": 168.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjIzX294U2hN?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 15 - I Can't Dance [with Debbie Bush].mp3",
+      "title": "I Can't Dance [with Debbie Bush]",
+      "duration_seconds": 149.733878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjI0X1o1UnVi?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 16 - Night And Day (with punctuation marks).mp3",
+      "title": "Night And Day (with punctuation marks)",
+      "duration_seconds": 201.795918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjI1X2VIWVRs?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 17 - Little Butterball.mp3",
+      "title": "Little Butterball",
+      "duration_seconds": 113.084082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjI2XzB4U0Nr?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 18 - Good Advice.mp3",
+      "title": "Good Advice",
+      "duration_seconds": 516.075102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjI3X0p6UU9x?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Allan Sherman - My Son The Box (Disc 3) - 19 - My Son, The Vampire [single].mp3",
+      "title": "My Son, The Vampire [single]",
+      "duration_seconds": 143.934694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjI4X1BHY2pS?inline=1"
+    }
+  ],
+  "artwork": []
+}

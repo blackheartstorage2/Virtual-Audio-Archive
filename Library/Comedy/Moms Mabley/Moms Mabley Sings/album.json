@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "Moms Mabley Sings",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2416.431,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley - Moms Mabley Sings - Full Vinly LP.mp3",
+      "title": "Cover",
+      "duration_seconds": 2416.43102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDI1X1lwdk5G?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/images.jpg"
+  ]
+}

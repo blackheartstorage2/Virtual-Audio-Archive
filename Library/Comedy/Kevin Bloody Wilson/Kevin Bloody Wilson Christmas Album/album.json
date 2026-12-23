@@ -1,0 +1,103 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin Bloody Wilson Christmas Album",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2514.812,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kevin Bloody Wilson - Hey Santa Claus.mp3",
+      "title": "Hey Santa Claus",
+      "duration_seconds": 164.6055,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjU3X0owanVl?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kevin Bloody Wilson - Kristmas Without Snow.mp3",
+      "title": "Kristmas Without Snow",
+      "duration_seconds": 231.4208,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjU2XzNCMlBC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kevin Bloody Wilson - He Only Comes Once A Year.mp3",
+      "title": "He Only Comes Once A Year",
+      "duration_seconds": 169.928556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjU1XzRndTNM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kevin Bloody Wilson - Ho Ho Fucking Ho.mp3",
+      "title": "Ho Ho Fucking Ho",
+      "duration_seconds": 156.053756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjU0X2kxTnls?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kevin Bloody Wilson - Santa's F@ckin' Roadies.mp3",
+      "title": "Santa's F@ckin' Roadies",
+      "duration_seconds": 252.788956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjYwX3F6M01s?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kevin Bloody Wilson - Kristmas On The Piss.mp3",
+      "title": "Kristmas On The Piss",
+      "duration_seconds": 230.689356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjYxX3VRTXR6?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kevin Bloody Wilson - Tattoo Of Santa.mp3",
+      "title": "Tattoo Of Santa",
+      "duration_seconds": 221.2495,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjYyX2E5VkVh?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kevin Bloody Wilson - Roo Dog.mp3",
+      "title": "Roo Dog",
+      "duration_seconds": 135.473056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjYzX0VMZlk2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kevin Bloody Wilson - Santa's Stoned At Christmas.mp3",
+      "title": "Santa's Stoned At Christmas",
+      "duration_seconds": 256.086313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjY1X0F6RWpM?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kevin Bloody Wilson - Grandad's Finger.mp3",
+      "title": "Grandad's Finger",
+      "duration_seconds": 164.2698,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjY2X1h2azgx?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kevin Bloody Wilson - Amazin' Grass.mp3",
+      "title": "Amazin' Grass",
+      "duration_seconds": 338.6855,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjY5X0dLaWFh?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Kevin Bloody Wilson - What About Poor Old Santa Clau.mp3",
+      "title": "What About Poor Old Santa Claus",
+      "duration_seconds": 193.560625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjY4XzdZVGF4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/R-9434595-1708673836-2783.jpg"
+  ]
+}

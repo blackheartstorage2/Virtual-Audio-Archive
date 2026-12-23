@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Sly Sex ( 1960 )",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1906.103,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Redd Foxx (Sly Sex) - Side 1.mp3",
+      "title": "picture",
+      "duration_seconds": 938.553469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzc5XzFQUDJj?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Redd Foxx (Sly Sex) - Side 2.mp3",
+      "title": "picture",
+      "duration_seconds": 967.549388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzc4X01kY081?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg"
+}

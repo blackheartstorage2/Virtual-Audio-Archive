@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Barron Knights",
+  "title": "Live In Trouble",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1915.611,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Barron Knights - Live in Trouble [LKzamO4Tr7Y].mp3",
+      "title": "The Barron Knights - Live in Trouble [LKzamO4Tr7Y]",
+      "duration_seconds": 1915.611429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1Mzk0XzdYY0JW?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

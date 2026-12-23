@@ -1,0 +1,131 @@
+{
+  "category": "Comedy",
+  "artist": "James Gregory",
+  "title": "It Could Be A Law I DOn't Know",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1975.98,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Lawn Mower Repair & Income Tax Service.mp3",
+      "title": "Lawn Mower Repair & Income Tax Service",
+      "duration_seconds": 73.691429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTA2X216a0w0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Shaving Cream.mp3",
+      "title": "Shaving Cream",
+      "duration_seconds": 39.418776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTA4X3NPMmpE?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Midgets.mp3",
+      "title": "Midgets",
+      "duration_seconds": 115.356735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTA5XzZqTnF5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Fear of Flying.mp3",
+      "title": "Fear of Flying",
+      "duration_seconds": 565.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTA3X2luUEF6?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Funeral Home Gossip.mp3",
+      "title": "Funeral Home Gossip",
+      "duration_seconds": 184.999184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTEwX0xqYUZh?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Flotation Seats.mp3",
+      "title": "Flotation Seats",
+      "duration_seconds": 62.82449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTExX0lnUzJp?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 UFO's.mp3",
+      "title": "UFO's",
+      "duration_seconds": 103.549388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTEyX3ZtOU1J?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Dashboard Compass.mp3",
+      "title": "Dashboard Compass",
+      "duration_seconds": 70.347755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTEzXzQ3ZGpu?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Pecan Logs & Pancakes.mp3",
+      "title": "Pecan Logs & Pancakes",
+      "duration_seconds": 128.444082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTE0X3dXT2Jh?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Funny Signs.mp3",
+      "title": "Funny Signs",
+      "duration_seconds": 48.378776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTE1X2pmZW5Z?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Lotteries.mp3",
+      "title": "Lotteries",
+      "duration_seconds": 124.786939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTE2X2t0OFZh?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Middle East Position.mp3",
+      "title": "Middle East Position",
+      "duration_seconds": 32.862041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTE3X09OWWRk?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Stupid Relatives.mp3",
+      "title": "Stupid Relatives",
+      "duration_seconds": 193.044898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTE4X2lYSTBG?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Laxatives.mp3",
+      "title": "Laxatives",
+      "duration_seconds": 52.27102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTE5X2JKOEwz?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 How to Amuse Yourself.mp3",
+      "title": "How to Amuse Yourself",
+      "duration_seconds": 68.545306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTIwX2hWcnU3?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Hemorrhoid Medicine.mp3",
+      "title": "Hemorrhoid Medicine",
+      "duration_seconds": 112.248163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTIxX3Nvc3Zk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

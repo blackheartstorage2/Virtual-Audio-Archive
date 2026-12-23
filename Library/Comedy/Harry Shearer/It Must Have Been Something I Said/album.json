@@ -1,0 +1,114 @@
+{
+  "category": "Comedy",
+  "artist": "Harry Shearer",
+  "title": "It Must Have Been Something I Said",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4654.446,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Cops With Attitude.mp3",
+      "title": "Cops With Attitude",
+      "duration_seconds": 221.596735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzg3X1R4MXl0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Bad Day at Black Rock.mp3",
+      "title": "Bad Day at Black Rock",
+      "duration_seconds": 446.693878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzg5X3dadE9R?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Your Brain on Drugs.mp3",
+      "title": "Your Brain on Drugs",
+      "duration_seconds": 61.204898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MzkwX21rOWow?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Ice Tennis.mp3",
+      "title": "Ice Tennis",
+      "duration_seconds": 369.658776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MzkxX041Nmxn?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Expose Yourself.mp3",
+      "title": "Expose Yourself",
+      "duration_seconds": 204.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MzkyX0lpWUpr?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 George Bush and Dr. Visquick.mp3",
+      "title": "George Bush and Dr. Visquick",
+      "duration_seconds": 352.365714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MzkzX1dxR1NQ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Dick Clark's Welcome Home Desert Storm Troops All-Star Party.mp3",
+      "title": "Dick Clark's Welcome Home Desert Storm Troops All-Star Party",
+      "duration_seconds": 523.232653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzk0X0gwaHhB?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Ladies of the Morning.mp3",
+      "title": "Ladies of the Morning",
+      "duration_seconds": 317.309388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzk1X1NPMFVQ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Hellcats of the White House.mp3",
+      "title": "Hellcats of the White House",
+      "duration_seconds": 420.963265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzk2X2VwUzU5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Ultra Serb.mp3",
+      "title": "Ultra Serb",
+      "duration_seconds": 53.315918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzk3XzVGRHZt?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Neo-Nazi Line.mp3",
+      "title": "Neo-Nazi Line",
+      "duration_seconds": 225.697959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzk4X0FWN1py?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 The Last Kuwaiti Woman Held Hostage.mp3",
+      "title": "The Last Kuwaiti Woman Held Hostage",
+      "duration_seconds": 862.981224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzk5XzVBQ2Ix?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Light Sweet Crude.mp3",
+      "title": "Light Sweet Crude",
+      "duration_seconds": 269.244082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDAwX1c4bkl1?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Honey, I Slept With the Kids.mp3",
+      "title": "Honey, I Slept With the Kids",
+      "duration_seconds": 325.433469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDAxX1hMYnNN?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

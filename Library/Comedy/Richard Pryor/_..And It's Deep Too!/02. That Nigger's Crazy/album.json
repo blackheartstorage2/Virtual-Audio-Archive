@@ -1,0 +1,93 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "02. That Nigger's Crazy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2021.381,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. I Hope I'm Funny.mp3",
+      "title": "I Hope I'm Funny",
+      "duration_seconds": 208.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDc4X0tDZHh6?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "02. Nigger With a Seizure.mp3",
+      "title": "Nigger With a Seizure",
+      "duration_seconds": 324.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDgwX2xjVEJj?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Have Your Ass Home by 11_00.mp3",
+      "title": "Have Your Ass Home by 11:00",
+      "duration_seconds": 150.360816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDgyX09SeFV6?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Black & White Life Styles.mp3",
+      "title": "Black & White Life Styles",
+      "duration_seconds": 222.72,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDgzXzNhNkpt?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Exorcist (1).mp3",
+      "title": "Exorcist",
+      "duration_seconds": 115.800816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDg0X1RCamFu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Wino Dealing With Dracula.mp3",
+      "title": "Wino Dealing With Dracula",
+      "duration_seconds": 131.186939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDg1X0Q4dnBx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Flying Saucers.mp3",
+      "title": "Flying Saucers",
+      "duration_seconds": 69.146122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDk0X1VuSVE5?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. The Back Down.mp3",
+      "title": "The Back Down",
+      "duration_seconds": 216.633469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDkyX1RYUDNN?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Black Man _ White Woman.mp3",
+      "title": "Black Man / White Woman",
+      "duration_seconds": 55.196735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDk2XzZubGo0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Niggers vs. the Police.mp3",
+      "title": "Niggers vs. the Police",
+      "duration_seconds": 101.694694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDk3X0ZncDJw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. Wino & Junkie.mp3",
+      "title": "Wino & Junkie",
+      "duration_seconds": 426.083265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDk4X2VQZWpN?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

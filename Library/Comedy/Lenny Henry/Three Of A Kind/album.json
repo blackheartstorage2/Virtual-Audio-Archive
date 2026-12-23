@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Henry",
+  "title": "Three Of A Kind",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3013.851,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Lenny Henry, Tracey Ullman, David Copperfield ‎– Three Of A Kind LP [Otte6t6bBEc].mp3",
+      "title": "Lenny Henry, Tracey Ullman, David Copperfield ‎– Three Of A Kind LP [Otte6t6bBEc]",
+      "duration_seconds": 3013.851429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNDI1X0tHUHFs?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

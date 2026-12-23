@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits (Disc 5)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2608.196,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- Lots Of Cleavage.mp3",
+      "title": "Lots Of Cleavage",
+      "duration_seconds": 73.769796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTUyX21RVk5h?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- Marijuanaville.mp3",
+      "title": "Marijuanaville",
+      "duration_seconds": 240.718367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTU0X1N5QU1L?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- Me And Mrs Claus.mp3",
+      "title": "Me And Mrs. Claus",
+      "duration_seconds": 140.199184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTU1X3hrRzhm?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- Menopause Is Coming To Town.mp3",
+      "title": "Menopause Is Coming To Town",
+      "duration_seconds": 58.044082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTUzXzk3aVJL?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- My Medication.mp3",
+      "title": "My Medication",
+      "duration_seconds": 79.56898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTU2X3pER1VO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- O Come All Ye Greatful Dead-Heads.mp3",
+      "title": "O Come All Ye Greatful Dead-Heads",
+      "duration_seconds": 85.995102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTU3X2J4UDEx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- Oh God! I'm An Ocean Bouy.mp3",
+      "title": "Oh God, I'm An Ocean Bouy",
+      "duration_seconds": 107.572245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTU4X2YzaTJi?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- One Turban, One Scott And One Queer.mp3",
+      "title": "One Turban, One Scott And One Queer",
+      "duration_seconds": 163.813878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTU5X1E2d09X?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- Pick My Nose Again.mp3",
+      "title": "Pick My Nose Again",
+      "duration_seconds": 101.642449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTYwX0RiQnlU?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- Please Don't Shoot Me, Mr. Postman.mp3",
+      "title": "Please Don't Shoot Me, Mr. Postman",
+      "duration_seconds": 85.315918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTYxXzY5RGFZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- Please Don't Wear That Thong.mp3",
+      "title": "Please Don't Wear That Thong",
+      "duration_seconds": 112.666122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTYyX1BPR1Bs?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- PMS.mp3",
+      "title": "PMS",
+      "duration_seconds": 152.999184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTYzX0pHOW9w?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- Police Stopped My Car.mp3",
+      "title": "Police Stop My Car",
+      "duration_seconds": 118.93551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTY0X2gxR0hQ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- Rare Funny Star Trek Parody.mp3",
+      "title": "Rare Funny Star Trek Parody",
+      "duration_seconds": 296.097959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTY1X3N3QTNN?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- Rock n' Roll, Scooby Doo.mp3",
+      "title": "Rock N Roll, Scooby Doo",
+      "duration_seconds": 111.882449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTY2X1lweERw?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- Rusty Chevrolet.mp3",
+      "title": "Rusty Chevrolet",
+      "duration_seconds": 158.145306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTY3X0N1RzJN?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- Santa's Whore Is Coming To Town.mp3",
+      "title": "Santa's Whore Is Coming To Town",
+      "duration_seconds": 70.164898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTY4X0ZMSGph?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- Schools's Out Of Ammo.mp3",
+      "title": "School's Out Of Ammo",
+      "duration_seconds": 139.572245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTY5X3R3Yk0y?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- Sea Lion Eats Tonight.mp3",
+      "title": "Sea Lion Eats Tonight",
+      "duration_seconds": 167.314286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTcwXzkzMGVG?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Bob Rivers- Space Station Oddity.mp3",
+      "title": "Space Station Oddity",
+      "duration_seconds": 143.777959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTcxXzNpMkVT?inline=1"
+    }
+  ],
+  "artwork": []
+}

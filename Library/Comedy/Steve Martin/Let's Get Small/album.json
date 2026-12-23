@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Steve Martin",
+  "title": "Let's Get Small",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2289.763,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Ramblin Man ⧸ Theme from Ramblin' Man.mp3",
+      "title": ". Ramblin Man ⧸ Theme from Ramblin' Man",
+      "duration_seconds": 134.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjMyX2ZGOUpC?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Vegas .mp3",
+      "title": ". Vegas ",
+      "duration_seconds": 229.172245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjM4X3loZTNH?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Let's Get Small [WPgurvq6MIU].mp3",
+      "title": ". Let's Get Small [WPgurvq6MIU]",
+      "duration_seconds": 936.306939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjI2X2VhUkk0?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Smoking [lkj3V-FW6Yw].mp3",
+      "title": ". Smoking [lkj3V-FW6Yw]",
+      "duration_seconds": 131.082449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjM1X3pTTmxF?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. One Way to Leave Your Lover [0rff-oKQPvA].mp3",
+      "title": ". One Way to Leave Your Lover [0rff-oKQPvA]",
+      "duration_seconds": 93.831837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjMxX0lHbGhs?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Mad at My Mother [YGzfdTsCnZ0].mp3",
+      "title": ". Mad at My Mother [YGzfdTsCnZ0]",
+      "duration_seconds": 54.857143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjI4X3ZEQ0xv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Excuse Me [m1cNw2ti964].mp3",
+      "title": ". Excuse Me [m1cNw2ti964]",
+      "duration_seconds": 182.909388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjE3X2VoUHhQ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Grandmother's Song [BXIaOiRSMFw].mp3",
+      "title": ". Grandmother's Song [BXIaOiRSMFw]",
+      "duration_seconds": 215.902041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjE4X09DNFYz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Funny Comedy Gags [3GHMk3HfRrU].mp3",
+      "title": ". Funny Comedy Gags [3GHMk3HfRrU]",
+      "duration_seconds": 186.644898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjE2X0h2Y3Uw?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Closing [a-FDvLixYak].mp3",
+      "title": ". Closing [a-FDvLixYak]",
+      "duration_seconds": 124.238367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjE1XzRtYlpH?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/R-685370-1427815293-2978.jpg"
+  ]
+}

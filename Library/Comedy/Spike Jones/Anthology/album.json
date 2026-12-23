@@ -1,0 +1,396 @@
+{
+  "category": "Comedy",
+  "artist": "Spike Jones",
+  "title": "Anthology",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 7468.559,
+  "tracks": [
+    {
+      "number": 3,
+      "filename": "1-03 The Sheik of Araby.mp3",
+      "title": "The Sheik of Araby",
+      "duration_seconds": 149.812245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzYwX3Q5N01N?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "1-04 Hotcha Cornia (Black Eyes).mp3",
+      "title": "Hotcha Cornia (Black Eyes)",
+      "duration_seconds": 149.342041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzYxX1JHUEc5?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "1-06 Leave the Dishes in the Sink, Ma.mp3",
+      "title": "Leave the Dishes in the Sink, Ma",
+      "duration_seconds": 171.676735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzYyX1F4WHds?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "1-07 Holiday for Strings.mp3",
+      "title": "Holiday for Strings",
+      "duration_seconds": 190.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzYzX0N6dk5I?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "1-07 Larry Verne - Mr Custer.mp3",
+      "title": "Mr Custer",
+      "duration_seconds": 184.163265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzY0XzUxVk9a?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "1-09 That Old Black Magic.mp3",
+      "title": "That Old Black Magic",
+      "duration_seconds": 150.648163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzY1X0wzMkFn?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 11,
+      "filename": "1-11 Liebestraum.mp3",
+      "title": "Liebestraum",
+      "duration_seconds": 197.172245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzY2XzhUV0xw?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 12,
+      "filename": "1-12 The Glow-Worm.mp3",
+      "title": "The Glow-Worm",
+      "duration_seconds": 191.503673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzY3XzFxZzB0?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 13,
+      "filename": "1-13 Hawaiian War Chant (Ta-Hu-Wa-Hu-Wai).mp3",
+      "title": "Hawaiian War Chant (Ta-Hu-Wa-Hu-Wai)",
+      "duration_seconds": 166.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzY4X1ZkNlBr?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 13,
+      "filename": "1-13 Spike Milligan - The Sewers of the Strand.mp3",
+      "title": "The Sewers of the Strand",
+      "duration_seconds": 176.875102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzY5X0xNelJ6?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 14,
+      "filename": "1-14 Laura.mp3",
+      "title": "Laura",
+      "duration_seconds": 180.323265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzcxX2tWT0pw?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 15,
+      "filename": "1-15 Jones Polka.mp3",
+      "title": "Jones Polka",
+      "duration_seconds": 161.593469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzcyXzhscTZV?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 18,
+      "filename": "1-18 My Old Flame.mp3",
+      "title": "My Old Flame",
+      "duration_seconds": 218.305306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzczX25TMjhH?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 19,
+      "filename": "1-19 All I Want for Christmas (Is My Two Front Teeth).mp3",
+      "title": "All I Want for Christmas (Is My Two Front Teeth)",
+      "duration_seconds": 191.973878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzc1X0N2MjU2?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 19,
+      "filename": "1-19 Spike Milligan - Have They Gone.mp3",
+      "title": "Have They Gone",
+      "duration_seconds": 51.905306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzc2X0lVd1Ux?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 20,
+      "filename": "1-20 Happy New Year.mp3",
+      "title": "Happy New Year",
+      "duration_seconds": 208.457143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzc3X0RGTHZk?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 10,
+      "filename": "02 Spike Jones and His City Slickers - Der Fuehrer's Face.mp3",
+      "title": "Der Fuehrer's Face",
+      "duration_seconds": 161.17551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzU3X0lEY1FW?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "05 Spike Jones and His City Slickers - Cocktails for Two.mp3",
+      "title": "Cocktails for Two",
+      "duration_seconds": 178.181224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzU4X3YwR2Zn?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "08 Chloë (Song of the Swamp).mp3",
+      "title": "Chloë (Song of the Swamp)",
+      "duration_seconds": 194.899592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzU5X0N0UXpo?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 16,
+      "filename": "10 You Always Hurt the One You Love.mp3",
+      "title": "You Always Hurt the One You Love",
+      "duration_seconds": 175.490612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzc4X2NmaFJy?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 21,
+      "filename": "17. The Man on the Flying Trapeze.mp3",
+      "title": "The Man on the Flying Trapeze",
+      "duration_seconds": 185.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzc5X1llSkQx?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 10,
+      "filename": "01 William Tell Overture.mp3",
+      "title": "William Tell Overture",
+      "duration_seconds": 198.556735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzgwX29mblcw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "2-02 By the Beautiful Sea.mp3",
+      "title": "By the Beautiful Sea",
+      "duration_seconds": 191.973878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzgyX1V2RE53?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "2-03 Ill Barkio.mp3",
+      "title": "Ill Barkio",
+      "duration_seconds": 209.763265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzg0X3VhRVQw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "2-05 Ya Wanna Buy a Bunny.mp3",
+      "title": "Ya Wanna Buy a Bunny",
+      "duration_seconds": 202.553469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzg1X3RLdW9T?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "2-06 Dance of the Hours.mp3",
+      "title": "Dance of the Hours",
+      "duration_seconds": 216.581224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzg2X1h2TGZy?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "2-07 Wild Bill Hiccup.mp3",
+      "title": "Wild Bill Hiccup",
+      "duration_seconds": 204.826122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzg3X0xJWlZK?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "2-08 Barney Google.mp3",
+      "title": "Barney Google",
+      "duration_seconds": 159.477551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzg4X3dLem1a?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 9,
+      "filename": "2-09 Morpheus.mp3",
+      "title": "Morpheus",
+      "duration_seconds": 182.465306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzg5X0p4NGt5?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 10,
+      "filename": "2-10 Rhapsody From Hunger(y).mp3",
+      "title": "Rhapsody From Hunger(y)",
+      "duration_seconds": 201.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzkwXzVjUVpj?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 11,
+      "filename": "2-11 Black Bottom.mp3",
+      "title": "Black Bottom",
+      "duration_seconds": 155.898776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzkxXzZtUjBO?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 12,
+      "filename": "2-12 Pal-Yat-Chee.mp3",
+      "title": "Pal-Yat-Chee",
+      "duration_seconds": 203.154286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzkyXzZIazBU?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 9,
+      "filename": "04 None but the Lonely Heart.mp3",
+      "title": "None but the Lonely Heart",
+      "duration_seconds": 199.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNzgzXzlLRGRB?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 13,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 13 Track 13.mp3",
+      "title": "Track 13",
+      "duration_seconds": 199.412188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTk1X3NoWUtV?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 14,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 14 Track 14.mp3",
+      "title": "Track 14",
+      "duration_seconds": 91.721938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTk2X3ZZZVUy?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 15,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 15 Track 15.mp3",
+      "title": "Track 15",
+      "duration_seconds": 209.498375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTk3X3h3Z291?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 16,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 16 Track 16.mp3",
+      "title": "Track 16",
+      "duration_seconds": 154.584688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTk4X3c1NE5v?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 17,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 17 Track 17.mp3",
+      "title": "Track 17",
+      "duration_seconds": 183.461938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjAwX3VJdGg2?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 18,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 18 Track 18.mp3",
+      "title": "Track 18",
+      "duration_seconds": 260.32025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MTk5X0N5bkdn?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 19,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 19 Track 19.mp3",
+      "title": "Track 19",
+      "duration_seconds": 198.369688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjAxX0YxNVBk?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 20,
+      "filename": "Unknown artist Unknown album (27-05-2021 10-47-41 AM) 20 Track 20.mp3",
+      "title": "Track 20",
+      "duration_seconds": 209.23775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQ2MjAyX3NTcnhw?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/17.jpg",
+    "Artwork/18.jpg",
+    "Artwork/19.jpg",
+    "Artwork/20.jpg",
+    "Artwork/21.jpg",
+    "Artwork/22.jpg",
+    "Artwork/23.jpg",
+    "Artwork/24.jpg",
+    "Artwork/25.jpg",
+    "Artwork/26.jpg",
+    "Artwork/27.jpg",
+    "Artwork/28.jpg",
+    "Artwork/29.jpg",
+    "Artwork/30.jpg",
+    "Artwork/31.jpg",
+    "Artwork/32.jpg",
+    "Artwork/33.jpg",
+    "Artwork/34.jpg",
+    "Artwork/35.jpg",
+    "Artwork/36.jpg",
+    "Artwork/37.jpg",
+    "Artwork/38.jpg",
+    "Artwork/39.jpg",
+    "Artwork/40.jpg",
+    "Artwork/41.jpg",
+    "Artwork/42.jpg",
+    "Artwork/43.jpg",
+    "Artwork/44.jpg",
+    "Artwork/45.jpg",
+    "Artwork/46.jpg",
+    "Artwork/47.jpg",
+    "Artwork/48.jpg",
+    "Artwork/49.jpg",
+    "Artwork/50.jpg",
+    "Artwork/51.jpg",
+    "Artwork/52.jpg",
+    "Artwork/53.jpg",
+    "Artwork/disc 1.jpg",
+    "Artwork/disc 2.jpg"
+  ]
+}

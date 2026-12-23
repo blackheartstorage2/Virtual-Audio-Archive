@@ -1,0 +1,121 @@
+{
+  "category": "Comedy",
+  "artist": "Ellen Degeneres",
+  "title": "Taste This",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3483.611,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Camping and Hunting.mp3",
+      "title": "Camping and Hunting",
+      "duration_seconds": 367.647347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQyX2gwa2lm?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Iroquois Indians.mp3",
+      "title": "Iroquois Indians",
+      "duration_seconds": 200.881633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQ1X1JzNEJB?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Children.mp3",
+      "title": "Children",
+      "duration_seconds": 246.595918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQ0X3FVemhX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Tourettes.mp3",
+      "title": "Tourettes",
+      "duration_seconds": 82.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQzX1J3QURU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Airplanes.mp3",
+      "title": "Airplanes",
+      "duration_seconds": 689.893878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQ2X25DeFFr?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Scary Things.mp3",
+      "title": "Scary Things",
+      "duration_seconds": 291.683265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQ3X2VWTjNv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Embarassing Things.mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 150.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjYyODMzX2dCOHlo?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Licking a Frog.mp3",
+      "title": "Licking a Frog",
+      "duration_seconds": 208.039184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQ4X0p3Z0pr?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Depends and Leg Warmers.mp3",
+      "title": "Depends and Leg Warmers",
+      "duration_seconds": 135.000816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjQ5X1UycUxR?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Cat in Heat.mp3",
+      "title": "Cat in Heat",
+      "duration_seconds": 213.603265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjUwXzc3Z2c4?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Birds Mating.mp3",
+      "title": "Birds Mating",
+      "duration_seconds": 108.329796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjUxX2RjemJN?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Phone Call to God.mp3",
+      "title": "Phone Call to God",
+      "duration_seconds": 257.48898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjUyXzdmblZT?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Stupid Things.mp3",
+      "title": "Stupid Things",
+      "duration_seconds": 262.922449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjU0X3RTQldo?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Public Bathrooms.mp3",
+      "title": "Public Bathrooms",
+      "duration_seconds": 268.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MjU1X0w0eEdn?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg"
+  ]
+}

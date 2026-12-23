@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Don't Crush That Dwarf, Hand Me the Pliers ( 1970",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2783.164,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dont Crush That Dwarf, Hand Me The Pliers ~ The Firesign Theatre.mp3",
+      "title": "Dont Crush That Dwarf, Hand Me The Pliers ~ The Firesign Theatre",
+      "duration_seconds": 2783.164082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzQwX2dIRU50?inline=1"
+    }
+  ],
+  "artwork": []
+}

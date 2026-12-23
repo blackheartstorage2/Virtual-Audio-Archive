@@ -1,0 +1,181 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1996 - Return To Center",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3441.778,
+  "tracks": [
+    {
+      "number": 12,
+      "filename": "Return to Center - 1996 - Capitol Steps - Alle Quebecois.mp3",
+      "title": "Alle Quebecois",
+      "duration_seconds": 250.383589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjU5XzRqa2ll?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Return to Center - 1996 - Capitol Steps - Angry Feminist Nursery Rhymes.mp3",
+      "title": "Angry Feminist Nursery Rhymes",
+      "duration_seconds": 169.677422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjYxX0hURGM3?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Return to Center - 1996 - Capitol Steps - Can You Feel the Rub Tonight.mp3",
+      "title": "Can You Feel the Rub Tonight?",
+      "duration_seconds": 129.717756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjYwXzVZQllv?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Return to Center - 1996 - Capitol Steps - Glory, Glory Paranoia.mp3",
+      "title": "Glory, Glory Paranoia",
+      "duration_seconds": 198.786422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjYyX1JPMnVm?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Return to Center - 1996 - Capitol Steps - Good Morning, Starbucks.mp3",
+      "title": "Good Morning, Starbucks",
+      "duration_seconds": 111.824589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjYzX0FrMUpS?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Return to Center - 1996 - Capitol Steps - I Am Shannon, Hear Me Roar.mp3",
+      "title": "I Am Shannon, Hear Me Roar",
+      "duration_seconds": 70.226711,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjY0X3I0Rk5l?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Return to Center - 1996 - Capitol Steps - I'm in the Mood for Bugs.mp3",
+      "title": "I'm in the Mood for Bugs",
+      "duration_seconds": 118.3715,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjY1X1J1eVV4?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Return to Center - 1996 - Capitol Steps - Johnnie Cochran's Fairy Tales.mp3",
+      "title": "Johnnie Cochran's Fairy Tales",
+      "duration_seconds": 84.045833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjY2X0FwdmU3?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Return to Center - 1996 - Capitol Steps - Lirty Dies  Gril Phamm & Dob Bole J.O. Grew Hant.mp3",
+      "title": "Lirty Dies: Gril Phamm & Dob Bole/J.O./Grew Hant",
+      "duration_seconds": 530.175167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjY3X0Y5d3M4?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Return to Center - 1996 - Capitol Steps - Merchant of Venice Beach.mp3",
+      "title": "Merchant of Venice Beach",
+      "duration_seconds": 263.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjY4X1FJUTFa?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Return to Center - 1996 - Capitol Steps - More Johnnie Cochran's Fairy Tales.mp3",
+      "title": "More Johnnie Cochran's Fairy Tales",
+      "duration_seconds": 52.881089,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjY5X0VFeUs4?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Return to Center - 1996 - Capitol Steps - Nerd Perfect Blues.mp3",
+      "title": "Nerd Perfect Blues",
+      "duration_seconds": 172.3425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjcwX09aeVRT?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Return to Center - 1996 - Capitol Steps - New York City Department of Courteousness.mp3",
+      "title": "New York City Department of Courteousness",
+      "duration_seconds": 83.6285,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjcxX29hRGRQ?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Return to Center - 1996 - Capitol Steps - Newt, Newt, Newt, Goin' Out My Back Door.mp3",
+      "title": "Newt, Newt, Newt, Goin' Out My Back Door",
+      "duration_seconds": 85.037,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjcyX1VIbTJz?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Return to Center - 1996 - Capitol Steps - Papal Doll.mp3",
+      "title": "Papal Doll",
+      "duration_seconds": 93.461922,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njc0XzdmbUln?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Return to Center - 1996 - Capitol Steps - Return to Center.mp3",
+      "title": "Return to Center",
+      "duration_seconds": 104.443,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njc1X2xOM0lH?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Return to Center - 1996 - Capitol Steps - Semi-Colin.mp3",
+      "title": "Semi-Colin",
+      "duration_seconds": 98.659,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njc2X3dCd1ps?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Return to Center - 1996 - Capitol Steps - Take Hillary...Please!.mp3",
+      "title": "Take Hillary...Please!",
+      "duration_seconds": 47.085756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njc3X3Z4REY3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Return to Center - 1996 - Capitol Steps - The Personal Diaries of Al Gore.mp3",
+      "title": "The Personal Diaries of Al Gore",
+      "duration_seconds": 160.866333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njc4X3RDUlh5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Return to Center - 1996 - Capitol Steps - Waiting for Perot.mp3",
+      "title": "Waiting for Perot",
+      "duration_seconds": 161.722,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1Njc5XzB5Vjl2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Return to Center - 1996 - Capitol Steps - Where's Waldholtz.mp3",
+      "title": "Where's Waldholtz?",
+      "duration_seconds": 227.843256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjgxX0FvYWxB?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Return to Center - 1996 - Capitol Steps - Yackety Yack, Jacques Chirac.mp3",
+      "title": "Yackety Yack, Jacques Chirac",
+      "duration_seconds": 72.438756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjgyX1ZPR0N5?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Return to Center - 1996 - Capitol Steps - Your Son'll Come Out Tomorrow.mp3",
+      "title": "Your Son'll Come Out Tomorrow",
+      "duration_seconds": 154.399958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NjgzX2N0b1Yw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

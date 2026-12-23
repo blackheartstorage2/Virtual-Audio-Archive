@@ -1,0 +1,32 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "Moms Mabley & Pigmeat Markham",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 9456.222,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley & Pigmeat Markham - Full 1964 Double LP.mp3",
+      "title": "Cover",
+      "duration_seconds": 4728.11102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDI0X2ExQVRt?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Moms Mabley & Pigmeat Markham.mp3",
+      "title": "Cover",
+      "duration_seconds": 4728.11102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMzIwX3BiSDNO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

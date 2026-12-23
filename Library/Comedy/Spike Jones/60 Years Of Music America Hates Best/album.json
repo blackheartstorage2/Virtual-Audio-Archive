@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Spike Jones",
+  "title": "60 Years Of Music America Hates Best",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1721.051,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Spike Jones _60 Years Of 'Music America Hates Best'_ 1960 FULL ALBUM.mp3",
+      "title": "Spike Jones _60 Years Of 'Music America Hates Best'_ 1960 FULL ALBUM",
+      "duration_seconds": 1721.051429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjgyXzRPazVs?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

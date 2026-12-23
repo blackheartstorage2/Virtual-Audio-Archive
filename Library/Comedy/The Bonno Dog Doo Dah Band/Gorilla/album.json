@@ -1,0 +1,122 @@
+{
+  "category": "Comedy",
+  "artist": "The Bonno Dog Doo Dah Band",
+  "title": "Gorilla",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2098.73,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "[I Left My Heart] In San Francisco [2007 Remaster] [c_yAWgkDj4U].mp3",
+      "title": "[I Left My Heart] In San Francisco [2007 Remaster] [c_yAWgkDj4U]",
+      "duration_seconds": 62.171429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjc4X1JMcDEx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Big Shot (2007 Remaster) [KlXXUmssNGI].mp3",
+      "title": "Big Shot (2007 Remaster) [KlXXUmssNGI]",
+      "duration_seconds": 208.561633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjY2X3QyQU5K?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Cool Britannia (2007 Remaster) [3bpHaQm5Z1Q].mp3",
+      "title": "Cool Britannia (2007 Remaster) [3bpHaQm5Z1Q]",
+      "duration_seconds": 57.417143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjY0X1BDTFVi?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Death Cab for Cutie (2007 Remaster) [xsy3ClvsLgw].mp3",
+      "title": "Death Cab for Cutie (2007 Remaster) [xsy3ClvsLgw]",
+      "duration_seconds": 174.236735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjY3X29Bb09X?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "I'm Bored (2007 Remaster) [b4KvZIrFSnI].mp3",
+      "title": "I'm Bored (2007 Remaster) [b4KvZIrFSnI]",
+      "duration_seconds": 185.39102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjY1X05pS2ly?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Jazz, Delicious Hot, Disgusting Cold (2007 Remaster) [tDsCZFimAuE].mp3",
+      "title": "Jazz, Delicious Hot, Disgusting Cold (2007 Remaster) [tDsCZFimAuE]",
+      "duration_seconds": 188.551837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjY4X1FPcENH?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Jollity Farm (2007 Remaster) [SCi8PXVX0FE].mp3",
+      "title": "Jollity Farm (2007 Remaster) [SCi8PXVX0FE]",
+      "duration_seconds": 147.252245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjY5X1AyVkdJ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Look Out, There's a Monster Coming (2007 Remaster) [DBzUsN6qV80].mp3",
+      "title": "Look Out, There's a Monster Coming (2007 Remaster) [DBzUsN6qV80]",
+      "duration_seconds": 173.426939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjcwX2ttQm1T?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Mickey's Son and Daughter (2007 Remaster) [0iHydHor-Fk].mp3",
+      "title": "Mickey's Son and Daughter (2007 Remaster) [0iHydHor-Fk]",
+      "duration_seconds": 161.462857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjcxX3VjcHVS?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Music for the Head Ballet (2007 Remaster) [tvFkpldaU7Y].mp3",
+      "title": "Music for the Head Ballet (2007 Remaster) [tvFkpldaU7Y]",
+      "duration_seconds": 104.045714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjcyX2RvZGlz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Narcissus (2007 Remaster) [A6bfkZNLUqc].mp3",
+      "title": "Narcissus (2007 Remaster) [A6bfkZNLUqc]",
+      "duration_seconds": 21.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjczX3hxQjl0?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Piggy Bank Love (2007 Remaster) [WiCzH_i_GHw].mp3",
+      "title": "Piggy Bank Love (2007 Remaster) [WiCzH_i_GHw]",
+      "duration_seconds": 182.413061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjc0X256bHZk?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "The Equestrian Statue (2007 Remaster) [VMysqk51r88].mp3",
+      "title": "The Equestrian Statue (2007 Remaster) [VMysqk51r88]",
+      "duration_seconds": 163.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjc1X2hkZk52?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "The Intro and the Outro (2007 Remaster) [yCtkJxyYsrc].mp3",
+      "title": "The Intro and the Outro (2007 Remaster) [yCtkJxyYsrc]",
+      "duration_seconds": 183.693061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjc2XzZ0UzVX?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "The Sound of Music (2007 Remaster) [QjY3bHRZl-k].mp3",
+      "title": "The Sound of Music (2007 Remaster) [QjY3bHRZl-k]",
+      "duration_seconds": 85.237551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjc3X2wwMUpp?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "At The Hungy I 1960 a",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2524.841,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Last August in New-York, Copa Cabana.mp3",
+      "title": "- Last August in New-York, Copa Cabana",
+      "duration_seconds": 214.665833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzczX29yQnl2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Mobilized, West Berlin.mp3",
+      "title": "- Mobilized, West Berlin",
+      "duration_seconds": 125.147833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzcxXzJ2MDV1?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Nixon Goes to Russia.mp3",
+      "title": "- Nixon Goes to Russia",
+      "duration_seconds": 130.338417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzY5X0NLOERv?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Thaw in The Cold War.mp3",
+      "title": "- Thaw in The Cold War",
+      "duration_seconds": 422.810833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mzc0X0pYaVZt?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Mort the Commie Hunter, FBI Report.mp3",
+      "title": "- Mort the Commie Hunter, FBI Report",
+      "duration_seconds": 351.055583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mzg0X2xmVzhj?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Mort on Steve Allen, Hitler is Alive.mp3",
+      "title": "- Mort on Steve Allen, Hitler is Alive",
+      "duration_seconds": 194.633833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDEwX1RvN3Bm?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - The U2, Christians for Capital Punishement.mp3",
+      "title": "- The U2, Christians for Capital Punishement",
+      "duration_seconds": 352.255417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDMyX09BWFdu?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The Summit, The US as the Woman.mp3",
+      "title": "- The Summit, The US as the Woman",
+      "duration_seconds": 193.799167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDUxX0llQURv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Guantanamo Base, Castro.mp3",
+      "title": "- Guantanamo Base, Castro",
+      "duration_seconds": 137.980833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDU5X0pUUGZz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The AMA and Eisenhower.mp3",
+      "title": "- The AMA and Eisenhower",
+      "duration_seconds": 96.430083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDc5X1FnT0Zy?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Summer Stock, College Girls.mp3",
+      "title": "- Summer Stock, College Girls",
+      "duration_seconds": 136.989667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDgyXzA4N1pl?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Mort's New Movie, Syngman Rhee.mp3",
+      "title": "- Mort's New Movie, Syngman Rhee",
+      "duration_seconds": 168.733083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NDg5X1dRWWFu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

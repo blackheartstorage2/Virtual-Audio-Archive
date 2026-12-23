@@ -1,0 +1,39 @@
+{
+  "category": "Comedy",
+  "artist": "John Arlott & The Yeties",
+  "title": "The Sound Of Cricket",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 38560.157,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "John Arlott and the Yetties - The Sound of Cricket [mYAyH6XGmBk].mp3",
+      "title": "John Arlott and the Yetties - The Sound of Cricket [mYAyH6XGmBk]",
+      "duration_seconds": 2384.875102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMjgyNTA0XzFiQUtz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Last Full Day of Test Match Special on LW [2iEP0X4lDcg].mp3",
+      "title": "Last Full Day of Test Match Special on LW [2iEP0X4lDcg]",
+      "duration_seconds": 32494.915918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjMxODY4X2ZsNm1I?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "The Best of Test Match Special Full LP  album [4kKbrQffPFc].mp3",
+      "title": "The Best of Test Match Special Full LP  album [4kKbrQffPFc]",
+      "duration_seconds": 3680.365714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjMxODY2X1pDdWlL?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/download (2).jpg",
+    "Artwork/images (33).jpg",
+    "Artwork/R-6694049-1441672013-5552 (1).jpg",
+    "Artwork/R-6694049-1441672013-5552.jpg",
+    "Artwork/R-18858340-1621843930-7028.jpg",
+    "Artwork/R-18858340-1621843941-4446.jpg"
+  ]
+}

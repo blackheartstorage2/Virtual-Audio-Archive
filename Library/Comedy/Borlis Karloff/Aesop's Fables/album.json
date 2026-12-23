@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Borlis Karloff",
+  "title": "Aesop's Fables",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2604.852,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Boris Karloff Aesop's Fables Full album [r_-Z49l8Rhc].mp3",
+      "title": "Boris Karloff Aesop's Fables Full album [r_-Z49l8Rhc]",
+      "duration_seconds": 2604.852245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYzMzkxXzA5UG41?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

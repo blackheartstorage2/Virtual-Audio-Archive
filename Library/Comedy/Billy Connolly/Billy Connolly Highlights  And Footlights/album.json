@@ -1,0 +1,104 @@
+{
+  "category": "Comedy",
+  "artist": "Billy Connolly",
+  "title": "Billy Connolly Highlights  And Footlights",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4282.227,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 When in Rome.mp3",
+      "title": "When in Rome",
+      "duration_seconds": 348.656327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjMwX1FwQ083?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Teenage Parties.mp3",
+      "title": "Teenage Parties",
+      "duration_seconds": 255.268571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjMyX05YQ3VU?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The Great Marvo and the Lovely Doreen.mp3",
+      "title": "The Great Marvo and the Lovely Doreen",
+      "duration_seconds": 559.072653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjMxX3NDRldL?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Sexie Sadie and the Lovely Raquel.mp3",
+      "title": "Sexie Sadie and the Lovely Raquel",
+      "duration_seconds": 572.786939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjMzX3A0QkVl?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Gandhi's Revenge.mp3",
+      "title": "Gandhi's Revenge",
+      "duration_seconds": 351.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjU2X2lYRkhz?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Pain in My Ass.mp3",
+      "title": "Pain in My Ass",
+      "duration_seconds": 359.523265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjY5X2g3Uzdi?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Have You Ever Thought About Being a Pervert.mp3",
+      "title": "Have You Ever Thought About Being a Pervert",
+      "duration_seconds": 476.969796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mjg4X2M1WlJC?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Football Violence.mp3",
+      "title": "Football Violence",
+      "duration_seconds": 362.396735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MjkyX2U0MkJI?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Ivan the Terrible.mp3",
+      "title": "Ivan the Terrible",
+      "duration_seconds": 284.943673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mjk1X2F3SHNz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 The Two Laplanders.mp3",
+      "title": "The Two Laplanders",
+      "duration_seconds": 80.979592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzAxX1VFT1NL?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Rentalaugh - The Vaseline Salesman.mp3",
+      "title": "Rentalaugh - The Vaseline Salesman",
+      "duration_seconds": 435.748571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzAzX3lLY0Iz?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Rodney and Cynthia.mp3",
+      "title": "Rodney and Cynthia",
+      "duration_seconds": 193.933061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzE3X0RoVlNR?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

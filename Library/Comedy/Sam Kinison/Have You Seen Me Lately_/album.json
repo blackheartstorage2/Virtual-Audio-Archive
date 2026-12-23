@@ -1,0 +1,117 @@
+{
+  "category": "Comedy",
+  "artist": "Sam Kinison",
+  "title": "Have You Seen Me Lately_",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2997.577,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Rock Against Drugs_.mp3",
+      "title": "Rock Against Drugs?",
+      "duration_seconds": 306.546939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTEzX2ZhNUI1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Rubber Love.mp3",
+      "title": "Rubber Love",
+      "duration_seconds": 226.246531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTE0X0Nlc3Iy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The Story of Jim (Bakker).mp3",
+      "title": "The Story of Jim (Bakker)",
+      "duration_seconds": 233.221224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTE1X0Y1WWho?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Robo-Pope.mp3",
+      "title": "Robo-Pope",
+      "duration_seconds": 208.561633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTE2X0N5V3Q5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Mother Mary's Mystery Date.mp3",
+      "title": "Mother Mary's Mystery Date",
+      "duration_seconds": 110.654694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTM5X0t5SXlO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Jesus the Miracle Caterer.mp3",
+      "title": "Jesus the Miracle Caterer",
+      "duration_seconds": 76.982857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTQ0X0RjeUpj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Heart-Stoppers.mp3",
+      "title": "Heart-Stoppers",
+      "duration_seconds": 110.001633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTQ1X215ckQw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Buddies.mp3",
+      "title": "Buddies",
+      "duration_seconds": 191.686531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTQ3X2VEcGhJ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Lesbians Are Our Friends.mp3",
+      "title": "Lesbians Are Our Friends",
+      "duration_seconds": 437.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTQ4X2hsWkNx?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Pocket Toys.mp3",
+      "title": "Pocket Toys",
+      "duration_seconds": 124.865306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTQ5X1FxVFJG?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Sexual Diaries.mp3",
+      "title": "Sexual Diaries",
+      "duration_seconds": 220.081633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTUwX2l2UFFY?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 The Butt and the Bible.mp3",
+      "title": "The Butt and the Bible",
+      "duration_seconds": 205.217959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTU0X2YyUEZW?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Parties With the Dead.mp3",
+      "title": "Parties With the Dead",
+      "duration_seconds": 280.894694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTYzX2o2MG8w?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "14. Wild Thing.mp3",
+      "title": "Wild Thing",
+      "duration_seconds": 265.534694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MTY4X0RUaVNh?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

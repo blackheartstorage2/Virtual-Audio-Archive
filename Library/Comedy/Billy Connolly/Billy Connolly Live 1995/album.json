@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Billy Connolly",
+  "title": "Billy Connolly Live 1995",
+  "audio_source": "OpenDrive",
+  "artwork": [],
+  "total_duration_seconds": 6933.995,
+  "tracks": [
+    {
+      "disc": 1,
+      "number": 1,
+      "filename": "1-01 House of Horrors, Evangelists.mp3",
+      "title": "House of Horrors, Evangelists",
+      "duration_seconds": 461.00898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzY4X2d3VGRD?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 2,
+      "filename": "1-02 Politicians $ Media Magnates.mp3",
+      "title": "Politicians $ Media Magnates",
+      "duration_seconds": 77.635918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzY5X3NWOXA4?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 3,
+      "filename": "1-03 National Anthem, Captain Cook.mp3",
+      "title": "National Anthem, Captain Cook",
+      "duration_seconds": 171.964082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzcxX2JlU2x6?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 4,
+      "filename": "1-04 Australian Cities.mp3",
+      "title": "Australian Cities",
+      "duration_seconds": 74.34449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzcwX2U2ZHdz?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 5,
+      "filename": "1-05 Dancing Naked.mp3",
+      "title": "Dancing Naked",
+      "duration_seconds": 61.387755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzc3X2UzNGxT?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 6,
+      "filename": "1-06 Religion, Masturbation, Celibacy.mp3",
+      "title": "Religion, Masturbation, Celibacy",
+      "duration_seconds": 216.11102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzc4X0FnUUhZ?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 7,
+      "filename": "1-07 The Friendliest Place in the World.mp3",
+      "title": "The Friendliest Place in the World",
+      "duration_seconds": 259.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzgwX09YU3Rv?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 8,
+      "filename": "1-08 Bad Boys Bike.mp3",
+      "title": "Bad Boys Bike",
+      "duration_seconds": 187.010612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzgyX0U4bk9j?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 9,
+      "filename": "1-09 A Mornington Peninsula Story.mp3",
+      "title": "A Mornington Peninsula Story",
+      "duration_seconds": 1012.558367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzg3X0N4dUtt?inline=1"
+    },
+    {
+      "disc": 1,
+      "number": 10,
+      "filename": "1-10 My Favourite Wally, McDonalds.mp3",
+      "title": "My Favourite Wally, McDonalds",
+      "duration_seconds": 1253.955918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzkwX1ZOTGw5?inline=1"
+    },
+    {
+      "disc": 2,
+      "number": 1,
+      "filename": "2-01 Dinner Conversation.mp3",
+      "title": "Dinner Conversation",
+      "duration_seconds": 254.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDg3XzFPUzl2?inline=1"
+    },
+    {
+      "disc": 2,
+      "number": 2,
+      "filename": "2-02 Michael Barrymore_V.J. Day.mp3",
+      "title": "Michael Barrymore_V.J. Day",
+      "duration_seconds": 459.52,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDg2X0VSTGRo?inline=1"
+    },
+    {
+      "disc": 2,
+      "number": 3,
+      "filename": "2-03 The Nobel Peace Prize_Old Mans Day.mp3",
+      "title": "The Nobel Peace Prize_Old Mans Day",
+      "duration_seconds": 403.826939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDg5X1JvR0FZ?inline=1"
+    },
+    {
+      "disc": 2,
+      "number": 4,
+      "filename": "2-04 Sexual Performance.mp3",
+      "title": "Sexual Performance",
+      "duration_seconds": 414.61551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDkwX2VKRGlq?inline=1"
+    },
+    {
+      "disc": 2,
+      "number": 5,
+      "filename": "2-05 Freezin'_A Donkey Boy.mp3",
+      "title": "Freezin'_A Donkey Boy",
+      "duration_seconds": 392.777143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDk3X2V3NVBH?inline=1"
+    },
+    {
+      "disc": 2,
+      "number": 6,
+      "filename": "2-06 Medical Check Ups_Prostate_Gynaecologist.mp3",
+      "title": "Medical Check Ups_Prostate_Gynaecologist",
+      "duration_seconds": 1233.475918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTAzX2ExZUVO?inline=1"
+    }
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

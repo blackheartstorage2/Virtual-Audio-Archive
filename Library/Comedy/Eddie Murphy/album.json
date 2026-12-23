@@ -1,0 +1,80 @@
+{
+  "category": "Comedy",
+  "artist": "Eddie Murphy",
+  "title": "Eddie Murphy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3000.346,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Faggots Revisited ⧸ Sexual Prime (Live) [FCfx6grVy0A].mp3",
+      "title": "Faggots Revisited ⧸ Sexual Prime (Live) [FCfx6grVy0A]",
+      "duration_seconds": 486.896327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODY4X3QxM09G?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Ice Cream Man ⧸ Shoe Throwin' Mothers (Live) [ApaDsoyNr38].mp3",
+      "title": "Ice Cream Man ⧸ Shoe Throwin' Mothers (Live) [ApaDsoyNr38]",
+      "duration_seconds": 350.040816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODY5X1JBOE1a?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Languages (Live) [8e6bsN-urT4].mp3",
+      "title": "Languages (Live) [8e6bsN-urT4]",
+      "duration_seconds": 131.813878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODY1X3RvY1lJ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Modern Women (Live) [RXQMwTpy8pA].mp3",
+      "title": "Modern Women (Live) [RXQMwTpy8pA]",
+      "duration_seconds": 133.537959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODY3X1MyS3pI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Politics ⧸ Racism (Live) [pLs6YCwtaVI].mp3",
+      "title": "Politics ⧸ Racism (Live) [pLs6YCwtaVI]",
+      "duration_seconds": 273.528163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODgxX2l2Y0lM?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Singers (Live) [80ZwYDVc8yQ].mp3",
+      "title": "Singers (Live) [80ZwYDVc8yQ]",
+      "duration_seconds": 602.88,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODkwX1d1Wmhw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "The Barbecue (Live) [8q2uEs0EywM].mp3",
+      "title": "The Barbecue (Live) [8q2uEs0EywM]",
+      "duration_seconds": 762.174694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwODk2X3pMbTdM?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "The Fart Game (Live) [TpWyKYoJJH0].mp3",
+      "title": "The Fart Game (Live) [TpWyKYoJJH0]",
+      "duration_seconds": 113.998367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwOTQ4XzluekNN?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "TV (Live) [K_hhkmuU7VA].mp3",
+      "title": "TV (Live) [K_hhkmuU7VA]",
+      "duration_seconds": 145.475918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwOTU5X3h4M1ow?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

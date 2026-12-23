@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Comic Relief",
+  "title": "The Best Of Comic relief 90",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3429.878,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Richard Lewis - Richard Lewis.mp3",
+      "title": "Richard Lewis",
+      "duration_seconds": 267.206531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODk0X21VSjUx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Paula Poundstone - Paula Poundstone.mp3",
+      "title": "Paula Poundstone",
+      "duration_seconds": 246.256327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODk1XzBiZXpq?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Dennis Miller - Dennis Miller.mp3",
+      "title": "Dennis Miller",
+      "duration_seconds": 312.398367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODk2X3VuZTU1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Dana Carvey - Dana Carvey.mp3",
+      "title": "Dana Carvey",
+      "duration_seconds": 222.432653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODk3X2kwVzZ4?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Joan Rivers - Joan Rivers.mp3",
+      "title": "Joan Rivers",
+      "duration_seconds": 232.515918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODk5X1hEc0RL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Steven Wright - Steven Wright.mp3",
+      "title": "Steven Wright",
+      "duration_seconds": 281.129796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTAwXzEwZUpP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Rita Rudner - Rita Rudner.mp3",
+      "title": "Rita Rudner",
+      "duration_seconds": 273.841633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTAxX0pBU1d3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Bobcat Goldthwait - Bobcat Goldthwait.mp3",
+      "title": "Bobcat Goldthwait",
+      "duration_seconds": 293.433469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTAyX3BFa01M?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Robert Klein - Robert Klein.mp3",
+      "title": "Robert Klein",
+      "duration_seconds": 261.877551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTAzXzR1N0Vh?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Whoopi Goldberg - Whoopi Goldberg.mp3",
+      "title": "Whoopi Goldberg",
+      "duration_seconds": 482.089796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTA1X2J1Z21S?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Paul Rodgriguez - Paul Rodgriguez.mp3",
+      "title": "Paul Rodgriguez",
+      "duration_seconds": 220.995918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTA2XzNpaVZ5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 George Carlin - George Carlin.mp3",
+      "title": "George Carlin",
+      "duration_seconds": 335.699592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTA3XzJXc003?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,283 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Uncensored",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2348.001,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Thanksgiving Day.mp3",
+      "title": "Thanksgiving Day",
+      "duration_seconds": 43.41551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzg3X0duZUVY?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Bye, Bye.mp3",
+      "title": "Bye, Bye",
+      "duration_seconds": 78.158367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzg2X1dPWHBp?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Sex In The Dark.mp3",
+      "title": "Sex in the Dark",
+      "duration_seconds": 41.613061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzg0X2FoNDVn?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Cannibal Customs.mp3",
+      "title": "Cannibal Customs",
+      "duration_seconds": 65.227755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzg1X3JPWEdn?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Mink.mp3",
+      "title": "Mink",
+      "duration_seconds": 25.573878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzg4X0xWTG5O?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Colored People.mp3",
+      "title": "Colored People",
+      "duration_seconds": 122.462041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzg5X0V3Y1Bo?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Mashed Potatoes.mp3",
+      "title": "Mashed Potatoes",
+      "duration_seconds": 21.681633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MzkwX2ZseDM0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 School.mp3",
+      "title": "School",
+      "duration_seconds": 32.548571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MzkxXzUzZEwy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 No Dogs Allowed.mp3",
+      "title": "No Dogs Allowed",
+      "duration_seconds": 45.583673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MzkyX2E5UUpl?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Miracle Golf.mp3",
+      "title": "Miracle Golf",
+      "duration_seconds": 55.118367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MzkzX3ZwcUFC?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Slack And Pack.mp3",
+      "title": "Slack and Pack",
+      "duration_seconds": 49.867755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzk0X1NSaUZP?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Sugar Ray Robinson.mp3",
+      "title": "Sugar Ray Robinson",
+      "duration_seconds": 13.792653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzk1X0k4TlJ6?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Facing The Truth.mp3",
+      "title": "Facing the Truth",
+      "duration_seconds": 85.394286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzk2X2pYTDB5?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 End Of The World.mp3",
+      "title": "End of the World",
+      "duration_seconds": 89.887347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzk3X0dmSlFl?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Horn Blowing.mp3",
+      "title": "Horn Blowing",
+      "duration_seconds": 19.774694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzk4X0c0d081?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Well Pussy.mp3",
+      "title": "Well Pussy",
+      "duration_seconds": 35.604898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4Mzk5X2pUNDNv?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Grand Central Station.mp3",
+      "title": "Grand Central Station",
+      "duration_seconds": 43.232653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDAwX0dxYndt?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 The Hat.mp3",
+      "title": "The Hat",
+      "duration_seconds": 54.883265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDAxXzd3S1Nw?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Tarzan's Yell.mp3",
+      "title": "Tarzan's Yell",
+      "duration_seconds": 89.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDAyX05LQlZK?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 International Redd.mp3",
+      "title": "International Redd",
+      "duration_seconds": 33.933061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDAzX2RGdGRL?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Mop Bucket.mp3",
+      "title": "Mop Bucket",
+      "duration_seconds": 44.669388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDA1XzVpV2Fp?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Memories.mp3",
+      "title": "Memories",
+      "duration_seconds": 49.266939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDA2X2tRcTE2?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Pregnant.mp3",
+      "title": "Pregnant",
+      "duration_seconds": 23.222857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDA3X2lZWjJj?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 War Stories.mp3",
+      "title": "War Stories",
+      "duration_seconds": 150.413061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDA4X2RJcE1M?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Goodies From A Nut.mp3",
+      "title": "Goodies From a Nut",
+      "duration_seconds": 93.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDA5X0RKc2dN?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 The Wong Zipper.mp3",
+      "title": "The Wong Zipper",
+      "duration_seconds": 137.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTEzX2N6QWh4?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 The Wrong Zipper.mp3",
+      "title": "The Wrong Zipper",
+      "duration_seconds": 137.127333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDEwX2lYMENu?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Old People.mp3",
+      "title": "Old People",
+      "duration_seconds": 31.764898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDExX0MyMkNx?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 My Old Lady.mp3",
+      "title": "My Old Lady",
+      "duration_seconds": 64.626939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDEyXzNwWG13?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 240 Big Ones.mp3",
+      "title": "240 Big Ones",
+      "duration_seconds": 90.723265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDEzXzh0d29T?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 Dogs.mp3",
+      "title": "Dogs",
+      "duration_seconds": 118.726531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDE0X0N0UzlI?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 Poverty.mp3",
+      "title": "Poverty",
+      "duration_seconds": 17.266939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDE1X0xDWHpa?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "32 Ooh!.mp3",
+      "title": "Ooh!",
+      "duration_seconds": 38.896327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDE2X3NGOUJk?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "33 Joe Lewis.mp3",
+      "title": "Joe Lewis",
+      "duration_seconds": 64.679184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDE3X3d2M05y?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "34 Confusions.mp3",
+      "title": "Confusions",
+      "duration_seconds": 72.071837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDE4X1NndHVq?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "35 The Dental Drunk.mp3",
+      "title": "The Dental Drunk",
+      "duration_seconds": 45.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDE5X1liazRK?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "36 There Was.mp3",
+      "title": "There Was",
+      "duration_seconds": 60.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDIwX3hpMW1S?inline=1"
+    },
+    {
+      "number": 37,
+      "filename": "37 A Prayer.mp3",
+      "title": "A Prayer",
+      "duration_seconds": 60.865306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NDIxX2J5V0p3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

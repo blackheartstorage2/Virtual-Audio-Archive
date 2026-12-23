@@ -1,0 +1,51 @@
+{
+  "category": "Comedy",
+  "artist": "Max Miller",
+  "title": "In The Theatre",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5786.54,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 In The Theatre 01.mp3",
+      "title": "Track 01",
+      "duration_seconds": 1073.97225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTUwX0htRDdh?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 In The Theatre 02.mp3",
+      "title": "Track 02",
+      "duration_seconds": 1138.07675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTUxXzd4YlZI?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Max Miller in the Theatre, (Finsbury Park Empire, 14th October, 1939) _ Mary from the Dairy _....mp3",
+      "title": "Cover",
+      "duration_seconds": 1250.56,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTI2X3JBWFU4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Max Miller in the Theatre, (Finsbury Park Empire, 14th October, 1939) _ Mary from the Dairy _...[1].mp3",
+      "title": "Cover",
+      "duration_seconds": 1250.56,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTI3X0NQMGFG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Max Miller in the Theatre, (Holborn Empire, 7th October, 1938) (First House) _ Mary from the....mp3",
+      "title": "Cover",
+      "duration_seconds": 1073.371429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTMzX1VPUmFC?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

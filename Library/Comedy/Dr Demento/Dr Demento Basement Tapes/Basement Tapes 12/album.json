@@ -1,0 +1,176 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 12",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4360.78,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento's Basement Tapes 12 - 01 - The Robot Cat - Logan Whitehurst and the Junior Science Club.mp3",
+      "title": "The Robot Cat",
+      "duration_seconds": 197.325325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDI2X1RZMTZ2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento's Basement Tapes 12 - 02 - What Kind of Cat Are You - Billy Jonas.mp3",
+      "title": "What Kind Of Cat Are You",
+      "duration_seconds": 216.396575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDI4X1U2cU5U?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento's Basement Tapes 12 - 03 - The 90's Song - Alan Gordon.mp3",
+      "title": "The 90's Song",
+      "duration_seconds": 146.1987,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDI5X3NYWnZV?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento's Basement Tapes 12 - 04 - F. People - Ookla The Mok.mp3",
+      "title": "F. People",
+      "duration_seconds": 181.8332,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDI3X1c5TFR3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento's Basement Tapes 12 - 05 - The Starbucks of County Down - Trifolkal.mp3",
+      "title": "The Starbucks Of County Down",
+      "duration_seconds": 152.31195,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDMxX3NXT0ds?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento's Basement Tapes 12 - 06 - Teeth Clenched - Tony Goldmark.mp3",
+      "title": "Teeth Clenched",
+      "duration_seconds": 280.4812,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDMyX1djM0V2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento's Basement Tapes 12 - 07 - Get Off The Phone - Uncle Vic.mp3",
+      "title": "Get Off The Phone",
+      "duration_seconds": 191.5517,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDM0X1NtbDdU?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento's Basement Tapes 12 - 08 - Patrick The Spoiler - Throwing Toasters.mp3",
+      "title": "Patrick The Spoiler",
+      "duration_seconds": 133.2407,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDMzX0xRbUpq?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento's Basement Tapes 12 - 09 - A Loan Again, Naturally - Mylo Hatzenbuhler.mp3",
+      "title": "A Loan Again, Naturally",
+      "duration_seconds": 188.67795,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDM2X29EMjhx?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento's Basement Tapes 12 - 10 - I'm Goin' Ugly Early Tonight - Brent Burns.mp3",
+      "title": "I'm Goin' Ugly Early Tonight",
+      "duration_seconds": 183.270075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDM4X2FkVFdY?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento's Basement Tapes 12 - 11 - Bear Shelves - Dan Hart.mp3",
+      "title": "Bear Shelves",
+      "duration_seconds": 80.651075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDM3X2xBTUk5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento's Basement Tapes 12 - 12 - Hug Me - R. Stevie Moore.mp3",
+      "title": "Hug Me",
+      "duration_seconds": 73.83245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDM5X3RRRktE?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento's Basement Tapes 12 - 13 - Does This Make Me Gay - Raymond and Scum.mp3",
+      "title": "Does This Make Me Gay",
+      "duration_seconds": 175.71995,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQwX2VEbE5H?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento's Basement Tapes 12 - 14 - It's All Been Done Before - Scott Sheldon.mp3",
+      "title": "It's All Been Done Before",
+      "duration_seconds": 156.622575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQxXzRWdjJy?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento's Basement Tapes 12 - 15 - Sometimes Mother Really Does Know Best - Christine Lavin.mp3",
+      "title": "Sometimes Mother Really Does Know Best",
+      "duration_seconds": 302.818075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQyX0pvYW9l?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento's Basement Tapes 12 - 16 - The Legend of Leslie, the Lesbian Lizard of Lore - The Ostrich-Back Riders.mp3",
+      "title": "The Legend Of Leslie, The Lesbian Lizard Of Lore",
+      "duration_seconds": 88.593075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQzX1hpaWZR?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento's Basement Tapes 12 - 17 - Stealing Like a Hobbit - The Great Luke Ski.mp3",
+      "title": "Stealing Like A Hobbit",
+      "duration_seconds": 333.0447,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQ0X0FHSDNl?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento's Basement Tapes 12 - 18 - Everything I Do (I Do With William Shatner) - Warp 11.mp3",
+      "title": "Everything I Do (I Do With William Shatner)",
+      "duration_seconds": 171.3832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQ1X0RZUzhw?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento's Basement Tapes 12 - 19 - Rascal - Don White.mp3",
+      "title": "Rascal",
+      "duration_seconds": 297.04445,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQ2X1Z4MnBB?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento's Basement Tapes 12 - 20 - The Check's In The Mail - Weird Al Yankovic.mp3",
+      "title": "The Check's In The Mail",
+      "duration_seconds": 206.678075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQ4X1RjZm9X?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento's Basement Tapes 12 - 21 - The Sounds of Sinus - Mark Young.mp3",
+      "title": "The Sounds Of Sinus",
+      "duration_seconds": 134.677575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQ3X29jdnlv?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento's Basement Tapes 12 - 22 - Is it Hot in Here or is it Me - Ellen Bukstel.mp3",
+      "title": "Is It Hot In Here Or Is It Me",
+      "duration_seconds": 206.312325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDUwXzlhQWlX?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento's Basement Tapes 12 - 23 - Morris The Moose - Lorne Elliott.mp3",
+      "title": "Morris The Moose",
+      "duration_seconds": 262.115325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDQ5X3JTSHQz?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

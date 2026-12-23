@@ -1,0 +1,178 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1989 - Stand By Your Dan",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2586.609,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 A Pint Of Bush Light.mp3",
+      "title": "A Pint Of Bush Light",
+      "duration_seconds": 65.678256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjQ4X3FrYUZT?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Stand By Your Dan.mp3",
+      "title": "Stand By Your Dan",
+      "duration_seconds": 124.6366,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjUzXzZZMlR3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 I've Grown Accustomed To This Bas.mp3",
+      "title": "I've Grown Accustomed To This Base",
+      "duration_seconds": 143.2358,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjQ2X2FHME5W?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Mergermania.mp3",
+      "title": "Mergermania",
+      "duration_seconds": 95.5362,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjUxX0w5UHZk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Danny Doll.mp3",
+      "title": "Danny Doll",
+      "duration_seconds": 78.2954,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NjYxXzhOdE9O?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Fifty Ways To Hide New Taxes.mp3",
+      "title": "Fifty Ways To Hide New Taxes",
+      "duration_seconds": 101.466,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0Njc1XzVSRjE1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Make My Pay.mp3",
+      "title": "Make My Pay",
+      "duration_seconds": 149.7925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0Njg5XzUzdllX?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Whale Barrow.mp3",
+      "title": "Whale Barrow",
+      "duration_seconds": 107.239056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzAwX3paSmxI?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 September Seventh.mp3",
+      "title": "September Seventh",
+      "duration_seconds": 70.354156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzAzX3JlOUdw?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 The Big Gamble.mp3",
+      "title": "The Big Gamble",
+      "duration_seconds": 97.5215,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzE3X1E2ZDgw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Inn Trouble.mp3",
+      "title": "Inn Trouble",
+      "duration_seconds": 122.4423,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzE5X0J6WHo1?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Slipped Disco.mp3",
+      "title": "Slipped Disco",
+      "duration_seconds": 140.4668,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzIzX0NyZnNG?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Great Big Drag.mp3",
+      "title": "Great Big Drag",
+      "duration_seconds": 51.859456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzQ3XzhUUXVC?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Reagan Democrats.mp3",
+      "title": "Reagan Democrats",
+      "duration_seconds": 110.008056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzUxX25WY0Vt?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Life's A Beach.mp3",
+      "title": "Life's A Beach",
+      "duration_seconds": 124.950056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzUyX1R2WlRG?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Wonder Where.mp3",
+      "title": "Wonder Where",
+      "duration_seconds": 85.609656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzU5XzR5ZjhP?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Jeep Thrills.mp3",
+      "title": "Jeep Thrills",
+      "duration_seconds": 96.3721,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0Nzc2X2pDV0k1?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Jersey.mp3",
+      "title": "Jersey",
+      "duration_seconds": 136.8619,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0Nzc5X2tRV0g0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Austin-Boston Rag.mp3",
+      "title": "Austin-Boston Rag",
+      "duration_seconds": 123.9313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzgxX1ZzVG5l?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Sorry, Wrong Number.mp3",
+      "title": "Sorry, Wrong Number",
+      "duration_seconds": 128.7378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NzkwX0w4d2hH?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Gorby Gorbachev.mp3",
+      "title": "Gorby Gorbachev",
+      "duration_seconds": 92.0619,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0ODEwX3phdk5L?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Tanks For The Memories.mp3",
+      "title": "Tanks For The Memories",
+      "duration_seconds": 62.804756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0ODE1XzBlMkk3?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Arreste Nudilis.mp3",
+      "title": "Arreste Nudilis",
+      "duration_seconds": 276.7476,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0ODI1X01xYmRF?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

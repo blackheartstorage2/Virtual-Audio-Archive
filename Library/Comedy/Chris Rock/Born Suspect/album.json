@@ -1,0 +1,149 @@
+{
+  "category": "Comedy",
+  "artist": "Chris Rock",
+  "title": "Born Suspect",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2792.986,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Intro.mp3",
+      "title": "Intro",
+      "duration_seconds": 28.551837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTcxX3g2T2dt?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 The South.mp3",
+      "title": "The South",
+      "duration_seconds": 46.524082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTc0X05xMnpY?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Weaves _ Color Contacts.mp3",
+      "title": "Weaves / Color Contacts",
+      "duration_seconds": 237.400816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTczX3dmY1dY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Crack Mayor.mp3",
+      "title": "Crack Mayor",
+      "duration_seconds": 302.18449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTcyX3J2d0Iz?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Busboys, McDonald's and Minimum Wage.mp3",
+      "title": "Busboys, McDonald's and Minimum Wage",
+      "duration_seconds": 132.388571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTc1X290SGsy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Taxes.mp3",
+      "title": "Taxes",
+      "duration_seconds": 144.74449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTc2X09rS1JY?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Poor Whites.mp3",
+      "title": "Poor Whites",
+      "duration_seconds": 174.733061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTc4XzlOMHJK?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Rocky IV _ Indians.mp3",
+      "title": "Rocky IV / Indians",
+      "duration_seconds": 105.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTc5X29lb3NJ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Blacks Aren't Crazy.mp3",
+      "title": "Blacks Aren't Crazy",
+      "duration_seconds": 152.737959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTgxXzd4REQ2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Uncle Bobby.mp3",
+      "title": "Uncle Bobby",
+      "duration_seconds": 89.991837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTgyX25GbFR4?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Teenage Suicide.mp3",
+      "title": "Teenage Suicide",
+      "duration_seconds": 80.326531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTgzX0ZWbkxE?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Prisons.mp3",
+      "title": "Prisons",
+      "duration_seconds": 165.877551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTg1X3dlMmRF?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Driving Too Slow.mp3",
+      "title": "Driving Too Slow",
+      "duration_seconds": 53.942857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTg2X0RxVW5s?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Women (Equal Rights, Honesty & Head).mp3",
+      "title": "Women (Equal Rights, Honesty & Head)",
+      "duration_seconds": 394.318367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTg3X2k1VmVW?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 My Father.mp3",
+      "title": "My Father",
+      "duration_seconds": 82.285714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTg4X1pIbEkx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Born Suspect.mp3",
+      "title": "Born Suspect",
+      "duration_seconds": 126.589388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTkwX1JweTJq?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Your Mother's Got a Big Head.mp3",
+      "title": "Your Mother's Got a Big Head",
+      "duration_seconds": 281.887347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTkxX05HcXZp?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 The Rib Man.mp3",
+      "title": "The Rib Man",
+      "duration_seconds": 193.462857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNTkyX3BmU3hI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/R-2412967-1327253155.jpg"
+  ]
+}

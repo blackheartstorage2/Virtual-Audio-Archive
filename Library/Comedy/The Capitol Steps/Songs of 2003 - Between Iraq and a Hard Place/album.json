@@ -1,0 +1,26 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2003 - Between Iraq and a Hard Place",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3740.142,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Between Iraq And A Hard Place - 2003 - Capitol Steps - Capitol Steps - Between Iraq and a Hard Place (entire cd).mp3",
+      "title": "Between Iraq and a Hard Place",
+      "duration_seconds": 3740.141878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODE0X2toeG1k?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

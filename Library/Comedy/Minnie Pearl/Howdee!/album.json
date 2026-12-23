@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Minnie Pearl",
+  "title": "Howdee!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2185.273,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Minnie Pearl- Howdee!.mp3",
+      "title": "Howdee!",
+      "duration_seconds": 2185.273469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDU2XzFaSXVU?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

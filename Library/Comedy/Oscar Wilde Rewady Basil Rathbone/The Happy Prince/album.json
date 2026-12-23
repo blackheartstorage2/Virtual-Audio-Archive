@@ -1,0 +1,21 @@
+{
+  "category": "Comedy",
+  "artist": "Oscar Wilde Rewady Basil Rathbone",
+  "title": "The Happy Prince",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1233.371,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Oscar Wilde The Happy Prince read by Basil Rathbone [tjB0Lo-XKiM].mp3",
+      "title": "Oscar Wilde The Happy Prince read by Basil Rathbone [tjB0Lo-XKiM]",
+      "duration_seconds": 1233.371429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0MTA4X2UwNUFX?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

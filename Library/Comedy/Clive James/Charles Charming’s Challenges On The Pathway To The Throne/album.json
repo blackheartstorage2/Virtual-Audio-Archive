@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Clive James",
+  "title": "Charles Charming’s Challenges On The Pathway To The Throne",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 6107.585,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Clive James - Charles Charming’s Challenges On The Pathway To The Throne Vinyl LP Audio Only [9y342iDefM4].mp3",
+      "title": "Clive James - Charles Charming’s Challenges On The Pathway To The Throne Vinyl LP Audio Only [9y342iDefM4]",
+      "duration_seconds": 6107.585306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYzNTMyX25NUjAw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

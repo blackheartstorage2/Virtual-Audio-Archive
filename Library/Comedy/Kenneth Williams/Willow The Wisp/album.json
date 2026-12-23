@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Kenneth Williams",
+  "title": "Willow The Wisp",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3090.573,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Kenneth Williams -  Willow the Wisp Vinyl LP Audio Only [07-GdAlXOEU].mp3",
+      "title": "Kenneth Williams -  Willow the Wisp Vinyl LP Audio Only [07-GdAlXOEU]",
+      "duration_seconds": 3090.573061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY2NzY2X2plWkZw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "Live at the Curran Theater",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 8764.421,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "1-01 Critics _ Definitions _ San Francisco Bust _ Courts _ Juries _ His Philadelphia Bust _ Corruption _ Obsenity _ Jewish & Goyishe.mp3",
+      "title": "Critics / Definitions / San Francisco Bust / Courts / Juries / His Philadelphia Bust / Corruption / Obsenity / Jewish & Goyishe",
+      "duration_seconds": 1465.077551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODU5X3hITk9I?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "1-02 The Lie _ Courtroom Fantasy _ George Shearing & Guide Dogs for the Blind _ Tropic for Cancer _ Cops & Bad Toilet Training _ The Philadelphia Hotel Room Raid.mp3",
+      "title": "The Lie / Courtroom Fantasy / George Shearing & Guide Dogs for the Blind / Tropic for Cancer / Cops & Bad Toilet Training / The Philadelphia Hotel Room Raid",
+      "duration_seconds": 1499.95102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODU3X09aa2Nw?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "1-03 The Ride to Jail in Philadelphia _ Jails & The Philadelphia Lower Courts.mp3",
+      "title": "The Ride to Jail in Philadelphia / Jails & The Philadelphia Lower Courts",
+      "duration_seconds": 1468.839184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODU4XzFXcWxI?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "2-01 The Shirley Beck Letters _ Blue Suits _ Bobby Kennedy _ Russians _ Integration _ Juries _ Humor.mp3",
+      "title": "The Shirley Beck Letters / Blue Suits / Bobby Kennedy / Russians / Integration / Juries / Humor",
+      "duration_seconds": 1445.433469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODc0X3ZXSVVv?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "2-02 Fantasy With the Judge _ Las Vegas _ The Paradox of Obscenity _ Tits & Ass _ Nuns _ Paul Robeson _ Adolph Eichmann, Part 1.mp3",
+      "title": "Fantasy With the Judge / Las Vegas / The Paradox of Obscenity / Tits & Ass / Nuns / Paul Robeson / Adolph Eichmann, Part 1",
+      "duration_seconds": 1441.07102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODc3X3VWYkZu?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "2-03 Adolph Eichmann, Part 2 _The Thomas Merton Poem _ Christ & Moses _ Legalization of Pot _ Hillbillies _ Judy Garland's Farewell.mp3",
+      "title": "Adolph Eichmann, Part 2 /The Thomas Merton Poem / Christ & Moses / Legalization of Pot / Hillbillies / Judy Garland's Farewell",
+      "duration_seconds": 1444.04898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwODc2X05mMVli?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02 (2).jpg",
+    "Artwork/03 (2).jpg",
+    "Artwork/04.jpg"
+  ]
+}

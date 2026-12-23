@@ -1,0 +1,91 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - MY AUSTRALIAN ROOTS",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2479.366,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - You Orta' See Me (When I'm Pissed).mp3",
+      "title": "You Orta' See Me (When I'm Pissed)",
+      "duration_seconds": 210.970211,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTk5X1BQZDY2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - Double Decker Dog.mp3",
+      "title": "Double Decker Dog",
+      "duration_seconds": 266.062458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjA0X2JUTVFD?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - The Great Roberto.mp3",
+      "title": "The Great Roberto",
+      "duration_seconds": 296.677958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjAwX1IwY1lu?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - Me Dicks On The Dole.mp3",
+      "title": "Me Dicks On The Dole",
+      "duration_seconds": 162.199589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjAxX0c1ZXJX?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - The Featherbrain Championship.mp3",
+      "title": "The Featherbrain Championship",
+      "duration_seconds": 259.819211,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjAyX1VzWjVy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - The First Six Rows.mp3",
+      "title": "The First Six Rows",
+      "duration_seconds": 217.448589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjAzXzdSRno4?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - Ollie And Olga.mp3",
+      "title": "Ollie And Olga",
+      "duration_seconds": 190.646958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjA1X1NCckF3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - You Can Never Find One.mp3",
+      "title": "You Can Never Find One",
+      "duration_seconds": 155.747378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjA2X3JZTXNa?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - Flowers.mp3",
+      "title": "Flowers",
+      "duration_seconds": 178.134292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjA4XzV5amxE?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - The Builder.mp3",
+      "title": "The Builder",
+      "duration_seconds": 198.039589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjA3X2NHMDdC?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kbw - Amazing Grass.mp3",
+      "title": "Amazing Grass",
+      "duration_seconds": 343.62,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjEwX0RzaFJ5?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

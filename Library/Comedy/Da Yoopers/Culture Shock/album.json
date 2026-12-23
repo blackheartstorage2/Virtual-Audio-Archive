@@ -1,0 +1,71 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Culture Shock",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3890.896,
+  "tracks": [
+    {
+      "number": 7,
+      "filename": "07 - Da Yoopers - Rusty Chevrolet.mp3",
+      "title": "Rusty Chevrolet",
+      "duration_seconds": 158.876735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjgwX29kbzRl?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Da Yoopers - If She Farts On The First Date.mp3",
+      "title": "Cover",
+      "duration_seconds": 182.648163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjgxX0Q3bWc2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Da Yoopers - My Car Won´t Go.mp3",
+      "title": "Cover",
+      "duration_seconds": 170.866939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjgyX1ZIRVJv?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Da Yoopers Oogies Condom City Rusty Chevrolet.mp3",
+      "title": "Cover",
+      "duration_seconds": 246.204082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjgzX1YxdWVU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Da Yoopers ‎– Culture Shock  (Full Album) 1987.mp3",
+      "title": "Album cover",
+      "duration_seconds": 2523.96,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5ODUyXzZHZEhI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Da Yoopers- Diarrehea.mp3",
+      "title": "Cover",
+      "duration_seconds": 203.990204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjg1X09LOG5J?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Da Yoopers- Talk Time.mp3",
+      "title": "Cover",
+      "duration_seconds": 314.253061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjg2X0owNlBh?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "if i could fart like my dad by da yoopers.mp3",
+      "title": "Cover",
+      "duration_seconds": 90.096327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjg3X3lpcEJR?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

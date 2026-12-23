@@ -1,0 +1,232 @@
+{
+  "category": "Comedy",
+  "artist": "Henry Phillips",
+  "title": "LA Dream",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4942.811,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Intro_ Sneeze_ Mozart.mp3",
+      "title": "Cover",
+      "duration_seconds": 112.013061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDAyXzhHZkpU?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Dog Type Girl.mp3",
+      "title": "Cover",
+      "duration_seconds": 203.128163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDA0X2pCNmlY?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Homeless_ Traffic School.mp3",
+      "title": "Cover",
+      "duration_seconds": 141.97551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDAzX1UxWVlo?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Letter in the Mail.mp3",
+      "title": "Cover",
+      "duration_seconds": 157.988571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDA1X1hvZ0k1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Michelangelo.mp3",
+      "title": "Cover",
+      "duration_seconds": 48.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDA2X0tidmpH?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Threesome in Heaven.mp3",
+      "title": "Cover",
+      "duration_seconds": 158.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDA3X3NVMThx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. He-s Talking Again (feat. Suzie Rose).mp3",
+      "title": "Cover",
+      "duration_seconds": 216.502857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDA4X3hrZ0hZ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Male stripper_ Sold Soul to the Devil.mp3",
+      "title": "Cover",
+      "duration_seconds": 120.659592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDA5X0xlWFU2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. End of the World.mp3",
+      "title": "Cover",
+      "duration_seconds": 121.208163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDEwX0ZRVnVZ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. The Courtship (feat. Cecily Knobler).mp3",
+      "title": "Cover",
+      "duration_seconds": 111.882449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDExX1dkbElr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. Too Much in Love.mp3",
+      "title": "Cover",
+      "duration_seconds": 104.280816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDEyX1NSeUJ5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12. Duet (feat. Julia Lillis).mp3",
+      "title": "Cover",
+      "duration_seconds": 256.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDEzX2t1YWk3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13. L.A. Dream.mp3",
+      "title": "Cover",
+      "duration_seconds": 182.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDE0X2lHMk1n?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14. Oops!.mp3",
+      "title": "Cover",
+      "duration_seconds": 275.30449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDE1X1A2SG1w?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "[skee Ball Kid].mp3",
+      "title": "Cover",
+      "duration_seconds": 42.631837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDY5XzhkU2ly?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dog Type Girl.mp3",
+      "title": "Cover",
+      "duration_seconds": 203.128163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDQ2X2RRMlJN?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Duet (feat. Julia Lillis).mp3",
+      "title": "Cover",
+      "duration_seconds": 256.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDQ1X1cxMjY0?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "End of the World.mp3",
+      "title": "Cover",
+      "duration_seconds": 121.208163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDQzX3doUWlr?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "He-s Talking Again (feat. Suzie Rose).mp3",
+      "title": "Cover",
+      "duration_seconds": 216.502857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDQ0XzdJQUxY?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Henry Phillips Stand Up - 2011__AAC_128k.mp3",
+      "title": "Henry Phillips Stand Up - 2011__AAC_128k",
+      "duration_seconds": 310.047347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDE2X1Q1Sjl6?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Homeless_ Traffic School.mp3",
+      "title": "Cover",
+      "duration_seconds": 141.97551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDQ5XzFCQXRW?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Intro_ Sneeze_ Mozart.mp3",
+      "title": "Cover",
+      "duration_seconds": 112.013061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDUxX01TcTh3?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "L.A. Dream.mp3",
+      "title": "Cover",
+      "duration_seconds": 182.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDU1X3NDVWlk?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Letter in the Mail.mp3",
+      "title": "Cover",
+      "duration_seconds": 157.988571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDU2X2tzRTRz?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Male stripper_ Sold Soul to the Devil.mp3",
+      "title": "Cover",
+      "duration_seconds": 120.659592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDU3X0xNQ3Fs?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Maybe They Won-t Kill You.mp3",
+      "title": "Cover",
+      "duration_seconds": 170.109388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDU4XzBpV3hk?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "Michelangelo.mp3",
+      "title": "Cover",
+      "duration_seconds": 48.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDU5X1ZzSXhX?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "Oops!.mp3",
+      "title": "Cover",
+      "duration_seconds": 275.30449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDYzX1hTaXlR?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "The Courtship (feat. Cecily Knobler).mp3",
+      "title": "Cover",
+      "duration_seconds": 111.882449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDY2X0Y2bXFW?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "Threesome in Heaven.mp3",
+      "title": "Cover",
+      "duration_seconds": 158.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDY4X2p4TVRU?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "Too Much in Love.mp3",
+      "title": "Cover",
+      "duration_seconds": 104.280816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0NDY3X015UTdY?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

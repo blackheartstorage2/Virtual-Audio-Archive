@@ -1,0 +1,119 @@
+{
+  "category": "Comedy",
+  "artist": "The Bonno Dog Doo Dah Band",
+  "title": "The Doughnut In Granny's Greenhouse",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2326.909,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. We Are Normal (2007 Remaster) [mpJsHPM1KbU].mp3",
+      "title": ". We Are Normal (2007 Remaster) [mpJsHPM1KbU]",
+      "duration_seconds": 289.750204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzM1X0pqMEZB?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Postcard (2007 Remaster) [g0QcmA8ZmvQ].mp3",
+      "title": ". Postcard (2007 Remaster) [g0QcmA8ZmvQ]",
+      "duration_seconds": 263.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzM0XzlYRXVr?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Beautiful Zelda (2007 Remaster) [beRe_HUYzmg].mp3",
+      "title": ". Beautiful Zelda (2007 Remaster) [beRe_HUYzmg]",
+      "duration_seconds": 145.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzMyX090eXB0?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Can Blue Men Sing the Whites (2007 Remaster) [v_iPAUplrdI].mp3",
+      "title": ". Can Blue Men Sing the Whites (2007 Remaster) [v_iPAUplrdI]",
+      "duration_seconds": 169.717551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzMzX0ZTajBu?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. Hello Mabel (2007 Remaster) [P0yzs4ySajc].mp3",
+      "title": ". Hello Mabel (2007 Remaster) [P0yzs4ySajc]",
+      "duration_seconds": 166.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzM3X0Z2dzlx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. Humanoid Boogie (2007 Remaster) [mgAzWgAXC3I].mp3",
+      "title": ". Humanoid Boogie (2007 Remaster) [mgAzWgAXC3I]",
+      "duration_seconds": 183.797551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzM4X0FCcjN1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Kama Sutra (2007 Remaster) [cDnOLNYJWP0].mp3",
+      "title": ". Kama Sutra (2007 Remaster) [cDnOLNYJWP0]",
+      "duration_seconds": 41.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzM5X0dBblJD?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. . The Trouser Press (2007 Remaster) [MuwG3tCm2pM].mp3",
+      "title": ". . The Trouser Press (2007 Remaster) [MuwG3tCm2pM]",
+      "duration_seconds": 138.631837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzQwX1drYnZR?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. . My Pink Half of the Drainpipe (2007 Remaster) [-daYplQj5CE].mp3",
+      "title": ". . My Pink Half of the Drainpipe (2007 Remaster) [-daYplQj5CE]",
+      "duration_seconds": 214.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzQyX3hhVEFJ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. Rockaliser Baby (2007 Remaster) [ZWDWmSOeL7c].mp3",
+      "title": ". Rockaliser Baby (2007 Remaster) [ZWDWmSOeL7c]",
+      "duration_seconds": 212.323265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzQzX0JyQ2xm?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Rhino Cratic Oaths (2007 Remaster) [EK0IAxE4rUU].mp3",
+      "title": ". Rhino Cratic Oaths (2007 Remaster) [EK0IAxE4rUU]",
+      "duration_seconds": 202.553469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzQ0X1pzQUtq?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012. 11 Mustachioed Daughters (2007 Remaster) [gOoDU8HkOO4].mp3",
+      "title": ". 11 Mustachioed Daughters (2007 Remaster) [gOoDU8HkOO4]",
+      "duration_seconds": 299.52,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzQ1X3NRYmJi?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/17.jpg",
+    "Artwork/18.jpg",
+    "Artwork/19.jpg",
+    "Artwork/20.jpg"
+  ]
+}

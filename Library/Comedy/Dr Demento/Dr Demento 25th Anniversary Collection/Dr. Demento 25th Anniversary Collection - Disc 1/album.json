@@ -1,0 +1,138 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr. Demento 25th Anniversary Collection - Disc 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3108.446,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Smells Like Nirvana.MP3",
+      "title": "Smells Like Nirvana",
+      "duration_seconds": 224.3689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODgyX3JNTU5J?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Heartbreak Hotel.MP3",
+      "title": "Heartbreak Hotel",
+      "duration_seconds": 137.27665,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODc1X0dINTVL?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Curley Shuffle.MP3",
+      "title": "The Curley Shuffle",
+      "duration_seconds": 174.762375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODc5X1ZtUUs0?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Rubber Biscuit.MP3",
+      "title": "Rubber Biscuit",
+      "duration_seconds": 126.7232,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODc3XzhrSnhq?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Martian Boogie.MP3",
+      "title": "The Martian Boogie",
+      "duration_seconds": 258.249725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODgzX1ptTmVz?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Fast Food.MP3",
+      "title": "Fast Food",
+      "duration_seconds": 142.527275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODg2X3NPekNy?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Car Phone.MP3",
+      "title": "Car Phone",
+      "duration_seconds": 258.87665,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODg3X1NSZVJB?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Highly Illogical.MP3",
+      "title": "Highly Illogical",
+      "duration_seconds": 140.04565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODcyXzJrWHAz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - One More Minute.MP3",
+      "title": "One More Minute",
+      "duration_seconds": 242.1583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODc0X0Z5TklG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - No, I Don't Wanna Do Dat.MP3",
+      "title": "No, I Don't Wanna Do Dat",
+      "duration_seconds": 196.809725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODczX0NjVVJX?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Dance Of The Hours.MP3",
+      "title": "Dance Of The Hours",
+      "duration_seconds": 212.770525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODg0X3JEdnA1?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - My Dead Dog Rover.MP3",
+      "title": "My Dead Dog Rover",
+      "duration_seconds": 138.66115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODg1X0JLV3o0?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - There's A New Sound.MP3",
+      "title": "There's A New Sound",
+      "duration_seconds": 143.88565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODc2X2hmeFBX?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - When I Was A Dinosaur.MP3",
+      "title": "When I Was A Dinosaur",
+      "duration_seconds": 161.70115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODgwX3cwV0Rq?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - The Old Philosopher.MP3",
+      "title": "The Old Philosopher",
+      "duration_seconds": 195.68645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODcxX1dmWUcx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Happy Boy.MP3",
+      "title": "Happy Boy",
+      "duration_seconds": 77.821975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODc4X252UVph?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Tip-Toe Thru' The Tulips With Me.MP3",
+      "title": "Tip-Toe Thru' The Tulips With Me",
+      "duration_seconds": 111.7289,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODcwX1dqcTB6?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Shaving Cream.MP3",
+      "title": "Shaving Cream",
+      "duration_seconds": 164.39175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODgxX2xlZU9w?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ]
+}

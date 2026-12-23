@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1974] Wedding Album",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2291.122,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Championship Wrestling.mp3",
+      "title": "Championship Wrestling",
+      "duration_seconds": 411.95102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTgwX3d4VjhW?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - The Other Tapes.mp3",
+      "title": "The Other Tapes",
+      "duration_seconds": 125.727347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTg2X2xkRlVy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Testimonial by R. Zimmerman.mp3",
+      "title": "Testimonial By R. Zimmerman",
+      "duration_seconds": 22.83102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTkwX2xaRTZ4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Hey Margaret.mp3",
+      "title": "Hey Margaret",
+      "duration_seconds": 168.724898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTg5X0h5YmRK?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Earache My Eye Featuring Alice Bowie.mp3",
+      "title": "Earache My Eye (Feat. Alice Bowie)",
+      "duration_seconds": 321.253878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTkzX3ptWmxC?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Wake Up America.mp3",
+      "title": "Wake Up America",
+      "duration_seconds": 303.725714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTk2X3N5ZTlq?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Black Lassie (A Great American Dog).mp3",
+      "title": "Black Lassie (A Great American Dog)",
+      "duration_seconds": 231.810612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTk0XzFzbGVE?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Wake up America (Conclusion).mp3",
+      "title": "Wake Up America (Conclusion)",
+      "duration_seconds": 74.318367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTk1X3pYSFBQ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Baby Sitters Featuring Pedro & Man.mp3",
+      "title": "The Baby Sitters (Feat. Pedro & Man)",
+      "duration_seconds": 201.06449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTk4X0YxRHBZ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Three Little Pigs.mp3",
+      "title": "The Three Little Pigs",
+      "duration_seconds": 312.006531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTk3X2lkWFRv?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Coming Attractions.mp3",
+      "title": "Coming Attractions",
+      "duration_seconds": 117.707755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMjAwX1dDMmtn?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/R-1024998-1271735595.jpg"
+  ]
+}

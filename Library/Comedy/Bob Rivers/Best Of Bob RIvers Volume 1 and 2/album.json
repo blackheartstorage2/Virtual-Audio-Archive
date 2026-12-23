@@ -1,0 +1,225 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Best Of Bob RIvers Volume 1 and 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4151.406,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "101 - Bob Rivers - You Don't Smell Like Flowers.mp3",
+      "title": "You Don't Smell Like Flowers",
+      "duration_seconds": 104.463673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzEzXzJuM2xn?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "102 - Bob Rivers - Take A Whack On The U.S. Side.mp3",
+      "title": "Take A Whack On The U.S. Side",
+      "duration_seconds": 175.15102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzE1X2JnbnJn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "103 - Bob Rivers - Three Inch Tool.mp3",
+      "title": "Three Inch Tool",
+      "duration_seconds": 128.052245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzE0X2dUSFJy?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "104 - Bob Rivers - Downtown In The 90's.mp3",
+      "title": "Downtown In The 90's",
+      "duration_seconds": 149.054694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzE2X1Nna3ZN?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "105 - Bob Rivers - What An Ugly Man He Was.mp3",
+      "title": "What An Ugly Man He Was",
+      "duration_seconds": 164.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzIyX2JtcHJn?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "106 - Bob Rivers - Minimum Wage.mp3",
+      "title": "Minimum Wage",
+      "duration_seconds": 147.278367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzI5X2JjV0R5?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "107 - Bob Rivers - Free As A Turd.mp3",
+      "title": "Free As A Turd",
+      "duration_seconds": 127.320816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzMyX01zMGdo?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "108 - Bob Rivers - The Old Man (Is On The Commode).mp3",
+      "title": "The Old Man",
+      "duration_seconds": 110.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzM5X2ROTmY4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "109 - Bob Rivers - Spinning Reel.mp3",
+      "title": "Spinning Reel",
+      "duration_seconds": 149.237551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzU5X0RwM0tG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "110 - Bob Rivers - PLO's & Israeli's.mp3",
+      "title": "PLO's & Israeli's",
+      "duration_seconds": 128.052245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzYwX05FcTBK?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "111 - Bob Rivers - Middle Age Waistline.mp3",
+      "title": "Middle Age Waistline",
+      "duration_seconds": 135.967347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzYxX3ZoVnU1?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "112 - Bob Rivers - Strawberry Rehabs Forever.mp3",
+      "title": "Strawberry Rehabs Forever",
+      "duration_seconds": 191.137959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzYyX3BTOTFl?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "113 - Bob Rivers - Baby Madonna.mp3",
+      "title": "Baby Madonna",
+      "duration_seconds": 102.974694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzczX01ZeDNl?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "114 - Bob Rivers - Ass Hole Son.mp3",
+      "title": "Ass Hole Son",
+      "duration_seconds": 137.717551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzc1X0NRV2xL?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "115 - Bob Rivers - Magic Comet Ride.mp3",
+      "title": "Magic Comet Ride",
+      "duration_seconds": 153.965714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzc2X2dwRmdX?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "201 - Bob Rivers - Hello, I Love You (Let's Get Tested).mp3",
+      "title": "Hello, I Love You",
+      "duration_seconds": 138.083265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzc5X1VrVFRp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "202 - Bob Rivers - I'm Just A Singer In A Holiday Inn.mp3",
+      "title": "I'm Just A Singer In A Holiday Inn",
+      "duration_seconds": 99.73551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzgxX2VveXVW?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "203 - Bob Rivers - What If God Smoked Cannibis_.mp3",
+      "title": "What If God Smoked Cannibis?",
+      "duration_seconds": 163.813878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzgzX3oxWDkz?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "204 - Bob Rivers - Beat Up Old Jetliner.mp3",
+      "title": "Beat Up Old Jetliner",
+      "duration_seconds": 140.329796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzg0X3Q2RWhH?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "205 - Bob Rivers - Read It In The Tabloids.mp3",
+      "title": "Read It In The Tabloids",
+      "duration_seconds": 130.194286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzg1X0tXVXVp?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "206 - Bob Rivers - Mr. Magoo.mp3",
+      "title": "Mr. Magoo",
+      "duration_seconds": 178.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzg2X0lKOU5N?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "207 - Bob Rivers - When A Man Loves A Chicken.mp3",
+      "title": "When A Man Loves A Chicken",
+      "duration_seconds": 179.879184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzg4XzhZUHpX?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "208 - Bob Rivers - I Used To Rock And Roll All Night.mp3",
+      "title": "I Used To Rock And Roll All Night",
+      "duration_seconds": 140.042449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzg5X2JKQ2No?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "209 - Bob Rivers - Getting Fatter All The Time.mp3",
+      "title": "Getting Fatter All The Time",
+      "duration_seconds": 113.110204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MzkxX05wYkpY?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "210 - Bob Rivers - I'm A Weight Watcher.mp3",
+      "title": "I'm A Weight Watcher",
+      "duration_seconds": 105.874286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzk0X2FjVlhu?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "211 - Bob Rivers - Officer Fuhrman.mp3",
+      "title": "Officer Fuhrman",
+      "duration_seconds": 87.745306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzk1XzJ0S0Mw?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "212 - Bob Rivers - OJ's Trial Thing.mp3",
+      "title": "OJ's Trial Thing",
+      "duration_seconds": 148.401633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4Mzk2X1Q0dkg1?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "213 - Bob Rivers - How It Feels.mp3",
+      "title": "How It Feels",
+      "duration_seconds": 130.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDAxX1lqTmtz?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "214 - Bob Rivers - Bowel Moves.mp3",
+      "title": "Bowel Moves",
+      "duration_seconds": 160.10449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDAyX0VrSWpt?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "215 - Bob Rivers - Wrong Foot Amputated.mp3",
+      "title": "Wrong Foot Amputated",
+      "duration_seconds": 129.097143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDAzXzV5UmFu?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-4482266-1366128787-6857.jpg"
+  ]
+}

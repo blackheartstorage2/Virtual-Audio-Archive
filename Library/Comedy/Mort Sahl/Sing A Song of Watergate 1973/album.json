@@ -1,0 +1,100 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "Sing A Song of Watergate 1973",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2630.009,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Watergate.mp3",
+      "title": "- Watergate",
+      "duration_seconds": 241.218667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQ5X1ZEcnlz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Our Distinguished Leaders.mp3",
+      "title": "- Our Distinguished Leaders",
+      "duration_seconds": 106.5765,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTUxX0Nvc3gz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Nixon's Odyssey.mp3",
+      "title": "- Nixon's Odyssey",
+      "duration_seconds": 275.726917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTUwX0l6Ylp3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Califonia Politics.mp3",
+      "title": "- Califonia Politics",
+      "duration_seconds": 104.046417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTQ4X0Y5UVFF?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Conventions.mp3",
+      "title": "- The Conventions",
+      "duration_seconds": 373.80025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTUzX2JxVkti?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Foreign Policy.mp3",
+      "title": "- Foreign Policy",
+      "duration_seconds": 24.101,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTU1X2x1cmNo?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Candidates.mp3",
+      "title": "- Candidates",
+      "duration_seconds": 201.96325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTU2X0hYZEpt?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Prisoners of War.mp3",
+      "title": "- Prisoners of War",
+      "duration_seconds": 143.640917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTU5X1pDbnE4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - San Clemente.mp3",
+      "title": "- San Clemente",
+      "duration_seconds": 333.449333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTYxX0s3WkxV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Nixon's Plane.mp3",
+      "title": "- Nixon's Plane",
+      "duration_seconds": 264.380667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTYyXzlXdElT?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kennedy's Plane.mp3",
+      "title": "- Kennedy's Plane",
+      "duration_seconds": 264.380667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTYzX2c2b2RL?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Epilogue.mp3",
+      "title": "- Epilogue",
+      "duration_seconds": 296.724,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTY1X2NrbHky?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

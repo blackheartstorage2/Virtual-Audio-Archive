@@ -1,0 +1,92 @@
+{
+  "category": "Comedy",
+  "artist": "Steve Martin",
+  "title": "A Wild And Crazy Guy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2379.572,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 I'm Feelin' It.mp3",
+      "title": "I'm Feelin' It",
+      "duration_seconds": 332.173061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODE4X0xka0hl?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Philosophy _ Religion _ College _ Language.mp3",
+      "title": "Philosophy / Religion / College / Language",
+      "duration_seconds": 622.524082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODE5X2tIWTI5?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Creativity in Action _ I'm in the Mood for Love.mp3",
+      "title": "Creativity in Action / I'm in the Mood for Love",
+      "duration_seconds": 145.998367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODIwX0k1cDdv?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 A Wild and Crazy Guy.mp3",
+      "title": "A Wild and Crazy Guy",
+      "duration_seconds": 421.537959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODIxX2l1bmFZ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 A Charitable Kind of Guy.mp3",
+      "title": "A Charitable Kind of Guy",
+      "duration_seconds": 98.638367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODIyXzlxRVVl?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 An Exposé.mp3",
+      "title": "An Exposé",
+      "duration_seconds": 174.602449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODIzX1FuMkxv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Cat Handcuffs.mp3",
+      "title": "Cat Handcuffs",
+      "duration_seconds": 101.799184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODI0X29zVmNT?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 You Naive Americans.mp3",
+      "title": "You Naive Americans",
+      "duration_seconds": 120.032653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODI2X0FlbnA0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 My Real Name.mp3",
+      "title": "My Real Name",
+      "duration_seconds": 142.236735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODI3X1NRem9r?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 King Tut.mp3",
+      "title": "King Tut",
+      "duration_seconds": 220.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODI4X09yOUZs?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg"
+  ]
+}

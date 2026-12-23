@@ -1,0 +1,100 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - KALGOORLIE LOVE SONGS",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2538.121,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - She's The Sorta Sheila.mp3",
+      "title": "She's The Sorta Sheila",
+      "duration_seconds": 186.310625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTE2XzVDWTNa?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - Do Ya Fuck On First Dates (Kevs Courtin' Song).mp3",
+      "title": "Do Ya Fuck On First Dates (Kevs Courtin' Song)",
+      "duration_seconds": 237.458378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTIwXzlUdlY3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - Darlin' I'm So Horny.mp3",
+      "title": "Darlin' I'm So Horny",
+      "duration_seconds": 176.854292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTE0X1U5dDc0?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - Shes A Good'n.mp3",
+      "title": "Shes A Good'n",
+      "duration_seconds": 199.371833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTE4X1BtRTho?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - Grandads Got A Bone.mp3",
+      "title": "Grandads Got A Bone",
+      "duration_seconds": 194.826544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTE1X2d5VmM2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - Sheila, You Were There.mp3",
+      "title": "Sheila, You Were There",
+      "duration_seconds": 237.249422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTE5X3BDQnZI?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - It Was Over (Kev's Lament).mp3",
+      "title": "It Was Over (Kev's Lament)",
+      "duration_seconds": 176.723667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTIxX3dHblh6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - Hello John (The John Laws Song).mp3",
+      "title": "Hello John (The John Laws Song)",
+      "duration_seconds": 209.481256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTIzXzBpNm00?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - Take It Like A Man.mp3",
+      "title": "Take It Like A Man",
+      "duration_seconds": 205.771833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTIyX2xrTWdG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - Five Second Foreplay.mp3",
+      "title": "Five Second Foreplay",
+      "duration_seconds": 242.473878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTI0XzhOd3Bh?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kbw - Caring Understanding Nineties Type.mp3",
+      "title": "Caring Understanding Nineties Type",
+      "duration_seconds": 218.441256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTI1X3FEcDZ4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Kbw - Fuck Ya Guts Out.mp3",
+      "title": "Fuck Ya Guts Out",
+      "duration_seconds": 253.157958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTI2X1Y5R28w?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

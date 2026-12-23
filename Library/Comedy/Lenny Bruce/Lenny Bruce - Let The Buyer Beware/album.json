@@ -1,0 +1,962 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "Lenny Bruce - Let The Buyer Beware",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 27644.526,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "LTBB-101-Are There Any Niggers Here Tonight.mp3",
+      "title": "Are There Any Niggers Here Tonight?",
+      "duration_seconds": 81.084082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTI4X1VyejJx?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "LTBB-102-The Clap.mp3",
+      "title": "The Clap",
+      "duration_seconds": 97.933061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTI3X2RvN3lN?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "LTBB-103-Lenny On Comedy Pt. 1.mp3",
+      "title": "Lenny On Comedy Pt. 1",
+      "duration_seconds": 179.513469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTI2XzVNYjI3?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "LTBB-104-On Third Shows.mp3",
+      "title": "On Third Shows",
+      "duration_seconds": 64.705306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTI5X0RpTUR0?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "LTBB-105-Father Flotski's Triumph.mp3",
+      "title": "Father Flotski's Triumph",
+      "duration_seconds": 456.881633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTMwX3RDZjhL?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "LTBB-106-Lima, Ohio.mp3",
+      "title": "Lima, Ohio",
+      "duration_seconds": 639.346939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTMxX2ZwOFZu?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "LTBB-107-Introduction to _The Palladium__Annie Ross_What Was I Talking About_.mp3",
+      "title": "Introduction to \"The Palladium\"/Annie Ross/What Was I Talking About?",
+      "duration_seconds": 152.293878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTMyXzlobnlz?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 8,
+      "filename": "LTBB-108-The Palladium.mp3",
+      "title": "The Palladium",
+      "duration_seconds": 1213.33551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTMzXzNYT0JS?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "LTBB-109-Explanation Of Frank Dell & Bullets.mp3",
+      "title": "Explanation Of Frank Dell & Bullets",
+      "duration_seconds": 89.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTM1X05rS3JY?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 10,
+      "filename": "LTBB-110-Censorship On The Steve Allen Show.mp3",
+      "title": "Censorship On The Steve Allen Show",
+      "duration_seconds": 378.357551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTM2XzNPUVkx?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 11,
+      "filename": "LTBB-111-Taking Requests_Hip Diseases.mp3",
+      "title": "Taking Requests/Hip Diseases",
+      "duration_seconds": 109.766531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTM3X05tRkpD?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 12,
+      "filename": "LTBB-112-The Lawrence Welk Story.mp3",
+      "title": "The Lawrence Welk Story",
+      "duration_seconds": 292.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTM4XzdjN054?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 13,
+      "filename": "LTBB-113-How To Relax Your Colored Friends At Parties (with Eric Miller).mp3",
+      "title": "How To Relax Your Colored Friends At Parties (with Eric Miller)",
+      "duration_seconds": 385.593469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTM5X0drVmRM?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 14,
+      "filename": "LTBB-114-Gotta Split.mp3",
+      "title": "Gotta Split",
+      "duration_seconds": 69.276735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQwX3JnQ2Js?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 15,
+      "filename": "LTBB-115-Lenny On Playboy's Penthouse (with Hugh Hefner & Nat _King_ Cole).mp3",
+      "title": "Lenny On Playboy's Penthouse (with Hugh Hefner & Nat \"King\" Cole)",
+      "duration_seconds": 316.395102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQxX2p2a05a?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "LTBB-201-Testing The Sony Microphone.mp3",
+      "title": "Testing The Sony Microphone",
+      "duration_seconds": 71.68,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQ0X3JldU9u?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "LTBB-202-Lenny On Arthur Godrey's Talent Scouts.mp3",
+      "title": "Lenny On Arthur Godrey's Talent Scouts",
+      "duration_seconds": 492.434286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQ1XzFENnpR?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "LTBB-203-Critics _ Club Owners.mp3",
+      "title": "Critics / Club Owners",
+      "duration_seconds": 358.347755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQzXzBIOHVE?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "LTBB-204-Monster Routine With Hecklers.mp3",
+      "title": "Monster Routine With Hecklers",
+      "duration_seconds": 864.417959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQ2X25URHBV?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "LTBB-205-I've Never Been In Love Before.mp3",
+      "title": "I've Never Been In Love Before",
+      "duration_seconds": 62.145306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQ3X21jbTRJ?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "LTBB-206-Religions, Inc..mp3",
+      "title": "Religions, Inc.",
+      "duration_seconds": 589.217959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQ4X1g1ekVY?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "LTBB-207-Lenny Interview.mp3",
+      "title": "Lenny Interview",
+      "duration_seconds": 285.100408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTQ5X2JjZDFz?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "LTBB-208-Airplane Glue.mp3",
+      "title": "Airplane Glue",
+      "duration_seconds": 104.907755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTUwX2FZSkpw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 9,
+      "filename": "LTBB-209-The Phone Company.mp3",
+      "title": "The Phone Company",
+      "duration_seconds": 140.199184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTUxX3dyYlpp?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 10,
+      "filename": "LTBB-210-My Trip To Miami.mp3",
+      "title": "My Trip To Miami",
+      "duration_seconds": 219.689796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTUyX3B0cnhZ?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 11,
+      "filename": "LTBB-211-Psycho Doctors _ Faye Bainter _ Jack Paar.mp3",
+      "title": "Psycho Doctors / Faye Bainter / Jack Paar",
+      "duration_seconds": 414.850612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTUzX0QzUFJW?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 12,
+      "filename": "LTBB-212-Ike, Sherm & Nick.mp3",
+      "title": "Ike, Sherm & Nick",
+      "duration_seconds": 363.337143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTU0X0RPVmVI?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 13,
+      "filename": "LTBB-213-Non Skedoo Flies Again.mp3",
+      "title": "Non Skedoo Flies Again",
+      "duration_seconds": 641.515102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTU1X01VNTkw?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 1,
+      "filename": "LTBB-301-Working Carnegie Hall.mp3",
+      "title": "Working Carnegie Hall",
+      "duration_seconds": 58.801633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTYwX2FoSWVV?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 2,
+      "filename": "LTBB-302-Point Of View.mp3",
+      "title": "Point Of View",
+      "duration_seconds": 294.321633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTU5XzFDT1hM?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 3,
+      "filename": "LTBB-303-Christ & Moses.mp3",
+      "title": "Christ & Moses",
+      "duration_seconds": 530.546939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTU4X3J3NzVH?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 4,
+      "filename": "LTBB-304-Spanish Harlem.mp3",
+      "title": "Spanish Harlem",
+      "duration_seconds": 66.481633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTYxXzdna1Bt?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 5,
+      "filename": "LTBB-305-The Joke.mp3",
+      "title": "The Joke",
+      "duration_seconds": 95.477551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTYyX0Jzc1Nq?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 6,
+      "filename": "LTBB-306-Pretty Bizarre Show.mp3",
+      "title": "Pretty Bizarre Show",
+      "duration_seconds": 101.668571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTYzX1hITDlK?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 7,
+      "filename": "LTBB-307-Dirty Toilet_Bad Early Toilet Training.mp3",
+      "title": "Dirty Toilet/Bad Early Toilet Training",
+      "duration_seconds": 165.720816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTY0X1BuTXdv?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 8,
+      "filename": "LTBB-308-If Your Body Is Dirty, The Fault Lies With The Manufacturer.mp3",
+      "title": "If Your Body Is Dirty, The Fault Lies With The Manufacturer",
+      "duration_seconds": 44.59102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTY1X2tNZzJs?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 9,
+      "filename": "LTBB-309-What Should Be_What Is.mp3",
+      "title": "What Should Be/What Is",
+      "duration_seconds": 95.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTY2X0d5eXdR?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 10,
+      "filename": "LTBB-310-C.E. Hocksey Letters_My Father Solomon Osterow.mp3",
+      "title": "C.E. Hocksey Letters/My Father Solomon Osterow",
+      "duration_seconds": 467.722449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTY3X25FSnQ2?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 11,
+      "filename": "LTBB-311-To Is A Preposition; Come Is A Verb.mp3",
+      "title": "To Is A Preposition; Come Is A Verb",
+      "duration_seconds": 155.611429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTY4X0V0M2xC?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 12,
+      "filename": "LTBB-312-Blah Blah Blah.mp3",
+      "title": "Blah Blah Blah",
+      "duration_seconds": 170.605714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTY5X2I1UmNC?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 13,
+      "filename": "LTBB-313-Dick Tracy Is An Orthodox Jew.mp3",
+      "title": "Dick Tracy Is An Orthodox Jew",
+      "duration_seconds": 81.580408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTcwX21FTXQ1?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 14,
+      "filename": "LTBB-314-Milton Berle_Dykes_Homosexuality.mp3",
+      "title": "Milton Berle/Dykes/Homosexuality",
+      "duration_seconds": 197.511837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTcxX28xb0tC?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 15,
+      "filename": "LTBB-315-Cops_Where The Heat Are.mp3",
+      "title": "Cops/Where The Heat Are",
+      "duration_seconds": 62.040816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTcyX3ZqWUVI?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 16,
+      "filename": "LTBB-316-Going To Court_Wear A Blue Suit.mp3",
+      "title": "Going To Court/Wear A Blue Suit",
+      "duration_seconds": 101.198367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTc1X3FqYmNP?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 17,
+      "filename": "LTBB-317-S.F. Gossip_Jewish & Goyish_Cat Downstairs Taping Show.mp3",
+      "title": "S.F. Gossip/Jewish & Goyish/Cat Downstairs Taping Show",
+      "duration_seconds": 172.146939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTc2X2pPVHVP?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 18,
+      "filename": "LTBB-318-The Phantom.mp3",
+      "title": "The Phantom",
+      "duration_seconds": 55.797551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTc3XzIwY2k5?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 19,
+      "filename": "LTBB-319-Would You Want Your Sister To Marry One Of Them_.mp3",
+      "title": "Would You Want Your Sister To Marry One Of Them?",
+      "duration_seconds": 111.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTc4X2Y3MVpu?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 20,
+      "filename": "LTBB-320-Chick Singer With A Gimmick.mp3",
+      "title": "Chick Singer With A Gimmick",
+      "duration_seconds": 513.149388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTg3XzV0OGdS?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 21,
+      "filename": "LTBB-321-Billy Graham Is Not Qualified.mp3",
+      "title": "Billy Graham Is Not Qualified",
+      "duration_seconds": 96.496327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTkyX3V6QUhV?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 22,
+      "filename": "LTBB-322-Touch It Once.mp3",
+      "title": "Touch It Once",
+      "duration_seconds": 109.165714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTkxXzhSOWhX?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 23,
+      "filename": "LTBB-323-The Black Cat_Get Stuffed_Why Did You Lie To Me_.mp3",
+      "title": "The Black Cat/Get Stuffed/Why Did You Lie To Me?",
+      "duration_seconds": 378.566531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTkzX1JLR3Fk?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 24,
+      "filename": "LTBB-324-Closing_Will Rogers Quote.mp3",
+      "title": "Closing/Will Rogers Quote",
+      "duration_seconds": 31.843265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTk1X29FRVhn?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 25,
+      "filename": "LTBB-325-Lawrence Welk The Hipster.mp3",
+      "title": "Lawrence Welk The Hipster",
+      "duration_seconds": 188.760816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTk0X0VGOHFt?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 26,
+      "filename": "LTBB-326-Hubert's Museum.mp3",
+      "title": "Hubert's Museum",
+      "duration_seconds": 274.364082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTk2X2pVbzJH?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 1,
+      "filename": "LTBB-401-1966 - I Just Do It And That's All from the album _To Is A Preposition; Come Is A Verb_).mp3",
+      "title": "1966 - I Just Do It And That's All from the album \"To Is A Preposition; Come Is A Verb\")",
+      "duration_seconds": 58.592653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTk5X0dia3Zh?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 2,
+      "filename": "LTBB-402-1963 - on The Breakfast Show for Jonathan Winters.mp3",
+      "title": "1963 - on The Breakfast Show for Jonathan Winters",
+      "duration_seconds": 22.648163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNTk4X29Xb0FJ?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 3,
+      "filename": "LTBB-403-Mort Sahl, Shelley Berman, Jack Paar, Joey Bishop & Phyllis Diller_The Reason I Wear The Coat.mp3",
+      "title": "Mort Sahl, Shelley Berman, Jack Paar, Joey Bishop & Phyllis Diller/The Reason I Wear The Coat",
+      "duration_seconds": 96.261224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjAwX3F5d05t?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 4,
+      "filename": "LTBB-404-Why The Breakfast Show.mp3",
+      "title": "Why The Breakfast Show",
+      "duration_seconds": 81.240816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjAxX28zbzdv?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 5,
+      "filename": "LTBB-405-The Meaning Of Obscenity Pt. 1_Drew Pearson's A Son Of A Bitch.mp3",
+      "title": "The Meaning Of Obscenity Pt. 1/Drew Pearson's A Son Of A Bitch",
+      "duration_seconds": 156.316735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjAyX3B5M240?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 6,
+      "filename": "LTBB-406-Norman Rockwell_The Jazz Scene.mp3",
+      "title": "Norman Rockwell/The Jazz Scene",
+      "duration_seconds": 141.139592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjAzX09MWXVy?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 7,
+      "filename": "LTBB-407-The Word Or The Act_We Fucked Their Mothers For Chocolate Bars.mp3",
+      "title": "The Word Or The Act/We Fucked Their Mothers For Chocolate Bars",
+      "duration_seconds": 86.752653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjA0XzFQcGdn?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 8,
+      "filename": "LTBB-408-Jimmy Hoffa_Castro & Cuba.mp3",
+      "title": "Jimmy Hoffa/Castro & Cuba",
+      "duration_seconds": 71.235918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjA1X3B5UlF4?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 9,
+      "filename": "LTBB-409-Thank You Masked Man.mp3",
+      "title": "Thank You Masked Man",
+      "duration_seconds": 417.750204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjA5X0lyUW1a?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 10,
+      "filename": "LTBB-410-Dangerous Drugs_Marijuana.mp3",
+      "title": "Dangerous Drugs/Marijuana",
+      "duration_seconds": 244.244898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjEwX1hzbnd2?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 11,
+      "filename": "LTBB-411-Jews Killed Christ.mp3",
+      "title": "Jews Killed Christ",
+      "duration_seconds": 103.444898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjE1X1JFUTV5?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 12,
+      "filename": "LTBB-412-Marilyn Monroe_Narcotics Vs. Juice.mp3",
+      "title": "Marilyn Monroe/Narcotics Vs. Juice",
+      "duration_seconds": 89.051429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjI2X3gyVHc5?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 13,
+      "filename": "LTBB-413-You Don't Remember Me, Do You__You're So Classic... Smoking A Cigar.mp3",
+      "title": "You Don't Remember Me, Do You?/You're So Classic... Smoking A Cigar",
+      "duration_seconds": 146.364082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjM2X0c3NkVW?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 14,
+      "filename": "LTBB-414-Kennedys_Jonathan Winters.mp3",
+      "title": "Kennedys/Jonathan Winters",
+      "duration_seconds": 83.173878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjM5XzhoV0kx?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 15,
+      "filename": "LTBB-415-W.C. Fields The Anti-Semite_Hookers On Record.mp3",
+      "title": "W.C. Fields The Anti-Semite/Hookers On Record",
+      "duration_seconds": 119.484082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjUxX1RTTnBx?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 16,
+      "filename": "LTBB-416-The Meaning Of Obscenity Pt. 2.mp3",
+      "title": "The Meaning Of Obscenity Pt. 2",
+      "duration_seconds": 75.546122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjUzX0hScEw0?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 17,
+      "filename": "LTBB-417-San Francisco Bust_Judge Entrapment.mp3",
+      "title": "San Francisco Bust/Judge Entrapment",
+      "duration_seconds": 285.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjY1XzFMQ1NH?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 18,
+      "filename": "LTBB-418-The Act Is Kissin' & Huggin'.mp3",
+      "title": "The Act Is Kissin' & Huggin'",
+      "duration_seconds": 38.243265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjYwX0ZKVWRI?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 19,
+      "filename": "LTBB-419-Las Vegas Pt. 1_Johnny Mathis.mp3",
+      "title": "Las Vegas Pt. 1/Johnny Mathis",
+      "duration_seconds": 27.506939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjc2X1E2dURx?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 20,
+      "filename": "LTBB-420-I'll Show You How Prejudiced You Are.mp3",
+      "title": "I'll Show You How Prejudiced You Are",
+      "duration_seconds": 86.726531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjg0Xzh4MFg3?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 21,
+      "filename": "LTBB-421-Corrupt Cities_Chicago Shtarkers_Shelley Berman.mp3",
+      "title": "Corrupt Cities/Chicago Shtarkers/Shelley Berman",
+      "duration_seconds": 136.333061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjg4X0ZKZ28x?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 22,
+      "filename": "LTBB-422-Audience Banter_Why Doesn't He Do The Bits On The Records_.mp3",
+      "title": "Audience Banter/Why Doesn't He Do The Bits On The Records?",
+      "duration_seconds": 78.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNjkyX1p3b1dZ?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 23,
+      "filename": "LTBB-423-Lenny On Comedy Pt. 2.mp3",
+      "title": "Lenny On Comedy Pt. 2",
+      "duration_seconds": 488.620408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzAzX2VobXh2?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 24,
+      "filename": "LTBB-424-Snot.mp3",
+      "title": "Snot",
+      "duration_seconds": 223.007347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzA0X2RGMmJp?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 25,
+      "filename": "LTBB-425-The Nerve Of Faggots.mp3",
+      "title": "The Nerve Of Faggots",
+      "duration_seconds": 61.518367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzA4X0JnQlY2?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 26,
+      "filename": "LTBB-426-Hooker That Balled The President.mp3",
+      "title": "Hooker That Balled The President",
+      "duration_seconds": 69.01551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzEzX250RFVB?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 27,
+      "filename": "LTBB-427-Divorce_Get Even_Stag Movies Vs. King Of Kings.mp3",
+      "title": "Divorce/Get Even/Stag Movies Vs. King Of Kings",
+      "duration_seconds": 111.516735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzE1X3RLczNQ?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 28,
+      "filename": "LTBB-428-Norman Thomas_Filipinos_Midgets.mp3",
+      "title": "Norman Thomas/Filipinos/Midgets",
+      "duration_seconds": 186.096327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzE2X2hURWtJ?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 29,
+      "filename": "LTBB-429-Las Vegas Pt. 2_Pearl Bailey.mp3",
+      "title": "Las Vegas Pt. 2/Pearl Bailey",
+      "duration_seconds": 418.403265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzE3X1hGeGlj?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 30,
+      "filename": "LTBB-430-Australia.mp3",
+      "title": "Australia",
+      "duration_seconds": 54.804898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzE4X1F6QjZj?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 31,
+      "filename": "LTBB-431-Bela Lugosi & Wallace Beery_Entrancing Transylvania_Herb Caen.mp3",
+      "title": "Bela Lugosi & Wallace Beery/Entrancing Transylvania/Herb Caen",
+      "duration_seconds": 171.363265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzE5X2djT2dI?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 32,
+      "filename": "LTBB-432-The Warning (With Long Island Police Officer).mp3",
+      "title": "The Warning (With Long Island Police Officer)",
+      "duration_seconds": 259.265306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzIwX1h4cUR1?inline=1",
+      "disc": 4
+    },
+    {
+      "number": 1,
+      "filename": "LTBB-501-The Best Man In The Tribe.mp3",
+      "title": "The Best Man In The Tribe",
+      "duration_seconds": 72.829388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzIyX3FrUERY?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 2,
+      "filename": "LTBB-502-The Tribunal.mp3",
+      "title": "The Tribunal",
+      "duration_seconds": 175.56898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzI0X29TbEpw?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 3,
+      "filename": "LTBB-503-Schmuck.mp3",
+      "title": "Schmuck",
+      "duration_seconds": 165.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzI1X2NCQUw1?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 4,
+      "filename": "LTBB-504-Reading The Court Transcript.mp3",
+      "title": "Reading The Court Transcript",
+      "duration_seconds": 174.262857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzIzX1BMdUp1?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 5,
+      "filename": "LTBB-505-Pissing In The Sink.mp3",
+      "title": "Pissing In The Sink",
+      "duration_seconds": 264.254694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzI2XzNSWTVh?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 6,
+      "filename": "LTBB-506-Jewish & Goyish.mp3",
+      "title": "Jewish & Goyish",
+      "duration_seconds": 81.397551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzI3X1ZpblR5?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 7,
+      "filename": "LTBB-507-Philly Bust_Judge Axelrod.mp3",
+      "title": "Philly Bust/Judge Axelrod",
+      "duration_seconds": 827.663673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzI4X1AwbU5n?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 8,
+      "filename": "LTBB-508-Tits And Ass.mp3",
+      "title": "Tits And Ass",
+      "duration_seconds": 188.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzI5XzNiMXZG?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 9,
+      "filename": "LTBB-509-Never Cop Out.mp3",
+      "title": "Never Cop Out",
+      "duration_seconds": 253.753469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzMwX1o4ZlZO?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 10,
+      "filename": "LTBB-510-Jackie Kennedy Hauls Ass_Selling Out Your Country (A.K.A. Hot Lead Enema).mp3",
+      "title": "Jackie Kennedy Hauls Ass/Selling Out Your Country (A.K.A. Hot Lead Enema)",
+      "duration_seconds": 153.887347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzMxX0I3Q01H?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 11,
+      "filename": "LTBB-511-Dick Gregory.mp3",
+      "title": "Dick Gregory",
+      "duration_seconds": 77.662041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzMyX1F6eFlI?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 12,
+      "filename": "LTBB-512-Census Takers.mp3",
+      "title": "Census Takers",
+      "duration_seconds": 191.216327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzMzXzE5S2VS?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 13,
+      "filename": "LTBB-513-Barry Goldwater_The Truth About Men_Doing It To A Chicken.mp3",
+      "title": "Barry Goldwater/The Truth About Men/Doing It To A Chicken",
+      "duration_seconds": 404.192653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzM0X3BNVVdz?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 14,
+      "filename": "LTBB-514-LBJ.mp3",
+      "title": "LBJ",
+      "duration_seconds": 100.702041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzM1X1ZSQTJv?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 15,
+      "filename": "LTBB-515-Toilets_Flashers_Mark Eden Bust Developer.mp3",
+      "title": "Toilets/Flashers/Mark Eden Bust Developer",
+      "duration_seconds": 382.82449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzM2X3hoRnl6?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 16,
+      "filename": "LTBB-516-How The Law Got Started (Eat, Sleep & Crap).mp3",
+      "title": "How The Law Got Started (Eat, Sleep & Crap)",
+      "duration_seconds": 401.632653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzM3X0VDYlpl?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 17,
+      "filename": "LTBB-517-Playing Milwaukee.mp3",
+      "title": "Playing Milwaukee",
+      "duration_seconds": 530.233469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzM4X1BSM0ZI?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 18,
+      "filename": "LTBB-518-Marijuana_Flashers_Confusion_Bust In The Audience.mp3",
+      "title": "Marijuana/Flashers/Confusion/Bust In The Audience",
+      "duration_seconds": 61.596735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzM5X0o1WnFU?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 19,
+      "filename": "LTBB-519-Lenny Gets Busted Onstage & Audience Gets ID'd.mp3",
+      "title": "Lenny Gets Busted Onstage & Audience Gets ID'd",
+      "duration_seconds": 62.72,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQwX0k0UENH?inline=1",
+      "disc": 5
+    },
+    {
+      "number": 1,
+      "filename": "LTBB-601-All Alone.mp3",
+      "title": "All Alone",
+      "duration_seconds": 267.102041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQ1X05rd0FS?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 2,
+      "filename": "LTBB-602-The Heroin Bust.mp3",
+      "title": "The Heroin Bust",
+      "duration_seconds": 758.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQ3X2VQQXgy?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 3,
+      "filename": "LTBB-603-Juror Phone Calls RE_ The Heroin Bust.mp3",
+      "title": "Juror Phone Calls RE: The Heroin Bust",
+      "duration_seconds": 288.757551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQ0X2Rmd3Fo?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 4,
+      "filename": "LTBB-604-Zeidler & Zeidler Commercials (With Honey & Kitty).mp3",
+      "title": "Zeidler & Zeidler Commercials (With Honey & Kitty)",
+      "duration_seconds": 490.919184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQ2X2tiQUlq?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 5,
+      "filename": "LTBB-605-Eleanor Roosevelt Had Nice Tits.mp3",
+      "title": "Eleanor Roosevelt Had Nice Tits",
+      "duration_seconds": 82.860408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQ4X2c0eEly?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 6,
+      "filename": "LTBB-606-Religions, Inc..mp3",
+      "title": "Religions, Inc.",
+      "duration_seconds": 587.650612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzQ5X2NidEVP?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 7,
+      "filename": "LTBB-607-Phone Call Reading A Letter.mp3",
+      "title": "Phone Call Reading A Letter",
+      "duration_seconds": 534.93551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzUwXzRTUDNQ?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 8,
+      "filename": "LTBB-608-Christ And Moses.mp3",
+      "title": "Christ And Moses",
+      "duration_seconds": 549.773061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzUxX3JjRTZi?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 9,
+      "filename": "LTBB-609-Phone Call To Harry Kalvin.mp3",
+      "title": "Phone Call To Harry Kalvin",
+      "duration_seconds": 504.607347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzU1X29hWk54?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 10,
+      "filename": "LTBB-610-Describing The Fillmore West_Yorty & L.A..mp3",
+      "title": "Describing The Fillmore West/Yorty & L.A.",
+      "duration_seconds": 65.410612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzU2XzJlSzJG?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 11,
+      "filename": "LTBB-611-Southern Accents.mp3",
+      "title": "Southern Accents",
+      "duration_seconds": 108.512653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzU4X1ZPZG9m?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 12,
+      "filename": "LTBB-612-Art And A Big Piece Of Shit (With Anonymous Friend).mp3",
+      "title": "Art And A Big Piece Of Shit (With Anonymous Friend)",
+      "duration_seconds": 121.573878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzU5X21YQzRj?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 13,
+      "filename": "LTBB-613-I Picked On The Wrong God.mp3",
+      "title": "I Picked On The Wrong God",
+      "duration_seconds": 125.988571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzYwX0JIaWtR?inline=1",
+      "disc": 6
+    },
+    {
+      "number": 14,
+      "filename": "LTBB-614-My Name Is Adolph Eichmann.mp3",
+      "title": "My Name Is Adolph Eichmann",
+      "duration_seconds": 143.124898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzYxX2MzVlUz?inline=1",
+      "disc": 6
+    }
+  ],
+  "artwork": []
+}

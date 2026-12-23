@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "The Youngest Teenager",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1862.296,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley - The Youngest Teenager - Complete Album - Improved Audio.mp3",
+      "title": "Cover",
+      "duration_seconds": 1862.29551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDIyX01xejJI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

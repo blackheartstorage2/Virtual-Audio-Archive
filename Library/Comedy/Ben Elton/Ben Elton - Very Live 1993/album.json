@@ -1,0 +1,163 @@
+{
+  "category": "Comedy",
+  "artist": "Ben Elton",
+  "title": "Ben Elton - Very Live 1993",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 10492.16,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The Royals Layer-3.mp3",
+      "title": ". The Royals Layer-3",
+      "duration_seconds": 177.528163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjY4X255aVZC?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. The Reality Gap.mp3",
+      "title": ". The Reality Gap",
+      "duration_seconds": 48.248163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjY5X1FZZWNq?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Garnish.mp3",
+      "title": ". Garnish",
+      "duration_seconds": 107.31102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjcwX3VGODZX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. My Fridge Layer-3.mp3",
+      "title": ". My Fridge Layer-3",
+      "duration_seconds": 662.491429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjcxX0NQd2JG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Video Trailers.mp3",
+      "title": ". Video Trailers",
+      "duration_seconds": 157.100408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjcyX3REQVJV?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Televisions In Pubs.mp3",
+      "title": ". Televisions In Pubs",
+      "duration_seconds": 167.235918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjczX3R5UEY2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Sexist Buildings.mp3",
+      "title": ". Sexist Buildings",
+      "duration_seconds": 109.191837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njc0X3FMcW5u?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "07. The Brtitish Drinker Layer-3.mp3",
+      "title": ". The Brtitish Drinker Layer-3",
+      "duration_seconds": 171.62449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njc1X0NWTThK?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "08. The Ministry Of Crap Design.mp3",
+      "title": ". The Ministry Of Crap Design",
+      "duration_seconds": 150.073469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njc2X25HOVdh?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "09. Rubber Johnnys.mp3",
+      "title": ". Rubber Johnnys",
+      "duration_seconds": 302.889796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njc3XzlsUlFq?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "10. Teapots & Napkins.mp3",
+      "title": ". Teapots & Napkins",
+      "duration_seconds": 521.769796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njc4X1I0NFJy?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "11. Bog Roll Dispensers.mp3",
+      "title": ". Bog Roll Dispensers",
+      "duration_seconds": 123.611429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njc5X2tyTmZZ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "12. Sexual Sensitivity.mp3",
+      "title": ". Sexual Sensitivity",
+      "duration_seconds": 349.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjgwX3phZVhW?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "13. People Being Encouraged To Attack Their Bodies.mp3",
+      "title": ". People Being Encouraged To Attack Their Bodies",
+      "duration_seconds": 147.800816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjgxXzBmeVVq?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "14. Baywatch.mp3",
+      "title": ". Baywatch",
+      "duration_seconds": 309.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjgyXzBsRkF6?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "15. Sleeping In The Nude.mp3",
+      "title": ". Sleeping In The Nude",
+      "duration_seconds": 437.524898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjgzX0poektp?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "16. When You Live On Your Own.mp3",
+      "title": ". When You Live On Your Own",
+      "duration_seconds": 209.371429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njg0X2JIYnpX?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "17. Sod's Law.mp3",
+      "title": ". Sod's Law",
+      "duration_seconds": 247.640816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njg1X2pDQ05s?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "18. Antartica.mp3",
+      "title": ". Antartica",
+      "duration_seconds": 199.967347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njg2XzFsY0xH?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "19. The Smear Test.mp3",
+      "title": ". The Smear Test",
+      "duration_seconds": 451.004082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3Njg3X3RuREhi?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Ben Elton Very Live 1993.mp3",
+      "title": "Ben Elton Very Live 1993",
+      "duration_seconds": 5441.410612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5MTc4XzFYaTB0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/R-22252345-1645530488-1875.jpg",
+    "Artwork/R-22252345-1645530495-7523.jpg"
+  ]
+}

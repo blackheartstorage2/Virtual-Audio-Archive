@@ -1,0 +1,162 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 04",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3887.505,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 04 - 01 - Radio Free Vestibule  Bulbous Bouffant.mp3",
+      "title": "Bulbous Bouffant",
+      "duration_seconds": 254.67095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTczX0pVTVpE?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 04 - 02 - Nancy Tucker  Everything Reminds Me of My Therapist.mp3",
+      "title": "Everything Reminds Me of My Therapist",
+      "duration_seconds": 189.28645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTU5X3kyanJn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 04 - 03 - The Arrogant Worms  Carrot Juice is Murder.mp3",
+      "title": "Carrot Juice is Murder",
+      "duration_seconds": 204.28075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTYwX01PSE03?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 04 - 04 - Uncle Bonsai  Cheerleaders on Drugs.mp3",
+      "title": "Cheerleaders on Drugs",
+      "duration_seconds": 177.217875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTYyX2ZpNXRY?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 04 - 05 - Wally Pleasant  Stupid Day Job.mp3",
+      "title": "Stupid Day Job",
+      "duration_seconds": 239.990125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTY1XzF4RUFn?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 04 - 06 - Ogden Edsl  Daddys Money.mp3",
+      "title": "Daddy's Money",
+      "duration_seconds": 191.6636,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTY4X0NVdVpY?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 04 - 07 - Doodoo Wah  Lorena.mp3",
+      "title": "Lorena",
+      "duration_seconds": 162.98115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTc3X2NHMmdx?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 04 - 08 - Tom Lehrer  Thats Mathematics.mp3",
+      "title": "That's Mathematics",
+      "duration_seconds": 103.134625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTg0X1h5VDI2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 04 - 09 - Krypton  Lets Blow Up The Tow Truck.mp3",
+      "title": "Let's Blow Up The Tow Truck",
+      "duration_seconds": 161.727275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTgyX08yN3BZ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 04 - 10 - Andy Breckman  So Far So Good.mp3",
+      "title": "So Far So Good",
+      "duration_seconds": 137.015425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTg3X09FYjlw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 04 - 11 - Barnes  Anniversary Anthem.mp3",
+      "title": "Anniversary Anthem",
+      "duration_seconds": 156.737875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTkzX1ZMRkY0?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 04 - 12 - Randy Hanzlick, M.D. (Dr. Rock)  Id Rather Have A Bottle In Front of Me (Than A Frontal Lobotomy).mp3",
+      "title": "I'd Rather Have A Bottle In Front of Me (Than A Frontal Lobotomy)",
+      "duration_seconds": 220.2938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTg4X3d1ZkhX?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 04 - 13 - John Mammoser  9 Coronas.mp3",
+      "title": "9 Coronas",
+      "duration_seconds": 143.180325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTk3X0lkbkJS?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 04 - 14 - Chuck Brodsky  Blow Em Away.mp3",
+      "title": "Blow 'Em Away",
+      "duration_seconds": 182.259525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTk1X0RtQ0o3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 04 - 15 - Ogden Edsl  Idi Amin Meets Eydie Gorme.mp3",
+      "title": "Idi Amin Meets Eydie Gorme",
+      "duration_seconds": 80.904425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NTk5XzBZa3dE?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 04 - 16 - Lee Morse and her Blue Gras  Taint No Sin (To Take Off Your Skin and Dance Around In Your Bones).mp3",
+      "title": "T'ain't No Sin (To Take Off Your Skin and Dance Around In Your Bones)",
+      "duration_seconds": 209.426875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjEwX240bm9Y?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 04 - 17 - Chuck Lucky and the Gentlemen of Leisure  Dead Elephant Dance.mp3",
+      "title": "Dead Elephant Dance",
+      "duration_seconds": 161.36155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjA2X24wMG9H?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 04 - 18 - Weird Al Yankovic  Bonus track.mp3",
+      "title": "Bonus track",
+      "duration_seconds": 152.27095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjIwX2xDeWtH?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 04 - 19 - Mr. Zipp  She Left Me for a Destitute Quadriplegic Because of the Good Sex.mp3",
+      "title": "She Left Me for a Destitute Quadriplegic Because of the Good Sex",
+      "duration_seconds": 238.2138,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjIxXzVKcTgw?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 04 - 20 - Don White  Lijah.mp3",
+      "title": "'Lijah",
+      "duration_seconds": 359.16075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjMxXzVXa3Yw?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 04 - 21 - The Tune Wranglers  Sarah Jane.mp3",
+      "title": "Sarah Jane",
+      "duration_seconds": 161.727275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NjI0X1prdWZa?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

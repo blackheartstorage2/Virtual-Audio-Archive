@@ -1,0 +1,73 @@
+{
+  "category": "Comedy",
+  "artist": "Murray Lachlan Young",
+  "title": "Murray Lachlan Young",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2785.019,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (18).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 216.685714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTYxX25NT2Rq?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (13).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 169.534694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTc4X1gwMWdQ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (12).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 178.050612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTQ1X0c1MUNW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (13).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 248.398367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTczX1ZtZE1q?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (14).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 591.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTQzX2gwbUhj?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 06 Track 6 (10).mp3",
+      "title": "06 Track 6",
+      "duration_seconds": 241.110204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTQ2X2liS1pY?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 07 Track 7 (14).mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 280.21551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTYyX1g4ckh4?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 08 Track 8 (11).mp3",
+      "title": "08 Track 8",
+      "duration_seconds": 183.562449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTQ0XzFNYjR1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 10 Track 10 (13).mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 675.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTY2X05lY1NY?inline=1"
+    }
+  ],
+  "artwork": []
+}

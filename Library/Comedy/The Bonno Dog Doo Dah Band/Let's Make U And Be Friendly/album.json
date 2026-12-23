@@ -1,0 +1,95 @@
+{
+  "category": "Comedy",
+  "artist": "The Bonno Dog Doo Dah Band",
+  "title": "Let's Make U And Be Friendly",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3017.143,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. The Strain (2007 Remaster) [uf86b5gWrnI].mp3",
+      "title": ". The Strain (2007 Remaster) [uf86b5gWrnI]",
+      "duration_seconds": 202.866939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjk3X3VKTWJY?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Turkeys (2007 Remaster) [EUk-iuzo1DA].mp3",
+      "title": ". Turkeys (2007 Remaster) [EUk-iuzo1DA]",
+      "duration_seconds": 131.395918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjk2X2E2dkhq?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. King of Scurf (2007 Remaster) [G2--JR4cXYU].mp3",
+      "title": ". King of Scurf (2007 Remaster) [G2--JR4cXYU]",
+      "duration_seconds": 301.583673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjk1X0o3SVdZ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Waiting for the Wardrobe (2007 Remaster) [QrMgE1_m-lk].mp3",
+      "title": ". Waiting for the Wardrobe (2007 Remaster) [QrMgE1_m-lk]",
+      "duration_seconds": 169.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjk0XzRYczBG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. Straight from My Heart (2007 Remaster) [XrOTDBQ27Ww].mp3",
+      "title": ". Straight from My Heart (2007 Remaster) [XrOTDBQ27Ww]",
+      "duration_seconds": 187.010612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjk4X2YwSlFG?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. Rusty (Champion Thrust) (2007 Remaster) [J2z_RBx0Dh8].mp3",
+      "title": ". Rusty (Champion Thrust) (2007 Remaster) [J2z_RBx0Dh8]",
+      "duration_seconds": 440.11102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjk5X2FSQTdP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Rawlinson End (2007 Remaster) [COI33KI__vM].mp3",
+      "title": ". Rawlinson End (2007 Remaster) [COI33KI__vM]",
+      "duration_seconds": 548.702041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzAwX3d6ak1x?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Don't Get Me Wrong (2007 Remaster) [pmkXf2OierI].mp3",
+      "title": ". Don't Get Me Wrong (2007 Remaster) [pmkXf2OierI]",
+      "duration_seconds": 293.067755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzAxX3ZRenRX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. Fresh Wound (2007 Remaster) [SV-1SBCdRiM].mp3",
+      "title": ". Fresh Wound (2007 Remaster) [SV-1SBCdRiM]",
+      "duration_seconds": 266.710204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzAyX05BTUFy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. Bad Blood (2007 Remaster) [msEurR0lsgU].mp3",
+      "title": ". Bad Blood (2007 Remaster) [msEurR0lsgU]",
+      "duration_seconds": 332.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzAzX3B2bFJS?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Slush (2007 Remaster) [myVEzbFVO0Y].mp3",
+      "title": ". Slush (2007 Remaster) [myVEzbFVO0Y]",
+      "duration_seconds": 143.856327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzA0X1lTUjBK?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

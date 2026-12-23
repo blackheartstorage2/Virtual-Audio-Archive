@@ -1,0 +1,117 @@
+{
+  "category": "Comedy",
+  "artist": "Jackie Martling",
+  "title": "Sgt Pecker",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4664.372,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Meatballs and Monkeys.mp3",
+      "title": "Meatballs and Monkeys",
+      "duration_seconds": 260.832653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDU4X2tvM1VZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Canines and Canyons.mp3",
+      "title": "Canines and Canyons",
+      "duration_seconds": 412.133878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDYxX09hRm91?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Rags and Racers.mp3",
+      "title": "Rags and Racers",
+      "duration_seconds": 302.550204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDU5XzFDeTVE?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Habits and Heroes.mp3",
+      "title": "Habits and Heroes",
+      "duration_seconds": 310.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDYwX285NklM?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Myths and Moms.mp3",
+      "title": "Myths and Moms",
+      "duration_seconds": 262.373878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDYyXzFmYkN3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Trips and Traps.mp3",
+      "title": "Trips and Traps",
+      "duration_seconds": 335.333878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDYzX1A3ZFBs?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Pigs and Pee.mp3",
+      "title": "Pigs and Pee",
+      "duration_seconds": 311.745306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDY0X3AzNmpS?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Herds and Hookers.mp3",
+      "title": "Herds and Hookers",
+      "duration_seconds": 403.043265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDY1XzJEaFZm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Lovers and Litters.mp3",
+      "title": "Lovers and Litters",
+      "duration_seconds": 283.506939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDY2X2J5SDl5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Diapers and Diggers.mp3",
+      "title": "Diapers and Diggers",
+      "duration_seconds": 249.129796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDY3X29FSk1N?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Stoppers and Stingers.mp3",
+      "title": "Stoppers and Stingers",
+      "duration_seconds": 450.272653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDY4X3dDZEF0?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Fowls and Fatsos.mp3",
+      "title": "Fowls and Fatsos",
+      "duration_seconds": 372.297143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDY5X2FuZ3hz?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Digits and Dweebs.mp3",
+      "title": "Digits and Dweebs",
+      "duration_seconds": 318.61551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDcwX1hBSnlW?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Dinosaurs and Daddies.mp3",
+      "title": "Dinosaurs and Daddies",
+      "duration_seconds": 392.228571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDcxXzlJWUlB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

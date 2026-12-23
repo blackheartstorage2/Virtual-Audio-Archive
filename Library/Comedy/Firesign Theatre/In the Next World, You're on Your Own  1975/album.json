@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "In the Next World, You're on Your Own  1975",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1691.115,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Further Adventures Of Nick Danger.mp3",
+      "title": "The Further Adventures Of Nick Danger",
+      "duration_seconds": 1691.115102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzU4X2VYUWFV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

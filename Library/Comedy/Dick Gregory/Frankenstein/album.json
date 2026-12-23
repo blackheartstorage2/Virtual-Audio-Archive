@@ -1,0 +1,27 @@
+{
+  "category": "Comedy",
+  "artist": "Dick Gregory",
+  "title": "Frankenstein",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5451.416,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dick Gregory-s Frankenstein (1970).mp3",
+      "title": "Cover",
+      "duration_seconds": 5451.41551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMTMzNjY2X1hvM0Ny?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/R-2508113-1712017130-3342.jpg",
+    "Artwork/R-2508113-1712017135-1008.jpg",
+    "Artwork/R-2508113-1712017149-7695.jpg",
+    "Artwork/R-2508113-1712017164-3802.jpg",
+    "Artwork/R-2508113-1712017173-5818.jpg",
+    "Artwork/R-2508113-1712017180-9034.jpg",
+    "Artwork/R-2508113-1712017184-8419.jpg",
+    "Artwork/R-2508113-1712017238-5539.jpg"
+  ]
+}

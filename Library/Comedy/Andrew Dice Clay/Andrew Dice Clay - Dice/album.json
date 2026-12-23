@@ -1,0 +1,130 @@
+{
+  "category": "Comedy",
+  "artist": "Andrew Dice Clay",
+  "title": "Andrew Dice Clay - Dice",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2077.309,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 What If a Chick Gets Pregnant....mp3",
+      "title": "What If a Chick Gets Pregnant...",
+      "duration_seconds": 100.075102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTUyX3A2ZUFU?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Mother Goose.mp3",
+      "title": "Mother Goose",
+      "duration_seconds": 207.072653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTU0X25sTlhy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 A Day at the Beach.mp3",
+      "title": "A Day at the Beach",
+      "duration_seconds": 158.066939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTUzX1BhOURB?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Moby and the Japs.mp3",
+      "title": "Moby and the Japs",
+      "duration_seconds": 52.088163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTU1X2gzOWFR?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Doctors and Nurses.mp3",
+      "title": "Doctors and Nurses",
+      "duration_seconds": 96.679184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTU2X1NsWXJS?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Smokin'.mp3",
+      "title": "Smokin'",
+      "duration_seconds": 131.422041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTU3XzJTd3Fj?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 The Golden Age of Television.mp3",
+      "title": "The Golden Age of Television",
+      "duration_seconds": 111.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTU4X0JVdjc0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Speedin'.mp3",
+      "title": "Speedin'",
+      "duration_seconds": 86.93551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTU5X29HVkgx?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Couples in Love.mp3",
+      "title": "Couples in Love",
+      "duration_seconds": 211.09551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTYwX2QzanAx?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 When I Was Young.mp3",
+      "title": "When I Was Young",
+      "duration_seconds": 129.044898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTYxXzZ0TlFh?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Shampoo.mp3",
+      "title": "Shampoo",
+      "duration_seconds": 48.326531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTYyX2Q4M1A0?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Joey.mp3",
+      "title": "Joey",
+      "duration_seconds": 126.772245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTYzX1BneFd3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 The Bait.mp3",
+      "title": "The Bait",
+      "duration_seconds": 151.379592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTY0X3NNNWdJ?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Masturbation.mp3",
+      "title": "Masturbation",
+      "duration_seconds": 91.376327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTY1X2lpSXRM?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Hoggin'.mp3",
+      "title": "Hoggin'",
+      "duration_seconds": 200.698776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTY2X3FSaFR2?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 No Guilt.mp3",
+      "title": "No Guilt",
+      "duration_seconds": 174.602449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTY3X1dIWDBk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

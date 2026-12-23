@@ -1,0 +1,62 @@
+{
+  "category": "Comedy",
+  "artist": "Carl Reiner & Mel Brooks",
+  "title": "2000 And One Years With",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2787.082,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "2-01 2000 and Six Month Man.mp3",
+      "title": "2000 and Six Month Man",
+      "duration_seconds": 836.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDc3X04zRmZp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "2-02 The Tax Expert.mp3",
+      "title": "The Tax Expert",
+      "duration_seconds": 178.233469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDc1X0ppTkY4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "2-03 Two Hour Old Baby.mp3",
+      "title": "Two Hour Old Baby",
+      "duration_seconds": 400.43102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDc2X0VycWxZ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "2-04 The New Technique Psychiatric Society.mp3",
+      "title": "The New Technique Psychiatric Society",
+      "duration_seconds": 481.07102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDc4X3ZaQWo5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "2-05 The Third Best Poet.mp3",
+      "title": "The Third Best Poet",
+      "duration_seconds": 310.987755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDgxX0wxWGNS?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "3-03 2000 and Two Year Old Man.mp3",
+      "title": "2000 and Two Year Old Man",
+      "duration_seconds": 579.369796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDg0X3hEWDB1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/R-4628265-1407737353-2084.jpg"
+  ]
+}

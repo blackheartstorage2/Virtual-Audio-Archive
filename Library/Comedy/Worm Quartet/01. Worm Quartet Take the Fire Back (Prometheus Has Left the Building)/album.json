@@ -1,0 +1,32 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "01. Worm Quartet Take the Fire Back (Prometheus Has Left the Building)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 327.471,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Take the Fire Back (Prometheus Has Left the Building) (feat. Devo Spice) [vAAkvhkRzsY].mp3",
+      "title": ". Take the Fire Back (Prometheus Has Left the Building) (feat. Devo Spice) [vAAkvhkRzsY]",
+      "duration_seconds": 217.208163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODkyX1VXREpC?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Brandon [MPhzjEmDX4A].mp3",
+      "title": ". Brandon [MPhzjEmDX4A]",
+      "duration_seconds": 102.922449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODkxXzh3R1Ux?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Pile of Stuff [w6DYXtToqQg].mp3",
+      "title": ". Pile of Stuff [w6DYXtToqQg]",
+      "duration_seconds": 7.340408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODkwX2hFS1B0?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg"
+}

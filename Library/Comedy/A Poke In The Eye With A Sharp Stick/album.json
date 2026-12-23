@@ -1,0 +1,29 @@
+{
+  "category": "Comedy",
+  "artist": "A Poke In The Eye With A Sharp Stick",
+  "title": "A Poke In The Eye With A Sharp Stick",
+  "audio_source": "OpenDrive",
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "total_duration_seconds": 3356.369,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Various Artists - A Poke in the Eye With a Sharp Stick (1976) [21T1vYrHeA4].mp3",
+      "title": "Various Artists - A Poke in the Eye With a Sharp Stick (1976) [21T1vYrHeA4]",
+      "duration_seconds": 3356.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyMDE3XzJYWWdC?inline=1"
+    }
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg"
+  ]
+}

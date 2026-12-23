@@ -1,0 +1,102 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "A Way of Life 1960 c",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2010.66,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Sahl's Disease, Doctors and Pills.mp3",
+      "title": "- Sahl's Disease, Doctors and Pills",
+      "duration_seconds": 356.42875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjc3X2RFNWZ0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Vegas; The Mob, a Sick Comic Gets Married.mp3",
+      "title": "- Vegas; The Mob, a Sick Comic Gets Married",
+      "duration_seconds": 142.936667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjc2X0xycUZW?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Academy Awards and The Short Film.mp3",
+      "title": "- The Academy Awards and The Short Film",
+      "duration_seconds": 293.254917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjc4X2ZjR05m?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The 'Operation' and the AMA.mp3",
+      "title": "- The 'Operation' and the AMA",
+      "duration_seconds": 177.888333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjc5X0lscXoy?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Billy Graham.mp3",
+      "title": "- Billy Graham",
+      "duration_seconds": 82.892833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MjgxX3RyS3Rt?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - The Berlin Crisis (Start).mp3",
+      "title": "- The Berlin Crisis (Start)",
+      "duration_seconds": 154.726333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MjgzXzh6b3RX?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Castro in Washington.mp3",
+      "title": "- Castro in Washington",
+      "duration_seconds": 61.42625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjg0X0xieUl6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Actors on the Health Kick.mp3",
+      "title": "- Actors on the Health Kick",
+      "duration_seconds": 88.161667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjg3X1BpOTg0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Berlin (cont), Democracy in Greece.mp3",
+      "title": "- Berlin (cont), Democracy in Greece",
+      "duration_seconds": 104.907167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjg4X0hGTjln?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - A Madam's Trial, Sororities.mp3",
+      "title": "- A Madam's Trial, Sororities",
+      "duration_seconds": 169.959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjg5X2NaRUhi?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Ms. Luce and the Yalta Papers.mp3",
+      "title": "- Ms. Luce and the Yalta Papers",
+      "duration_seconds": 172.38475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MjkwX2tKZ3lx?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - The DAR, The UN and Israel.mp3",
+      "title": "- The DAR, The UN and Israel",
+      "duration_seconds": 205.693167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MjkxX0JqTHp0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/04.jpg"
+  ]
+}

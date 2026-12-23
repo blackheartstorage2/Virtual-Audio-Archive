@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Hello Cheeky",
+  "title": "The Least Word Of Helloy Cheeky",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2512.039,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Hello Cheeky - The Least Worst Of Hello Cheeky [MnOxaxLfT5U].mp3",
+      "title": "Hello Cheeky - The Least Worst Of Hello Cheeky [MnOxaxLfT5U]",
+      "duration_seconds": 2512.039184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0NTQyX1l5OVZW?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

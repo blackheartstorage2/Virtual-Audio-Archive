@@ -1,0 +1,90 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Bipolar And Proud",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2178.952,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - I Love NASCAR.mp3",
+      "title": "I Love NASCAR",
+      "duration_seconds": 247.640816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTY2XzhiM01y?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Hell No.mp3",
+      "title": "Hell No",
+      "duration_seconds": 262.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTY1X3pNaUpv?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - One Jack Off.mp3",
+      "title": "One Jack Off",
+      "duration_seconds": 220.760816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTY0XzZoQ3Bu?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Paycheck Woman.mp3",
+      "title": "Paycheck Woman",
+      "duration_seconds": 201.900408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTY3X1lPVWFw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Bake Me A Country Ham.mp3",
+      "title": "Bake Me A Country Ham",
+      "duration_seconds": 224.809796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTY4X1dKYjlX?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - I'm Going Ugly Early Tonight.mp3",
+      "title": "I'm Going Ugly Early Tonight",
+      "duration_seconds": 183.170612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTY5Xzc4dTZU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - ______ Is Funny.mp3",
+      "title": "______ Is Funny",
+      "duration_seconds": 202.004898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTcwX3E1MzU0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Starkissed.mp3",
+      "title": "Starkissed",
+      "duration_seconds": 175.725714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTcxXzhOR1N5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Martie, Emily & Natalie.mp3",
+      "title": "Martie, Emily & Natalie",
+      "duration_seconds": 215.405714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTcyX2ZXaFM5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Funny Man.mp3",
+      "title": "Funny Man",
+      "duration_seconds": 244.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTczX3doczJx?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

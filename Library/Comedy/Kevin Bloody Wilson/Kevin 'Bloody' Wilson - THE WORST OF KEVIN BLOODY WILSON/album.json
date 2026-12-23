@@ -1,0 +1,112 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - THE WORST OF KEVIN BLOODY WILSON",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2906.265,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - The Last Lager Waltz.mp3",
+      "title": "The Last Lager Waltz",
+      "duration_seconds": 276.459211,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjI4X1laWFV2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - The Pubic Hair Song.mp3",
+      "title": "The Pubic Hair Song",
+      "duration_seconds": 261.308167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjI3X04ydjM3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - Living Next Door To Alan.mp3",
+      "title": "Living Next Door To Alan",
+      "duration_seconds": 274.029792,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjI5XzJIaGc3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - The Festival Of Life.mp3",
+      "title": "The Festival Of Life",
+      "duration_seconds": 343.228167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjMxX0g3S3Rt?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - It Was Over (Kev's Lament).mp3",
+      "title": "It Was Over (Kev's Lament)",
+      "duration_seconds": 176.723667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjMwX3I3bVFP?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - Hey Santa Claus.mp3",
+      "title": "Hey Santa Claus",
+      "duration_seconds": 168.077167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjMzX3NsQkMw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - Kevs Courtin Song.mp3",
+      "title": "Kevs Courtin Song",
+      "duration_seconds": 237.458378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjMyX2xBTDJs?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - Born Again Piss Tank.mp3",
+      "title": "Born Again Piss Tank",
+      "duration_seconds": 334.268167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjM0X3B3R1hy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - That Fucking Cat's Back.mp3",
+      "title": "That Fucking Cat's Back",
+      "duration_seconds": 178.839589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjM3X2RtWUxI?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - Dick'taphone.mp3",
+      "title": "Dick'taphone",
+      "duration_seconds": 298.663292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjM1X1ZWNTdX?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kbw - Bali Belly Song.mp3",
+      "title": "Bali Belly Song",
+      "duration_seconds": 196.942458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjM2X3kwWjUy?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Kbw - Chucka Browneye.mp3",
+      "title": "Chucka Browneye",
+      "duration_seconds": 160.266544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjM4XzQ2Skx5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg"
+  ]
+}

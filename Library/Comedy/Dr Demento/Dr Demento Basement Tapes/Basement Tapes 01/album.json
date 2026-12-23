@@ -1,0 +1,199 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 01",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 7059.077,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 01 - 01 - Bobby (Boris) Pickett  Its Alive.mp3",
+      "title": "It's Alive",
+      "duration_seconds": 250.6481,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mjc1X3BRb3Bp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 01 - 02 - Mr. Elk & Mr. Seal  Oral Hygene.mp3",
+      "title": "Oral Hygene",
+      "duration_seconds": 177.374625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mjc3X3lITnNt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 01 - 03 - Lorne Elliott  The Smallest Thing Known To Man.mp3",
+      "title": "The Smallest Thing Known To Man",
+      "duration_seconds": 157.547675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MjcwX28xVnNh?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 01 - 04 - Glenn Super  The Baby Zone.mp3",
+      "title": "The Baby Zone",
+      "duration_seconds": 151.35665,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MjgxX1cxY0Mz?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 01 - 05 - Scott Laningham  Moose In My House.mp3",
+      "title": "Moose In My House",
+      "duration_seconds": 171.0791,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mjg0X0M0V0tm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 01 - 06 - Tim Cavanagh  In 1492 Columbus Sailed The Ocean Blues.mp3",
+      "title": "In 1492 Columbus Sailed The Ocean Blues",
+      "duration_seconds": 133.227675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MjkxXzAzd2dx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 01 - 07 - Sneaky Pete  Booger On My Beer Mug.mp3",
+      "title": "Booger On My Beer Mug",
+      "duration_seconds": 102.089725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MjkzX29EVEJN?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 01 - 08 - Krypton  Hangover.mp3",
+      "title": "Hangover",
+      "duration_seconds": 207.519925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Mjk1XzJpVENz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 01 - 09 - Barry & the Bookbinders  She Grabbed My Coconuts.mp3",
+      "title": "She Grabbed My Coconuts",
+      "duration_seconds": 205.090525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzA5X1hxcTVa?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 01 - 10 - Palm Springs Yacht Club  Take Me Out To The Ball Game.mp3",
+      "title": "Take Me Out To The Ball Game",
+      "duration_seconds": 99.660325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzAzX0RnVnl4?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 01 - 11 - Scary Gary Alan  My Dog Ate Nolan Ryan.mp3",
+      "title": "My Dog Ate Nolan Ryan",
+      "duration_seconds": 171.784425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzA0X0V1Zk1I?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 01 - 12 - Loose Bruce Kerr  Ballad of Woody & Mia.mp3",
+      "title": "Ballad of Woody & Mia",
+      "duration_seconds": 119.12155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzEyX3N6ZWJk?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 01 - 13 - Jim Fontano  I Love You.mp3",
+      "title": "I Love You",
+      "duration_seconds": 147.28155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzI1XzlrZzdq?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 01 - 14 - Mike Toomey  Baby Im Dead.mp3",
+      "title": "Baby I'm Dead",
+      "duration_seconds": 204.17625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzIyX2paNmdU?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 01 - 15 - The Dyzmals  Mutant Cows.mp3",
+      "title": "Mutant Cows",
+      "duration_seconds": 160.290525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzI4X2JhR2E4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 01 - 16 - Lauren Mayer  Late Bloomer.mp3",
+      "title": "Late Bloomer",
+      "duration_seconds": 147.595025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzMwX1VqRXBu?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 01 - 17 - John Bartles  They Dont Wear Pants In The Southern Part of France.mp3",
+      "title": "They Don't Wear Pants In The Southern Part of France",
+      "duration_seconds": 119.80075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzMyX3FNTEpY?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 01 - 18 - Bianca Bob & Flystrip  Sushi Baby.mp3",
+      "title": "Sushi Baby",
+      "duration_seconds": 79.049725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzM3X2dSNFJh?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 01 - 19 - Milo Tremley  Road Kill.mp3",
+      "title": "Road Kill",
+      "duration_seconds": 157.077475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzQyX1I4YTln?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 01 - 20 - Slant 6 & The Jumpstarts  Mrs. Fletcher (Help Me, Ive Fallen).mp3",
+      "title": "Mrs. Fletcher (Help Me, I've Fallen)",
+      "duration_seconds": 133.697875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzUxX2ZwaENJ?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 01 - 21 - Harry Jeremy  Rudy Rudy.mp3",
+      "title": "Rudy Rudy",
+      "duration_seconds": 215.487275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzQ3XzFheGNo?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 01 - 22 - Joe Keefe  Freeze Dried Fido.mp3",
+      "title": "Freeze Dried Fido",
+      "duration_seconds": 104.57135,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzU0X3NTWm15?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 01 - 23 - Jesse Goldberg  White Spots.mp3",
+      "title": "White Spots",
+      "duration_seconds": 129.80565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzU1X2JiTzRG?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Dr. Demento - Basement Tapes 01 - 24 - Tom Dark  The Yum Yum Tree.mp3",
+      "title": "The Yum Yum Tree",
+      "duration_seconds": 235.862775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzU5X2JmdlZq?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Dr. Demento - Basement Tapes 01 - 25 - James & King  A Terrorist Christmas.mp3",
+      "title": "A Terrorist Christmas",
+      "duration_seconds": 209.9493,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzU4X3UyMXhR?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Dr. Demento - Basement Tapes 01 - 26 - Howie Nave  I Want A Part Time Girl For Christmas.mp3",
+      "title": "I Want A Part Time Girl For Christmas",
+      "duration_seconds": 3067.9314,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3MzY1X2lLemtN?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

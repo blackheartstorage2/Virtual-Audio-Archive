@@ -1,0 +1,88 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - KEV'S BACK (The Return of the Yobbo)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2433.751,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - The Last Lager Waltz.mp3",
+      "title": "The Last Lager Waltz",
+      "duration_seconds": 276.511422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTMzX09JNWU5?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - That's What He Really Said.mp3",
+      "title": "That's What He Really Said",
+      "duration_seconds": 229.517167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTMxX2Y1TVhB?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - Kevs Cortin Song.mp3",
+      "title": "Kevs Cortin Song",
+      "duration_seconds": 237.510625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTM2X2Y1aW5T?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - Breathe Through Me Ears.mp3",
+      "title": "Breathe Through Me Ears",
+      "duration_seconds": 221.863292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTMyX3l4eDd5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - Mick The Master Farter.mp3",
+      "title": "Mick The Master Farter",
+      "duration_seconds": 289.285333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTM0X3JQbWFC?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - Living Next Door To Alan.mp3",
+      "title": "Living Next Door To Alan",
+      "duration_seconds": 274.082044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTM1X00xYTlF?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - The Pubic Hair Song.mp3",
+      "title": "The Pubic Hair Song",
+      "duration_seconds": 261.360422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTM3X3FHSHlw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - It Was Over (Kev's Lament).mp3",
+      "title": "It Was Over (Kev's Lament)",
+      "duration_seconds": 176.775922,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTQwX2JJa1cy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - Dicktaphone.mp3",
+      "title": "Dicktaphone",
+      "duration_seconds": 298.7155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTQxX2NlQzlV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - Hey Santa Claus.mp3",
+      "title": "Hey Santa Claus",
+      "duration_seconds": 168.129422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTM4X1gySWtJ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

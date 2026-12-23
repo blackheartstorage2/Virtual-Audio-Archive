@@ -1,0 +1,166 @@
+{
+  "category": "Comedy",
+  "artist": "Judy Tenuta",
+  "title": "Judy Tenuta Buy This Again Pigs",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4424.96,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Love Accordion To Juudy- Airborne With An Ape.mp3",
+      "title": ". Love Accordion To Juudy- Airborne With An Ape",
+      "duration_seconds": 139.441633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTk4X1A4NllS?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Dating And The Pope Song.mp3",
+      "title": ". Dating And The Pope Song",
+      "duration_seconds": 130.037551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTkzX1plOWJl?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Mom And My Brother Bsco.mp3",
+      "title": ". Mom And My Brother Bsco",
+      "duration_seconds": 167.314286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTc4X2tRRlhT?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. My Dad SOng.mp3",
+      "title": ". My Dad SOng",
+      "duration_seconds": 214.595918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTg2X1liTEoz?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Roomate Blowsanne.mp3",
+      "title": ". Roomate Blowsanne",
+      "duration_seconds": 432.927347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTk2X3NUckJZ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Looks Don;t Count.mp3",
+      "title": ". Looks Don;t Count",
+      "duration_seconds": 157.387755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTkxX3drRzZO?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Punk Rock Bar.mp3",
+      "title": ". Punk Rock Bar",
+      "duration_seconds": 155.977143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTg4X094blBk?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. I Like Boys Song.mp3",
+      "title": ". I Like Boys Song",
+      "duration_seconds": 181.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTgyX0c1TW1y?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "10. The Queen And I Or Muff And The Queen.mp3",
+      "title": ". The Queen And I Or Muff And The Queen",
+      "duration_seconds": 637.309388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTc5X2duU0R6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "11. Feminine Plumbing.mp3",
+      "title": ". Feminine Plumbing",
+      "duration_seconds": 343.066122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTgwX21uR3FR?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "012. She's The Goddess And Butt Darts.mp3",
+      "title": ". She's The Goddess And Butt Darts",
+      "duration_seconds": 217.208163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTk1X2x5Mk4w?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "013. I Can Tell.mp3",
+      "title": ". I Can Tell",
+      "duration_seconds": 247.536327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTkyX0cxY0Z2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "014.  St Obnoxious.mp3",
+      "title": ".  St Obnoxious",
+      "duration_seconds": 103.732245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTk3X21BNXBX?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "015. Do Not Possess The CHocolate.mp3",
+      "title": ". Do Not Possess The CHocolate",
+      "duration_seconds": 70.269388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTg1X2NOSVlD?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "016. mountain Girl.mp3",
+      "title": ". mountain Girl",
+      "duration_seconds": 148.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTg3X21ZdFFU?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "017. No Fat Pigs In COach.mp3",
+      "title": ". No Fat Pigs In COach",
+      "duration_seconds": 222.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTgzXzVtNUdw?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "018. What Women Want.mp3",
+      "title": ". What Women Want",
+      "duration_seconds": 141.557551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTg0X0RCRGg4?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "019. Camping Is A No No.mp3",
+      "title": ". Camping Is A No No",
+      "duration_seconds": 159.921633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTkwX05HVVQ1?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "020. Michigan And martha STewart.mp3",
+      "title": ". Michigan And martha STewart",
+      "duration_seconds": 188.577959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTg5X1pDdE03?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "021. Undercover Queen.mp3",
+      "title": ". Undercover Queen",
+      "duration_seconds": 171.154286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTc3X3F2b2Rj?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "022. Roseanne.mp3",
+      "title": ". Roseanne",
+      "duration_seconds": 194.533878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY0NjU4OTk0X1ZGWENu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

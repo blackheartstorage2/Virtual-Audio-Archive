@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "The Spiwit Of Spwing",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 603.716,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Marx Brothers -The Spiwit Of Spwing [rSR3kwuYIqM].mp3",
+      "title": "The Marx Brothers -The Spiwit Of Spwing [rSR3kwuYIqM]",
+      "duration_seconds": 603.715918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNzE4X2hkaGY2?inline=1"
+    }
+  ],
+  "artwork": []
+}

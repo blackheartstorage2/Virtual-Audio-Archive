@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Oscar Wilde Rewady Basil Rathbone",
+  "title": "The Selfish Giant",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 559.595,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Oscar Wilde The Selfish Giant read by Basil Rathbone [hvdytaklTpQ].mp3",
+      "title": "Oscar Wilde The Selfish Giant read by Basil Rathbone [hvdytaklTpQ]",
+      "duration_seconds": 559.595102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0MTc2X3dES1Bk?inline=1"
+    }
+  ],
+  "artwork": []
+}

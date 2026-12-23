@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Kenny Everett",
+  "title": "The Greatest Adventure Yet From Captain Kremmen",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2343.367,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Kenny Everett The Greatest Adventure Yet From Captain Kremmen [XDGXGYpP52I].mp3",
+      "title": "Kenny Everett The Greatest Adventure Yet From Captain Kremmen [XDGXGYpP52I]",
+      "duration_seconds": 2343.366531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY4OTQyXzhOSm0z?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

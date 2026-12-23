@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Nichols & May",
+  "title": "Eamine Doctors",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2099.043,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Nichols & May Examine Doctors [lpGp071qwys].mp3",
+      "title": "Nichols & May Examine Doctors [lpGp071qwys]",
+      "duration_seconds": 2099.043265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0MDQ2Xzd3VHly?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

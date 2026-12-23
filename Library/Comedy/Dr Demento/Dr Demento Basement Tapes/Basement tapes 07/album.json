@@ -1,0 +1,183 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement tapes 07",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4345.388,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - They Look Alike, They Walk Alike - Christine Lavin.mp3",
+      "title": "They Look Alike, They Walk Alike",
+      "duration_seconds": 105.306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzkwX1NwRHVa?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Wax Covered Fuzzball - Snake Oil Medicine Show.mp3",
+      "title": "Wax Covered Fuzzball",
+      "duration_seconds": 139.9966,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Nzk2X0lLdEdu?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Eat All The Old People - No Time.mp3",
+      "title": "Eat All the Old People",
+      "duration_seconds": 132.003156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Nzk0X3pOeTZj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Fart In An Elevator - Barry & The Bookbinders.mp3",
+      "title": "Fart in an Elevator",
+      "duration_seconds": 211.023556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzkxX0UwRVZv?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The True And Terrible Trials Of Waldo The Dog - Cosy Sheridan.mp3",
+      "title": "The True and Terrible Trials of Waldo the Dog",
+      "duration_seconds": 148.6954,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODAyX1dFWEFC?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Guitar Pill - Henry Phillips.mp3",
+      "title": "Guitar Pill",
+      "duration_seconds": 266.3509,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Nzk4X3QySE9B?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Party In The Parkin' Lot - The Fibs.mp3",
+      "title": "Party in the Parkin' Lot",
+      "duration_seconds": 199.634156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODAwX3o4S2ZL?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Toxic Swamp - Kenny Young & The Eggplants.mp3",
+      "title": "Toxic Swamp",
+      "duration_seconds": 180.7476,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODA1X01RUUNW?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - The Cowgirl Song - Leslie Eliel.mp3",
+      "title": "The Cowgirl Song",
+      "duration_seconds": 158.177856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODA3X0xuNWpK?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Me Like Hockey  - The Arrogant Worms.mp3",
+      "title": "Me Like Hockey",
+      "duration_seconds": 211.4154,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODA4X2RhUXR3?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - You're So Mundane - Chris Chandler with Samantha Parton.mp3",
+      "title": "You're So Mundane",
+      "duration_seconds": 153.214556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODEzX1JtOXV2?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - South Park Junkie - Sudden Death.mp3",
+      "title": "South Park Junkie",
+      "duration_seconds": 214.759056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODE0X1Y1aHFN?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Stop Talking About Comic Books Or I'll Kill You - Ookla The Mok.mp3",
+      "title": "Stop Talkin' About Comic Books or I'll Kill You",
+      "duration_seconds": 105.8807,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODE1X1lZS2s4?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Lesbians On TV - Bill Frenzer.mp3",
+      "title": "Lesbians on TV",
+      "duration_seconds": 235.683156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODIxX21FczVy?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Grandpa's Gone Gangsta - Larry Weaver.mp3",
+      "title": "Grandpa's Gone Gangsta",
+      "duration_seconds": 97.5215,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODE3X0xtOHdx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Let's Get Branded - Roy Zimmerman.mp3",
+      "title": "Let's Get Branded",
+      "duration_seconds": 165.622756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODIyX0F0eHU5?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Spot - The Duncan Guy Band.mp3",
+      "title": "Spot",
+      "duration_seconds": 145.848056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODIzX2E3eW5k?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - A Tale Of The Ticker - Frank Crumit.mp3",
+      "title": "A Tale of the Ticker",
+      "duration_seconds": 163.219456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODI1X3dKOGxq?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - School Cafeteria (live on KMET, 11-11-79) - Weird Al Yankovic.mp3",
+      "title": "School Cafeteria",
+      "duration_seconds": 128.4505,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODMwX2FKS0dm?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Don't Eat The Special -  Kyle L. Wulle.mp3",
+      "title": "Don't Eat the Special",
+      "duration_seconds": 176.123956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODI5X3djWUUz?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Girls Don't Fart  - Strangely Brown.mp3",
+      "title": "Girls Don't Fart",
+      "duration_seconds": 217.214556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODMyX0d2YVA2?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 - Twinkies And Ding Dongs -  Slash J. Frank.mp3",
+      "title": "Twinkies and Ding Dongs",
+      "duration_seconds": 330.2203,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODM2XzRHeHlU?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 - Small Brown Hill -  John Kubilus.mp3",
+      "title": "Small Brown Hill",
+      "duration_seconds": 204.153356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODM3X002YWlT?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 - Doctor Of Dementia - Dr. Demento w Barnes & Barnes.mp3",
+      "title": "Doctor of Dementia",
+      "duration_seconds": 254.1256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODQxX2Nza1Va?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

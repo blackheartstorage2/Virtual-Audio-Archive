@@ -1,0 +1,318 @@
+{
+  "category": "Comedy",
+  "artist": "Andrew Dice Clay",
+  "title": "Andrew Dice Clay - Dice Rules",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3714.429,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Intro.mp3",
+      "title": "Intro",
+      "duration_seconds": 162.063673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTc0X1h4ZnhZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 How Are Ya_.mp3",
+      "title": "How Are Ya?",
+      "duration_seconds": 79.072653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTc1X0tXckV4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Birds.mp3",
+      "title": "Birds",
+      "duration_seconds": 60.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTc3X2ZlUHNW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Phone Sex.mp3",
+      "title": "Phone Sex",
+      "duration_seconds": 140.042449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTc2X0o4eXlQ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Ya Can't Be Nice To Them.mp3",
+      "title": "Ya Can't Be Nice To Them",
+      "duration_seconds": 34.089796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTc4X3dNVmFQ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Christmas Presents.mp3",
+      "title": "Christmas Presents",
+      "duration_seconds": 84.035918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTc5X0JwV0Fr?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Hoidy Toidy Chicks.mp3",
+      "title": "Hoidy Toidy Chicks",
+      "duration_seconds": 78.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTgwXzJYTTY2?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 No Pity.mp3",
+      "title": "No Pity",
+      "duration_seconds": 64.130612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTgxX0FQaVh6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Opportunity In America (Al Capone's Safe).mp3",
+      "title": "Opportunity In America (Al Capone's Safe)",
+      "duration_seconds": 99.056327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTgyXzZMNktt?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Japs.mp3",
+      "title": "Japs",
+      "duration_seconds": 42.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTgzX0lLaVI3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Handicaps, Cripples.mp3",
+      "title": "Handicaps, Cripples",
+      "duration_seconds": 123.062857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTg0X3hWQmk5?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Don't Move.mp3",
+      "title": "Don't Move",
+      "duration_seconds": 66.063673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTg1X2IxNHVL?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Double Parking.mp3",
+      "title": "Double Parking",
+      "duration_seconds": 30.040816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTg2X0gzVlNZ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 The Car Ride (Goin' To A Party).mp3",
+      "title": "The Car Ride (Goin' To A Party)",
+      "duration_seconds": 134.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTg3XzNhUlNU?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 The Driveway.mp3",
+      "title": "The Driveway",
+      "duration_seconds": 20.062041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTg4X2kwbkts?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Subway Travel.mp3",
+      "title": "Subway Travel",
+      "duration_seconds": 60.029388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTg5X3h0ZzB1?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 The Grocery Store.mp3",
+      "title": "The Grocery Store",
+      "duration_seconds": 31.059592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTkwX3ZIaWk4?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Industrial Size.mp3",
+      "title": "Industrial Size",
+      "duration_seconds": 40.071837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTkxX1pwYjNJ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 The Urinal.mp3",
+      "title": "The Urinal",
+      "duration_seconds": 16.065306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTkyX2hGZGFy?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 1989 - A Review.mp3",
+      "title": "1989 - A Review",
+      "duration_seconds": 366.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTkzXzhQRlcw?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Bad Press.mp3",
+      "title": "Bad Press",
+      "duration_seconds": 75.049796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTk1X2RtTXds?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Backwards.mp3",
+      "title": "Backwards",
+      "duration_seconds": 106.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTk0X21aUzRa?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Shakin' Hands.mp3",
+      "title": "Shakin' Hands",
+      "duration_seconds": 31.059592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTk2XzFkUHUx?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Chicks Aren't Funny (Joey Will).mp3",
+      "title": "Chicks Aren't Funny (Joey Will)",
+      "duration_seconds": 72.071837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTk3X1VRdjJF?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Bambi.mp3",
+      "title": "Bambi",
+      "duration_seconds": 164.075102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTk4XzI3TW5F?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 3 Beautiful Dates.mp3",
+      "title": "3 Beautiful Dates",
+      "duration_seconds": 229.067755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NTk5X0puVnFN?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Action.mp3",
+      "title": "Action",
+      "duration_seconds": 24.058776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjAwX3BIWmlL?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Debbie Duz Everything.mp3",
+      "title": "Debbie Duz Everything",
+      "duration_seconds": 179.069388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjAxXzVEYW5v?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Filthy In Bed.mp3",
+      "title": "Filthy In Bed",
+      "duration_seconds": 100.075102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjAyX3BOaTVO?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 Salt & Pepper.mp3",
+      "title": "Salt & Pepper",
+      "duration_seconds": 14.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjAzX1duVVEx?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 Let Yourself Go.mp3",
+      "title": "Let Yourself Go",
+      "duration_seconds": 136.019592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjA0XzVad243?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 Smokin' For Your Health.mp3",
+      "title": "Smokin' For Your Health",
+      "duration_seconds": 38.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjA1X0dwNkFt?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 The News.mp3",
+      "title": "The News",
+      "duration_seconds": 47.072653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjA2X2xSWExN?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 You May Be Dancing With Me.mp3",
+      "title": "You May Be Dancing With Me",
+      "duration_seconds": 214.83102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjA3X2NuZkhL?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "32 Fat Orgasms.mp3",
+      "title": "Fat Orgasms",
+      "duration_seconds": 29.074286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjA4X080a3Ri?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "33 Black Chicks.mp3",
+      "title": "Black Chicks",
+      "duration_seconds": 44.068571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjA5X2VjRFE2?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "34 A Vibrant Beautiful Woman.mp3",
+      "title": "A Vibrant Beautiful Woman",
+      "duration_seconds": 32.078367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjEwX3lYcU1J?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "35 Woman's World.mp3",
+      "title": "Woman's World",
+      "duration_seconds": 35.056327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjExX24xelFH?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "36 The First Blow-Job.mp3",
+      "title": "The First Blow-Job",
+      "duration_seconds": 49.084082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjEyX2VXN1lP?inline=1"
+    },
+    {
+      "number": 37,
+      "filename": "37 People Are Pricks.mp3",
+      "title": "People Are Pricks",
+      "duration_seconds": 91.062857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjEzXzd3TzNN?inline=1"
+    },
+    {
+      "number": 38,
+      "filename": "38 Ya Hear_.mp3",
+      "title": "Ya Hear?",
+      "duration_seconds": 53.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjE0X2pGTE1N?inline=1"
+    },
+    {
+      "number": 39,
+      "filename": "39 Apartmant Life.mp3",
+      "title": "Apartmant Life",
+      "duration_seconds": 54.047347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjE1X1JlQ1Vt?inline=1"
+    },
+    {
+      "number": 40,
+      "filename": "40 Brooklyn Bad Boy.mp3",
+      "title": "Brooklyn Bad Boy",
+      "duration_seconds": 167.026939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3NjE2XzlyNE1S?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

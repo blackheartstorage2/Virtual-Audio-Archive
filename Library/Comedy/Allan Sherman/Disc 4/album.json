@@ -1,0 +1,185 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 4",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4340.715,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 01 - Hello Muddah, Hello Fadduh! (A Letter From Camp) [New 1964 Version].mp3",
+      "title": "Hello Muddah, Hello Fadduh! (A Letter From Camp) [New 1964 Version]",
+      "duration_seconds": 197.407347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjI5X1h5cVpF?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 02 - Grow, Mrs. Goldfarb.mp3",
+      "title": "Grow, Mrs. Goldfarb",
+      "duration_seconds": 200.986122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjMxX0I0ZGdh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 03 - Your Mother's Here To Stay.mp3",
+      "title": "Your Mother's Here To Stay",
+      "duration_seconds": 167.157551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjMyXzlJbjlx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 04 - Pills.mp3",
+      "title": "Pills",
+      "duration_seconds": 113.005714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjMwXzlNODlR?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 05 - Shine On, Harvey Bloom.mp3",
+      "title": "Shine On, Harvey Bloom",
+      "duration_seconds": 166.086531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjMzX01qMEx4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 06 - J. C. Cohen.mp3",
+      "title": "J. C. Cohen",
+      "duration_seconds": 289.828571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjM0X01RNXZx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 07 - Pop Hates The Beatles.mp3",
+      "title": "Pop Hates The Beatles",
+      "duration_seconds": 187.376327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjM1XzZRZlN6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 08 - Beautiful Teamsters.mp3",
+      "title": "Beautiful Teamsters",
+      "duration_seconds": 165.22449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjM2X2xxVW1E?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 09 - Kiss Of Myer.mp3",
+      "title": "Kiss Of Myer",
+      "duration_seconds": 151.588571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjM3X3RVcEI4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 10 - America's A Nice Italian Name.mp3",
+      "title": "America's A Nice Italian Name",
+      "duration_seconds": 306.99102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjM4X3dibjMx?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 11 - The Twelve Gifts Of Christmas [Edited (LP) Version].mp3",
+      "title": "The Twelve Gifts Of Christmas [Edited (LP) Version]",
+      "duration_seconds": 205.688163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjM5XzJSMUN6?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 12 - Bye Bye Blumberg.mp3",
+      "title": "Bye Bye Blumberg",
+      "duration_seconds": 186.226939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQwX3NBVmo2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 13 - It's A Most Unusual Play.mp3",
+      "title": "It's A Most Unusual Play",
+      "duration_seconds": 146.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQxX3VDcTR4?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 14 - The Large Dark Aardvark Song.mp3",
+      "title": "The Large Dark Aardvark Song",
+      "duration_seconds": 136.228571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQyX0haMmdO?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 15 - That Old Back Scratcher.mp3",
+      "title": "That Old Back Scratcher",
+      "duration_seconds": 153.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQzXzRZRnND?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 16 - Call Me.mp3",
+      "title": "Call Me",
+      "duration_seconds": 178.076735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQ0X3FVZTdC?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 17 - Peyton Place, U.S.A..mp3",
+      "title": "Peyton Place, U.S.A.",
+      "duration_seconds": 191.033469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQ1X2YyWTh0?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 18 - The Drinking Man's Diet.mp3",
+      "title": "The Drinking Man's Diet",
+      "duration_seconds": 161.854694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQ2X1gwbHVD?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 19 - Secret Code.mp3",
+      "title": "Secret Code",
+      "duration_seconds": 143.56898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQ3X2VtUXFl?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 20 - The Painless Dentist Song.mp3",
+      "title": "The Painless Dentist Song",
+      "duration_seconds": 163.186939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQ4X3pUTnZ2?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 21 - Chim Chim Cheree.mp3",
+      "title": "Chim Chim Cheree",
+      "duration_seconds": 215.222857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjQ5X09hQ2R4?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 22 - Go To Sleep, Paul Revere!.mp3",
+      "title": "Go To Sleep, Paul Revere!",
+      "duration_seconds": 152.685714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjUwX09iNVNG?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 23 - An Average Song.mp3",
+      "title": "An Average Song",
+      "duration_seconds": 64.522449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjUxXzhHbWd3?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 24 - When I'm In The Mood For Love (You're In The Mood For Herring).mp3",
+      "title": "When I'm In The Mood For Love (You're In The Mood For Herring)",
+      "duration_seconds": 152.502857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjUyX3JHSHlS?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Allan Sherman - My Son The Box (Disc 4) - 25 - Overweight People.mp3",
+      "title": "Overweight People",
+      "duration_seconds": 144.091429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjU0X3NPUlF0?inline=1"
+    }
+  ],
+  "artwork": []
+}

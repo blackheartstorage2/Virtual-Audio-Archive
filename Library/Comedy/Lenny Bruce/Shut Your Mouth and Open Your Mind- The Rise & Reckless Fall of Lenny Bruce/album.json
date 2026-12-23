@@ -1,0 +1,59 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "Shut Your Mouth and Open Your Mind- The Rise & Reckless Fall of Lenny Bruce",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4411.369,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Story of a Boy and His Father Who Spoiled Him.mp3",
+      "title": "The Story of a Boy and His Father Who Spoiled Him",
+      "duration_seconds": 538.433188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTI5X3NKd3l4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 The Funniest Man in the World.mp3",
+      "title": "The Funniest Man in the World",
+      "duration_seconds": 550.708625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTMwX2cyekYw?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Honey.mp3",
+      "title": "Honey",
+      "duration_seconds": 635.62025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTMyX1FnYWtI?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 So Sick and Dirty.mp3",
+      "title": "So Sick and Dirty",
+      "duration_seconds": 611.825188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTMxX0ZjYXV1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Busted!.mp3",
+      "title": "Busted!",
+      "duration_seconds": 898.460563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTMzX1Rhc0l2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Trials and Tribulations.mp3",
+      "title": "Trials and Tribulations",
+      "duration_seconds": 541.977688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTM0X2hrRmFp?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Who Are the Thought Police-.mp3",
+      "title": "Who Are the Thought Police?",
+      "duration_seconds": 634.343188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMTM2X0o2Q3V4?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Goodies",
+  "title": "Nothing To Do With Us!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2484.062,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Goodies - Nothing to Do With Us! Full album [if56HyY-dUk].mp3",
+      "title": "The Goodies - Nothing to Do With Us! Full album [if56HyY-dUk]",
+      "duration_seconds": 2484.062041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1NDUzX1JhU0dS?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2002 - When Bush Comes To Shove",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3254.394,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "When Bush Comes to Shove (entire CD).mp3",
+      "title": "When Bush Comes To Shove",
+      "duration_seconds": 3254.394125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzkzX2N3cTZT?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

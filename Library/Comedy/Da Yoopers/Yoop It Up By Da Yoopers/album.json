@@ -1,0 +1,120 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Yoop It Up By Da Yoopers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2411.352,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Dog Named Zippo.mp3",
+      "title": "- Dog Named Zippo",
+      "duration_seconds": 145.176,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDM0X3R4T0Jw?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Fishing Wit Fred.mp3",
+      "title": "- Fishing Wit Fred",
+      "duration_seconds": 171.168,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDM1X2ZyNEpZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Yooper Kid.mp3",
+      "title": "- Yooper Kid",
+      "duration_seconds": 150.552,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDM3X3puNnZK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Diarrhea.mp3",
+      "title": "- Diarrhea",
+      "duration_seconds": 207.024,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDM2X2lQTTRa?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Beer Gut.mp3",
+      "title": "- Beer Gut",
+      "duration_seconds": 164.808,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDQ1X0taeWJ0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - tips for da teanage.mp3",
+      "title": "- tips for da teanage",
+      "duration_seconds": 176.616,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDQ2XzFwcnhG?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Mental Monkey.mp3",
+      "title": "- Mental Monkey",
+      "duration_seconds": 185.064,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDQ4X21xUEhI?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Duck Hunting.mp3",
+      "title": "- Duck Hunting",
+      "duration_seconds": 100.296,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDUwX2JWcHFU?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Fish Fight Song.mp3",
+      "title": "- Fish Fight Song",
+      "duration_seconds": 206.472,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDU4X2xuWGZT?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Nightmare.mp3",
+      "title": "- Nightmare",
+      "duration_seconds": 196.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDYwXzJSYmJB?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Yooper School.mp3",
+      "title": "- Yooper School",
+      "duration_seconds": 98.808,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDYyX0NwVmQz?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Lonely Yooper.mp3",
+      "title": "- Lonely Yooper",
+      "duration_seconds": 209.688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDYzXzdQM3BY?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Smart Pill.mp3",
+      "title": "- Smart Pill",
+      "duration_seconds": 40.032,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDY5XzB6bDdk?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Drinking Resort.mp3",
+      "title": "- Drinking Resort",
+      "duration_seconds": 167.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDcyX2lyY1Vw?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Yoop It Up.mp3",
+      "title": "- Yoop It Up",
+      "duration_seconds": 190.968,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNDc1X3hqekx1?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

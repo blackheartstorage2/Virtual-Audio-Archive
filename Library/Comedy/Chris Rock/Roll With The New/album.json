@@ -1,0 +1,158 @@
+{
+  "category": "Comedy",
+  "artist": "Chris Rock",
+  "title": "Roll With The New",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4198.609,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Opening _ Crickets.mp3",
+      "title": "Opening / Crickets",
+      "duration_seconds": 205.531429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjA1X25OZTda?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Marion Barry _ Million Man March.mp3",
+      "title": "Marion Barry / Million Man March",
+      "duration_seconds": 176.326531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjA3X3FrZEVC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 This Show Sucks #1.mp3",
+      "title": "This Show Sucks #1",
+      "duration_seconds": 16.378776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjA2X1dkYkdH?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Luther Campbell.mp3",
+      "title": "Luther Campbell",
+      "duration_seconds": 67.604898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjA4X053bnR0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Cheap Pete.mp3",
+      "title": "Cheap Pete",
+      "duration_seconds": 172.094694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjA5X2JXZURI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Tossed Salad.mp3",
+      "title": "Tossed Salad",
+      "duration_seconds": 155.010612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjExX3VCVVJE?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Press Conference.mp3",
+      "title": "Press Conference",
+      "duration_seconds": 217.417143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjEyXzFaS1o2?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 O.J., I Understand.mp3",
+      "title": "O.J., I Understand",
+      "duration_seconds": 334.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjEzX1lwUm11?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 O.J. & O'Jays.mp3",
+      "title": "O.J. & O'Jays",
+      "duration_seconds": 102.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjE0XzB0U2Nz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Champagne.mp3",
+      "title": "Champagne",
+      "duration_seconds": 205.296327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjE2XzhIQzhH?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 This Show Sucks #2.mp3",
+      "title": "This Show Sucks #2",
+      "duration_seconds": 19.539592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjE3X1JXRFpQ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Niggas vs. Black People.mp3",
+      "title": "Niggas vs. Black People",
+      "duration_seconds": 762.906122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjE4XzNDUDNU?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 I Loved the Show.mp3",
+      "title": "I Loved the Show",
+      "duration_seconds": 168.280816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjIwX05Ta3Js?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Introducing Mary Wong.mp3",
+      "title": "Introducing Mary Wong",
+      "duration_seconds": 158.537143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjIxX0hIS2hF?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 My Favorite Joke.mp3",
+      "title": "My Favorite Joke",
+      "duration_seconds": 326.452245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjIyX3pFRlF3?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 This Show Sucks #3.mp3",
+      "title": "This Show Sucks #3",
+      "duration_seconds": 19.670204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjIzX3JWNno2?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Bad Phone Sex.mp3",
+      "title": "Bad Phone Sex",
+      "duration_seconds": 181.472653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjI1X0cwejQ5?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 I'm Back.mp3",
+      "title": "I'm Back",
+      "duration_seconds": 21.55102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjI2X3dOdDhB?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Another Face Song.mp3",
+      "title": "Another Face Song",
+      "duration_seconds": 255.738776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjI3X3k2TWNu?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 The Commitment Dilemma _ Closing.mp3",
+      "title": "The Commitment Dilemma / Closing",
+      "duration_seconds": 631.196735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjI4X25QY1Rn?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

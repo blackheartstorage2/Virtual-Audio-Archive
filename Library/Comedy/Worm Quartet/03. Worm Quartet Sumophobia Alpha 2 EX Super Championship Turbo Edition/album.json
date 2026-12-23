@@ -1,0 +1,300 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "03. Worm Quartet Sumophobia Alpha 2 EX Super Championship Turbo Edition",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4345.391,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Intro (Bunny Bunny Wop Wop) [aziKsUXoH70].mp3",
+      "title": ". Intro (Bunny Bunny Wop Wop) [aziKsUXoH70]",
+      "duration_seconds": 40.542041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTI2X0VjaXIx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Coffee [fuc-Ii0vaJ0].mp3",
+      "title": ". Coffee [fuc-Ii0vaJ0]",
+      "duration_seconds": 240.143673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTI3X09wd29m?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. I Don't Give a Shit About Your Website [ERKbGQU93eU].mp3",
+      "title": ". I Don't Give a Shit About Your Website [ERKbGQU93eU]",
+      "duration_seconds": 302.497959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTI4X1NQNlFP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Death of a Walrus [3jfoXf_yosM].mp3",
+      "title": ". Death of a Walrus [3jfoXf_yosM]",
+      "duration_seconds": 6.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTI5X2lUM2Vy?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. I Bit William Shatner [EuQRJwDV7fw].mp3",
+      "title": ". I Bit William Shatner [EuQRJwDV7fw]",
+      "duration_seconds": 86.125714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTMwX0Q4NXND?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Hair On the Soap [BocIc93867g].mp3",
+      "title": ". Hair On the Soap [BocIc93867g]",
+      "duration_seconds": 217.025306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTMzX09yQ05N?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Violin Solo [yqwqeWfiXNM].mp3",
+      "title": ". Violin Solo [yqwqeWfiXNM]",
+      "duration_seconds": 20.58449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTMyX1A2OVRZ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Vampire Penguins [9jDc9zSmvS0].mp3",
+      "title": ". Vampire Penguins [9jDc9zSmvS0]",
+      "duration_seconds": 205.662041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTM0X0FiZnlK?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. The Rabbit Song [c4AvhOQ_V-o].mp3",
+      "title": ". The Rabbit Song [c4AvhOQ_V-o]",
+      "duration_seconds": 36.101224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTM1X01YUzl4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010. Let's Break Some Furniture [ylmO5FEb8Z8].mp3",
+      "title": ". Let's Break Some Furniture [ylmO5FEb8Z8]",
+      "duration_seconds": 270.18449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODk3X2lyUjFy?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011. Lint [WUpaNh9ntdk].mp3",
+      "title": ". Lint [WUpaNh9ntdk]",
+      "duration_seconds": 9.090612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODk0Xzg1RGd4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. I Can't Get a Job [9adt5n-fDX8].mp3",
+      "title": ". I Can't Get a Job [9adt5n-fDX8]",
+      "duration_seconds": 167.653878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODk2X3RCa0Fz?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. Carbonated Hamsters [D2GZGp1fhy8].mp3",
+      "title": ". Carbonated Hamsters [D2GZGp1fhy8]",
+      "duration_seconds": 136.463673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODk1XzFaTWQ0?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "0014. Hopeless Romantic [f50Q4Kn3_DE].mp3",
+      "title": ". Hopeless Romantic [f50Q4Kn3_DE]",
+      "duration_seconds": 22.413061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODk4X3JUNnZ1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "0015. The Most Wonderful Dream [khUJ89nQe2k].mp3",
+      "title": ". The Most Wonderful Dream [khUJ89nQe2k]",
+      "duration_seconds": 56.842449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2ODk5X2JsbjRi?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "0016. Peter Jennings [aj7GJARVVMM].mp3",
+      "title": ". Peter Jennings [aj7GJARVVMM]",
+      "duration_seconds": 44.408163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTAwX0Z4STlK?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "0017. Monotony [o707GxU5gtM].mp3",
+      "title": ". Monotony [o707GxU5gtM]",
+      "duration_seconds": 60.003265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTAxXzZsVzA3?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "0018. Can of Worms [iDa-Yu9csJ0].mp3",
+      "title": ". Can of Worms [iDa-Yu9csJ0]",
+      "duration_seconds": 174.393469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTAyXzhlaTEy?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "0019. Dead Fragglz [f-xZjQbo2-Y].mp3",
+      "title": ". Dead Fragglz [f-xZjQbo2-Y]",
+      "duration_seconds": 123.977143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTAzXzR5SEt0?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "0020. Spatula [sCL4Jvy0JAs].mp3",
+      "title": ". Spatula [sCL4Jvy0JAs]",
+      "duration_seconds": 237.923265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTA0XzZ0b3da?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "0021. Triks [mOjSXzPQtn0].mp3",
+      "title": ". Triks [mOjSXzPQtn0]",
+      "duration_seconds": 137.560816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTA1XzFRZE1q?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "0022. Now That You're [_pwDLhv6Ysc].mp3",
+      "title": ". Now That You're [_pwDLhv6Ysc]",
+      "duration_seconds": 389.929796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTA2X1JLSE51?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "0023. Just Say No to Kryptonite [_HbqaFBh_Gg].mp3",
+      "title": ". Just Say No to Kryptonite [_HbqaFBh_Gg]",
+      "duration_seconds": 40.881633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTA3Xzl5Y0tO?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "0024. Tree Bucket [t24lpYukCHM].mp3",
+      "title": ". Tree Bucket [t24lpYukCHM]",
+      "duration_seconds": 84.166531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTA5X1pENTRK?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "0025. Russian Mcdonald's Commercial [h8QOI7TiNAk].mp3",
+      "title": ". Russian Mcdonald's Commercial [h8QOI7TiNAk]",
+      "duration_seconds": 30.693878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTEwXzY0SHpW?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "0026. The Call of Ktony [tRLa79fgmb8].mp3",
+      "title": ". The Call of Ktony [tRLa79fgmb8]",
+      "duration_seconds": 29.622857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTExX3EzN0tm?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "0027. Wq Anthem [qaTkMnY2UWg].mp3",
+      "title": ". Wq Anthem [qaTkMnY2UWg]",
+      "duration_seconds": 19.043265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTEyX2xjYXBa?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "0028. Redundancy [5OITPgh3KMI].mp3",
+      "title": ". Redundancy [5OITPgh3KMI]",
+      "duration_seconds": 60.05551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTEzX0tSZDRj?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "0029. Spatula (Acoustic Live in Studio) [nX5CBkCVZus].mp3",
+      "title": ". Spatula (Acoustic Live in Studio) [nX5CBkCVZus]",
+      "duration_seconds": 203.31102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTE0X2dTZTJV?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "0030. Let's Make Fun of the Amish (Acoustic Live On Weos-fm) [O_mLo__DzEY].mp3",
+      "title": ". Let's Make Fun of the Amish (Acoustic Live On Weos-fm) [O_mLo__DzEY]",
+      "duration_seconds": 86.360816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTE1XzRUUERi?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "0031. R2d2 [kATguJhpsig].mp3",
+      "title": ". R2d2 [kATguJhpsig]",
+      "duration_seconds": 29.753469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTE2XzVVUTJk?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "0032. I Still Know You're a Fish [zzzvu9AtJSg].mp3",
+      "title": ". I Still Know You're a Fish [zzzvu9AtJSg]",
+      "duration_seconds": 126.119184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTE3X3U0M0Fz?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "0033. I Don't Wanna Be a Redneck [PcdYt5V-koY].mp3",
+      "title": ". I Don't Wanna Be a Redneck [PcdYt5V-koY]",
+      "duration_seconds": 73.195102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTE4X2QzQ3J2?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "0034. Map Light [fnit6sY-ZUE].mp3",
+      "title": ". Map Light [fnit6sY-ZUE]",
+      "duration_seconds": 121.417143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTE5X0w4NTQ2?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "0035. Inner Voice [DuCQ0Ehx6Hs].mp3",
+      "title": ". Inner Voice [DuCQ0Ehx6Hs]",
+      "duration_seconds": 229.720816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTIwX0F2MVpy?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "0036. I'm On Vinyl Now (So I'm More Punk Than You) [acGcnDuxJto].mp3",
+      "title": ". I'm On Vinyl Now (So I'm More Punk Than You) [acGcnDuxJto]",
+      "duration_seconds": 57.025306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTIxX0VtYmpL?inline=1"
+    },
+    {
+      "number": 37,
+      "filename": "0037. Recursively Anatomically Correct [1eyzO3W9ISw].mp3",
+      "title": ". Recursively Anatomically Correct [1eyzO3W9ISw]",
+      "duration_seconds": 39.68,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTIyX2kxWHFu?inline=1"
+    },
+    {
+      "number": 38,
+      "filename": "0038. 42 Merciful Seconds of Silence [sSriQ8lBSIc].mp3",
+      "title": ". 42 Merciful Seconds of Silence [sSriQ8lBSIc]",
+      "duration_seconds": 42.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTI0X3FlU0F5?inline=1"
+    },
+    {
+      "number": 39,
+      "filename": "0039. Hidden Bonus Thingy 1 [FrId8S08C3g].mp3",
+      "title": ". Hidden Bonus Thingy 1 [FrId8S08C3g]",
+      "duration_seconds": 71.000816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTIzX2JSRTdk?inline=1"
+    },
+    {
+      "number": 40,
+      "filename": "0040. Hidden Bonus Thingy 2 [Y-tpljFWyOo].mp3",
+      "title": ". Hidden Bonus Thingy 2 [Y-tpljFWyOo]",
+      "duration_seconds": 14.942041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk2OTI1XzJlVU1T?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

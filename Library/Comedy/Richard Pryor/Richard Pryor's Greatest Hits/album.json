@@ -1,0 +1,98 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "Richard Pryor's Greatest Hits",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3115.807,
+  "tracks": [
+    {
+      "number": 12,
+      "filename": "01. Ali.mp3",
+      "title": "Ali",
+      "duration_seconds": 230.138776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzMwXzlrUVlB?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "02. Exorcist.mp3",
+      "title": "Exorcist",
+      "duration_seconds": 113.293061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzMxX0JCSUtu?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. My Father.mp3",
+      "title": "My Father",
+      "duration_seconds": 118.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzMzX2d1bDVi?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. Nigger With a Seizure.mp3",
+      "title": "Nigger With a Seizure",
+      "duration_seconds": 324.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzMyX3luZnZk?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Have Your Ass Home by 11_00.mp3",
+      "title": "Have Your Ass Home by 11:00",
+      "duration_seconds": 86.648163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzM0XzZBNEY0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Wino.mp3",
+      "title": "Wino",
+      "duration_seconds": 539.193469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzM1X0JOaDhj?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Craps.mp3",
+      "title": "Craps",
+      "duration_seconds": 374.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzM2X3EwQzhJ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "09. Cocaine.mp3",
+      "title": "Cocaine",
+      "duration_seconds": 249.652245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzM3X3lmczBF?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Mudbone - Intro.mp3",
+      "title": "Mudbone - Intro",
+      "duration_seconds": 345.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzM4X0N3bnNF?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "11. Mudbone - Intro.mp3",
+      "title": "Mudbone - Intro",
+      "duration_seconds": 345.6,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzM5X3FLNFVq?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 When Your Woman Leaves You.mp3",
+      "title": "When Your Woman Leaves You",
+      "duration_seconds": 389.198367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzQwX1o2VGdS?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04 (2).jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

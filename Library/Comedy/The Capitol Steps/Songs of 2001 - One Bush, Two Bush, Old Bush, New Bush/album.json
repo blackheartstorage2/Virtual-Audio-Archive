@@ -1,0 +1,27 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2001 - One Bush, Two Bush, Old Bush, New Bush",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3858.999,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - One Bush,Two Bush,Old Bush,New Bush (entire cd)mp3.mp3",
+      "title": "One Bush,Two Bush,Old Bush,New Bush",
+      "duration_seconds": 3858.999,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1NzgxX3U2MTBm?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

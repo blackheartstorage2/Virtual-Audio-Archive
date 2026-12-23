@@ -1,0 +1,104 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "To Is a Preposition; Come Is a Verb",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1568.34,
+  "tracks": [
+    {
+      "number": 2,
+      "filename": "01 I Just Do It and That's All.mp3",
+      "title": "I Just Do It and That's All",
+      "duration_seconds": 60.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzI0X2Y4THdP?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "02 To Come.mp3",
+      "title": "To Is a Preposition",
+      "duration_seconds": 141.087347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMTkzX014VXda?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Hubert's Museum.mp3",
+      "title": "Hubert's Museum",
+      "duration_seconds": 120.32,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzIyXzU2TnRG?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 The Perverse Act.mp3",
+      "title": "The Perverse Act",
+      "duration_seconds": 268.225306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzIzX3gwTzg3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Tits and Ass.mp3",
+      "title": "Tits and Ass",
+      "duration_seconds": 188.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzI1X01Gc2M4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Completely Exposed.mp3",
+      "title": "Completely Exposed",
+      "duration_seconds": 48.718367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzI2X3FWbk16?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 A Pretty Bizarre Show.mp3",
+      "title": "A Pretty Bizarre Show",
+      "duration_seconds": 66.481633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzI3X0xCb1JU?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Blah Blah Blah.mp3",
+      "title": "Blah Blah Blah",
+      "duration_seconds": 171.389388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzI4X0lvWDNt?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Dirty Toilet.mp3",
+      "title": "Dirty Toilet",
+      "duration_seconds": 164.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzI5X3BYSk1x?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Would You Sell Out Your Country_.mp3",
+      "title": "Would You Sell Out Your Country?",
+      "duration_seconds": 66.115918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzMwXzVuT3px?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 A White White Woman and a Black Black Man.mp3",
+      "title": "A White White Woman and a Black Black Man",
+      "duration_seconds": 163.134694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzAyNzMxX3RZZ0dS?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "18. To Is A Preposition, Come Is A Verb.mp3",
+      "title": ". To Is A Preposition, Come Is A Verb",
+      "duration_seconds": 109.296327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMjAzX2p4OUc4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

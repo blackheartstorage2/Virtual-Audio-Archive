@@ -1,0 +1,86 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "At Sunset 1955",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3413.291,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Do it Yourself Show, Jazz.mp3",
+      "title": "- Do it Yourself Show, Jazz",
+      "duration_seconds": 203.423917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzE4X0FOYWJ6?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - UN, Newspapers, Hi-Fidelity Bugs.mp3",
+      "title": "- UN, Newspapers, Hi-Fidelity Bugs",
+      "duration_seconds": 405.25675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzE5XzlHS3l1?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Steinbeck, the 55 Jaguar and  Virility.mp3",
+      "title": "- Steinbeck, the 55 Jaguar and  Virility",
+      "duration_seconds": 339.239833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzE3X0dJM29X?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The Yalta Papers and Psychotherapy.mp3",
+      "title": "- The Yalta Papers and Psychotherapy",
+      "duration_seconds": 147.162167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzE2X0xCOEx5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Robbers vs. the Graduate, Reform School.mp3",
+      "title": "- The Robbers vs. the Graduate, Reform School",
+      "duration_seconds": 514.545917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzIyX0ljS1ZH?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - 'Approuved' Motels and Morality.mp3",
+      "title": "- 'Approuved' Motels and Morality",
+      "duration_seconds": 106.133083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzI1X2VvQ1Ja?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Smoking and Telethons.mp3",
+      "title": "- Smoking and Telethons",
+      "duration_seconds": 79.867167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzI2X2N3OFFz?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The FBI, Winchell and Campus Subversives.mp3",
+      "title": "- The FBI, Winchell and Campus Subversives",
+      "duration_seconds": 654.87425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzI3X1JGd1dR?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Stanford's Poetry Club, Truman Capote.mp3",
+      "title": "- Stanford's Poetry Club, Truman Capote",
+      "duration_seconds": 729.707333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzI5X1hzVnlT?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - South Seas Capitalism.mp3",
+      "title": "- South Seas Capitalism",
+      "duration_seconds": 233.080667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzMwXzFvU0NZ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

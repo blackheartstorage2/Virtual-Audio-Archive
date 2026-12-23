@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Alexei Sayle",
+  "title": "Panic",
+  "audio_source": "OpenDrive",
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "total_duration_seconds": 2031.282,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Alexei Sayle - Panic Full Album [NPoiCTt0kWI].mp3",
+      "title": "Alexei Sayle - Panic Full Album [NPoiCTt0kWI]",
+      "duration_seconds": 2031.281633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyMjEzX0FoTFg5?inline=1"
+    }
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

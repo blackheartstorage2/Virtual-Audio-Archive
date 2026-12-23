@@ -1,0 +1,139 @@
+{
+  "category": "Comedy",
+  "artist": "Penn Jilette",
+  "title": "Never Mind The Sex Pistols",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3266.377,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bongos, Bass & Bob - 01 Oral Hygiene.mp3",
+      "title": "Bongos, Bass & Bob - 01 Oral Hygiene",
+      "duration_seconds": 153.652245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjY5X09TSTNp?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bongos, Bass & Bob - 02 Clothes Of The Dead.mp3",
+      "title": "Bongos, Bass & Bob - 02 Clothes Of The Dead",
+      "duration_seconds": 167.967347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjcwX3hVNEVS?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bongos, Bass & Bob - 03 Walkin- In The Park.mp3",
+      "title": "Bongos, Bass & Bob - 03 Walkin- In The Park",
+      "duration_seconds": 146.337959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjcyX2djZ1hL?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bongos, Bass & Bob - 04 Temporarily Like Bob Dylan.mp3",
+      "title": "Bongos, Bass & Bob - 04 Temporarily Like Bob Dylan",
+      "duration_seconds": 297.482449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjcxX3hBWjBG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bongos, Bass & Bob - 05 Li-l Bluebird.mp3",
+      "title": "Bongos, Bass & Bob - 05 Li-l Bluebird",
+      "duration_seconds": 119.327347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjczX2VxS2xQ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bongos, Bass & Bob - 06 Mr. Lemke.mp3",
+      "title": "Bongos, Bass & Bob - 06 Mr. Lemke",
+      "duration_seconds": 119.327347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njc0X2g0bG1O?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bongos, Bass & Bob - 07 Hey, Shirley.mp3",
+      "title": "Bongos, Bass & Bob - 07 Hey, Shirley",
+      "duration_seconds": 151.327347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njc1X3A0aG01?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bongos, Bass & Bob - 08 What-s Your Name, Babe_.mp3",
+      "title": "Bongos, Bass & Bob - 08 What-s Your Name, Babe_",
+      "duration_seconds": 146.337959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njc2XzZBOTBa?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bongos, Bass & Bob - 09 Rent Control (Our Life Together).mp3",
+      "title": "Bongos, Bass & Bob - 09 Rent Control (Our Life Together)",
+      "duration_seconds": 172.355918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njc3XzE1czhx?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bongos, Bass & Bob - 10 Clearly Unhealthy.mp3",
+      "title": "Bongos, Bass & Bob - 10 Clearly Unhealthy",
+      "duration_seconds": 242.442449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njc4X0ZlMEtY?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bongos, Bass & Bob - 11 Cain-t Grow A Beard.mp3",
+      "title": "Bongos, Bass & Bob - 11 Cain-t Grow A Beard",
+      "duration_seconds": 232.411429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njc5X05HNnd5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bongos, Bass & Bob - 12 Payday.mp3",
+      "title": "Bongos, Bass & Bob - 12 Payday",
+      "duration_seconds": 152.372245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjgwX3lwWnFY?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bongos, Bass & Bob - 13 Thorazine Shuffle.mp3",
+      "title": "Bongos, Bass & Bob - 13 Thorazine Shuffle",
+      "duration_seconds": 307.487347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjgxX1MwVXBM?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bongos, Bass & Bob - 14 Die Tryin- To Escape.mp3",
+      "title": "Bongos, Bass & Bob - 14 Die Tryin- To Escape",
+      "duration_seconds": 120.32,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjgyX2VGdzNn?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bongos, Bass & Bob - 15 Girls With Guns.mp3",
+      "title": "Bongos, Bass & Bob - 15 Girls With Guns",
+      "duration_seconds": 184.372245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjgzX1MxcmRE?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bongos, Bass & Bob - 16 Gun In My Hand And I-m Waiting For My Woman.mp3",
+      "title": "Bongos, Bass & Bob - 16 Gun In My Hand And I-m Waiting For My Woman",
+      "duration_seconds": 371.591837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njg0X2JWaGZS?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bongos, Bass & Bob - Jackson.mp3",
+      "title": "Bongos, Bass & Bob - Jackson",
+      "duration_seconds": 181.263673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Njg1X2tqNURy?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "category": "Comedy",
+  "artist": "Craig Shoemaker",
+  "title": "Craig Sohemoaker Meets The Movemaster",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3838.903,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 25.730612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjM5X0hDbkVo?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Woo People.mp3",
+      "title": "Woo People",
+      "duration_seconds": 52.244898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQyX1RNVlF2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Flying.mp3",
+      "title": "Flying",
+      "duration_seconds": 60.839184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQwXzM5cDY1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Crazy White Kids.mp3",
+      "title": "Crazy White Kids",
+      "duration_seconds": 506.462041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQxXzJQWHVG?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Traffic Jam.mp3",
+      "title": "Traffic Jam",
+      "duration_seconds": 51.30449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQzX2lScm00?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Talking Computers.mp3",
+      "title": "Talking Computers",
+      "duration_seconds": 65.933061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQ0Xzd3ZE1m?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Driving In A Smelly Area.mp3",
+      "title": "Driving In A Smelly Area",
+      "duration_seconds": 128.992653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQ1XzJLWTJX?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Men & Women Can't Be _Friends_.mp3",
+      "title": "Men & Women Can't Be \"Friends\"",
+      "duration_seconds": 76.721633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQ2X01rNDNS?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 The Lovemaster Channels.mp3",
+      "title": "The Lovemaster Channels",
+      "duration_seconds": 217.756735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQ4X0tpeENS?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 My Mother Is A Belly Dancer.mp3",
+      "title": "My Mother Is A Belly Dancer",
+      "duration_seconds": 32.966531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjQ5X0V0THds?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Single Mom.mp3",
+      "title": "Single Mom",
+      "duration_seconds": 117.342041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjUwX0VMS2xV?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Man Of The House Barney Fife.mp3",
+      "title": "Man Of The House Barney Fife",
+      "duration_seconds": 142.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjUxX0tHOWNo?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Penny Candy & Sugar Highs.mp3",
+      "title": "Penny Candy & Sugar Highs",
+      "duration_seconds": 140.878367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjU0X3BpSUVM?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Pavarotti.mp3",
+      "title": "Pavarotti",
+      "duration_seconds": 95.320816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjU1X2JVR2Ex?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Weird Family Origins.mp3",
+      "title": "Weird Family Origins",
+      "duration_seconds": 111.542857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjU2X0FlRVlt?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Momisms.mp3",
+      "title": "Momisms",
+      "duration_seconds": 198.373878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjU4X1BHdGhV?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Grown Up Kid.mp3",
+      "title": "Grown Up Kid",
+      "duration_seconds": 64.444082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjU5X1QyRHhx?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Game Shows.mp3",
+      "title": "Game Shows",
+      "duration_seconds": 142.524082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjYwX0tQNTJV?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Amusement Rides.mp3",
+      "title": "Amusement Rides",
+      "duration_seconds": 147.435102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjYxXzhaQk1P?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Guy Secrets-Vagina Man.mp3",
+      "title": "Guy Secrets-Vagina Man",
+      "duration_seconds": 221.518367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjYyX1pPVjR3?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Accents.mp3",
+      "title": "Accents",
+      "duration_seconds": 149.446531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjY0X1VSR1hE?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Nude Beach.mp3",
+      "title": "Nude Beach",
+      "duration_seconds": 219.689796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjY1X1owbTIx?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Bedroom Barney.mp3",
+      "title": "Bedroom Barney",
+      "duration_seconds": 53.812245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjY2X3NGT1Nh?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Women Communicate Differently.mp3",
+      "title": "Women Communicate Differently",
+      "duration_seconds": 141.688163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjY3X0NaMkFJ?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Wedding Gifts.mp3",
+      "title": "Wedding Gifts",
+      "duration_seconds": 81.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjY4X1NpcWE3?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Stepdogs.mp3",
+      "title": "Stepdogs",
+      "duration_seconds": 81.81551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjY5X25WN2ZO?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Living In Hollywood.mp3",
+      "title": "Living In Hollywood",
+      "duration_seconds": 38.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjcwX2ZRNkpm?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Hollywood National Anthem.mp3",
+      "title": "Hollywood National Anthem",
+      "duration_seconds": 218.070204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjcxX2VFN1J5?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Lovemaster Theme_ _Walk Nasty For The Lovemaster_.mp3",
+      "title": "Lovemaster Theme: \"Walk Nasty For The Lovemaster\"",
+      "duration_seconds": 252.525714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNjcyX2E3T0RY?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

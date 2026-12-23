@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits (Disc 7)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2549.864,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- We Buy The Tampons.mp3",
+      "title": "We Buy The Tampons",
+      "duration_seconds": 148.506122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTk0X0RFbkpr?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- We Wish You Weren't Living With Us.mp3",
+      "title": "We Wish You Weren't Living With Us",
+      "duration_seconds": 49.658776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTk4XzZ4UGRI?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- We're A Ukrainian Band.mp3",
+      "title": "We're A Ukrainian Band",
+      "duration_seconds": 105.822041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTk3X3VSSHJz?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- What If Eminem Did Jingle Bells.mp3",
+      "title": "What If Eminem Did Jingle Bells?",
+      "duration_seconds": 187.402449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTk1X3NOVGV1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- When A Man Loves A Chicken.mp3",
+      "title": "When A Man Loves A Chicken",
+      "duration_seconds": 179.40898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjAxXzBUSHdI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- White Ford Bronco.mp3",
+      "title": "White Ford Bronco",
+      "duration_seconds": 115.356735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjAzX0dMY3ps?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- White Pussy.mp3",
+      "title": "White Pussy",
+      "duration_seconds": 75.52,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjA4XzRlQ1I5?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- White Trash Christmas.mp3",
+      "title": "White Trash Christmas",
+      "duration_seconds": 166.974694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjA5X0t5Y3M3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- Who Put The Dick On The Snowman.mp3",
+      "title": "Who Put The Dick On The Snowman",
+      "duration_seconds": 65.567347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjExX2FSd0lw?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- Who Put The Stump.mp3",
+      "title": "Who Put The Stump",
+      "duration_seconds": 132.649796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjEzX2N0Rmsy?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- Will They Stay Or Will They Go.mp3",
+      "title": "Will They Stay Or Will They Go",
+      "duration_seconds": 92.238367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjE0X3JhdTNU?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- Windows 95 Sucks.mp3",
+      "title": "Windows 95 Sucks",
+      "duration_seconds": 130.063673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjE3X0o0U0dt?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- With Legs Wide Open.mp3",
+      "title": "With Legs Wide Open",
+      "duration_seconds": 192.470204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjE4XzVTN0l1?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- Wonderbra.mp3",
+      "title": "Wonderbra",
+      "duration_seconds": 210.102857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjIyX2hKR29s?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- Yellow Snow! Yellow Snow! Yellow Snow!.mp3",
+      "title": "Yellow Snow! Yellow Snow! Yellow Snow!",
+      "duration_seconds": 149.916735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjIzX3JYUzZ6?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- You Ain't Gettin' Shit For Christmas.mp3",
+      "title": "You Ain't Getting Shit For Christmas",
+      "duration_seconds": 236.068571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjI2X1AycWRo?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- You Chesty Thing.mp3",
+      "title": "You Chesty Thing",
+      "duration_seconds": 137.769796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjMxX3d2WU9o?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- You Don't Smell Like Flowers.mp3",
+      "title": "You Don't Smell Like Flowers",
+      "duration_seconds": 102.008163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjMyX3dnY0M5?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- You've Lost That Lesbo Feeling.mp3",
+      "title": "You've Lost That Lesbo Feeling",
+      "duration_seconds": 72.359184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NjM0X1Yxb3JF?inline=1"
+    }
+  ],
+  "artwork": []
+}

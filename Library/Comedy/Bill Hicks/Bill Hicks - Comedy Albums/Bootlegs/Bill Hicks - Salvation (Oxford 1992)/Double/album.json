@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Double",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 6875.611,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bill Hicks - Salvation Full Set.mp3",
+      "title": "Bill Hicks - Salvation Full Set",
+      "duration_seconds": 6875.611429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDc4X0t6c2R2?inline=1"
+    }
+  ],
+  "artwork": []
+}

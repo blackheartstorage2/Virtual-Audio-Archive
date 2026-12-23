@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "Live At Sing SingThe Best Of",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 7859.357,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley -  Live At Sing Sing & The Best Of Moms Mabley - Vinyl LPs.mp3",
+      "title": "Cover",
+      "duration_seconds": 3929.678367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDE5X1cxQk93?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Moms Mabley - Live At Sing Sing & The Best Of Moms Mabley - Vinyl LPs.mp3",
+      "title": "Cover",
+      "duration_seconds": 3929.678367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDIzX3AyWndM?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

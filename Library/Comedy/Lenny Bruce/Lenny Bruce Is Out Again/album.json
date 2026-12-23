@@ -1,0 +1,206 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "Lenny Bruce Is Out Again",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4112.509,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Lenny Bruce - 01 - Bunch Of Cocksuckers.mp3",
+      "title": "Bunch Of Cocksuckers",
+      "duration_seconds": 106.762449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzYyX3QxdW5y?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Lenny Bruce - 02 - Dirty Toilets.mp3",
+      "title": "Dirty Toilets",
+      "duration_seconds": 145.867755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzYzX041SFlt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Lenny Bruce - 03 - Atheists.mp3",
+      "title": "Atheists",
+      "duration_seconds": 67.813878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzY1X2tsU0Nx?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Lenny Bruce - 04 - The Truth Is What Is.mp3",
+      "title": "The Truth Is What Is",
+      "duration_seconds": 82.364082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzY0X3gyMm9U?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Lenny Bruce - 05 - Yours Truly, C E Hoxey.mp3",
+      "title": "Yours Truly, C E Hoxey",
+      "duration_seconds": 105.116735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzcwXzAzQU91?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Lenny Bruce - 06 - My Father.mp3",
+      "title": "My Father",
+      "duration_seconds": 74.919184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzcxX2k4QXBU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Lenny Bruce - 07 - A Stunning Danish Seaman Type.mp3",
+      "title": "A Stunning Danish Seaman Type",
+      "duration_seconds": 91.898776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzcyX1E0WGli?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Lenny Bruce - 08 - Harry Danny.mp3",
+      "title": "Harry Danny",
+      "duration_seconds": 157.962449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzczXzExYU9h?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Lenny Bruce - 09 - To Is A Preposition.mp3",
+      "title": "To Is A Preposition",
+      "duration_seconds": 147.670204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzc0X3dYY1E3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Lenny Bruce - 10 - Are There Any Niggers Here Tonite.mp3",
+      "title": "Are There Any Niggers Here Tonite",
+      "duration_seconds": 62.641633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzc1X2tzc3kz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Lenny Bruce - 11 - Beutiful Choice.mp3",
+      "title": "Beutiful Choice",
+      "duration_seconds": 69.590204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzc2X3E2UWpF?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Lenny Bruce - 12 - Jerry Lewis.mp3",
+      "title": "Jerry Lewis",
+      "duration_seconds": 143.15102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzc3X2JmRHNp?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Lenny Bruce - 13 - Christ And Moses.mp3",
+      "title": "Christ And Moses",
+      "duration_seconds": 204.460408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzc4X2Z2eVdo?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Lenny Bruce - 14 - Bloody Discrimination.mp3",
+      "title": "Bloody Discrimination",
+      "duration_seconds": 109.87102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzc5XzZHSmJE?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Lenny Bruce - 15 - My Favorite Phone Company.mp3",
+      "title": "My Favorite Phone Company",
+      "duration_seconds": 35.422041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzgwXzdVbDFS?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Lenny Bruce - 16 - Monkeying Around With Tarzan.mp3",
+      "title": "Monkeying Around With Tarzan",
+      "duration_seconds": 63.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzgxX2pIR21k?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Lenny Bruce - 17 - Fat Boy.mp3",
+      "title": "Fat Boy",
+      "duration_seconds": 383.869388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzgyXzdoUFpo?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Lenny Bruce - 18 - A Violation Is A Moving Thing.mp3",
+      "title": "A Violation Is A Moving Thing",
+      "duration_seconds": 107.41551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzgzX0xwRG9O?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Lenny Bruce - 19 - Jewish Husbands.mp3",
+      "title": "Jewish Husbands",
+      "duration_seconds": 184.685714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzg0X09SREFJ?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Lenny Bruce - 20 - You'll Be On The Air Soon.mp3",
+      "title": "You'll Be On The Air Soon",
+      "duration_seconds": 111.281633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzg1X1NQNXFD?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Lenny Bruce - 21 - Jewish Christ Death.mp3",
+      "title": "Jewish Christ Death",
+      "duration_seconds": 282.435918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzg2X01MMDI5?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Lenny Bruce - 22 - Racial Profiles And Gods.mp3",
+      "title": "Racial Profiles And Gods",
+      "duration_seconds": 61.257143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzg3X0RVSWFV?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Lenny Bruce - 23 - Gods Obscenity Rules Of Thumb.mp3",
+      "title": "Gods Obscenity Rules Of Thumb",
+      "duration_seconds": 192.391837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzg4X2RUdnd3?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Lenny Bruce - 24 - Thank You Masked Man.mp3",
+      "title": "Thank You Masked Man",
+      "duration_seconds": 298.736327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzkwX1c3c0JK?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Lenny Bruce - 25 - Is That Obscene.mp3",
+      "title": "Is That Obscene",
+      "duration_seconds": 236.460408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzkyX2paV0E2?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Lenny Bruce - 26 - Hot Lead And Phones Up The Ass.mp3",
+      "title": "Hot Lead And Phones Up The Ass",
+      "duration_seconds": 54.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzkzX085ZTBu?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "Lenny Bruce - 27 - Zig Zag Papers.mp3",
+      "title": "Zig Zag Papers",
+      "duration_seconds": 255.738776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzk0XzdtNlVM?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "Lenny Bruce - 28 - Arthur Godfrey Talent Scouts.mp3",
+      "title": "Arthur Godfrey Talent Scouts",
+      "duration_seconds": 274.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwNzk2X3lyQTdQ?inline=1"
+    }
+  ],
+  "artwork": []
+}

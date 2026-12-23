@@ -1,0 +1,123 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "Anyway Onward 1967",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2088.805,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Opening Remarks, Mort's Role in Society.mp3",
+      "title": "- Opening Remarks, Mort's Role in Society",
+      "duration_seconds": 68.286167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjk4X2ExMUo5?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Invitation to the White House.mp3",
+      "title": "- Invitation to the White House",
+      "duration_seconds": 110.228167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjk2X3E5R2RC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Impressions of an old War Colleague.mp3",
+      "title": "- Impressions of an old War Colleague",
+      "duration_seconds": 72.407333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjk1X0Zyb0Q5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Demonstrators in Front of the White House.mp3",
+      "title": "- Demonstrators in Front of the White House",
+      "duration_seconds": 79.58025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2Mjk3X0FVRkV5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Entering the White House.mp3",
+      "title": "- Entering the White House",
+      "duration_seconds": 100.499083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzAwX2ZTVkVU?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Meeting with Bill Moyers.mp3",
+      "title": "- Meeting with Bill Moyers",
+      "duration_seconds": 189.025917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzAxX09uVEs2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Discussion about the Warren Commission.mp3",
+      "title": "- Discussion about the Warren Commission",
+      "duration_seconds": 112.993,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzAyXzU0Rmkx?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Meeting Richard Goodwin.mp3",
+      "title": "- Meeting Richard Goodwin",
+      "duration_seconds": 246.670083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzAzX0VIVVRU?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Lunch, Valenti and  Humphrey..mp3",
+      "title": "- Lunch, Valenti and  Humphrey.",
+      "duration_seconds": 113.488583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzA0X1VQbmtu?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - More of Hubert Humphrey.mp3",
+      "title": "- More of Hubert Humphrey",
+      "duration_seconds": 132.086,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzA2X1dZOHlx?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - The President's Office.mp3",
+      "title": "- The President's Office",
+      "duration_seconds": 83.571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzA3XzlvQWFw?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Preparation for Meeting President Johnson.mp3",
+      "title": "- Preparation for Meeting President Johnson",
+      "duration_seconds": 136.85925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzA4X2tod3FV?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - The Great Moment Everyone Waits For.mp3",
+      "title": "- The Great Moment Everyone Waits For",
+      "duration_seconds": 524.82275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzEwX1REa1Ay?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Seeing Walter Lipmann.mp3",
+      "title": "- Seeing Walter Lipmann",
+      "duration_seconds": 75.563417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzExX1N0ZmJx?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Prediction for 1968.mp3",
+      "title": "- Prediction for 1968",
+      "duration_seconds": 42.7245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MzEyX25yQ1Q3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

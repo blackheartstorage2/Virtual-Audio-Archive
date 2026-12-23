@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Paul Daniels",
+  "title": "Magic Show",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3712.81,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Paul Daniels - Magic Show Vinyl LP (Audio Only) [7Ry6jpIjv7w].mp3",
+      "title": "Paul Daniels - Magic Show Vinyl LP (Audio Only) [7Ry6jpIjv7w]",
+      "duration_seconds": 3712.809796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0MTk2X3RwVGc3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

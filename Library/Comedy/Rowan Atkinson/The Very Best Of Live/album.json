@@ -1,0 +1,95 @@
+{
+  "category": "Comedy",
+  "artist": "Rowan Atkinson",
+  "title": "The Very Best Of Live",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3661.871,
+  "tracks": [
+    {
+      "number": 2,
+      "filename": "01 Sir Marcus Browning M.P..mp3",
+      "title": "Sir Marcus Browning M.P.",
+      "duration_seconds": 359.288163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTE3X0N3QlBp?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "02 The Wedding.mp3",
+      "title": "The Wedding",
+      "duration_seconds": 682.840816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTE4X3hnRTBO?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "03 Senator Brea.mp3",
+      "title": "Senator Brea",
+      "duration_seconds": 304.53551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTE5X3AzdFJI?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "04 The Devil.mp3",
+      "title": "The Devil",
+      "duration_seconds": 343.222857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTIwX1F0bjJx?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "05. Man in Seat 23C.mp3",
+      "title": "Man in Seat 23C",
+      "duration_seconds": 238.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTYxX2JmWDcz?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "06. Do Bears Sha La La.mp3",
+      "title": "Do Bears Sha La La",
+      "duration_seconds": 300.277551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTYyXzhLVWg0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Road Safety.mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 207.25551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTY1XzNyVmQ3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Beekeeping.mp3",
+      "title": "08 Track 8",
+      "duration_seconds": 325.825306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTcxX0dnUmcz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Four Yorkishiremen.mp3",
+      "title": "09 Track 9",
+      "duration_seconds": 214.595918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTcyX0xlZnVE?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Schoolmaster.mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 429.923265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTc3X0FKTUxS?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. Four Yorkshiremen.mp3",
+      "title": ". Four Yorkshiremen",
+      "duration_seconds": 256.052245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTc5X2FodjRV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "category": "Comedy",
+  "artist": "Rick Reynolds",
+  "title": "All Grown Up And No Place To Go",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 6951.523,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (24).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 401.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTEzX0RrVjN4?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (19).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 511.399184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTI2X1JmOVI0?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (17).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 560.509388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTExX3VwZG1v?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (20).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 780.512653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTEyX1o3YmJK?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (20).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 505.338776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTIzXzJTVTY1?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "06 06 Track 6 (16).mp3",
+      "title": "06 Track 6",
+      "duration_seconds": 908.408163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTE0X2NxaW1J?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (25).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 372.532245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTQzX2xTWlRE?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (20).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 440.058776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTQ0X2xjM0hX?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (18).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 596.976327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTQ2X1JEUTZa?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (21).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 361.430204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTQ1X3hWQ1lh?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (21).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 1512.85551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTY2X3dXQzJX?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": []
+}

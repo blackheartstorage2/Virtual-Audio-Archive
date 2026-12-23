@@ -1,0 +1,184 @@
+{
+  "category": "Comedy",
+  "artist": "Woody Allen",
+  "title": "Stand-Up Comic 1964-1968",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4179.801,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 01 - The Vodka Ad.mp3",
+      "title": "The Vodka Ad",
+      "duration_seconds": 301.191837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTgyXzJzcE5m?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 02 - Vegas.mp3",
+      "title": "Vegas",
+      "duration_seconds": 101.851429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTgzX2Q5bFVN?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 03 - Second Marriage.mp3",
+      "title": "Second Marriage",
+      "duration_seconds": 474.88,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTg0X3ZlMHl0?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 04 - The Great Renaldo.mp3",
+      "title": "The Great Renaldo",
+      "duration_seconds": 131.709388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTg1X3E3VUc3?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 05 - Mechanical Objects.mp3",
+      "title": "Mechanical Objects",
+      "duration_seconds": 307.40898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTg4X2dFUFRT?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 06 - The Moose.mp3",
+      "title": "The Moose",
+      "duration_seconds": 168.672653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTg5X1MwRENW?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 07 - Kidnapped.mp3",
+      "title": "Kidnapped",
+      "duration_seconds": 172.120816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTkwX3doREVm?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 08 - Unhappy Childhood.mp3",
+      "title": "Unhappy Childhood",
+      "duration_seconds": 164.205714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTkxX1dWRm1L?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 09 - The Science Fiction Film.mp3",
+      "title": "The Science Fiction Film",
+      "duration_seconds": 112.927347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTkyX1RQU3Fq?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 10 - Effs Benedict.mp3",
+      "title": "Eggs Benedict",
+      "duration_seconds": 100.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTk1X2hHeDJu?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 11 - Oral Contraception.mp3",
+      "title": "Oral Contraception",
+      "duration_seconds": 31.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTk2X0hablNi?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 12 - European Trip.mp3",
+      "title": "European Trip",
+      "duration_seconds": 344.502857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTk3X0hhZmE2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 13 - The Lost Generation.mp3",
+      "title": "The Lost Generation",
+      "duration_seconds": 145.136327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTk4X05OYURa?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 15 - Brooklyn.mp3",
+      "title": "Brooklyn",
+      "duration_seconds": 193.567347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwOTk5X01TTFI3?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 16 - The Army.mp3",
+      "title": "The Army",
+      "duration_seconds": 84.58449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDAwX3JycnI4?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 17 - Pets.mp3",
+      "title": "Pets",
+      "duration_seconds": 65.332245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDAxX2w0Z0FQ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 18 - My Grandfather.mp3",
+      "title": "My Grandfather",
+      "duration_seconds": 56.920816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDAyX003OHY4?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 19 - My Marriage.mp3",
+      "title": "My Marriage",
+      "duration_seconds": 165.355102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDAzX0RrekhN?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 20 - Bullet In My Breast Pocket.mp3",
+      "title": "Bullet in My Breast Pocket",
+      "duration_seconds": 49.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDA0X1c0VnI3?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 21 - N.y.u..mp3",
+      "title": "N.Y.U.",
+      "duration_seconds": 158.014694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDA1X2E4a1JK?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 22 - A Love Story.mp3",
+      "title": "A Love Story",
+      "duration_seconds": 221.570612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDA2X1hNN2hm?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 23 - The Police.mp3",
+      "title": "The Police",
+      "duration_seconds": 313.025306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDA3X0lFb0F6?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 24 - Down South.mp3",
+      "title": "Down South",
+      "duration_seconds": 230.765714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDA4X296YXRM?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Woody Allen - Stand - Up Comic - 1964 - 1968 - 25 - Summing Up.mp3",
+      "title": "Summing Up",
+      "duration_seconds": 83.617959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcxMDA5XzNtM09H?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

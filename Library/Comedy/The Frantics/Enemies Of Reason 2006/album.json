@@ -1,0 +1,135 @@
+{
+  "category": "Comedy",
+  "artist": "The Frantics",
+  "title": "Enemies Of Reason 2006",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2354.155,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Just 5 Minutes.mp3",
+      "title": "- Just 5 Minutes",
+      "duration_seconds": 93.361633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzczX3pDMVE5?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Earth Raper.mp3",
+      "title": "- Earth Raper",
+      "duration_seconds": 112.561633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzcyX2Y3THd4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Chunder Business School.mp3",
+      "title": "- Chunder Business School",
+      "duration_seconds": 79.490612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzcxXzVsbnR3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - My Lovely Lovely Body.mp3",
+      "title": "- My Lovely Lovely Body",
+      "duration_seconds": 276.532245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzc0X2dJVGhk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - New Condo.mp3",
+      "title": "- New Condo",
+      "duration_seconds": 39.026939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzc1X3ZGQml5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Whenever I'm Near You.mp3",
+      "title": "- Whenever I'm Near You",
+      "duration_seconds": 164.832653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzc2X2JMaFBZ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Some Weather.mp3",
+      "title": "- Some Weather",
+      "duration_seconds": 120.346122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzc3X0lHTTlC?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The Offering.mp3",
+      "title": "- The Offering",
+      "duration_seconds": 141.897143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzc4X1FkdTNx?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - P.A.S..mp3",
+      "title": "- P.A.S.",
+      "duration_seconds": 80.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzc5XzJ2eGRN?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Going Home Alone.mp3",
+      "title": "- Going Home Alone",
+      "duration_seconds": 157.33551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzgwX2dLSVdN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Prostate Song.mp3",
+      "title": "- Prostate Song",
+      "duration_seconds": 91.846531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzgxXzNnQWJw?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "11 - Yugoslavia.mp3",
+      "title": "- Yugoslavia",
+      "duration_seconds": 178.442449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzgyX1hyTTZS?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "12 - Dutch Cowboys.mp3",
+      "title": "- Dutch Cowboys",
+      "duration_seconds": 211.147755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzgzX09DSFZS?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "12 - The Saturn Way.mp3",
+      "title": "- The Saturn Way",
+      "duration_seconds": 164.414694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzg0X05jakhX?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "13 - Canadian Wildlife Dead Animals.mp3",
+      "title": "- Canadian Wildlife Dead Animals",
+      "duration_seconds": 73.613061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzg1X3hMdkF6?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "14 - Barney's Useless Utensils.mp3",
+      "title": "- Barney's Useless Utensils",
+      "duration_seconds": 239.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzg2X3VZUkhK?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "15 - Vagina Bound.mp3",
+      "title": "- Vagina Bound",
+      "duration_seconds": 129.358367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzg3X3lDdFRX?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Shut Up Little Man An Audio Misaventure",
+  "title": "Shut Up Little Man An Audio Misaventure",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5379.5,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Shut Up Little Man! An Audio Misadventure (2011) .mp3",
+      "title": "Shut_Up_Little_Man_Title1",
+      "duration_seconds": 5379.500408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY4MjE4OTE5X0IzNnF3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

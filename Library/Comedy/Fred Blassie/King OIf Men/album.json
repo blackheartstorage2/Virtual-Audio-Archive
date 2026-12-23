@@ -1,0 +1,31 @@
+{
+  "category": "Comedy",
+  "artist": "Fred Blassie",
+  "title": "King OIf Men",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2467.056,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Fred Blassie - King Of Men.mp3",
+      "title": "Fred Blassie - King Of Men",
+      "duration_seconds": 190.82449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDU0X0REMEtS?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Fred Blassie - No Bout Adoubt It.mp3",
+      "title": "Fred Blassie - No Bout Adoubt It",
+      "duration_seconds": 252.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDU1X3V3VnhX?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Freddie Blassie_ I Bite the Songs.mp3",
+      "title": "Freddie Blassie_ I Bite the Songs",
+      "duration_seconds": 2023.314286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDU2X3pKNWtP?inline=1"
+    }
+  ],
+  "artwork": []
+}

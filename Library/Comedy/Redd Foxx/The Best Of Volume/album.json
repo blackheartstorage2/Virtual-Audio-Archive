@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "The Best Of Volume",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2236.813,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (21).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 2236.813061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDExX3JWSENk?inline=1"
+    }
+  ],
+  "artwork": []
+}

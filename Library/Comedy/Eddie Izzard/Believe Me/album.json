@@ -1,0 +1,240 @@
+{
+  "category": "Comedy",
+  "artist": "Eddie Izzard",
+  "title": "Believe Me",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 52766.38,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Eddie Izzard - Believe Me 01.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 320.130612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDcxX0hkam82?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Eddie Izzard - Believe Me 02.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 841.691429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDY4X1VncUZn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Eddie Izzard - Believe Me 03.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 305.214694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDcwX3ltaGg2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Eddie Izzard - Believe Me 04.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 2549.995102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDY5X1dPMFl1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Eddie Izzard - Believe Me 05.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 2975.137959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDcyX01iQ0Zu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Eddie Izzard - Believe Me 06.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 3239.026939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDc3X0JrMURI?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Eddie Izzard - Believe Me 07.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1050.906122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDczX2J0dlBW?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Eddie Izzard - Believe Me 08.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1334.465306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDc0X05nVTV2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Eddie Izzard - Believe Me 09.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1141.707755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDc1XzNkMElC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Eddie Izzard - Believe Me 10.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1744.718367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDc2X0RlWXZB?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Eddie Izzard - Believe Me 11.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1364.062041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDc4X2JITkVD?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Eddie Izzard - Believe Me 12.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1721.965714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDgwXzZoOHRS?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Eddie Izzard - Believe Me 13.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1190.974694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDgxX1RNYWl4?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Eddie Izzard - Believe Me 14.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 3102.955102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDgyX1NvNDcw?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Eddie Izzard - Believe Me 15.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1108.506122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDgzX05hRjJD?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Eddie Izzard - Believe Me 16.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 2416.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDg1X3lqaGdX?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Eddie Izzard - Believe Me 17.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1642.44898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDg0X1lFNTFn?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Eddie Izzard - Believe Me 18.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1219.448163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDg2X3ZleFJO?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Eddie Izzard - Believe Me 19.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 2298.618776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDg4X2tQbkV1?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Eddie Izzard - Believe Me 20.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 860.786939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDg5X3BZQTBF?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Eddie Izzard - Believe Me 21.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 385.645714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDkwX21ub0Vk?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Eddie Izzard - Believe Me 22.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 3421.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDkxXzdEV1po?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Eddie Izzard - Believe Me 23.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 3051.023673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDkzX0tRdXJl?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "Eddie Izzard - Believe Me 24.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1258.736327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDkyX3lrMEc3?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "Eddie Izzard - Believe Me 25.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1394.703673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDk0X2R4bmtQ?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Eddie Izzard - Believe Me 26.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 3463.78449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDk1X0FxM1pE?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "Eddie Izzard - Believe Me 27.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 2314.997551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDk3X2FRMDFr?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "Eddie Izzard - Believe Me 28.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1700.284082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDk2X2RYa2hF?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "Eddie Izzard - Believe Me 29.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1375.529796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDk4X3VpdzhI?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "Eddie Izzard - Believe Me 30.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 1087.033469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NDk5X1FaWWxR?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "Eddie Izzard - Believe Me 31.mp3",
+      "title": "Believe Me: A Memoir of Love, Death and Jazz Chickens",
+      "duration_seconds": 884.323265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE4MjM4NTAwX0ZRUVVL?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg"
+  ]
+}

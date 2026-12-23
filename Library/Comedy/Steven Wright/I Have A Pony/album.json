@@ -1,0 +1,125 @@
+{
+  "category": "Comedy",
+  "artist": "Steven Wright",
+  "title": "I Have A Pony",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2505.718,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 254.850612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODQzX2pmbWJM?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Ants.mp3",
+      "title": "Ants",
+      "duration_seconds": 283.271837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODQ0X3F5QnVi?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Hitchhiking.mp3",
+      "title": "Hitchhiking",
+      "duration_seconds": 134.112653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODQ1X2IwSU10?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Ice.mp3",
+      "title": "Ice",
+      "duration_seconds": 148.871837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODQ2X1VzUElB?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Dog Stay.mp3",
+      "title": "Dog Stay",
+      "duration_seconds": 207.960816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODQ4X09QbXhM?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Rachel.mp3",
+      "title": "Rachel",
+      "duration_seconds": 286.61551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODQ5X1pwM3Fi?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 7's and Museums.mp3",
+      "title": "7's and Museums",
+      "duration_seconds": 240.039184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODUyX1JTSkJt?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Water.mp3",
+      "title": "Water",
+      "duration_seconds": 186.77551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODUzX0p1ZlFR?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Jiggs Casey.mp3",
+      "title": "Jiggs Casey",
+      "duration_seconds": 183.431837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODU1X29kODlD?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Cross Country.mp3",
+      "title": "Cross Country",
+      "duration_seconds": 135.418776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODU2X0ZjSUVz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Book Store.mp3",
+      "title": "Book Store",
+      "duration_seconds": 86.047347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODU3XzRCWjFB?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Winny.mp3",
+      "title": "Winny",
+      "duration_seconds": 88.737959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODU4X0hrdjlU?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Apt..mp3",
+      "title": "Apt.",
+      "duration_seconds": 128.313469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODU5X0Z1aFBx?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Babies and Skiing.mp3",
+      "title": "Babies and Skiing",
+      "duration_seconds": 141.270204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODYwX3dDWlUz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/R-1471785-1708551411-6714.jpg"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "category": "Comedy",
+  "artist": "Henry Jacobs",
+  "title": "Radio Programme Mp. 1 Ausio Collage",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3641.913,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Audio Collage.mp3",
+      "title": "Cover",
+      "duration_seconds": 573.54449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODMzX1RjQXlr?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Informal Rhythm Session.mp3",
+      "title": "Cover",
+      "duration_seconds": 151.379592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODMxX1A4YmFa?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Interview with Jocko.mp3",
+      "title": "Cover",
+      "duration_seconds": 194.220408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODI5X2pEVFM4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "interview with sholem stein.mp3",
+      "title": "Cover",
+      "duration_seconds": 482.56,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODMyX2pvQzU2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Interview with Sholem Stein[1].mp3",
+      "title": "Cover",
+      "duration_seconds": 558.863673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODM2X3IzQVBl?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Interview with Shorty Petterstein.mp3",
+      "title": "Cover",
+      "duration_seconds": 263.366531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODQwXzhUblRC?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Loop - Channel Rhythms.mp3",
+      "title": "Cover",
+      "duration_seconds": 279.719184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODQ1X3htUmRQ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Shorty Petterstein - Breaking The Habit.mp3",
+      "title": "Cover",
+      "duration_seconds": 203.154286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODQ2X211SG5I?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Sonata for Loudspeaker.mp3",
+      "title": "Cover",
+      "duration_seconds": 362.553469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODUwX2YzcWJE?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Sonata For Loudspeakers.mp3",
+      "title": "Cover",
+      "duration_seconds": 572.551837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4ODUyX29QNjY3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

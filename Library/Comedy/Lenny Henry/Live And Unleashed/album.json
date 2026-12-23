@@ -1,0 +1,20 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Henry",
+  "title": "Live And Unleashed",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4593.972,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Lenny Henry – Lenny Live And Unleashed [2_thpzuLDag].mp3",
+      "title": "Lenny Henry – Lenny Live And Unleashed [2_thpzuLDag]",
+      "duration_seconds": 4593.972245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczMDIwX05IbHlD?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg"
+}

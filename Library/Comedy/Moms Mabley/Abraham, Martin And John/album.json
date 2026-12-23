@@ -1,0 +1,20 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "Abraham, Martin And John",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1993.273,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Moms Mabley -  Abraham, Martin & John - Full 1969 Vinyl Album.mp3",
+      "title": "Cover",
+      "duration_seconds": 1993.273469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDI5X0Q4ckZn?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg"
+}

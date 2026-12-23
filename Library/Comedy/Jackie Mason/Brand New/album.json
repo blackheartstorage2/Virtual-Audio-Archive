@@ -1,0 +1,45 @@
+{
+  "category": "Comedy",
+  "artist": "Jackie Mason",
+  "title": "Brand New",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3419.768,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (10).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 463.595102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDc5X0JXZk13?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (8).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 490.501224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDc3XzBtTVJu?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (7).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 594.99102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDc4X0hYejlM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (8).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 1723.611429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDgyX1M5ZG5K?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (8).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 147.069388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDc2X3FneG5j?inline=1"
+    }
+  ],
+  "artwork": []
+}

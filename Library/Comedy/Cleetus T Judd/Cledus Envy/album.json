@@ -1,0 +1,104 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Cledus Envy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2806.178,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "45 - It's A Great Day To Be A Guy.mp3",
+      "title": "It's A Great Day To Be A Guy",
+      "duration_seconds": 253.33551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTg3XzRyVFpE?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "46 - Breath.mp3",
+      "title": "Breath",
+      "duration_seconds": 214.021224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTg0X2o2YlJN?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "47 - Willie's Got A Big Deck.mp3",
+      "title": "Willie's Got A Big Deck",
+      "duration_seconds": 253.466122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTg2X0VhWnhN?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "48 - Let's Burn One.mp3",
+      "title": "Let's Burn One",
+      "duration_seconds": 197.773061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTg1XzdtbllE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "49 - My Voice.mp3",
+      "title": "My Voice",
+      "duration_seconds": 301.949388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTg4X05ZazRO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "50 - Man Of Constant Borrow.mp3",
+      "title": "Man Of Constant Borrow",
+      "duration_seconds": 245.368163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTg5X256dWFL?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "51 - Let's Shoot Dove.mp3",
+      "title": "Let's Shoot Dove",
+      "duration_seconds": 241.214694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTkwX2RpYmsx?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "52 - 1⧸2.mp3",
+      "title": "1/2",
+      "duration_seconds": 243.356735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTkxX2FKdUdV?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "53 - If George Strait Starts Dancin'.mp3",
+      "title": "If George Strait Starts Dancin'",
+      "duration_seconds": 200.045714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTkyX0RoTkVU?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "54 - Just Another Day In Parodies.mp3",
+      "title": "Just Another Day In Parodies",
+      "duration_seconds": 213.707755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTkzX01QWFJm?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "55 - Leave You Laughin'.mp3",
+      "title": "Leave You Laughin'",
+      "duration_seconds": 202.475102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTk0X2dUaXlO?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "56 - Don't Mess With America.mp3",
+      "title": "Don't Mess With America",
+      "duration_seconds": 239.46449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNTk1X2ZPT1Vq?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/05.jpg",
+    "Artwork/R-1893414-1448741198-1096.jpg"
+  ]
+}

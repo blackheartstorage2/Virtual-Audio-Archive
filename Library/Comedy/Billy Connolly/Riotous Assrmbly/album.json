@@ -1,0 +1,27 @@
+{
+  "category": "Comedy",
+  "artist": "Billy Connolly",
+  "title": "Riotous Assrmbly",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3260.108,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Billy Connolly - Riotous Assembly (Full LP) [iNv8dKtFqjQ].mp3",
+      "title": "Billy Connolly - Riotous Assembly (Full LP) [iNv8dKtFqjQ]",
+      "duration_seconds": 3260.107755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYzMTk2X3hZOVIz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "category": "Comedy",
+  "artist": "Flip Wilson",
+  "title": "Pot Luck 1964",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2245.224,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Side A.mp3",
+      "title": "Side A",
+      "duration_seconds": 1138.02449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MzA5X3dpbGhw?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Side B.mp3",
+      "title": "Side B",
+      "duration_seconds": 1107.2,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0MzEyX3V1ZzVE?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

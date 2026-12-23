@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Have One On Me",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 936.464,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Have One On Me Side 1 - Redd Foxx.mp3",
+      "title": "Cover",
+      "duration_seconds": 818.181224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjI3X3NaVEFY?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Redd Foxx - The New Fugg.mp3",
+      "title": "Redd Foxx - The New Fugg",
+      "duration_seconds": 118.282449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDQyODUxX0RFb3hB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

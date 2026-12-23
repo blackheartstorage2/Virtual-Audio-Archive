@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Hinge & The Brackett",
+  "title": "Volume 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2334.616,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "HInge &; Bracket Volume 1 [LffagJn2ho0].mp3",
+      "title": "HInge &; Bracket Volume 1 [LffagJn2ho0]",
+      "duration_seconds": 2334.61551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMjgwMDg2XzRRcmY5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

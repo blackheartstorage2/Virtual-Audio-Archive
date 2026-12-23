@@ -1,0 +1,184 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 08",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4114.503,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01- Barry Martin - Butt Scootin' Doggie.mp3",
+      "title": "Butt Scootin' Doggie",
+      "duration_seconds": 163.952438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODUzX1ZlaVND?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02- Bowser & Blue - Meow, Meow, Meow.mp3",
+      "title": "Meow, Meow, Meow",
+      "duration_seconds": 161.99325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODU4X05hdGp6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03- The Arrogant Worms - I Am Cow.mp3",
+      "title": "I Am Cow",
+      "duration_seconds": 120.432438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODU1X1FqYWxh?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04- Chuck McCabe - I Like Your Skin.mp3",
+      "title": "I Like Your Skin",
+      "duration_seconds": 162.4635,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODU2X1hPWkJG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05- Dave Elder & The Elderados - but but but.mp3",
+      "title": "But But But",
+      "duration_seconds": 120.406313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODYzX0drNjZu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06- Da Vinci's Notebook - Liposuction.mp3",
+      "title": "Liposuction",
+      "duration_seconds": 128.373688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODY2X1J1NmZZ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07- The Dan Orr Project - Like 'Pink' But Not Quite.mp3",
+      "title": "Like 'Pink' But Not Quite",
+      "duration_seconds": 139.031625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODY4X0h3eEhj?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08- Mike West - Yard Sale.mp3",
+      "title": "Yard Sale",
+      "duration_seconds": 151.309188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODcwX0VTNXVG?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09- Tim Cavanagh - 99 Dead Baboons.mp3",
+      "title": "99 Dead Baboons",
+      "duration_seconds": 177.327125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODc1X2JPQVhV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10- A Halo Called Fred - Dig.mp3",
+      "title": "Dig",
+      "duration_seconds": 118.89125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODg0X0p4Tmdz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11- Whimsical Will - Hey Phantom Menace!.mp3",
+      "title": "Hey Phantom Menace!",
+      "duration_seconds": 180.618563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODc4X1ZtSUJF?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12- Don White - Stupid.mp3",
+      "title": "Stupid",
+      "duration_seconds": 209.039813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODgxXzNiV1o2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13- Camille West - Toe To Toe With The HMO.mp3",
+      "title": "Toe To Toe With The HMO",
+      "duration_seconds": 221.18675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODkzX3BaWEw5?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14- Two Jew Revue - Lie Lie Lie.mp3",
+      "title": "Lie Lie Lie",
+      "duration_seconds": 176.23,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODkwXzhFdjll?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15- Steve Barrett - Jiggle The Handle!.mp3",
+      "title": "Jiggle The Handle!",
+      "duration_seconds": 259.194938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODg2XzlHZmRT?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16- Sean Morey - The Annoying Song.mp3",
+      "title": "The Annoying Song",
+      "duration_seconds": 130.698563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODkxX2c2NzhT?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17- Rob Paravonian - Pachelbel.mp3",
+      "title": "Pachelbel",
+      "duration_seconds": 309.950813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3ODk2XzZqMDhV?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18- Rowdy & Sage - Resthome Arizona.mp3",
+      "title": "Resthome Arizona",
+      "duration_seconds": 327.505125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTA0X0FGS3l2?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19- The Roto Rooter Good Time Christmas Band - March Of The.mp3",
+      "title": "March Of The Cuckoos",
+      "duration_seconds": 85.19325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTAxX01qY2tE?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20- Billy Jones & Ernest Hare - Does The Spearmint Lose It .mp3",
+      "title": "Does The Spearmint Lose It Flavor",
+      "duration_seconds": 171.945938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTAyX05WQk5K?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21- Alfred Yankovic - Take Me Down.mp3",
+      "title": "Take Me Down",
+      "duration_seconds": 148.958188,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTA1X2xmS0w1?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22- Ben Light And His Surf Club Boys - The Piddlin' Pup.mp3",
+      "title": "The Piddlin' Pup",
+      "duration_seconds": 175.446313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTA5X1ZLaXk2?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23- Washboard Sam & His Washboard Band - I'm Gonna Keep My .mp3",
+      "title": "I'm Gonna Keep My Hair Parted",
+      "duration_seconds": 161.784313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTE0X05nTk5N?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24- Ivor Biggun - You Can't Have A Shag With A Snowman.mp3",
+      "title": "You Can't Have A Shag With A Snowman",
+      "duration_seconds": 112.569625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTEzXzllYTY4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

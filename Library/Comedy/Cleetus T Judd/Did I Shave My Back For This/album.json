@@ -1,0 +1,80 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Did I Shave My Back For This",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2066.181,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Cledus T. Judd - Wives Do It All The Time.mp3",
+      "title": "Cledus T. Judd - Wives Do It All The Time",
+      "duration_seconds": 284.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzIyX3VSZ0hV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Cledus T. Judd - First Redneck On The Internet.mp3",
+      "title": "Cledus T. Judd - First Redneck On The Internet",
+      "duration_seconds": 248.006531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzIxX3RnUlhh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "04 - Cledus T. Judd - Every Light In The House Is Blown.mp3",
+      "title": "Cledus T. Judd - Every Light In The House Is Blown",
+      "duration_seconds": 227.552653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzE5X2RHTVE3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "17 - Third Rock From Her Thumb.mp3",
+      "title": "Third Rock From Her Thumb",
+      "duration_seconds": 174.915918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzIzX1ZPTHdp?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "18 - Mindy McCready.mp3",
+      "title": "Mindy McCready",
+      "duration_seconds": 157.518367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzI5XzlzdnhI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "19 - Did I Shave My Back For This.mp3",
+      "title": "Did I Shave My Back For This",
+      "duration_seconds": 193.123265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzI4X3c2MXJ2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "20 - Hankenstein.mp3",
+      "title": "Hankenstein",
+      "duration_seconds": 233.456327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzMwX2Z1VFRy?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "21 - Hip Hip & Honky Tonk.mp3",
+      "title": "Hip Hip & Honky Tonk",
+      "duration_seconds": 164.806531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzM4XzVhd0JM?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "22 - Psychic To The Stars.mp3",
+      "title": "Psychic To The Stars",
+      "duration_seconds": 172.120816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzM5XzBvMW5m?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "23 - Cledus Don't Stop Eatin' For Nuthin'.mp3",
+      "title": "Cledus Don't Stop Eatin' For Nuthin'",
+      "duration_seconds": 210.311837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzQyX01LdlEw?inline=1"
+    }
+  ],
+  "artwork": []
+}

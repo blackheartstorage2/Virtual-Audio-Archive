@@ -1,0 +1,169 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 13",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4190.872,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01_She's Got A Tongue Like A Kodiak Bear - Bill Frenzer .mp3",
+      "title": "She's Got A Tongue Like A Kodiak Bear",
+      "duration_seconds": 207.393917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDUyXzI5c3Az?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02_White Trash Husband - Sue Fabisch.mp3",
+      "title": "White Trash Husband",
+      "duration_seconds": 155.722833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDU0X05KTERG?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03_The Vapor Carioca (live in studio from show 05-02) - The Bobs.mp3",
+      "title": "The Vapor Carioca",
+      "duration_seconds": 192.995917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDU1X1U1MW84?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04_What If Your Butt Was Gone - Carla Ulbrich.mp3",
+      "title": "What If Your Butt Was Gone",
+      "duration_seconds": 140.488292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDUzX3hJV3ZI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05_Swift Kick In The Rear - Dan Hart.mp3",
+      "title": "Swift Kick in the Rear",
+      "duration_seconds": 189.65725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDU4X0UyYjRx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06_The Coffee Song - The Arrogant Worms.mp3",
+      "title": "The Coffee Song",
+      "duration_seconds": 132.3,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDU2X2xhMHhP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07_The New Street People - Christine Lavin.mp3",
+      "title": "The New Street People",
+      "duration_seconds": 207.315667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDU3XzZUcTNj?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08_There's Another Dumbass On The Mountain - Those Darn Accordions! .mp3",
+      "title": "There's Another Dumbass on the Mountain",
+      "duration_seconds": 181.388833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDU5X1ZpNlVy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09_It's Great To Be A Mortician - Harry Petaccio.mp3",
+      "title": "It's Great To Be A Mortician",
+      "duration_seconds": 101.834667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDYyX1ZFZWpO?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10_Because We Can - Sandy Andina.mp3",
+      "title": "Because We Can",
+      "duration_seconds": 162.89575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDYxX2Q4NTVV?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11_Lizard And Fish - Logan Whitehurst & The Junior Science Club.mp3",
+      "title": "Lizard and Fish",
+      "duration_seconds": 151.340833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDYzX1RhQXRa?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12_Bark Along With Cody - Jeff Elbel & Ping.mp3",
+      "title": "Bark Along With Cody",
+      "duration_seconds": 153.140583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDY0X09Pa0NC?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13_Inner Voice - Sudden Death featuring Worm Quartet.mp3",
+      "title": "Inner Voice",
+      "duration_seconds": 229.56475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDY1XzBDelRh?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14_Sirius Black - Tony Goldmark.mp3",
+      "title": "Sirius Black",
+      "duration_seconds": 268.115917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDY2X29kaVVX?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15_Talk Like A Pirate Day - Tom Smith.mp3",
+      "title": "Talk Like a Pirate Day",
+      "duration_seconds": 334.132833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDY3X2E2aFlG?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16_The Spongy Dance - the great Luke Ski.mp3",
+      "title": "The Spongy Dance",
+      "duration_seconds": 298.607333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDY4X1ZOMWhm?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17_Gotta Boogie - Weird Al Yankovic.mp3",
+      "title": "Gotta Boogie",
+      "duration_seconds": 139.42075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDY5X2dSR3NB?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18_Army Careers - The Frantics.mp3",
+      "title": "Army Careers",
+      "duration_seconds": 191.196167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDcwX2hTem9V?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19_The Times They Haven't Changed Much Loose - Bruce Kerr.mp3",
+      "title": "The Times They Haven't Changed Much",
+      "duration_seconds": 131.12625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDcxX0dLMHZM?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20_Great Idea For A Song - Worm Quartet.mp3",
+      "title": "Great Idea For a Song",
+      "duration_seconds": 208.385083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDc0X0k3Ulpy?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21_Hot Point, Warm Heart - Blake Hodgetts.mp3",
+      "title": "Hot Point, Warm Heart",
+      "duration_seconds": 254.630833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDc1X0E5UTFW?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22_Freckle Song - Larry Vincent & His Look Out Boys.mp3",
+      "title": "The Freckle Song",
+      "duration_seconds": 159.218,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDcyX3VnallW?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

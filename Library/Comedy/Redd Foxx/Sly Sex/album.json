@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Sly Sex",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1915.951,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Redd Foxx - Sly Sex (full LP) [oX6vnZSkp0g].mp3",
+      "title": "Redd Foxx - Sly Sex (full LP) [oX6vnZSkp0g]",
+      "duration_seconds": 1915.95102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0Njg2XzJQdDlq?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/R-3617857-1346105727-1995.jpg"
+  ]
+}

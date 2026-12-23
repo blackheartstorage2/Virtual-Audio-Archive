@@ -1,0 +1,95 @@
+{
+  "category": "Comedy",
+  "artist": "Henry Phillips",
+  "title": "On The Shoulders Of Freaks",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2325.133,
+  "tracks": [
+    {
+      "number": 2,
+      "filename": "02 Sweet Little Blossom Of Mine.mp3",
+      "title": "Sweet Little Blossom Of Mine",
+      "duration_seconds": 196.858776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDMwX2dWNTlT?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 I'll Be Your Everything.mp3",
+      "title": "I'll Be Your Everything",
+      "duration_seconds": 196.205714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDMzX2NKTWxW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Drivin'.mp3",
+      "title": "Drivin'",
+      "duration_seconds": 210.311837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDMxXzBWOWFm?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 The Bitch Song.mp3",
+      "title": "The Bitch Song",
+      "duration_seconds": 140.460408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDMyX0FITmtX?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 The First Time I Saw You.mp3",
+      "title": "The First Time I Saw You",
+      "duration_seconds": 200.019592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDM0X1o0RTA0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 When We Were Young.mp3",
+      "title": "When We Were Young",
+      "duration_seconds": 239.25551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDM1X1RuSnEy?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Your Tax Dollars At Work.mp3",
+      "title": "Your Tax Dollars At Work",
+      "duration_seconds": 279.379592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDM2X2lXZkY3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Jerkin' Around.mp3",
+      "title": "Jerkin' Around",
+      "duration_seconds": 223.320816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDM3X3RSeXFl?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 What Do You Want Me To Do About It.mp3",
+      "title": "What Do You Want Me To Do About It",
+      "duration_seconds": 218.77551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDM4X2hJUTlS?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The Fight.mp3",
+      "title": "The Fight",
+      "duration_seconds": 250.723265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDM5X3pTRmo1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "On The Shoulders Of Freaks.mp3",
+      "title": "On The Shoulders Of Freaks",
+      "duration_seconds": 169.822041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NDQwX1lYT3Vm?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

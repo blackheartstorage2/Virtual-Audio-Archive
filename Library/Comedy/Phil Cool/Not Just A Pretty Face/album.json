@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Phil Cool",
+  "title": "Not Just A Pretty Face",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3036.003,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Phil Cool - Not just a Pretty Face (Full LP) [myVEHNjKGuY].mp3",
+      "title": "Phil Cool - Not just a Pretty Face (Full LP) [myVEHNjKGuY]",
+      "duration_seconds": 3036.003265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0MzE3X2c3YnZS?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

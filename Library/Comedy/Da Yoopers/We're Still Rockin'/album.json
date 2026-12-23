@@ -1,0 +1,160 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "We're Still Rockin'",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3201.36,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - We Need Da Money.mp3",
+      "title": "- We Need Da Money",
+      "duration_seconds": 30.024,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTM2X1FJNWdn?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - We're Still Rockin'.mp3",
+      "title": "- We're Still Rockin'",
+      "duration_seconds": 359.856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTM4X0NJcUhT?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Ridin' da Cotton Pony.mp3",
+      "title": "- Ridin' da Cotton Pony",
+      "duration_seconds": 226.176,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTM3XzVKUlVu?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - I Tink My Beagle's Gay.mp3",
+      "title": "- I Tink My Beagle's Gay",
+      "duration_seconds": 206.976,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQwX2hUQllK?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Dill Spasm.mp3",
+      "title": "- Dill Spasm",
+      "duration_seconds": 30.648,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTM5X1ZFWTc5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - It Was Eino (A'no).mp3",
+      "title": "- It Was Eino (A'no)",
+      "duration_seconds": 140.784,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQxX2NkanVi?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Yeah Harold.mp3",
+      "title": "- Yeah Harold",
+      "duration_seconds": 138.96,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQyXzBuVFBI?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - He Thinks He's Elvis.mp3",
+      "title": "- He Thinks He's Elvis",
+      "duration_seconds": 162.96,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQzX2dXdENO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Desperation Polka.mp3",
+      "title": "- Desperation Polka",
+      "duration_seconds": 194.808,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQ0X0FsSUNI?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Green Green Grass.mp3",
+      "title": "- Green Green Grass",
+      "duration_seconds": 114.096,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQ1XzJyTHRr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Big Truck.mp3",
+      "title": "- Big Truck",
+      "duration_seconds": 179.016,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQ2Xzdwc2x3?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Buck and Johnny.mp3",
+      "title": "- Buck and Johnny",
+      "duration_seconds": 151.272,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQ3X2s0U2pi?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Me and My Frog.mp3",
+      "title": "- Me and My Frog",
+      "duration_seconds": 173.04,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQ4X3I1TGlF?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Bathroom Mercenary.mp3",
+      "title": "- Bathroom Mercenary",
+      "duration_seconds": 189.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTQ5X1ZyQ3VU?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Vampire Surfin Girls.mp3",
+      "title": "- Vampire Surfin Girls",
+      "duration_seconds": 157.056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTUwX1NCSnpI?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - My First Time Ever.mp3",
+      "title": "- My First Time Ever",
+      "duration_seconds": 106.056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTUxXzg2QjJ6?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Shuckin' da Cob.mp3",
+      "title": "- Shuckin' da Cob",
+      "duration_seconds": 205.392,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTUyX2NHYkJM?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Mungo Overload.mp3",
+      "title": "- Mungo Overload",
+      "duration_seconds": 96.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTUzX3NJOG9w?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Gimmie Another Beer.mp3",
+      "title": "- Gimmie Another Beer",
+      "duration_seconds": 282.888,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTU0X21EQVpj?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - So Long For Now.mp3",
+      "title": "- So Long For Now",
+      "duration_seconds": 56.256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NTkzOTU5XzF5Mktj?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01..jpg",
+    "Artwork/02..jpg",
+    "Artwork/03..jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06..jpg",
+    "Artwork/disc.jpg.jpg"
+  ]
+}

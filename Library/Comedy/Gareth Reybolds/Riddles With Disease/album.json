@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Gareth Reybolds",
+  "title": "Riddles With Disease",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3412.297,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Gareth Reynolds Riddled With Disease (FULL ALBUM) [ej1dYGl9h7E].mp3",
+      "title": "Gareth Reynolds Riddled With Disease (FULL ALBUM) [ej1dYGl9h7E]",
+      "duration_seconds": 3412.297143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTA3X1ZmZlJj?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

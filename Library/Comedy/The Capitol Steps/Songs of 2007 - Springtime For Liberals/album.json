@@ -1,0 +1,187 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2007 - Springtime For Liberals",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3925.417,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Springtime For Liberals.mp3",
+      "title": "Springtime for Liberals",
+      "duration_seconds": 156.1664,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTU1X0JJdW84?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Everything's Run By Pelosi.mp3",
+      "title": "Everything's Run by Pelosi",
+      "duration_seconds": 143.497,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTU2X2VLM2hn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Polonium 209.mp3",
+      "title": "Polonium 209",
+      "duration_seconds": 145.168856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTU4X1N4akhj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 George Bush Speaks To The Nation.mp3",
+      "title": "George Bush Speaks to the Nation",
+      "duration_seconds": 236.989256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTU3XzNxa0tP?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Ain't No Rumsfeld.mp3",
+      "title": "Ain't No Rumsfeld",
+      "duration_seconds": 126.857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTYzX0ZBMWRx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Stand By Japan.mp3",
+      "title": "Stand by Japan",
+      "duration_seconds": 164.9174,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTY0X25KVDNl?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 A Leader Like Barack.mp3",
+      "title": "Leader Like Barack",
+      "duration_seconds": 158.9615,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTY1X2tlRThk?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 If I Were A Rich Mensch.mp3",
+      "title": "If I Were a Rich Mensch",
+      "duration_seconds": 125.394156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTY2X3lTN3dz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Lust In Space.mp3",
+      "title": "Lust in Space",
+      "duration_seconds": 106.6905,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTY3X3BEUjB0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Juan Nation.mp3",
+      "title": "Juan Nation",
+      "duration_seconds": 194.749256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTY4XzRReTdD?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 FEMA.mp3",
+      "title": "Fema",
+      "duration_seconds": 93.0023,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTY5X2VhMHA0?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Congress, It is A-Changin'.mp3",
+      "title": "Congress, It Is A-Changin'",
+      "duration_seconds": 102.0668,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTcwX3JManp4?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 TSA Investigation_ Moist And Dang.mp3",
+      "title": "Tsa Investigation: Moist and Dangerous",
+      "duration_seconds": 77.1721,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTcxX1dnYTd4?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Viagra.mp3",
+      "title": "Viagra",
+      "duration_seconds": 132.5778,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTc0XzJscGZY?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Still Crazy.mp3",
+      "title": "Still Crazy",
+      "duration_seconds": 140.649656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTc1X09WaEJu?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Hole In The Ozone.mp3",
+      "title": "Hole in the Ozone",
+      "duration_seconds": 235.839856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTc2X25VbVpY?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Depends On NASA.mp3",
+      "title": "Depends on NASA",
+      "duration_seconds": 87.594956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTc3X0FkQUFj?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Loonies Of The Right.mp3",
+      "title": "Loonies of the Right",
+      "duration_seconds": 161.338656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTc5X3BqUUR6?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Shamlet.mp3",
+      "title": "Shamlet",
+      "duration_seconds": 270.3476,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTg2X1FwRHcw?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Bein' Pope.mp3",
+      "title": "Bein' Pope",
+      "duration_seconds": 108.048856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTkyX1dIUk1u?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Old Man Rumsfeld.mp3",
+      "title": "Old Man Rumsfeld",
+      "duration_seconds": 133.544356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTkzX2szWmky?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Aristocrats From The Cradle.mp3",
+      "title": "Aristocrats from the Cradle",
+      "duration_seconds": 111.8627,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTk0X0c2cWhu?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 Glory, NSA.mp3",
+      "title": "Glory, Nsa",
+      "duration_seconds": 109.354956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTk3XzNjekVY?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 Lirty Dies_ Cremodats, Peerublica.mp3",
+      "title": "Lirty Dies: Creodats, Peerublicans, And the Lorious Glandslide of Soo-T",
+      "duration_seconds": 602.625156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1OTk4X2FkQkxU?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.webp",
+    "Artwork/03.webp",
+    "Artwork/04.webp"
+  ]
+}

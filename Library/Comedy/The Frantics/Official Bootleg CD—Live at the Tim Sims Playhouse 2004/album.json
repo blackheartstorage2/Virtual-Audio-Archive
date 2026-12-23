@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "The Frantics",
+  "title": "Official Bootleg CD—Live at the Tim Sims Playhouse 2004",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5142.021,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - American Jesus.mp3",
+      "title": "- American Jesus",
+      "duration_seconds": 241.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDEwXzExaG1W?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Timmy Target Hotel.mp3",
+      "title": "- Timmy Target Hotel",
+      "duration_seconds": 118.099592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDEyX1l2ZWZy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Unreleased.mp3",
+      "title": "- Unreleased",
+      "duration_seconds": 3477.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDExX2NxNUNC?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Army Careers.mp3",
+      "title": "- Army Careers",
+      "duration_seconds": 194.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDA5X1hIQVl2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Do You Wanna.mp3",
+      "title": "- Do You Wanna",
+      "duration_seconds": 265.456327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDEzXzdwUHV0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Butcher's Heart.mp3",
+      "title": "- Butcher's Heart",
+      "duration_seconds": 153.652245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDE0X3NuczRq?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Naughty Aliens.mp3",
+      "title": "- Naughty Aliens",
+      "duration_seconds": 283.689796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDE1XzVMSkM4?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Clean up Your Room.mp3",
+      "title": "- Clean up Your Room",
+      "duration_seconds": 20.793469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDE2Xzl6YVpO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Einstein Song.mp3",
+      "title": "- Einstein Song",
+      "duration_seconds": 193.724082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDE3XzFWaFVn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Photo of Mary.mp3",
+      "title": "- Photo of Mary",
+      "duration_seconds": 193.17551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDE4X1B2MjlV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Morecombe & Wise",
+  "title": "An Evening With Eric Wise At Eric Morecombe's Place",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2606.576,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Morecambe & Wise - An Evening With Eric Wise At Eric Morecambe's Place Full Album [XLGXKPhS7cA].mp3",
+      "title": "Morecambe & Wise - An Evening With Eric Wise At Eric Morecambe's Place Full Album [XLGXKPhS7cA]",
+      "duration_seconds": 2606.576327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MTAyX1JGendH?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

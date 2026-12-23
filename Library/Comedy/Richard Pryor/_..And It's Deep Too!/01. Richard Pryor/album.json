@@ -1,0 +1,72 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "01. Richard Pryor",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2011.246,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Super Nigger.mp3",
+      "title": "Super Nigger",
+      "duration_seconds": 195.918367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDQxX3NpVHJ6?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Girls.mp3",
+      "title": "Girls",
+      "duration_seconds": 204.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDQzX2JaWmw0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Farting.mp3",
+      "title": "Farting",
+      "duration_seconds": 121.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDQyXzJKNE5z?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "04. Prison Play.mp3",
+      "title": "Prison Play",
+      "duration_seconds": 552.150204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDQ1X1dxaVhW?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. T.V. Panel Show.mp3",
+      "title": "T.V. Panel Show",
+      "duration_seconds": 429.479184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDQ0X3BXd0hy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Smells.mp3",
+      "title": "Smells",
+      "duration_seconds": 163.082449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDUwXzdNUFZK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Army Life.mp3",
+      "title": "Army Life",
+      "duration_seconds": 288.10449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDU1XzBWYThN?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Frankenstein.mp3",
+      "title": "Frankenstein",
+      "duration_seconds": 56.006531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNDYxXzEzU0JH?inline=1"
+    }
+  ],
+  "artwork": [
+    "artwork/disc.jpg"
+  ],
+  "cover": "artwork/cover.jpg",
+  "pages": [
+    "artwork/01.jpg"
+  ]
+}

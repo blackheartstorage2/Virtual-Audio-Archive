@@ -1,0 +1,182 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 14",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4289.332,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01-Paul And Storm - Opening Band.mp3",
+      "title": "Paul And Storm / Opening Band",
+      "duration_seconds": 208.927347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDc4X053MHg4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02-Henry Phillips - Alone Again.mp3",
+      "title": "Henry Phillips / Alone Again",
+      "duration_seconds": 235.154286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDc5X1hHTDVt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03-Power Salad - My Cat Is Afraid Of The Vacuum Cleaner.mp3",
+      "title": "Power Salad / My Cat Is Afraid Of The Vacuum Cleaner",
+      "duration_seconds": 130.194286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDgxXzVLaHJa?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04-Moosebutter - Doug.mp3",
+      "title": "Moosebutter / Doug",
+      "duration_seconds": 116.845714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDgwX24yUFRr?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05-Stephen Lynch - Halloween.mp3",
+      "title": "Stephen Lynch / Halloween",
+      "duration_seconds": 157.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDgyX1MzcTdq?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06-Robert Lund - I Got Crabs From Darth Vader.mp3",
+      "title": "Robert Lund / I Got Crabs From Darth Vader",
+      "duration_seconds": 180.950204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDgzX0daZnpU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07-Steve Goodie - Dumbledore.mp3",
+      "title": "Steve Goodie / Dumbledore",
+      "duration_seconds": 228.466939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDg0X2hLWTRz?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08-Sudden Death - Spam.mp3",
+      "title": "Sudden Death / Spam",
+      "duration_seconds": 274.181224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDg1X1BUNmtn?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09-Logan Whitehurst - Digging Machine.mp3",
+      "title": "Logan Whitehurst / Digging Machine",
+      "duration_seconds": 110.654694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDg3X3dkNE9s?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10-Flying Like Wilma - The Guy Who Doesn't Know Things.mp3",
+      "title": "Flying Like Wilma / The Guy Who Doesn't Know Things",
+      "duration_seconds": 178.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDg2X3RDOHpP?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11-Lorne Elliott - I Like You.mp3",
+      "title": "Lorne Elliott / I Like You",
+      "duration_seconds": 217.260408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDg4X3QxUHNV?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12-Krooked K - Silo Inferno.mp3",
+      "title": "Krooked K / Silo Inferno",
+      "duration_seconds": 219.533061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDkwX1EyZlRv?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13-Positive Attitude - 2600.mp3",
+      "title": "Positive Attitude / 2600",
+      "duration_seconds": 156.238367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDg5X3pyRG9p?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14-Hard 'n Phirm - The Carbon Cycle.mp3",
+      "title": "Hard 'n Phirm / The Carbon Cycle",
+      "duration_seconds": 138.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDkxX0tacFRN?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15-Fleet Street - Life.mp3",
+      "title": "Fleet Street / Life",
+      "duration_seconds": 138.657959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDkyX253MVRy?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16-Darryl Rhoades - Be Knd To The Animals.mp3",
+      "title": "Darryl Rhoades / Be Knd To The Animals",
+      "duration_seconds": 97.410612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDkzX1U0ZTlG?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17-UFO Phil - Aliens Really Stink.mp3",
+      "title": "UFO Phil / Aliens Really Stink",
+      "duration_seconds": 162.690612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDk1X0xkRjln?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18-Bright 'n Perri - Blue Man In A Red State.mp3",
+      "title": "Bright 'n Perri / Blue Man In A Red State",
+      "duration_seconds": 247.510204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDk0X1gyelFT?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19-Dr. Elmo - What Scares You-.mp3",
+      "title": "Dr. Elmo / What Scares You?",
+      "duration_seconds": 76.512653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDk2XzRjQ1Z5?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20-Al Duvall - Coroner And Knives.mp3",
+      "title": "Al Duvall / Coroner And Knives",
+      "duration_seconds": 217.573878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDk3X3RpUGJ0?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21-Prof. Zounds - My Clone Is An Idiot.mp3",
+      "title": "Prof. Zounds / My Clone Is An Idiot",
+      "duration_seconds": 184.450612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDk4X0EyUUw2?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22-Christine Lavin - Why Do We Write Songs We Don't Understand-.mp3",
+      "title": "Christine Lavin / Why Do We Write Songs We Don't Understand?",
+      "duration_seconds": 254.876735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDk5X0Niemhx?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23-Vaughn De Leath - Banana Oil.mp3",
+      "title": "Vaughn De Leath / Banana Oil",
+      "duration_seconds": 179.853061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MTAxX29qdlZF?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24--Weird Al- Yankovic - You Don't Take Your Showers.mp3",
+      "title": "\"Weird Al\" Yankovic / You Don't Take Your Showers",
+      "duration_seconds": 177.397551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MTAzX2FJdk5N?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

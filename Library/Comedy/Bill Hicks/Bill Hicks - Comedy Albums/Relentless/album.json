@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Relentless",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3461.138,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Greetings.mp3",
+      "title": "Greetings",
+      "duration_seconds": 80.38515,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjAxX1M1aFZL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Sex On Trial.mp3",
+      "title": "Sex On Trial",
+      "duration_seconds": 187.5656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTk0X3dKWVRQ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The News.mp3",
+      "title": "The News",
+      "duration_seconds": 79.497,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjAyX0F3T0dS?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The War.mp3",
+      "title": "The War",
+      "duration_seconds": 729.65865,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTk4X2hoN1dU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Odd Beliefs.mp3",
+      "title": "Odd Beliefs",
+      "duration_seconds": 49.2472,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjA0X01UTzZo?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - A Killer Idea.mp3",
+      "title": "A Killer Idea",
+      "duration_seconds": 181.81865,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjA5X05EUWZz?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Smoking.mp3",
+      "title": "Smoking",
+      "duration_seconds": 430.6872,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjExX3NiMEQw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Great Times On Drugs.mp3",
+      "title": "Great Times On Drugs",
+      "duration_seconds": 683.26515,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjEwX0ozblEz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Drugs Have Done Good Things.mp3",
+      "title": "Drugs Have Done Good Things",
+      "duration_seconds": 79.706,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjE0X1FWcFE3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Rockers Against Drugs Suck.mp3",
+      "title": "Rockers Against Drugs Suck",
+      "duration_seconds": 130.8276,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjE3X2xFRjhL?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Beezlebozo.mp3",
+      "title": "Beezlebozo",
+      "duration_seconds": 67.8203,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjE5X3JZTXN5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Summer Trip.mp3",
+      "title": "Summer Trip",
+      "duration_seconds": 86.4717,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjIxX2RtclRX?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - What Is Pornography.mp3",
+      "title": "What Is Pornography?",
+      "duration_seconds": 216.97945,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjIyX21oa1I2?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - The Sanctity Of Life.mp3",
+      "title": "The Sanctity Of Life",
+      "duration_seconds": 170.4554,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjI4X3NjTEdo?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Chicks Dig Jerks.mp3",
+      "title": "Chicks Dig Jerks",
+      "duration_seconds": 286.7525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMjI3X1ZOdTc3?inline=1"
+    }
+  ],
+  "artwork": []
+}

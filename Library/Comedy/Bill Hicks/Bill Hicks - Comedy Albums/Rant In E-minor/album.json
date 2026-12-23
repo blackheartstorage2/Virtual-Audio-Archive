@@ -1,0 +1,262 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Rant In E-minor",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4440.862,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Fevered Egos.mp3",
+      "title": "Fevered Egos",
+      "duration_seconds": 246.053,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTAwX1RtVjlJ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Easter.mp3",
+      "title": "Easter",
+      "duration_seconds": 78.53675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTAyX29DM295?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Gideons.mp3",
+      "title": "Gideons",
+      "duration_seconds": 65.23775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTA1X25SRGlX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - People Suck.mp3",
+      "title": "People Suck",
+      "duration_seconds": 22.016,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTA3X1YyR0Jl?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Pro Life.mp3",
+      "title": "Pro Life",
+      "duration_seconds": 253.46975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTE0XzNnTm1W?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - People Who Hate People.mp3",
+      "title": "People Who Hate People",
+      "duration_seconds": 32.50175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTEyX3c5V2lv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Non-smokers.mp3",
+      "title": "Non-smokers",
+      "duration_seconds": 158.5865,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTE1X1dRVzFX?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Gifts Of Forgiveness.mp3",
+      "title": "Gifts Of Forgiveness",
+      "duration_seconds": 309.9905,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTE3X2JtMzda?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Purple Vein Dick Joke.mp3",
+      "title": "Purple Vein Dick Joke",
+      "duration_seconds": 29.43275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTIwX29vbFcy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Confession Time (Cops).mp3",
+      "title": "Confession Time (Cops)",
+      "duration_seconds": 266.25725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTIxX1k1cnJs?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Wax Dart.mp3",
+      "title": "Wax Dart",
+      "duration_seconds": 30.2,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTIzX0FxMUF4?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - I'm Talking To The Women Here.mp3",
+      "title": "I'm Talking To The Women Here",
+      "duration_seconds": 70.86425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTI1X0w5a3px?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - You're Wrong Night.mp3",
+      "title": "You're Wrong Night",
+      "duration_seconds": 336.60075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTI5X1ZxbVlo?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - A New Flag (Patriotism).mp3",
+      "title": "A New Flag (Patriotism)",
+      "duration_seconds": 73.166,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTMyX2Y3QTZN?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Gays In The Military.mp3",
+      "title": "Gays In The Military",
+      "duration_seconds": 144.52025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTMwXzluS1JK?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - I.r.s. Bust.mp3",
+      "title": "I.r.s. Bust",
+      "duration_seconds": 69.5855,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTM1X3lVTE1M?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Politics In America.mp3",
+      "title": "Politics In America",
+      "duration_seconds": 39.407,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTM5X3ZMQ1dL?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Quiet Loner.mp3",
+      "title": "Quiet Loner",
+      "duration_seconds": 58.07675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTM3X3RpTTFv?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Artistic Roll Call.mp3",
+      "title": "Artistic Roll Call",
+      "duration_seconds": 273.674,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTQzX2RNeDdU?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Orange Drink.mp3",
+      "title": "Orange Drink",
+      "duration_seconds": 68.5625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTQ0XzczSXhN?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Save Willie.mp3",
+      "title": "Save Willie",
+      "duration_seconds": 91.32425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTUxX3dWNzRR?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 - Deficit (Jesse Helms).mp3",
+      "title": "Deficit (Jesse Helms)",
+      "duration_seconds": 168.04925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTQ2X3NRdkhQ?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 - Rush Limbaugh.mp3",
+      "title": "Rush Limbaugh",
+      "duration_seconds": 141.96275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTQ5XzEyMDZl?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 - Time To Evolve.mp3",
+      "title": "Time To Evolve",
+      "duration_seconds": 196.4375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTUyX0FVS0Jt?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 - Waco (Koresh).mp3",
+      "title": "Waco (Koresh)",
+      "duration_seconds": 335.5655,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTU4X2VjMnFj?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 - The Pope.mp3",
+      "title": "The Pope",
+      "duration_seconds": 62.68025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTYxX0hXTEhZ?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 - Christianity.mp3",
+      "title": "Christianity",
+      "duration_seconds": 27.38675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTYyXzN5bkhj?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 - Seven Seals.mp3",
+      "title": "Seven Seals",
+      "duration_seconds": 28.92125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTU2X0RRZERN?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 - One Of The Boys (Clinton).mp3",
+      "title": "One Of The Boys (Clinton)",
+      "duration_seconds": 63.70325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTY5X3RLdWQw?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 - Car Bomb Derby.mp3",
+      "title": "Car Bomb Derby",
+      "duration_seconds": 26.108,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTY2X0RKeFR6?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 - The Elite.mp3",
+      "title": "The Elite",
+      "duration_seconds": 66.26075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTcwXzlLNERm?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "32 - Love List (No Future).mp3",
+      "title": "Love List (No Future)",
+      "duration_seconds": 175.9775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTcxX0VyeUJr?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "33 - Back To The Garden.mp3",
+      "title": "Back To The Garden",
+      "duration_seconds": 80.07125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTc3X2wxOUJj?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "34 - Your Children Aren't Special.mp3",
+      "title": "Your Children Aren't Special",
+      "duration_seconds": 193.3685,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTc0X1J1WjdG?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "35 - Wizards Have Landed.mp3",
+      "title": "Wizards Have Landed",
+      "duration_seconds": 103.60025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTc4X05SSm9j?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "36 - Lift Me Lord.mp3",
+      "title": "Lift Me Lord",
+      "duration_seconds": 52.706,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMTc5X3lBeDVY?inline=1"
+    }
+  ],
+  "artwork": []
+}

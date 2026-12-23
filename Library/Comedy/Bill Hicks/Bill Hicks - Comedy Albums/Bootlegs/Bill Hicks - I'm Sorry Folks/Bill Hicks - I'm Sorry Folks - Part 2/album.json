@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - I'm Sorry Folks - Part 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3100.032,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - The Courage Of My Own Beliefs.mp3",
+      "title": "01 - The Courage Of My Own Beliefs",
+      "duration_seconds": 125.712,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzU1X1pIRlpL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - You Suck.mp3",
+      "title": "02 - You Suck",
+      "duration_seconds": 129.888,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzYzX3oyS2xp?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - That's A Nice Fella Back There.mp3",
+      "title": "03 - That's A Nice Fella Back Ther",
+      "duration_seconds": 125.136,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzU5X0RuQW5E?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Peeing On The Dead.mp3",
+      "title": "04 - Peeing On The Dead",
+      "duration_seconds": 159.984,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzYyX1NQQml6?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - I Do Suck.mp3",
+      "title": "05 - I Do Suck",
+      "duration_seconds": 202.068,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzY2X3lBVDRa?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Oklahoma.mp3",
+      "title": "06 - Oklahoma",
+      "duration_seconds": 326.412,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzcwX0IxeHJM?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Almost Broke My Back.mp3",
+      "title": "07 - Almost Broke My Back",
+      "duration_seconds": 213.48,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzcxX3pDVzhx?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Filthy Boy.mp3",
+      "title": "08 - Filthy Boy",
+      "duration_seconds": 222.588,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzczX0pMalJu?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - This Is Comedy Hell.mp3",
+      "title": "09 - This Is Comedy Hell",
+      "duration_seconds": 123.552,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzc3X1B6UTdu?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - The Anti-Christ.mp3",
+      "title": "10 - The Anti-Christ",
+      "duration_seconds": 222.948,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzgxX3RnN1pO?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - You're Proving My Point.mp3",
+      "title": "11 - You're Proving My Point",
+      "duration_seconds": 224.496,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzgzX3RRWG1T?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Freebird.mp3",
+      "title": "12 - Freebird",
+      "duration_seconds": 226.152,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzg0X1dRb1g5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - You Will Be The First To Leave.mp3",
+      "title": "13 - You Will Be The First To Leav",
+      "duration_seconds": 118.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzg1X2NKVWdC?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - This Is My Second Show.mp3",
+      "title": "14 - This Is My Second Show",
+      "duration_seconds": 326.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzg2X0I0T0Jo?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Uncle.mp3",
+      "title": "15 - Uncle",
+      "duration_seconds": 353.232,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5Nzg3XzVzNVVi?inline=1"
+    }
+  ],
+  "artwork": []
+}

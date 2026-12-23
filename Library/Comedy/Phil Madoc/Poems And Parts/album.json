@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Phil Madoc",
+  "title": "Poems And Parts",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3921.763,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Phil Madoc, Ryan Davies, Mari Griffith, Triban & Max Boyce – Poems And Pints [XjPOOlRMxms].mp3",
+      "title": "Phil Madoc, Ryan Davies, Mari Griffith, Triban & Max Boyce – Poems And Pints [XjPOOlRMxms]",
+      "duration_seconds": 3921.763265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0NDE1X0RjVkMw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

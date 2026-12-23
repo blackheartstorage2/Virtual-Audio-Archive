@@ -1,0 +1,157 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 2005 - Four More Years In The Bush Leagues",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3713.408,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Candidates' Debate.mp3",
+      "title": "Embraceable Jew",
+      "duration_seconds": 211.049656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODU3X1pRUkZL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Der Nadermouth.mp3",
+      "title": "Wouldn't It Be Hillary",
+      "duration_seconds": 152.065156,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODU4X1dHSVU0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Detective Story.mp3",
+      "title": "Sunni Side of Tikrit",
+      "duration_seconds": 303.575356,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODU2X1VMT25k?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Electile Dysfunction.mp3",
+      "title": "Someone Dumber Might",
+      "duration_seconds": 80.228456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODU1X2twQ0Ru?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Embraceable Jew.mp3",
+      "title": "I Like Big Cuts and I Cannot Lie",
+      "duration_seconds": 135.3207,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODU5XzUzNzZ6?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Fakey Purple Hearts.mp3",
+      "title": "There Is Nothing Like Ukraine",
+      "duration_seconds": 154.599056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODYyX0k1TEJj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "He Works Hard For The Country.mp3",
+      "title": "Fakey Purple Hearts",
+      "duration_seconds": 191.928056,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODY0X2JiWExU?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "I Like Big Cuts And I Cannot Lie.mp3",
+      "title": "I've Taken Stands on Both Sides Now",
+      "duration_seconds": 122.703556,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODY2X0tjZkFK?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "I've Taken Stands On Both Sides Now.mp3",
+      "title": "Electile Dysfunction",
+      "duration_seconds": 183.7256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODY3X1B4bWNr?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "If I Only Had A Plan.mp3",
+      "title": "Candidates' Debate",
+      "duration_seconds": 193.834956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODY4X1dNTENx?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Impossible Dean.mp3",
+      "title": "Der Nadermouth",
+      "duration_seconds": 127.248856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODY5X3dmWlp6?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "It Don't Mean A Thing (If It Ain't Got That Swing).mp3",
+      "title": "It Don't Mean a Thing (If It Ain't Got That Swing)",
+      "duration_seconds": 94.9876,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODcwX1FLeURP?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Lirty Dies  Yubble-Doo Bot Nush Startha Moowurt Rill O'Beilly.mp3",
+      "title": "He Works Hard for the Country",
+      "duration_seconds": 573.420256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODcxX1VVSTJy?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Someone Dumber Might.mp3",
+      "title": "If Only I Had a Plan",
+      "duration_seconds": 352.4766,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODcyX2wzNVRv?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Sunni & Cher.mp3",
+      "title": "Impossible Dean",
+      "duration_seconds": 176.228456,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODczX1loT2Y1?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Sunni Side Of Tikrit.mp3",
+      "title": "Sunni & Cher",
+      "duration_seconds": 145.2472,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODc0X1VZSEli?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Supremes.mp3",
+      "title": "This Land's Not Your Land",
+      "duration_seconds": 129.364756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODc1X1p4R1I1?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "There Is Nothing Like Ukraine.mp3",
+      "title": "Detective Story",
+      "duration_seconds": 117.4268,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODc3X3ZkTm5K?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "This Land's Not Your Land.mp3",
+      "title": "Supremes",
+      "duration_seconds": 163.0105,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODc4X0NQRjBh?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Wouldn't It Be Hillary.mp3",
+      "title": "Lirty Dies: Yubble-Doo/Bot Nush/Startha Moowurt/Rill O'Beilly",
+      "duration_seconds": 104.9664,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ1ODc5X0pEa05q?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

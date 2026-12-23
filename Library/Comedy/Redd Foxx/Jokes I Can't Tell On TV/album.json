@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Jokes I Can't Tell On TV",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1812.898,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jokes I Can't Tell on TV.mp3",
+      "title": "Jokes I Cant Tell on Tv",
+      "duration_seconds": 1812.897938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjI4XzROUG9n?inline=1"
+    }
+  ],
+  "artwork": []
+}

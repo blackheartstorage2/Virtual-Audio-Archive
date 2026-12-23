@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Sloppy Daniels",
+  "title": "Sloppy Daniels",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1842.129,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Sloppy Daniels - Laff Of The Party side a.mp3",
+      "title": "Cover",
+      "duration_seconds": 877.479184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYxMzY5X0VMZXdE?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Sloppy Daniels - Laff Of The Party side b.mp3",
+      "title": "Cover",
+      "duration_seconds": 964.649796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjYxMzcwX2hnOW8w?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Spike Milligan",
+  "title": "The World Of Beachcomber Starring Spike Milligan",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3300.989,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The World of Beachcomber Starring Spike Milligan [5clI8FEezHc].mp3",
+      "title": "The World of Beachcomber Starring Spike Milligan [5clI8FEezHc]",
+      "duration_seconds": 3300.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjMyMDk5X0tqN2hQ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

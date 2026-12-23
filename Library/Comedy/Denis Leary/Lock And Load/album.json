@@ -1,0 +1,168 @@
+{
+  "category": "Comedy",
+  "artist": "Denis Leary",
+  "title": "Lock And Load",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4677.251,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Denis Leary - Fuck This.mp3",
+      "title": "Fuck This",
+      "duration_seconds": 25.077551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzU0XzB3Zjl3?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Denis Leary - Asshole of the Dance.mp3",
+      "title": "Asshole of the Dance",
+      "duration_seconds": 277.838367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzU3X1liRThy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Denis Leary - Marv Marv Marv.mp3",
+      "title": "Marv Marv Marv",
+      "duration_seconds": 132.388571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzU1X3QxcXAy?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Denis Leary - Save This.mp3",
+      "title": "Save This",
+      "duration_seconds": 206.315102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzU2X2I0M1hP?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Denis Leary - Deaf Mute Cocktail Party.mp3",
+      "title": "Deaf Mute Cocktail Party",
+      "duration_seconds": 142.132245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzU4X3hXamF0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Denis Leary - Coffee.mp3",
+      "title": "Coffee",
+      "duration_seconds": 477.022041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzU5X2JITEVC?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Denis Leary - Beer.mp3",
+      "title": "Beer",
+      "duration_seconds": 259.213061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzYwX3owekVk?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Denis Leary - Fuck Santa.mp3",
+      "title": "Fuck Santa",
+      "duration_seconds": 82.651429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzYxX05vTENw?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Denis Leary - Elvis and I.mp3",
+      "title": "Elvis and I",
+      "duration_seconds": 263.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzYyX0R2TVJq?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Denis Leary - I'm Happy.mp3",
+      "title": "I'm Happy",
+      "duration_seconds": 11.363265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzYzXzlxVHN5?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Denis Leary - Fuck the Kennedys.mp3",
+      "title": "Fuck the Kennedys",
+      "duration_seconds": 66.533878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzY0X1N1T2o3?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Denis Leary - President Leary.mp3",
+      "title": "President Leary",
+      "duration_seconds": 287.399184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzY1X1dPZUVH?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Denis Leary feat. Janeane Garofalo - A Reading from the Book of Apple.mp3",
+      "title": "A Reading from the Book of Apple",
+      "duration_seconds": 93.022041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzY2X3RkTGFV?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Denis Leary - Love Barge.mp3",
+      "title": "Love Barge",
+      "duration_seconds": 379.689796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzY3XzV0SnlX?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Denis Leary - Fat Fucks.mp3",
+      "title": "Fat Fucks",
+      "duration_seconds": 350.981224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzY4X3drMmlO?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Denis Leary - Insane Cowboy (In Africa).mp3",
+      "title": "Insane Cowboy (In Africa)",
+      "duration_seconds": 72.124082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzY5X05Nc2pz?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Denis Leary - My Kids.mp3",
+      "title": "My Kids",
+      "duration_seconds": 964.884898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzcwX1VBaXFk?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Denis Leary - Life's Gonna Suck.mp3",
+      "title": "Life's Gonna Suck",
+      "duration_seconds": 103.183673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzcxX29TU0No?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Denis Leary - Fuck the Pope.mp3",
+      "title": "Fuck the Pope",
+      "duration_seconds": 202.318367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzcyX2J3b0JK?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Denis Leary - Lock 'n Load.mp3",
+      "title": "Lock 'n Load",
+      "duration_seconds": 279.196735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAyNzczX2tpQWJX?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/R-744649-1581703248-8128.jpg",
+    "Artwork/R-1094250-1655397724-6285.jpg",
+    "Artwork/R-1094250-1655397725-9813.jpg",
+    "Artwork/R-14569825-1577315653-5526.jpg"
+  ]
+}

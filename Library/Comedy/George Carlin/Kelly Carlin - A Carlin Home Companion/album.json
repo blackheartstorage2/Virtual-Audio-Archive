@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "George Carlin",
+  "title": "Kelly Carlin - A Carlin Home Companion",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 42843.664,
+  "tracks": [
+    {
+      "number": 21,
+      "filename": "21 - Last Will and Temperament.mp3",
+      "title": "Last Will and Temperament",
+      "duration_seconds": 90.253061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODAzX2NwUE53?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "A Carlin Home Companion-Part01.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\36f4b0d7-3303-42e6-b92c-e865ca4c772c",
+      "duration_seconds": 3668.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODA2Xzh0VXpT?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "A Carlin Home Companion-Part02.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\952651d0-b2f7-49cf-a701-d6fb85784f65",
+      "duration_seconds": 3620.362449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODA4XzBxRnVW?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "A Carlin Home Companion-Part03.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\781a8b57-0103-4a4f-b252-6af98da770a0",
+      "duration_seconds": 4621.923265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODA5XzFRNWsy?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "A Carlin Home Companion-Part04.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\4dc61c57-0622-4eb2-9370-3e3b10c09ca9",
+      "duration_seconds": 4397.609796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODEwX0tTUzl1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "A Carlin Home Companion-Part05.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\4e9eeccc-d92d-428c-894f-aed7ed946ea4",
+      "duration_seconds": 4210.651429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODEzX3FFbnNm?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "A Carlin Home Companion-Part06.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\559ec595-02bb-4f55-9285-ade5b0b25782",
+      "duration_seconds": 3180.930612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODE0X0M4ZEg0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "A Carlin Home Companion-Part07.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\613704e6-4964-4c07-9d2c-40976174f45b",
+      "duration_seconds": 3754.501224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODE1X2FBR1Na?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "A Carlin Home Companion-Part08.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\731062de-bd67-49b8-a844-4ec5557ecf58",
+      "duration_seconds": 3115.676735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODE2XzZwNHRH?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "A Carlin Home Companion-Part09.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\6751a523-b5f8-4498-bd8c-0c9eebf7cc45",
+      "duration_seconds": 4180.323265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODE3X0d1Y3RI?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "A Carlin Home Companion-Part10.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\4dcf1df1-e1b8-46bd-a50c-a7d52f1a68e8",
+      "duration_seconds": 4304.326531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODE5Xzg4OERE?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "A Carlin Home Companion-Part11.mp3",
+      "title": "\\\\Audio2\\Output-WM\\1493\\ec9746b9-750e-48f2-b4c3-f2365ee36089",
+      "duration_seconds": 3698.390204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODIwX2pBWlJS?inline=1"
+    }
+  ],
+  "artwork": []
+}

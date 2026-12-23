@@ -1,0 +1,163 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "The Legendary Berkeley Concert",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4822.518,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. Intro.mp3",
+      "title": ". Intro",
+      "duration_seconds": 79.020408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTQ0X1ZKYkpk?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. The Law & Communism.mp3",
+      "title": ". The Law & Communism",
+      "duration_seconds": 381.44,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTQ1X0I3dUdj?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Obscenity.mp3",
+      "title": ". Obscenity",
+      "duration_seconds": 524.669388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTQ2X3YwdHVj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. The District Attorney.mp3",
+      "title": ". The District Attorney",
+      "duration_seconds": 305.946122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTUxX2tzZU1p?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Narcotics.mp3",
+      "title": ". Narcotics",
+      "duration_seconds": 322.821224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTQ3XzdEVFBI?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. The South.mp3",
+      "title": ". The South",
+      "duration_seconds": 135.653878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTQ4X2Q3WTF5?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Lyndon Johnson.mp3",
+      "title": ". Lyndon Johnson",
+      "duration_seconds": 263.497143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTQ5X1N2VWd1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Why Ruby Did It & The Southern Court.mp3",
+      "title": ". Why Ruby Did It & The Southern Court",
+      "duration_seconds": 390.138776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTUwX09PcExL?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Faggots & Perverts.mp3",
+      "title": ". Faggots & Perverts",
+      "duration_seconds": 316.682449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTUyX1prNm5E?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10. Midgets.mp3",
+      "title": ". Midgets",
+      "duration_seconds": 110.837551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTUzX2ZjSW1w?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. How The Negro And The Jew Got Into Showbusiness.mp3",
+      "title": ". How The Negro And The Jew Got Into Showbusiness",
+      "duration_seconds": 221.54449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTU0X3BPcDl6?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12. The Crucifixtion.mp3",
+      "title": ". The Crucifixtion",
+      "duration_seconds": 202.527347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTU1X1BzNWdK?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13. Alaska.mp3",
+      "title": ". Alaska",
+      "duration_seconds": 80.718367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTU2X0RqV0Z3?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "13. The Post Office.mp3",
+      "title": ". The Post Office",
+      "duration_seconds": 256.026122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTU3X2NHRHNj?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "14. The Mark Eden Bust Developer Layer-3.mp3",
+      "title": ". The Mark Eden Bust Developer Layer-3",
+      "duration_seconds": 194.586122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTU4X3BQWXRt?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "15. Sex, Marriage & Divorce.mp3",
+      "title": ". Sex, Marriage & Divorce",
+      "duration_seconds": 748.173061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTU5X1V6dDdE?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "16. Jewish Mothers & Ralph J Gleason.mp3",
+      "title": ". Jewish Mothers & Ralph J Gleason",
+      "duration_seconds": 77.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTYwX2ZxclRJ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "17. Alaska.mp3",
+      "title": ". Alaska",
+      "duration_seconds": 48.039184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTYxX1FaRzZP?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "18. Raising People To Live.mp3",
+      "title": ". Raising People To Live",
+      "duration_seconds": 162.690612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIwOTYyX3JPY1NX?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10 (2).jpg",
+    "Artwork/11 (2).jpg",
+    "Artwork/12 (2).jpg",
+    "Artwork/13.jpg",
+    "Artwork/15.jpg",
+    "Artwork/tape.jpg"
+  ]
+}

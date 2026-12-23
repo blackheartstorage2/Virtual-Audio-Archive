@@ -1,0 +1,111 @@
+{
+  "category": "Comedy",
+  "artist": "Bobcat Golthwait",
+  "title": "I Don't Mean To Offend You But You Look Like",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3643.455,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 David Crosby's Sperm, and Why the Hollywood Squares Downsized Me.mp3",
+      "title": "David Crosby's Sperm, and Why the Hollywood Squares Downsized Me",
+      "duration_seconds": 584.489796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDUwX1FqWXN4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 If You're Ever on a Talk Show, Don't Set It on Fire.mp3",
+      "title": "If You're Ever on a Talk Show, Don't Set It on Fire",
+      "duration_seconds": 145.449796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDUxX3BFcjVR?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Gall Bladder.mp3",
+      "title": "Gall Bladder",
+      "duration_seconds": 87.536327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDQ5X0M5NnhO?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Johnny Depp and the Electric Razor Ad.mp3",
+      "title": "Johnny Depp and the Electric Razor Ad",
+      "duration_seconds": 300.408163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDQ4Xzg0QjlN?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 I Love Dick.mp3",
+      "title": "I Love Dick",
+      "duration_seconds": 191.608163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDUyXzBrTzJk?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Jack and Bobby in Hell, Alan Thicke, Polar Bear, and Chris Reeve.mp3",
+      "title": "Jack and Bobby in Hell, Alan Thicke, Polar Bear, and Chris Reeve",
+      "duration_seconds": 528.143673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDUzX3Z2Nmd5?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Fabio and the Suicidal Goose.mp3",
+      "title": "Fabio and the Suicidal Goose",
+      "duration_seconds": 137.691429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDU3X2dqemxa?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Beaten by the Police.mp3",
+      "title": "Beaten by the Police",
+      "duration_seconds": 276.58449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDU4XzhDMW9x?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Hunters Are Gay.mp3",
+      "title": "Hunters Are Gay",
+      "duration_seconds": 168.698776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDY1X3lKdkhi?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Alcoholic Clowns and Katie Couric, Screech's Huge Cock, and Granny Porn.mp3",
+      "title": "Alcoholic Clowns and Katie Couric, Screech's Huge Cock, and Granny Porn",
+      "duration_seconds": 365.949388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDY3X3FuSjZJ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Star Wars Fans Are Uber-nerds.mp3",
+      "title": "Star Wars Fans Are Uber-nerds",
+      "duration_seconds": 230.713469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDY4X1dGTW1V?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Operation 51st State.mp3",
+      "title": "Operation 51st State",
+      "duration_seconds": 334.497959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDcwX0xpTjlh?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Mascot Suicide and Orgasm Impressions.mp3",
+      "title": "Mascot Suicide and Orgasm Impressions",
+      "duration_seconds": 291.683265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzNDcxX0tmQnB2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "category": "Comedy",
+  "artist": "Doug Stanhope",
+  "title": "Sicko!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3572.715,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 No Holes Barred.mp3",
+      "title": "No Holes Barred",
+      "duration_seconds": 156.917551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODI5X3FRTUMx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Mom.mp3",
+      "title": "Mom",
+      "duration_seconds": 369.972245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODMwX3p1TnNW?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Someone's Been Sleeping in My Bed.mp3",
+      "title": "Someone's Been Sleeping in My Bed",
+      "duration_seconds": 153.051429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODMxX2Z0RDVJ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 !__&#! Truckers!.mp3",
+      "title": "!*?&#! Truckers!",
+      "duration_seconds": 216.764082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODMyX3ZPbnVT?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Ecstasy.mp3",
+      "title": "Ecstasy",
+      "duration_seconds": 124.969796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODQ0X0xsYmhu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 For the Man Who Has Everything.mp3",
+      "title": "For the Man Who Has Everything",
+      "duration_seconds": 170.187755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODQ1X2FpU1J2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 The Perfect Girl.mp3",
+      "title": "The Perfect Girl",
+      "duration_seconds": 203.990204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODQ4X25KOGtq?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Tits Are Illegal.mp3",
+      "title": "Tits Are Illegal",
+      "duration_seconds": 189.570612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODUzX29heURy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Smoke This!.mp3",
+      "title": "Smoke This!",
+      "duration_seconds": 212.349388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODU3X0dnbnBV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Terrible Piece of Ass.mp3",
+      "title": "Terrible Piece of Ass",
+      "duration_seconds": 250.853878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODYzX3V5ajN4?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The Banana Lady.mp3",
+      "title": "The Banana Lady",
+      "duration_seconds": 458.527347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODY1X1FySzJa?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 SICKO.mp3",
+      "title": "SICKO",
+      "duration_seconds": 290.977959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODY5X2tKaUx3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 The Transvestite Hooker Incident.mp3",
+      "title": "The Transvestite Hooker Incident",
+      "duration_seconds": 313.49551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODcyX1NmbzBM?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Big Dick Dreams.mp3",
+      "title": "Big Dick Dreams",
+      "duration_seconds": 131.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODgwXzFjcG9I?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 $5.mp3",
+      "title": "$5",
+      "duration_seconds": 329.769796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzODg2X1VDdlVV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/R-14739675-1709063892-6002.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Pagliacci",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 337.241,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Pagliacci [eDg3QpFbnQE].mp3",
+      "title": "Marx Brothers - Pagliacci [eDg3QpFbnQE]",
+      "duration_seconds": 337.240816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNjI3X1ZaQUF1?inline=1"
+    }
+  ],
+  "artwork": []
+}

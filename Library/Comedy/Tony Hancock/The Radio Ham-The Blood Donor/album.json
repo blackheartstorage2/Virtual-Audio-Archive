@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Tony Hancock",
+  "title": "The Radio Ham-The Blood Donor",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3338.762,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Blood Donor (1997 - Remaster) [HMyR5DzdS_8].mp3",
+      "title": "The Blood Donor (1997 - Remaster) [HMyR5DzdS_8]",
+      "duration_seconds": 1685.002449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzgxX0EycFla?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "The Radio Ham (1997 - Remaster) [stmSok14-IU].mp3",
+      "title": "The Radio Ham (1997 - Remaster) [stmSok14-IU]",
+      "duration_seconds": 1653.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mzg4X1BZellL?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/disc 1.jpg",
+    "Artwork/disc 2.jpg"
+  ]
+}

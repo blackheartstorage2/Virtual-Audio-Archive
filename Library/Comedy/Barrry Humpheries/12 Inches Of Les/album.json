@@ -1,0 +1,28 @@
+{
+  "category": "Comedy",
+  "artist": "Barrry Humpheries",
+  "title": "12 Inches Of Les",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3430.217,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Sir Les Patterson  - 12 inches of Les The Album [e86XWCZ_Sh0].mp3",
+      "title": "Sir Les Patterson  - 12 inches of Les The Album [e86XWCZ_Sh0]",
+      "duration_seconds": 3430.217143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyMzU1X3dDcTA1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

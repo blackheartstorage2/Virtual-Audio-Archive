@@ -1,0 +1,91 @@
+{
+  "category": "Comedy",
+  "artist": "The Bonno Dog Doo Dah Band",
+  "title": "Pearl Aquor des Chiens",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1848.921,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. The Bonzo Dog Doo Dah Band - Early Morning Train.mp3",
+      "title": ". The Bonzo Dog Doo Dah Band - Early Morning Train",
+      "duration_seconds": 188.630204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzA1X2ZqM0Rq?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. The Bonzo Dog Doo Dah Band - My Friends Outside.mp3",
+      "title": ". The Bonzo Dog Doo Dah Band - My Friends Outside",
+      "duration_seconds": 276.871837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzA4X29namIy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. The Bonzo Dog Doo Dah Bad - For The Benefit Of Mankind.mp3",
+      "title": ". The Bonzo Dog Doo Dah Bad - For The Benefit Of Mankind",
+      "duration_seconds": 150.648163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzA3X3Bqcjlh?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. The Bonzo Dog Doo Dah Band - Beautiful People.mp3",
+      "title": ". The Bonzo Dog Doo Dah Band - Beautiful People",
+      "duration_seconds": 163.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzA2X09NejFP?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. The Bonzo Dog Doo Dah Band - Ego Warriors.mp3",
+      "title": ". The Bonzo Dog Doo Dah Band - Ego Warriors",
+      "duration_seconds": 235.859592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzA5X202cE1B?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. Cockadoodle Tato and Tiptoe Through The Tulips.mp3",
+      "title": ". Cockadoodle Tato and Tiptoe Through The Tulips",
+      "duration_seconds": 248.32,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzEwXzBKd2pa?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. The Bonzo Dog Doo Dah Band -  Sweet Memories.mp3",
+      "title": ". The Bonzo Dog Doo Dah Band -  Sweet Memories",
+      "duration_seconds": 216.346122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzExXzhoSWR6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. The Bonzo Dog Doo Dah Band - Sudoku Forecast.mp3",
+      "title": ". The Bonzo Dog Doo Dah Band - Sudoku Forecast",
+      "duration_seconds": 18.520816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzEyX3FJNTVR?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009 The Bonzo Dog Doo Dah Band - Now You're Asleep.mp3",
+      "title": "The Bonzo Dog Doo Dah Band - Now You're Asleep",
+      "duration_seconds": 298.736327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzEzX3ZZN2xG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010 The Bonzo Dog Doo Dah Band - Jean Baudrillard.mp3",
+      "title": "The Bonzo Dog Doo Dah Band - Jean Baudrillard",
+      "duration_seconds": 51.2,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzE0X1ZzcXoz?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/R-4211223-1362309081-9711.jpg",
+    "Artwork/R-4211223-1362309387-3101.jpg",
+    "Artwork/R-4211223-1362309456-5586.jpg",
+    "Artwork/R-4211223-1362309527-4591.jpg"
+  ]
+}

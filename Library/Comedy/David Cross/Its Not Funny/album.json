@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "David Cross",
+  "title": "Its Not Funny",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4427.15,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 01 Track 1.mp3",
+      "title": "Track 1",
+      "duration_seconds": 290.8655,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDg5X3lrWlBZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 02 Track 2.mp3",
+      "title": "Track 2",
+      "duration_seconds": 309.291688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDkxX0RtSUtr?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 03 Track 3.mp3",
+      "title": "Track 3",
+      "duration_seconds": 195.867688,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDg3X3E0T05R?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 04 Track 4.mp3",
+      "title": "Track 4",
+      "duration_seconds": 237.17675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDg4XzR1SUlu?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 05 Track 5.mp3",
+      "title": "Track 5",
+      "duration_seconds": 167.772313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDkwXzVJSzVh?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 06 Track 6.mp3",
+      "title": "Track 6",
+      "duration_seconds": 517.478938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDkyX1JpYmdo?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 07 Track 7.mp3",
+      "title": "Track 7",
+      "duration_seconds": 815.190875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDkzX3FxSUM4?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 08 Track 8.mp3",
+      "title": "Track 8",
+      "duration_seconds": 360.973625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDk0X2JDaXRv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 09 Track 9.mp3",
+      "title": "Track 9",
+      "duration_seconds": 432.072125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDk1X0dwbHNG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 10 Track 10.mp3",
+      "title": "Track 10",
+      "duration_seconds": 157.451563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDk4X2NkU2JP?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 11 Track 11.mp3",
+      "title": "Track 11",
+      "duration_seconds": 172.906625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDk2X25uUndQ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Unknown artist Unknown album (27-05-2021 2-54-12 AM) 12 Track 12.mp3",
+      "title": "Track 12",
+      "duration_seconds": 770.10275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNzQzMDk3X2ZGbUcw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

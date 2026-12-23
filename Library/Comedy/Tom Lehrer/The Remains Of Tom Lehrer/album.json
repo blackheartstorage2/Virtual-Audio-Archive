@@ -1,0 +1,822 @@
+{
+  "category": "Comedy",
+  "artist": "Tom Lehrer",
+  "title": "The Remains Of Tom Lehrer",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 14991.726,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "1-01 Fight Fiercely, Harvard.mp3",
+      "title": "Fight Fiercely, Harvard",
+      "duration_seconds": 85.498776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMjg0X1FsVVFN?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "1-02 The Old Dope Peddler.mp3",
+      "title": "The Old Dope Peddler",
+      "duration_seconds": 86.883265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMjg1X2RSSlEw?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "1-04 The Wild West Is Where I Want to Be.mp3",
+      "title": "The Wild West Is Where I Want to Be",
+      "duration_seconds": 123.533061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMjg3X0JBaGZT?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "1-05 I Wanna Go Back to Dixie.mp3",
+      "title": "I Wanna Go Back to Dixie",
+      "duration_seconds": 113.528163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMjg2X2QzMzBp?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "1-06 Lobachevsky.mp3",
+      "title": "Lobachevsky",
+      "duration_seconds": 191.190204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMjk4X2VHdFJs?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "1-07 The Irish Ballad.mp3",
+      "title": "The Irish Ballad",
+      "duration_seconds": 181.342041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMjk5X2ozdGZl?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 8,
+      "filename": "1-08 The Hunting Song.mp3",
+      "title": "The Hunting Song",
+      "duration_seconds": 78.837551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzAwX1NXYVNY?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "1-09 My Home Town.mp3",
+      "title": "My Home Town",
+      "duration_seconds": 159.085714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzAxX2hRcXpk?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "1-09 Pollution.mp3",
+      "title": "Pollution",
+      "duration_seconds": 139.859592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzAyX2ZZbzJl?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 10,
+      "filename": "1-10 When You Are Old and Gray.mp3",
+      "title": "When You Are Old and Gray",
+      "duration_seconds": 112.378776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzA4X2FVUG9h?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 11,
+      "filename": "1-11 I Hold Your Hand in Mine.mp3",
+      "title": "I Hold Your Hand in Mine",
+      "duration_seconds": 87.954286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzA5X1UwQ0hC?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 12,
+      "filename": "1-12 The Wiener Schnitzel Waltz.mp3",
+      "title": "The Wiener Schnitzel Waltz",
+      "duration_seconds": 115.800816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzExX1VOYmNJ?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 13,
+      "filename": "1-13 Poisoning Pigeons in the Park.mp3",
+      "title": "Poisoning Pigeons in the Park",
+      "duration_seconds": 133.459592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzEzX1dHMUtK?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 14,
+      "filename": "1-14 Bright College Days.mp3",
+      "title": "Bright College Days",
+      "duration_seconds": 126.537143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzE1X3ZCdkJY?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 15,
+      "filename": "1-15 A Christmas Carol.mp3",
+      "title": "A Christmas Carol",
+      "duration_seconds": 102.948571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzE2X0Fjdnhy?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 16,
+      "filename": "1-16 The Elements.mp3",
+      "title": "The Elements",
+      "duration_seconds": 86.517551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzE3X09hM2I2?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 17,
+      "filename": "1-17 Oedipus Rex.mp3",
+      "title": "Oedipus Rex",
+      "duration_seconds": 99.73551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzE5X1B6WEVS?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 18,
+      "filename": "1-18 In Old Mexico.mp3",
+      "title": "In Old Mexico",
+      "duration_seconds": 248.450612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzIxXzc5T0lk?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 19,
+      "filename": "1-19 Clementine.mp3",
+      "title": "Clementine",
+      "duration_seconds": 258.063673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzIzXzhSTU1T?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 20,
+      "filename": "1-20 It Makes a Fellow Proud to Be a Soldier.mp3",
+      "title": "It Makes a Fellow Proud to Be a Soldier",
+      "duration_seconds": 160.444082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzI0X0FDSTBs?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 21,
+      "filename": "1-21 She's My Girl.mp3",
+      "title": "She's My Girl",
+      "duration_seconds": 108.90449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzI5X2NuNjFE?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 22,
+      "filename": "1-22 The Masochism Tango.mp3",
+      "title": "The Masochism Tango",
+      "duration_seconds": 183.327347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzMxXzVXT1Js?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 23,
+      "filename": "1-23 We Will All Go Together When We Go.mp3",
+      "title": "We Will All Go Together When We Go",
+      "duration_seconds": 206.889796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzMyXzdDcGJC?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 24,
+      "filename": "1-24 I Got It From Agnes.mp3",
+      "title": "I Got It From Agnes",
+      "duration_seconds": 107.075918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzQzXzE0TUVJ?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 25,
+      "filename": "1-25 That's Mathematics.mp3",
+      "title": "That's Mathematics",
+      "duration_seconds": 91.141224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzQ0XzFNVjVN?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "02 I Wanna Go Back to Dixie.mp3",
+      "title": "I Wanna Go Back to Dixie",
+      "duration_seconds": 173.688163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzUwX2M1OGxZ?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 1,
+      "filename": "2-01 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 194.951837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzcwX3p4Qzkx?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "2-05 Fight Fiercely, Harvard.mp3",
+      "title": "Fight Fiercely, Harvard",
+      "duration_seconds": 164.388571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzczXzlVM2Ro?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "2-07 The Irish Ballad.mp3",
+      "title": "The Irish Ballad",
+      "duration_seconds": 310.909388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzc0X2tqeDlD?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 13,
+      "filename": "2-13 Be Prepared.mp3",
+      "title": "Be Prepared",
+      "duration_seconds": 149.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzc1XzRqSE5B?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 14,
+      "filename": "2-14 Poisoning Pigeons in the Park.mp3",
+      "title": "Poisoning Pigeons in the Park",
+      "duration_seconds": 157.753469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzc4X3N6bzdY?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 15,
+      "filename": "2-15 Bright College Days.mp3",
+      "title": "Bright College Days",
+      "duration_seconds": 184.555102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzc5XzlIUkk0?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 16,
+      "filename": "2-16 A Christmas Carol.mp3",
+      "title": "A Christmas Carol",
+      "duration_seconds": 175.438367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzgwXzRIc2ps?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 17,
+      "filename": "2-17 The Elements.mp3",
+      "title": "The Elements",
+      "duration_seconds": 131.73551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzkwX0hsc2Ry?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 18,
+      "filename": "2-18 Oedipus Rex.mp3",
+      "title": "Oedipus Rex",
+      "duration_seconds": 221.413878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzkzX3lhNTdZ?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 19,
+      "filename": "2-19 In Old Mexico.mp3",
+      "title": "In Old Mexico",
+      "duration_seconds": 384.365714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzk0X0pUVWpq?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 20,
+      "filename": "2-20 Clementine.mp3",
+      "title": "Clementine",
+      "duration_seconds": 281.051429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzk2X2JWMFpH?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 21,
+      "filename": "2-21 It Makes a Fellow Proud to Be a Soldier.mp3",
+      "title": "It Makes a Fellow Proud to Be a Soldier",
+      "duration_seconds": 293.720816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzk3X3pCcEd3?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 22,
+      "filename": "2-22 She's My Girl.mp3",
+      "title": "She's My Girl",
+      "duration_seconds": 173.688163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDAxX1FxZEVR?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 23,
+      "filename": "2-23 The Masochism Tango.mp3",
+      "title": "The Masochism Tango",
+      "duration_seconds": 212.767347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDA1X2g1Ykw0?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 24,
+      "filename": "2-24 We Will All Go Together When We Go.mp3",
+      "title": "We Will All Go Together When We Go",
+      "duration_seconds": 330.501224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDA3X2lQeTh3?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 3,
+      "filename": "03 The Wild West Is Where I Want to Be.mp3",
+      "title": "The Wild West Is Where I Want to Be",
+      "duration_seconds": 151.14449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzUyX2xvdHVW?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "04 The Old Dope Peddler.mp3",
+      "title": "The Old Dope Peddler",
+      "duration_seconds": 103.053061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzUxX3lhOTFp?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 9,
+      "filename": "09 My Home Town.mp3",
+      "title": "My Home Town",
+      "duration_seconds": 178.181224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzQ5X09YelJI?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 10,
+      "filename": "10 When You Are Old and Grey.mp3",
+      "title": "When You Are Old and Grey",
+      "duration_seconds": 145.998367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzYyX2E3c0Ri?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 11,
+      "filename": "11 The Wiener Schnitzel Waltz.mp3",
+      "title": "The Wiener Schnitzel Waltz",
+      "duration_seconds": 141.296327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzY4X0VYZzRI?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 12,
+      "filename": "12 I Hold Your Hand in Mine.mp3",
+      "title": "I Hold Your Hand in Mine",
+      "duration_seconds": 121.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzMzY5X1RSUjVv?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 1,
+      "filename": "3-01 National Brotherhood Week (1).mp3",
+      "title": "National Brotherhood Week",
+      "duration_seconds": 155.663673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDUyX241bnFT?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 1,
+      "filename": "3-01 National Brotherhood Week.mp3",
+      "title": "National Brotherhood Week",
+      "duration_seconds": 156.447347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDUzX1VjRmpx?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 2,
+      "filename": "3-02 MLF Lullaby (1).mp3",
+      "title": "MLF Lullaby",
+      "duration_seconds": 144.796735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDU0X1lDb21n?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 2,
+      "filename": "3-02 MLF Lullaby.mp3",
+      "title": "MLF Lullaby",
+      "duration_seconds": 144.74449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDU3X2lxVWFv?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 3,
+      "filename": "3-03 George Murphy (1).mp3",
+      "title": "George Murphy",
+      "duration_seconds": 128.679184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDYxX05BZG4y?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 3,
+      "filename": "3-03 George Murphy.mp3",
+      "title": "George Murphy",
+      "duration_seconds": 129.38449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDYzXzdGWkg5?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 4,
+      "filename": "3-04 The Folk Song Army (1).mp3",
+      "title": "The Folk Song Army",
+      "duration_seconds": 131.970612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDY4X0hpV2dV?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 4,
+      "filename": "3-04 The Folk Song Army.mp3",
+      "title": "The Folk Song Army",
+      "duration_seconds": 132.858776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDczX0NFc3o5?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 5,
+      "filename": "3-05 Smut (1).mp3",
+      "title": "Smut",
+      "duration_seconds": 194.899592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDc0X3I3T1kx?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 5,
+      "filename": "3-05 Smut.mp3",
+      "title": "Smut",
+      "duration_seconds": 195.422041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDc1X2FUbEdK?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 5,
+      "filename": "3-05 Yoda.mp3",
+      "title": "Yoda",
+      "duration_seconds": 239.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDc2X2dRNG43?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 6,
+      "filename": "3-06 Send the Marines (1).mp3",
+      "title": "Send the Marines",
+      "duration_seconds": 106.004898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDc3X2N1d1FL?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 6,
+      "filename": "3-06 Send the Marines.mp3",
+      "title": "Send the Marines",
+      "duration_seconds": 106.34449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDg0X1k0Skk4?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 7,
+      "filename": "3-07 Mudbone Little Feets.mp3",
+      "title": "Mudbone Little Feets",
+      "duration_seconds": 707.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDg4X0Y0dkY2?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 7,
+      "filename": "3-07 Pollution (1).mp3",
+      "title": "Pollution",
+      "duration_seconds": 136.489796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDg5X3gyY2N3?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 7,
+      "filename": "3-07 Pollution.mp3",
+      "title": "Pollution",
+      "duration_seconds": 134.19102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDkxX3FwbFY0?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 8,
+      "filename": "3-08 So Long, Mom (A Song for World War III) (1).mp3",
+      "title": "So Long, Mom (A Song for World War III)",
+      "duration_seconds": 143.386122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDk3X25jcGs0?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 8,
+      "filename": "3-08 So Long, Mom (A Song for World War III).mp3",
+      "title": "So Long, Mom (A Song for World War III)",
+      "duration_seconds": 143.908571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTAwX0hQcDBU?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 9,
+      "filename": "3-09 Whatever Became of Hubert_ (1).mp3",
+      "title": "Whatever Became of Hubert?",
+      "duration_seconds": 132.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTA2X204NzR1?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 9,
+      "filename": "3-09 Whatever Became of Hubert_.mp3",
+      "title": "Whatever Became of Hubert?",
+      "duration_seconds": 133.590204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTA3X2d5U1VQ?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 10,
+      "filename": "3-10 New Math (1).mp3",
+      "title": "New Math",
+      "duration_seconds": 268.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTA4X05zY3F0?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 10,
+      "filename": "3-10 New Math.mp3",
+      "title": "New Math",
+      "duration_seconds": 270.419592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTE0XzVpT3ky?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 11,
+      "filename": "3-11 Alma.mp3",
+      "title": "Alma",
+      "duration_seconds": 265.952653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTE1X2Judlcw?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 12,
+      "filename": "3-12 Who's Next_.mp3",
+      "title": "Who's Next?",
+      "duration_seconds": 183.379592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTIyXzVkZ0Vh?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 13,
+      "filename": "3-13 Wernher Von Braun (1).mp3",
+      "title": "Wernher Von Braun",
+      "duration_seconds": 106.710204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTI3X2V4V3JX?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 13,
+      "filename": "3-13 Wernher Von Braun.mp3",
+      "title": "Wernher Von Braun",
+      "duration_seconds": 107.493878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTI4X0hDdkxt?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 14,
+      "filename": "3-14 The Vatican Rag.mp3",
+      "title": "The Vatican Rag",
+      "duration_seconds": 142.471837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTMxX1hjdWRq?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 21,
+      "filename": "3-21 O-U (The Hound Song).mp3",
+      "title": "O-U (The Hound Song)",
+      "duration_seconds": 72.85551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTMyX0lWd25R?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 22,
+      "filename": "3-22 S-N (Snore, Sniff, and Sneeze).mp3",
+      "title": "S-N (Snore, Sniff, and Sneeze)",
+      "duration_seconds": 153.70449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTMzX0xSb2E5?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 23,
+      "filename": "3-23 N Apostrophe T.mp3",
+      "title": "N Apostrophe T",
+      "duration_seconds": 133.511837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTM3X0pycE51?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 24,
+      "filename": "3-24 Selling Out.mp3",
+      "title": "Selling Out",
+      "duration_seconds": 145.71102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTM5X3VudDJO?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 25,
+      "filename": "3-25 (I'm Spending) Hanukkah in Santa Monica.mp3",
+      "title": "(I'm Spending) Hanukkah in Santa Monica",
+      "duration_seconds": 108.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNTQyXzZNamdw?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 11,
+      "filename": "11 Alma.mp3",
+      "title": "Alma",
+      "duration_seconds": 327.444898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDI5X3NodjNS?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 12,
+      "filename": "12 Who's Next_.mp3",
+      "title": "Who's Next?",
+      "duration_seconds": 119.797551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDMxX3dhdzdv?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 14,
+      "filename": "14 L-Y.mp3",
+      "title": "L-Y",
+      "duration_seconds": 132.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDMwX21GeXFH?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 14,
+      "filename": "14 The Vatican Rag.mp3",
+      "title": "The Vatican Rag",
+      "duration_seconds": 134.112653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDMyXzZLaEZH?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 15,
+      "filename": "15 Silent E.mp3",
+      "title": "Silent E",
+      "duration_seconds": 95.007347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDM2X1g1WTdP?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 16,
+      "filename": "16 Lobachevsky.mp3",
+      "title": "Lobachevsky",
+      "duration_seconds": 260.231837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDM4X3dnSWNW?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 18,
+      "filename": "18 The Hunting Song.mp3",
+      "title": "The Hunting Song",
+      "duration_seconds": 118.700408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDM5X25EcVlP?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 24,
+      "filename": "24 Poisoning Pigeons in the Park (orchestral).mp3",
+      "title": "Poisoning Pigeons in the Park (orchestral)",
+      "duration_seconds": 128.313469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDQyX0NCUVlk?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 25,
+      "filename": "25 The Masochism Tango (orchestral).mp3",
+      "title": "The Masochism Tango (orchestral)",
+      "duration_seconds": 175.438367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDQzX0V1QUNj?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 26,
+      "filename": "26 The Hunting Song (orchestral).mp3",
+      "title": "The Hunting Song (orchestral)",
+      "duration_seconds": 109.453061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDQ1X1dWSEN2?inline=1",
+      "disc": 3
+    },
+    {
+      "number": 27,
+      "filename": "27 We Will All Go Together When We Go (orchestral).mp3",
+      "title": "We Will All Go Together When We Go (orchestral)",
+      "duration_seconds": 160.809796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjkzNDQ3X2lHaFNl?inline=1",
+      "disc": 3
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/17.jpg",
+    "Artwork/18.jpg",
+    "Artwork/19.jpg",
+    "Artwork/20.jpg",
+    "Artwork/21.jpg",
+    "Artwork/22.jpg",
+    "Artwork/23.jpg",
+    "Artwork/24.jpg",
+    "Artwork/25.jpg",
+    "Artwork/26.jpg",
+    "Artwork/27.jpg",
+    "Artwork/28.jpg",
+    "Artwork/29.jpg",
+    "Artwork/30.jpg",
+    "Artwork/31.jpg",
+    "Artwork/32.jpg",
+    "Artwork/33.jpg",
+    "Artwork/34.jpg",
+    "Artwork/35.jpg",
+    "Artwork/36.jpg",
+    "Artwork/37.jpg",
+    "Artwork/38.jpg",
+    "Artwork/39.jpg",
+    "Artwork/40.jpg",
+    "Artwork/41.jpg",
+    "Artwork/42.jpg",
+    "Artwork/43.jpg",
+    "Artwork/44.jpg",
+    "Artwork/45.jpg",
+    "Artwork/46.jpg",
+    "Artwork/47.jpg",
+    "Artwork/48.jpg",
+    "Artwork/49.jpg",
+    "Artwork/50.jpg",
+    "Artwork/51.jpg",
+    "Artwork/52.jpg",
+    "Artwork/53.jpg",
+    "Artwork/54.jpg",
+    "Artwork/55.jpg",
+    "Artwork/56.jpg",
+    "Artwork/57.jpg",
+    "Artwork/58.jpg",
+    "Artwork/59.jpg",
+    "Artwork/60.jpg",
+    "Artwork/61.jpg",
+    "Artwork/62.jpg",
+    "Artwork/63.jpg",
+    "Artwork/64.jpg",
+    "Artwork/65.jpg",
+    "Artwork/66.jpg",
+    "Artwork/67.jpg",
+    "Artwork/68.jpg",
+    "Artwork/69.jpg",
+    "Artwork/70.jpg",
+    "Artwork/71.jpg",
+    "Artwork/72.jpg",
+    "Artwork/73.jpg",
+    "Artwork/74.jpg",
+    "Artwork/75.jpg",
+    "Artwork/76.jpg",
+    "Artwork/77.jpg",
+    "Artwork/78.jpg",
+    "Artwork/79.jpg",
+    "Artwork/80.jpg",
+    "Artwork/81.jpg",
+    "Artwork/82.jpg",
+    "Artwork/83.jpg",
+    "Artwork/84.jpg",
+    "Artwork/85.jpg",
+    "Artwork/86.jpg",
+    "Artwork/87.jpg",
+    "Artwork/spine.jpg",
+    "Artwork/sticker.jpg"
+  ]
+}

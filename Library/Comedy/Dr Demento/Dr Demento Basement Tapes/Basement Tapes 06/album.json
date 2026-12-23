@@ -1,0 +1,176 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 06",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4215.897,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 06 - 01 - Henry Phillips  Sweet Little Blossom of Mine.mp3",
+      "title": "Sweet Little Blossom of Mine",
+      "duration_seconds": 173.8481,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzE0X0lRd2M3?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 06 - 02 - Weird Al Yankovic  Yoda.mp3",
+      "title": "Yoda",
+      "duration_seconds": 206.239925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzIzX3BWSFhE?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 06 - 03 - The Toyes  Nobody Home.mp3",
+      "title": "Nobody Home",
+      "duration_seconds": 140.541975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzE4X3owT2tq?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 06 - 04 - Mark Jonathan Davis  Star Wars Cantina.mp3",
+      "title": "Star Wars Cantina",
+      "duration_seconds": 176.82605,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzIxX096dTRR?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 06 - 05 - The Four Postmen  Rabbit Valley.mp3",
+      "title": "Rabbit Valley",
+      "duration_seconds": 199.3436,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzMyX25MSTdm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 06 - 06 - Romanovsky & Phillips  Some of My Best Friends are Straight.mp3",
+      "title": "Some of My Best Friends are Straight",
+      "duration_seconds": 185.577075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzI4X2xiaERR?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 06 - 07 - Barns & Barnes  Cats.mp3",
+      "title": "Cats",
+      "duration_seconds": 192.89135,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzQ5Xzk3aEI1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 06 - 08 - Power Salad  Co-dependency.mp3",
+      "title": "Co-dependency",
+      "duration_seconds": 122.204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzM3X3Z5cDY2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 06 - 09 - Judy Tenuta  Party in Your Pants.mp3",
+      "title": "Party in Your Pants",
+      "duration_seconds": 179.38605,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzM5X0cyZTh6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 06 - 10 - The Therapy Sisters  Avon in the Amazon.mp3",
+      "title": "Avon in the Amazon",
+      "duration_seconds": 182.99095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzQzX0RoRVhM?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 06 - 11 - Tim Cavanagh  Really Safe Sex.mp3",
+      "title": "Really Safe Sex",
+      "duration_seconds": 100.235025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzUwX09xU2Za?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 06 - 12 - Alien Folklife  Thomas Cat.mp3",
+      "title": "Thomas Cat",
+      "duration_seconds": 198.1942,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzUzX3ZaVVd4?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 06 - 13 - Luke Skis Psycho Potpourri  Insane and the Brain.mp3",
+      "title": "Insane and the Brain",
+      "duration_seconds": 223.14115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzU0X0Y4NFp0?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 06 - 14 - Howlett Smith  Ebonically.mp3",
+      "title": "Ebonically",
+      "duration_seconds": 125.782775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzY0X0NhdTdj?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 06 - 15 - Darryl Rhoades  UFO.mp3",
+      "title": "UFO",
+      "duration_seconds": 217.55095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzYxX2htMnZI?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 06 - 16 - R. Bruce  Dysfunctional Family Reunion.mp3",
+      "title": "Dysfunctional Family Reunion",
+      "duration_seconds": 80.225225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzYzX2t6dHNm?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 06 - 17 - Al Roberts Jr.  My Granpappy Don Smoke No Grass.mp3",
+      "title": "My Granpappy Don' Smoke No Grass",
+      "duration_seconds": 157.599925,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzY3X1pVOWcy?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 06 - 18 - Tom Smith  Pyschic Voicemail Hotline.mp3",
+      "title": "Pyschic Voicemail Hotline",
+      "duration_seconds": 231.787675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzY5XzVVQmNq?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 06 - 19 - John Kubilus  Strange Departures.mp3",
+      "title": "Strange Departures",
+      "duration_seconds": 182.9387,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Nzc4X2k4VGpa?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 06 - 20 - The VooDUDES  Stroke It.mp3",
+      "title": "Stroke It",
+      "duration_seconds": 242.44565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzcxX3BaekdM?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 06 - 21 - Barry & the Bookbinders  The Knuckle Song.mp3",
+      "title": "The Knuckle Song",
+      "duration_seconds": 341.057875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Nzc1X1VxSWFW?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 06 - 22 - Teddy Powell and his Orchestra  Serenade to a Maid.mp3",
+      "title": "Serenade to a Maid",
+      "duration_seconds": 179.804,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3NzgwX0RPM1h2?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 06 - 23 - Horace Heidt and his Californians  Turn On the Heat.mp3",
+      "title": "Turn On the Heat",
+      "duration_seconds": 175.284825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3Nzc3X3RmMFFZ?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

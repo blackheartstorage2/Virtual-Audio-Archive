@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "07. Worm Quartet The Pac-Man Assemblage Assortment Thingy of Selections That Plays Extendedly",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1491.54,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Finale of the Penultimate Side [5JJb0Gn-uos].mp3",
+      "title": "Finale of the Penultimate Side [5JJb0Gn-uos]",
+      "duration_seconds": 33.38449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDIwX2ZZVWRQ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "I Had Sex with Pac-Man [hmPXsUECmws].mp3",
+      "title": "I Had Sex with Pac-Man [hmPXsUECmws]",
+      "duration_seconds": 85.786122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDIxX2N2RWRt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Introduction to the Finale of the Penultimate Side [JvFK9sLyPBY].mp3",
+      "title": "Introduction to the Finale of the Penultimate Side [JvFK9sLyPBY]",
+      "duration_seconds": 4.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDE4X0FJWkN2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Overture for the Post-Penultimate Side [DHbi6Tt_y0s].mp3",
+      "title": "Overture for the Post-Penultimate Side [DHbi6Tt_y0s]",
+      "duration_seconds": 4.362449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDE5X05QdkZU?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Pac-Man (feat. Devo Spice) [vrA0QoT4IGg].mp3",
+      "title": "Pac-Man (feat. Devo Spice) [vrA0QoT4IGg]",
+      "duration_seconds": 193.332245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDIyX2tWNktG?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Pac-Man Fever [9VcJf_oPtIE].mp3",
+      "title": "Pac-Man Fever [9VcJf_oPtIE]",
+      "duration_seconds": 276.741224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDIzX1JneHhW?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Pac-Man Is Forty and so Should You (3demon Mix) (feat. Soggy Potato Chips) [7aFo96DXr9o].mp3",
+      "title": "Pac-Man Is Forty and so Should You (3demon Mix) (feat. Soggy Potato Chips) [7aFo96DXr9o]",
+      "duration_seconds": 159.007347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDI1X3FaWEFi?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Pac-Man Is Forty and so Should You (Pac-Animal Mix) (feat. The Gothsicles) [qcs03tEd00I].mp3",
+      "title": "Pac-Man Is Forty and so Should You (Pac-Animal Mix) (feat. The Gothsicles) [qcs03tEd00I]",
+      "duration_seconds": 221.204898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDMyX0poQXY4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Pac-Man Is Forty and so Should You [bxtg3HKw2R0].mp3",
+      "title": "Pac-Man Is Forty and so Should You [bxtg3HKw2R0]",
+      "duration_seconds": 146.520816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDM0X1I2NDBu?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Pac-Man Theme [aU1HgM7qZ50].mp3",
+      "title": "Pac-Man Theme [aU1HgM7qZ50]",
+      "duration_seconds": 202.893061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDM1XzdadW9J?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Take the Fruit and Scoot [9oGkH6NY1sg].mp3",
+      "title": "Take the Fruit and Scoot [9oGkH6NY1sg]",
+      "duration_seconds": 163.683265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1Mjk3MDM2X2NDMnBr?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

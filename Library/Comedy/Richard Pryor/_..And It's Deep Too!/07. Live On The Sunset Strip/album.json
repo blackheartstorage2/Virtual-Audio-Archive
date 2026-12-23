@@ -1,0 +1,65 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "07. Live On The Sunset Strip",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3632.692,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Women.mp3",
+      "title": "Women",
+      "duration_seconds": 683.859592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjIwXzdoNTlz?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Prison.mp3",
+      "title": "Prison",
+      "duration_seconds": 384.705306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjE5X1lTR3N3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "03 Africa.mp3",
+      "title": "Africa",
+      "duration_seconds": 633.338776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjIyXzRNSFJX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Mafia Club.mp3",
+      "title": "Mafia Club",
+      "duration_seconds": 363.990204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjIxXzcxUEc1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Mudbone.mp3",
+      "title": "Mudbone",
+      "duration_seconds": 457.691429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjIzX3JNWEdl?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "06 Freebase.mp3",
+      "title": "Freebase",
+      "duration_seconds": 492.120816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjI0X3ZvSThT?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "07 Hospital.mp3",
+      "title": "Hospital",
+      "duration_seconds": 616.986122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjI1X3FjVGtE?inline=1"
+    }
+  ],
+  "artwork": [
+    "artwork/disc.jpg"
+  ],
+  "cover": "artwork/cover.jpg",
+  "pages": [
+    "artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "05. & 06. Wanted Live In Concert",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5200.013,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 New Year's Eve.mp3",
+      "title": "New Year's Eve",
+      "duration_seconds": 233.586939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTg2X01ob2xL?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "02 White and Black People.mp3",
+      "title": "White and Black People",
+      "duration_seconds": 478.82449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTg0X3M5ZXdo?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "03 Black Funerals.mp3",
+      "title": "Black Funerals",
+      "duration_seconds": 175.438367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTg3X0JvN2FT?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "04 Discipline.mp3",
+      "title": "Discipline",
+      "duration_seconds": 479.529796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTg4X3lTaUxH?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "05 Dogs and Horses.mp3",
+      "title": "Dogs and Horses",
+      "duration_seconds": 349.727347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTkwX256bkZV?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "06 Jim Brown.mp3",
+      "title": "Jim Brown",
+      "duration_seconds": 284.05551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTkyX2pvTTVZ?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "07 Monkeys.mp3",
+      "title": "Monkeys",
+      "duration_seconds": 245.368163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTkxXzdSdzBO?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "08 Kids.mp3",
+      "title": "Kids",
+      "duration_seconds": 230.321633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTkzX1JqTmdR?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "01 Heart Attacks.mp3",
+      "title": "Heart Attacks",
+      "duration_seconds": 490.997551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTk0X3BaVWph?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "02 Ali.mp3",
+      "title": "Ali",
+      "duration_seconds": 251.193469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTk3X3p4Skxp?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "2-05 Being Sensitive.mp3",
+      "title": "Being Sensitive",
+      "duration_seconds": 474.226939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjEwX0Rpc05L?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "03 Keeping in Shape.mp3",
+      "title": "Keeping in Shape",
+      "duration_seconds": 408.346122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTk2X0Y3N1Jh?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "04 Leon Spinks.mp3",
+      "title": "Leon Spinks",
+      "duration_seconds": 308.950204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTk1X21yaUFD?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "05 Nature.mp3",
+      "title": "Nature",
+      "duration_seconds": 211.252245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjA2X3N4UDk0?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "06 Things in the Woods.mp3",
+      "title": "Things in the Woods",
+      "duration_seconds": 193.28,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjA3X3FGMXJ3?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "07 Deer Hunter.mp3",
+      "title": "Deer Hunter",
+      "duration_seconds": 182.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjA4X3c1ZUQ4?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "08 Chinese Food.mp3",
+      "title": "Chinese Food",
+      "duration_seconds": 202.605714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjA5X1lhZGZG?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": [],
+  "cover": "artwork/cover.jpg",
+  "pages": [
+    "artwork/01.jpg",
+    "artwork/disc 1.jpg",
+    "artwork/disc 2.jpg"
+  ]
+}

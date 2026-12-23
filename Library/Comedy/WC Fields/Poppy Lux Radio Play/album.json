@@ -1,0 +1,27 @@
+{
+  "category": "Comedy",
+  "artist": "WC Fields",
+  "title": "Poppy Lux Radio Play",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2684.761,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "WC Fields - Poppy Lux Radio Play [7Qf5SUl69ag].mp3",
+      "title": "WC Fields - Poppy Lux Radio Play [7Qf5SUl69ag]",
+      "duration_seconds": 2684.760816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjgwNTI1XzdqbzZ1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

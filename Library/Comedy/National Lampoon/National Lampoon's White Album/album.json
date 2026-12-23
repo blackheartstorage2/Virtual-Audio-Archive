@@ -1,0 +1,139 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "National Lampoon's White Album",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2420.38,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "National Lampoon - White Album - 01 - Perrier Junkie.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 142.584313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDAzX3k5b2ZU?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "National Lampoon - White Album - 02 - At The Bar.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 39.896938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDAxX09NS0Fz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "National Lampoon - White Album - 03 - What Is God.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 233.385938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDA0X1RwUXVS?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "National Lampoon - White Album - 04 - Fartman.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 62.283878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDAyX29reWRS?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "National Lampoon - White Album - 05 - Discoleptic.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 167.5835,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDA2X1VnYTNl?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "National Lampoon - White Album - 06 - Steak.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 63.6945,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDExXzJjZXlF?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "National Lampoon - White Album - 07 - The Sounds Of Physical Love.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 105.882256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDEyX1JDb2ts?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "National Lampoon - White Album - 08 - Gay Alliance.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 365.487125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDEzX3g3WjJ2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "National Lampoon - White Album - 09 - Robert Caucasian vs. Squab.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 117.297756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDE0X1pkU3p0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "National Lampoon - White Album - 10 - What About Reupholsterers.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 136.288813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDE1X3laQWdB?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "National Lampoon - White Album - 11 - Shakespeare Knock Knocks.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 129.288,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDE4X1dyT3px?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "National Lampoon - White Album - 12 - Nude Figure Model.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 29.996567,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDIwX2JaRmFt?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "National Lampoon - White Album - 13 - Couple At The Door.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 52.279,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDIxX3BTbmdz?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "National Lampoon - White Album - 14 - Christopher Street.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 289.1835,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDIyX2ZVRFJn?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "National Lampoon - White Album - 15 - California Hot Tub.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 61.683067,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDI0X2FXZTBF?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "National Lampoon - White Album - 16 - What Turns Women On.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 201.882256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDI1X1JJcHNQ?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "National Lampoon - White Album - 17 - What Were You Expecting - Rock And Roll.mp3",
+      "title": "National Lampoon - White Album",
+      "duration_seconds": 221.683067,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDI5X3pPNUlG?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

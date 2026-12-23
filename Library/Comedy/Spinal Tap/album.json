@@ -1,0 +1,112 @@
+{
+  "category": "Comedy",
+  "artist": "Spinal Tap",
+  "title": "Spinal Tap",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2702.524,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "[Listen To The] Flower People [GYj9q24e9Y4].mp3",
+      "title": "[Listen To The] Flower People [GYj9q24e9Y4]",
+      "duration_seconds": 155.585306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjA2X2dheU1y?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "America [z4BmaBNDmgQ].mp3",
+      "title": "America [z4BmaBNDmgQ]",
+      "duration_seconds": 209.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTYxX3FrY3FN?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Big Bottom [TDJCFdAebIM].mp3",
+      "title": "Big Bottom [TDJCFdAebIM]",
+      "duration_seconds": 212.401633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTYwXzdmUVNY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Christmas With The Devil (Scratch Mix) [PGFHifweyLQ].mp3",
+      "title": "Christmas With The Devil (Scratch Mix) [PGFHifweyLQ]",
+      "duration_seconds": 282.540408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTYzX1ZhNTky?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Christmas With The Devil [Nn-4fOtU264].mp3",
+      "title": "Christmas With The Devil [Nn-4fOtU264]",
+      "duration_seconds": 264.515918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTYyX0dUbnhU?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Cups And Cakes [6bMaU2VMr7U].mp3",
+      "title": "Cups And Cakes [6bMaU2VMr7U]",
+      "duration_seconds": 93.701224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTc3X0lEYlpW?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Gimme Some Money [84l5Mb2gEKM].mp3",
+      "title": "Gimme Some Money [84l5Mb2gEKM]",
+      "duration_seconds": 145.449796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTc5XzVVWjJO?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Heavy Duty [arEW_iYIKnI].mp3",
+      "title": "Heavy Duty [arEW_iYIKnI]",
+      "duration_seconds": 268.068571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTgwX1E5bldE?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Rock And Roll Creation [S5FJ6sY6yVI].mp3",
+      "title": "Rock And Roll Creation [S5FJ6sY6yVI]",
+      "duration_seconds": 247.14449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTg0X0dST0pG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Sex Farm [WtkbDNNrFoY].mp3",
+      "title": "Sex Farm [WtkbDNNrFoY]",
+      "duration_seconds": 200.96,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTg4X1I5azRt?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Spinal Tap - Hell Hole [Rk9aThIovMA].mp3",
+      "title": "Spinal Tap - Hell Hole [Rk9aThIovMA]",
+      "duration_seconds": 191.320816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTkyX0l0Ympz?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Stonehenge [N4NTXWz4cMw].mp3",
+      "title": "Stonehenge [N4NTXWz4cMw]",
+      "duration_seconds": 275.017143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTk2XzJUbm55?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Tonight I'm Gonna Rock You Tonight [qZsUos50pls].mp3",
+      "title": "Tonight I'm Gonna Rock You Tonight [qZsUos50pls]",
+      "duration_seconds": 156.316735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNjAyXzVVWllX?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

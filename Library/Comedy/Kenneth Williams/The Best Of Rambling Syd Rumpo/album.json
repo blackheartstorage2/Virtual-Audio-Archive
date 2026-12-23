@@ -1,0 +1,131 @@
+{
+  "category": "Comedy",
+  "artist": "Kenneth Williams",
+  "title": "The Best Of Rambling Syd Rumpo",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2337.515,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. Song of the Australian Outlaw [o-Vw00fEY7k].mp3",
+      "title": ". Song of the Australian Outlaw [o-Vw00fEY7k]",
+      "duration_seconds": 143.986939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTI0X05JWFVR?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Song of the Bogle Clencher [--jGP5T28QY].mp3",
+      "title": ". Song of the Bogle Clencher [--jGP5T28QY]",
+      "duration_seconds": 127.973878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTIzX3kwdEJC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003 Sussex Whirdling Song [UzrTUKWu06k].mp3",
+      "title": "Sussex Whirdling Song [UzrTUKWu06k]",
+      "duration_seconds": 199.862857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTI2X3RiVVla?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Tinker's Lament [WyGG_zIqfWA].mp3",
+      "title": ". Tinker's Lament [WyGG_zIqfWA]",
+      "duration_seconds": 127.843265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTI1X05kZ2FX?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. The Ballad of the Woggler's Moulie [E86pi81QWeo].mp3",
+      "title": ". The Ballad of the Woggler's Moulie [E86pi81QWeo]",
+      "duration_seconds": 146.050612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTI3X1AwWlhV?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. The Ballad of the Royal Scottish Pretender (Posselwaite Lament) [BLX0UuZb_N8].mp3",
+      "title": ". The Ballad of the Royal Scottish Pretender (Posselwaite Lament) [BLX0UuZb_N8]",
+      "duration_seconds": 173.426939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTI4X2FOTGh1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Pewter Woggler's Bangling Song [PaudEI74eIA].mp3",
+      "title": ". Pewter Woggler's Bangling Song [PaudEI74eIA]",
+      "duration_seconds": 89.338776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTI5X25aelhD?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Runcorn Splod Cobblers Song [KVOp5Dg88_o].mp3",
+      "title": ". Runcorn Splod Cobblers Song [KVOp5Dg88_o]",
+      "duration_seconds": 124.36898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTMwX3lyZ2J5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. Sea Shanty Medley [PVan5q8aHd4].mp3",
+      "title": ". Sea Shanty Medley [PVan5q8aHd4]",
+      "duration_seconds": 188.760816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTMxX2tiSTU5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "009. The Ballad of the Woggler's Moulie [E86pi81QWeo].mp3",
+      "title": ". The Ballad of the Woggler's Moulie [E86pi81QWeo]",
+      "duration_seconds": 146.050612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTMyXzdLNUVy?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "010. Clacton Bogle Pickers Lament [xSOAxjX6Fb4].mp3",
+      "title": ". Clacton Bogle Pickers Lament [xSOAxjX6Fb4]",
+      "duration_seconds": 110.393469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTMzX0FmSW1T?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "011. A Lummockshire Air [lxorps17lB8].mp3",
+      "title": ". A Lummockshire Air [lxorps17lB8]",
+      "duration_seconds": 99.395918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTM0X0dnZ2ZU?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "012. The Terrible Tale of the Somerset Nog [42rcGKprn9Q].mp3",
+      "title": ". The Terrible Tale of the Somerset Nog [42rcGKprn9Q]",
+      "duration_seconds": 219.141224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTM1X1FuNTZw?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "013. Soldier Soldier [9wD2_ceQRMk].mp3",
+      "title": ". Soldier Soldier [9wD2_ceQRMk]",
+      "duration_seconds": 143.595102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTM2X29hYXhv?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "014. The Black Grunger of Hounslow [eeW_Cp5z0TA].mp3",
+      "title": ". The Black Grunger of Hounslow [eeW_Cp5z0TA]",
+      "duration_seconds": 162.220408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTM4X0FEbVVv?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "015. Green Grow My Nadgers Oh! [utKHgURmF3w].mp3",
+      "title": ". Green Grow My Nadgers Oh! [utKHgURmF3w]",
+      "duration_seconds": 135.105306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTM5X3l4dTBi?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

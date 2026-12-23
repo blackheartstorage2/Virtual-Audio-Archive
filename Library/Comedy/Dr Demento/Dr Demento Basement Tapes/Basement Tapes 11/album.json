@@ -1,0 +1,177 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 11",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4238.859,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 11 - 01 - Those Two Dreadful Children - Cruella de Ville.mp3",
+      "title": "Those Two Dreadful Children",
+      "duration_seconds": 234.452175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDAxX3ZGRDFI?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 11 - 02 - Franks Not In The Bank Anymore - Worm Quartet.mp3",
+      "title": "Frank's Not In The Band Anymore",
+      "duration_seconds": 219.457875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDAwX1ZrQkpU?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 11 - 03 - I Wish I Were - DaVincis Notebook.mp3",
+      "title": "I Wish I Were",
+      "duration_seconds": 292.3134,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDAzX2J1UThI?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 11 - 04 - Bad Influence - Throwing Toasters.mp3",
+      "title": "Bad Influence",
+      "duration_seconds": 144.747675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDAyX0hEREFQ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 11 - 05 - Father-Dad-Poppa - Dick Price.mp3",
+      "title": "Father-Dad-Poppa",
+      "duration_seconds": 75.4187,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDA0XzNGcjlO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 11 - 06 - Peter Parker - The Great Luke Ski.mp3",
+      "title": "Peter Parker",
+      "duration_seconds": 202.922375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDA3X3M1b0Iw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 11 - 07 - The Sorcerers Stone - Tony Goldmark.mp3",
+      "title": "The Sorcerer's Stone",
+      "duration_seconds": 213.60645,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDA1X2hsUml6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 11 - 08 - Bond Themes - Sean Cullen.mp3",
+      "title": "Bond Themes",
+      "duration_seconds": 218.935425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDA2X0ljQ01z?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 11 - 09 - Dead Rappers - Sudden Death and Hot Waffles featuring Tom Konkle.mp3",
+      "title": "Dead Rappers",
+      "duration_seconds": 224.1338,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDA4XzNYS2ho?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 11 - 10 - Ghost in the Trailer - Larry Weaver.mp3",
+      "title": "Ghost in the Trailer",
+      "duration_seconds": 242.027675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDExX2dkZE9j?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 11 - 11 - Laundry - The Vestibules.mp3",
+      "title": "Laundry",
+      "duration_seconds": 61.652175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDEwX2dlblZn?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 11 - 12 - Golden Fluffy Loaves of Love - Andrew and Aaron.mp3",
+      "title": "Golden Fluffy Loaves of Love",
+      "duration_seconds": 128.290525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDEyX0FFaXJE?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 11 - 13 - Ballad of the Big Buffet - Mylo Hatzenbuhler.mp3",
+      "title": "Ballad of the Big Buffet",
+      "duration_seconds": 165.1493,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDE1XzRNbExF?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 11 - 14 - Quit Your Bitchin - The Polkadellics.mp3",
+      "title": "Quit Your Bitchin'",
+      "duration_seconds": 190.305225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDE0X1ozaDhx?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 11 - 15 - Baby Likes Burping - Weird Al Yankovic.mp3",
+      "title": "Baby Likes Burping",
+      "duration_seconds": 149.815425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDEzX0s0VVR3?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 11 - 16 - Beer Is Better Than Women - Axel the Sot.mp3",
+      "title": "Beer Is Better Than Women",
+      "duration_seconds": 200.33625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDE2X2d0YWM0?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 11 - 17 - Nigel - Groove Handle.mp3",
+      "title": "Nigel",
+      "duration_seconds": 153.655425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDE5X2hZcWoz?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 11 - 18 - My Favorite Record - Asylum Street Spankers.mp3",
+      "title": "My Favorite Record",
+      "duration_seconds": 143.1542,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDE4XzVnVjZl?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 11 - 19 - MCI - The Kinsey Sicks.mp3",
+      "title": "MCI",
+      "duration_seconds": 209.7142,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDIwX1VlMmhF?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 11 - 20 - Maybe - Craig Roberts.mp3",
+      "title": "Maybe",
+      "duration_seconds": 215.670125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDIxX2RFZTBp?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 11 - 21 - What It Was, It Was A Strip Club- Mike Toomey.mp3",
+      "title": "What It Was, It Was A Strip Club",
+      "duration_seconds": 229.697875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDIyX1lkVFpL?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 11 - 22 - Spaceships To The Rescue - Pete Lund.mp3",
+      "title": "Spaceships To The Rescue",
+      "duration_seconds": 173.717475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDIzX2JEUzQ5?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 11 - 23 - Pico and Sepulveda - Felix Figueroa and his Orchestra.mp3",
+      "title": "Pico and Sepulveda",
+      "duration_seconds": 149.684825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc4MDI0XzZ5aER2?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

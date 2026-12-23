@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Graham Chapman",
+  "title": "Six Pack Full Of Lies",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4238.472,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Six Pack Full.mp3",
+      "title": "30 Seconds of Abuse / Dangerous Sports Club / Shitties / Even More Dangerous Keith Moon / Monty Python Fliegende Zirkus / Two Films and Six Snakes / Paralyzed at the Polo Lounge / (Non-Inflatable) History of Monty Python / Who Wrote That and Who Didn't...",
+      "duration_seconds": 4238.471837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0Mzg0X0dXWXZG?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Lawyer's Hospital",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2251.032,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Firesign Theatre - Lawyer's Hospital.mp3",
+      "title": "Album cover",
+      "duration_seconds": 2251.032,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NzMyX3J2YWF1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

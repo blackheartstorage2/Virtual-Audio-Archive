@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Max Miller",
+  "title": "Max Miller With The Forces",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1164.852,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Max Miller with the Forces, (Somewhere in England) (Odeon Theatre, Lewes, Sussex 3rd November,....mp3",
+      "title": "Cover",
+      "duration_seconds": 1164.852245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTQ0X1kwUFg4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

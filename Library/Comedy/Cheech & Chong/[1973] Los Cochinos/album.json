@@ -1,0 +1,96 @@
+{
+  "category": "Comedy",
+  "artist": "Cheech & Chong",
+  "title": "[1973] Los Cochinos",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2581.055,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Sargeant Stadenko.mp3",
+      "title": "Sargeant Stadenko",
+      "duration_seconds": 393.926531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTMyX1lDVGts?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Peter Rooter.mp3",
+      "title": "Peter Rooter",
+      "duration_seconds": 24.21551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTM0X2FrSnhv?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Up His Nose.mp3",
+      "title": "Up His Nose",
+      "duration_seconds": 208.43102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTQ0X2daTU1p?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Pedro and Man at the Drive-Inn.mp3",
+      "title": "Pedro And Man At The Drive-Inn",
+      "duration_seconds": 765.022041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTM5X1FNZ3VE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - The Strawberry Revival Festival.mp3",
+      "title": "The Strawberry Revival Festival",
+      "duration_seconds": 204.068571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTQ5XzVqUFRJ?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Don't Bug Me.mp3",
+      "title": "Don't Bug Me",
+      "duration_seconds": 89.965714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTU2X01zWERm?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Evelyn Woodhead Speed Reading Course.mp3",
+      "title": "Evelyn Woodhead Speed Reading Course",
+      "duration_seconds": 39.758367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTU1X045U0hW?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Les Morpions.mp3",
+      "title": "Les Morpions",
+      "duration_seconds": 358.452245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTU4X1pMSm0w?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Cheborneck.mp3",
+      "title": "Cheborneck",
+      "duration_seconds": 75.075918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTYzX0o2Z25h?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - White World of Sports.mp3",
+      "title": "White World Of Sports",
+      "duration_seconds": 177.345306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTYxX25wMjJF?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Basketball Jones.mp3",
+      "title": "Basketball Jones",
+      "duration_seconds": 244.793469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTczMTY1X0x1NG5s?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

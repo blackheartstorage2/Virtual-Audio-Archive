@@ -1,0 +1,160 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr. Demento 30th Anniversary Collection - Disk 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4209.465,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - I'm the Urban Spaceman.MP3",
+      "title": "I'm the Urban Spaceman",
+      "duration_seconds": 141.821975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODM1X3dROTk1?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "02 - Bulbous Bouffant.MP3",
+      "title": "Bulbous Bouffant",
+      "duration_seconds": 254.67095,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQ3X2Fab1pl?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Another One Rides the Bus.MP3",
+      "title": "Another One Rides the Bus",
+      "duration_seconds": 155.8236,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQwX0lXVHdh?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Hamster Love.MP3",
+      "title": "Hamster Love",
+      "duration_seconds": 255.167275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODM0X3FtV1Z5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Tie Me Kangaroo Down, Sport.MP3",
+      "title": "Tie Me Kangaroo Down, Sport",
+      "duration_seconds": 184.244825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQyX1FURFp5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Tennessee Bird Walk.MP3",
+      "title": "Tennessee Bird Walk",
+      "duration_seconds": 171.157475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQzX3J3Nkcz?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Dead Skunk.MP3",
+      "title": "Dead Skunk",
+      "duration_seconds": 185.3681,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODMxX3JIeTh5?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - You Were Speeding.MP3",
+      "title": "You Were Speeding",
+      "duration_seconds": 117.00565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODMyX1YwUks3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - I Hate When That Happens.MP3",
+      "title": "I Hate When That Happens",
+      "duration_seconds": 318.044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODM2X3pvbzVh?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Lumberjack Song.MP3",
+      "title": "Lumberjack Song",
+      "duration_seconds": 149.4236,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODMwX2xMenlQ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Carrot Juice Is Murder.MP3",
+      "title": "Carrot Juice Is Murder",
+      "duration_seconds": 203.784425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQxXzhDZ1h5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - The Little Blue Man.MP3",
+      "title": "The Little Blue Man",
+      "duration_seconds": 159.7942,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODI5X05CU2cw?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - I'd Rather Have a Bottle in Front of Me (Than a Frontal Lobotomy).MP3",
+      "title": "I'd Rather Have a Bottle in Front of Me (Than a Frontal Lobotomy)",
+      "duration_seconds": 219.8236,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQ1X0p2Zk1B?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Comin' Back for More.MP3",
+      "title": "Comin' Back for More",
+      "duration_seconds": 231.16075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQ0X1Q1TU1i?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Smoke Two Joints.MP3",
+      "title": "Smoke Two Joints",
+      "duration_seconds": 223.115025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQ4X2VoWDVz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Ice Box Man.MP3",
+      "title": "Ice Box Man",
+      "duration_seconds": 376.3493,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODM3XzZLd2ta?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Telephone Man.MP3",
+      "title": "Telephone Man",
+      "duration_seconds": 118.024425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQ5X1RSc1F0?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Rock and Roll Doctor.MP3",
+      "title": "Rock and Roll Doctor",
+      "duration_seconds": 200.884825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODQ2X0JvNGpB?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Everything Reminds Me of My Therapist.MP3",
+      "title": "Everything Reminds Me of My Therapist",
+      "duration_seconds": 189.15585,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODM5X3djT1Ix?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Downtown.MP3",
+      "title": "Downtown",
+      "duration_seconds": 169.355025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODMzX3BFcVpq?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Let's All Get Demented.MP3",
+      "title": "Let's All Get Demented",
+      "duration_seconds": 185.289725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODM4XzdFS0dV?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/disc 2.jpg"
+  ]
+}

@@ -1,0 +1,3032 @@
+{
+  "Alexei Sayle/Panic": {
+    "artist": "Alexei Sayle",
+    "title": "Panic",
+    "json": "Alexei Sayle/Panic/album.json",
+    "artwork": "Alexei Sayle/Panic/Artwork/disc.jpg"
+  },
+  "A Poke In The Eye With A Sharp Stick": {
+    "artist": "A Poke In The Eye With A Sharp Stick",
+    "title": "A Poke In The Eye With A Sharp Stick",
+    "json": "A Poke In The Eye With A Sharp Stick/album.json",
+    "artwork": "A Poke In The Eye With A Sharp Stick/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Billy Connolly Live 1995": {
+    "artist": "Billy Connolly",
+    "title": "Billy Connolly Live 1995",
+    "json": "Billy Connolly/Billy Connolly Live 1995/album.json",
+    "artwork": null
+  },
+  "George Carlin/40 Years Of George Carlin": {
+    "artist": "George Carlin",
+    "title": "40 Years Of George Carlin",
+    "json": "George Carlin/40 Years Of George Carlin/album.json",
+    "artwork": "George Carlin/40 Years Of George Carlin/Artwork/disc.jpg"
+  },
+  "1952 Total Variety Performance": {
+    "artist": "1952 Total Variety Performance",
+    "title": "1952 Total Variety Performance",
+    "json": "1952 Total Variety Performance/album.json",
+    "artwork": "1952 Total Variety Performance/Artwork/disc.jpg"
+  },
+  "Allan Sherman/Disc 6": {
+    "artist": "Allan Sherman",
+    "title": "Disc 6",
+    "json": "Allan Sherman/Disc 6/album.json",
+    "artwork": null
+  },
+  "Allan Sherman/Disc 1": {
+    "artist": "Allan Sherman",
+    "title": "Disc 1",
+    "json": "Allan Sherman/Disc 1/album.json",
+    "artwork": null
+  },
+  "Uncle Josh": {
+    "artist": "Uncle Josh",
+    "title": "Uncle Josh",
+    "json": "Uncle Josh/album.json",
+    "artwork": "Uncle Josh/Artwork/disc.jpg"
+  },
+  "Murray Lachlan Young": {
+    "artist": "Murray Lachlan Young",
+    "title": "Murray Lachlan Young",
+    "json": "Murray Lachlan Young/album.json",
+    "artwork": null
+  },
+  "Mr Zipp/Over The Edge": {
+    "artist": "Mr Zipp",
+    "title": "Over The Edge",
+    "json": "Mr Zipp/Over The Edge/album.json",
+    "artwork": null
+  },
+  "Mr Zipp/Unplugged": {
+    "artist": "Mr Zipp",
+    "title": "Unplugged",
+    "json": "Mr Zipp/Unplugged/album.json",
+    "artwork": null
+  },
+  "Rowan Atkinson/The Very Best Of Live": {
+    "artist": "Rowan Atkinson",
+    "title": "The Very Best Of Live",
+    "json": "Rowan Atkinson/The Very Best Of Live/album.json",
+    "artwork": "Rowan Atkinson/The Very Best Of Live/Artwork/disc.jpg"
+  },
+  "Rowan Atkinson/Not Just A Pretty Face": {
+    "artist": "Rowan Atkinson",
+    "title": "Not Just A Pretty Face",
+    "json": "Rowan Atkinson/Not Just A Pretty Face/album.json",
+    "artwork": "Rowan Atkinson/Not Just A Pretty Face/Artwork/disc.jpg"
+  },
+  "Kenneth Williams/The Bona Album": {
+    "artist": "Kenneth Williams",
+    "title": "The Bona Album",
+    "json": "Kenneth Williams/The Bona Album/album.json",
+    "artwork": "Kenneth Williams/The Bona Album/Artwork/disc.jpg"
+  },
+  "Kenneth Williams/Parlour Poetry": {
+    "artist": "Kenneth Williams",
+    "title": "Parlour Poetry",
+    "json": "Kenneth Williams/Parlour Poetry/album.json",
+    "artwork": "Kenneth Williams/Parlour Poetry/Artwork/disc.jpg"
+  },
+  "Kenneth Williams/The Best Of Rambling Syd Rumpo": {
+    "artist": "Kenneth Williams",
+    "title": "The Best Of Rambling Syd Rumpo",
+    "json": "Kenneth Williams/The Best Of Rambling Syd Rumpo/album.json",
+    "artwork": "Kenneth Williams/The Best Of Rambling Syd Rumpo/Artwork/disc.jpg"
+  },
+  "Kenneth Williams/Willow The Wisp": {
+    "artist": "Kenneth Williams",
+    "title": "Willow The Wisp",
+    "json": "Kenneth Williams/Willow The Wisp/album.json",
+    "artwork": "Kenneth Williams/Willow The Wisp/Artwork/disc.jpg"
+  },
+  "Moms Mabley/The Youngest Teenager": {
+    "artist": "Moms Mabley",
+    "title": "The Youngest Teenager",
+    "json": "Moms Mabley/The Youngest Teenager/album.json",
+    "artwork": "Moms Mabley/The Youngest Teenager/Artwork/disc.jpg"
+  },
+  "Moms Mabley/I Got Somethin To Tell You": {
+    "artist": "Moms Mabley",
+    "title": "I Got Somethin To Tell You",
+    "json": "Moms Mabley/I Got Somethin To Tell You/album.json",
+    "artwork": "Moms Mabley/I Got Somethin To Tell You/Artwork/disc.jpg"
+  },
+  "Moms Mabley/At The Playboy Club & Breaks Up The Network": {
+    "artist": "Moms Mabley",
+    "title": "At The Playboy Club & Breaks Up The Network",
+    "json": "Moms Mabley/At The Playboy Club & Breaks Up The Network/album.json",
+    "artwork": null
+  },
+  "Moms Mabley/Breaks Up The Network": {
+    "artist": "Moms Mabley",
+    "title": "Breaks Up The Network",
+    "json": "Moms Mabley/Breaks Up The Network/album.json",
+    "artwork": "Moms Mabley/Breaks Up The Network/Artwork/disc.jpg"
+  },
+  "Moms Mabley/Abraham, Martin And John": {
+    "artist": "Moms Mabley",
+    "title": "Abraham, Martin And John",
+    "json": "Moms Mabley/Abraham, Martin And John/album.json",
+    "artwork": "Moms Mabley/Abraham, Martin And John/Artwork/disc.jpg"
+  },
+  "Moms Mabley/The Best Of Moms Mabley": {
+    "artist": "Moms Mabley",
+    "title": "The Best Of Moms Mabley",
+    "json": "Moms Mabley/The Best Of Moms Mabley/album.json",
+    "artwork": "Moms Mabley/The Best Of Moms Mabley/Artwork/disc.jpg"
+  },
+  "Moms Mabley/White House Conference": {
+    "artist": "Moms Mabley",
+    "title": "White House Conference",
+    "json": "Moms Mabley/White House Conference/album.json",
+    "artwork": "Moms Mabley/White House Conference/Artwork/disc.jpg"
+  },
+  "Moms Mabley/Moms Mabley & Pigmeat Markham": {
+    "artist": "Moms Mabley",
+    "title": "Moms Mabley & Pigmeat Markham",
+    "json": "Moms Mabley/Moms Mabley & Pigmeat Markham/album.json",
+    "artwork": "Moms Mabley/Moms Mabley & Pigmeat Markham/Artwork/disc.jpg"
+  },
+  "Moms Mabley/Live At Sing SingThe Best Of": {
+    "artist": "Moms Mabley",
+    "title": "Live At Sing SingThe Best Of",
+    "json": "Moms Mabley/Live At Sing SingThe Best Of/album.json",
+    "artwork": "Moms Mabley/Live At Sing SingThe Best Of/Artwork/disc.jpg"
+  },
+  "Moms Mabley/Moms Mabley Sings": {
+    "artist": "Moms Mabley",
+    "title": "Moms Mabley Sings",
+    "json": "Moms Mabley/Moms Mabley Sings/album.json",
+    "artwork": "Moms Mabley/Moms Mabley Sings/Artwork/disc.jpg"
+  },
+  "Max Miller/The Cheeky Chappie": {
+    "artist": "Max Miller",
+    "title": "The Cheeky Chappie",
+    "json": "Max Miller/The Cheeky Chappie/album.json",
+    "artwork": "Max Miller/The Cheeky Chappie/Artwork/disc.jpg"
+  },
+  "Max Miller/In The Theatre": {
+    "artist": "Max Miller",
+    "title": "In The Theatre",
+    "json": "Max Miller/In The Theatre/album.json",
+    "artwork": "Max Miller/In The Theatre/Artwork/disc.jpg"
+  },
+  "Max Miller/In The Theatre Again": {
+    "artist": "Max Miller",
+    "title": "In The Theatre Again",
+    "json": "Max Miller/In The Theatre Again/album.json",
+    "artwork": "Max Miller/In The Theatre Again/Artwork/disc.jpg"
+  },
+  "Max Miller/Live At The Met": {
+    "artist": "Max Miller",
+    "title": "Live At The Met",
+    "json": "Max Miller/Live At The Met/album.json",
+    "artwork": "Max Miller/Live At The Met/Artwork/disc.jpg"
+  },
+  "Max Miller/Max Miller With The Forces": {
+    "artist": "Max Miller",
+    "title": "Max Miller With The Forces",
+    "json": "Max Miller/Max Miller With The Forces/album.json",
+    "artwork": "Max Miller/Max Miller With The Forces/Artwork/disc.jpg"
+  },
+  "Max Miller/That's A Nice Maxie": {
+    "artist": "Max Miller",
+    "title": "That's A Nice Maxie",
+    "json": "Max Miller/That's A Nice Maxie/album.json",
+    "artwork": "Max Miller/That's A Nice Maxie/Artwork/disc.jpg"
+  },
+  "I'm Sorry I'll Read That Again/The Album": {
+    "artist": "I'm Sorry I'll Read That Again",
+    "title": "The Album",
+    "json": "I'm Sorry I'll Read That Again/The Album/album.json",
+    "artwork": "I'm Sorry I'll Read That Again/The Album/Artwork/disc.jpg"
+  },
+  "Henry Jacobs/Radio Programme Mp. 1 Ausio Collage": {
+    "artist": "Henry Jacobs",
+    "title": "Radio Programme Mp. 1 Ausio Collage",
+    "json": "Henry Jacobs/Radio Programme Mp. 1 Ausio Collage/album.json",
+    "artwork": "Henry Jacobs/Radio Programme Mp. 1 Ausio Collage/Artwork/disc.jpg"
+  },
+  "Doug Stanhope/Sicko!": {
+    "artist": "Doug Stanhope",
+    "title": "Sicko!",
+    "json": "Doug Stanhope/Sicko!/album.json",
+    "artwork": "Doug Stanhope/Sicko!/Artwork/disc.jpg"
+  },
+  "Doug Stanhope/Stanhope A Little Something To Take he Edge Off": {
+    "artist": "Doug Stanhope",
+    "title": "Stanhope A Little Something To Take he Edge Off",
+    "json": "Doug Stanhope/Stanhope A Little Something To Take he Edge Off/album.json",
+    "artwork": "Doug Stanhope/Stanhope A Little Something To Take he Edge Off/Artwork/disc.jpg"
+  },
+  "Doug Stanhope/Die Laughing": {
+    "artist": "Doug Stanhope",
+    "title": "Die Laughing",
+    "json": "Doug Stanhope/Die Laughing/album.json",
+    "artwork": "Doug Stanhope/Die Laughing/Artwork/disc.jpg"
+  },
+  "Till Death Do Us Part/Golden Hour": {
+    "artist": "Till Death Do Us Part",
+    "title": "Golden Hour",
+    "json": "Till Death Do Us Part/Golden Hour/album.json",
+    "artwork": "Till Death Do Us Part/Golden Hour/Artwork/disc.jpg"
+  },
+  "Woody Allen/The Third Woody Allen Album 1968": {
+    "artist": "Woody Allen",
+    "title": "The Third Woody Allen Album 1968",
+    "json": "Woody Allen/The Third Woody Allen Album 1968/album.json",
+    "artwork": "Woody Allen/The Third Woody Allen Album 1968/Artwork/disc.jpg"
+  },
+  "Woody Allen/The Stand-Up Years": {
+    "artist": "Woody Allen",
+    "title": "The Stand-Up Years",
+    "json": "Woody Allen/The Stand-Up Years/album.json",
+    "artwork": "Woody Allen/The Stand-Up Years/Artwork/disc.jpg"
+  },
+  "Woody Allen/Woody Allen - 2015 - The Stand-Up Years": {
+    "artist": "Woody Allen",
+    "title": "Woody Allen - 2015 - The Stand-Up Years",
+    "json": "Woody Allen/Woody Allen - 2015 - The Stand-Up Years/album.json",
+    "artwork": null
+  },
+  "Woody Allen/Stand-Up Comic 1964-1968": {
+    "artist": "Woody Allen",
+    "title": "Stand-Up Comic 1964-1968",
+    "json": "Woody Allen/Stand-Up Comic 1964-1968/album.json",
+    "artwork": "Woody Allen/Stand-Up Comic 1964-1968/Artwork/disc.jpg"
+  },
+  "Krapp's Last Tape/A play by Samuel Beckett with Donald Davis": {
+    "artist": "Krapp's Last Tape",
+    "title": "A play by Samuel Beckett with Donald Davis",
+    "json": "Krapp's Last Tape/A play by Samuel Beckett with Donald Davis/album.json",
+    "artwork": "Krapp's Last Tape/A play by Samuel Beckett with Donald Davis/Artwork/disc.jpg"
+  },
+  "Borlis Karloff/Aesop's Fables": {
+    "artist": "Borlis Karloff",
+    "title": "Aesop's Fables",
+    "json": "Borlis Karloff/Aesop's Fables/album.json",
+    "artwork": "Borlis Karloff/Aesop's Fables/Artwork/disc.jpg"
+  },
+  "Robert Klein/New Teeth": {
+    "artist": "Robert Klein",
+    "title": "New Teeth",
+    "json": "Robert Klein/New Teeth/album.json",
+    "artwork": "Robert Klein/New Teeth/Artwork/disc.jpg"
+  },
+  "Robert Klein/Child of the '50s": {
+    "artist": "Robert Klein",
+    "title": "Child of the '50s",
+    "json": "Robert Klein/Child of the '50s/album.json",
+    "artwork": "Robert Klein/Child of the '50s/Artwork/disc.jpg"
+  },
+  "Robert Klein/Mind Over Matter": {
+    "artist": "Robert Klein",
+    "title": "Mind Over Matter",
+    "json": "Robert Klein/Mind Over Matter/album.json",
+    "artwork": "Robert Klein/Mind Over Matter/Artwork/disc.jpg"
+  },
+  "National Lampoon/Official National Lampoon Stereo Test and Demonstration Record": {
+    "artist": "National Lampoon",
+    "title": "Official National Lampoon Stereo Test and Demonstration Record",
+    "json": "National Lampoon/Official National Lampoon Stereo Test and Demonstration Record/album.json",
+    "artwork": "National Lampoon/Official National Lampoon Stereo Test and Demonstration Record/Artwork/disc.jpg"
+  },
+  "National Lampoon/That's Not Funny, That's Sick": {
+    "artist": "National Lampoon",
+    "title": "That's Not Funny, That's Sick",
+    "json": "National Lampoon/That's Not Funny, That's Sick/album.json",
+    "artwork": "National Lampoon/That's Not Funny, That's Sick/Artwork/disc.jpg"
+  },
+  "National Lampoon/National Lampoon's Rules of the Road": {
+    "artist": "National Lampoon",
+    "title": "National Lampoon's Rules of the Road",
+    "json": "National Lampoon/National Lampoon's Rules of the Road/album.json",
+    "artwork": "National Lampoon/National Lampoon's Rules of the Road/Artwork/disc.jpg"
+  },
+  "National Lampoon/Gold Turkey": {
+    "artist": "National Lampoon",
+    "title": "Gold Turkey",
+    "json": "National Lampoon/Gold Turkey/album.json",
+    "artwork": null
+  },
+  "National Lampoon/The Missing White House Tapes": {
+    "artist": "National Lampoon",
+    "title": "The Missing White House Tapes",
+    "json": "National Lampoon/The Missing White House Tapes/album.json",
+    "artwork": "National Lampoon/The Missing White House Tapes/Artwork/disc.jpg"
+  },
+  "National Lampoon/National Lampoon's White Album": {
+    "artist": "National Lampoon",
+    "title": "National Lampoon's White Album",
+    "json": "National Lampoon/National Lampoon's White Album/album.json",
+    "artwork": "National Lampoon/National Lampoon's White Album/Artwork/disc.jpg"
+  },
+  "National Lampoon/National Lampoon's Lemmings": {
+    "artist": "National Lampoon",
+    "title": "National Lampoon's Lemmings",
+    "json": "National Lampoon/National Lampoon's Lemmings/album.json",
+    "artwork": "National Lampoon/National Lampoon's Lemmings/Artwork/disc.jpg"
+  },
+  "National Lampoon/Sex, Drugs, Rock 'n' Roll and the End of the World": {
+    "artist": "National Lampoon",
+    "title": "Sex, Drugs, Rock 'n' Roll and the End of the World",
+    "json": "National Lampoon/Sex, Drugs, Rock 'n' Roll and the End of the World/album.json",
+    "artwork": "National Lampoon/Sex, Drugs, Rock 'n' Roll and the End of the World/Artwork/disc.jpg"
+  },
+  "National Lampoon/Goodbye Pop": {
+    "artist": "National Lampoon",
+    "title": "Goodbye Pop",
+    "json": "National Lampoon/Goodbye Pop/album.json",
+    "artwork": null
+  },
+  "Martin Lawrence/Funk It": {
+    "artist": "Martin Lawrence",
+    "title": "Funk It",
+    "json": "Martin Lawrence/Funk It/album.json",
+    "artwork": "Martin Lawrence/Funk It/Artwork/disc.jpg"
+  },
+  "Atilla The Stockbroker/Attila The Stockbroker - Spirit Of The Age": {
+    "artist": "Atilla The Stockbroker",
+    "title": "Attila The Stockbroker - Spirit Of The Age",
+    "json": "Atilla The Stockbroker/Attila The Stockbroker - Spirit Of The Age/album.json",
+    "artwork": "Atilla The Stockbroker/Attila The Stockbroker - Spirit Of The Age/Artwork/disc.jpg"
+  },
+  "Atilla The Stockbroker/Attila The Stokebroker - Sawdust And Empire": {
+    "artist": "Atilla The Stockbroker",
+    "title": "Attila The Stokebroker - Sawdust And Empire",
+    "json": "Atilla The Stockbroker/Attila The Stokebroker - Sawdust And Empire/album.json",
+    "artwork": "Atilla The Stockbroker/Attila The Stokebroker - Sawdust And Empire/Artwork/disc.jpg"
+  },
+  "Da Yoopers/Old Age Ain't For Sissies  By Da Yoopers": {
+    "artist": "Da Yoopers",
+    "title": "Old Age Ain't For Sissies  By Da Yoopers",
+    "json": "Da Yoopers/Old Age Ain't For Sissies  By Da Yoopers/album.json",
+    "artwork": "Da Yoopers/Old Age Ain't For Sissies  By Da Yoopers/Artwork/disc.jpg"
+  },
+  "Da Yoopers/Jackpine savage By Da Yoopers": {
+    "artist": "Da Yoopers",
+    "title": "Jackpine savage By Da Yoopers",
+    "json": "Da Yoopers/Jackpine savage By Da Yoopers/album.json",
+    "artwork": "Da Yoopers/Jackpine savage By Da Yoopers/Artwork/disc.jpg"
+  },
+  "Da Yoopers/Yoop It Up By Da Yoopers": {
+    "artist": "Da Yoopers",
+    "title": "Yoop It Up By Da Yoopers",
+    "json": "Da Yoopers/Yoop It Up By Da Yoopers/album.json",
+    "artwork": null
+  },
+  "Da Yoopers/Yoopanese": {
+    "artist": "Da Yoopers",
+    "title": "Yoopanese",
+    "json": "Da Yoopers/Yoopanese/album.json",
+    "artwork": null
+  },
+  "Da Yoopers/Camp Fever": {
+    "artist": "Da Yoopers",
+    "title": "Camp Fever",
+    "json": "Da Yoopers/Camp Fever/album.json",
+    "artwork": "Da Yoopers/Camp Fever/Artwork/disc.jpg"
+  },
+  "Da Yoopers/Yoopers In Space/21st Century Yoopers In Space Disc 1 by Da Yoopers": {
+    "artist": "Da Yoopers",
+    "title": "21st Century Yoopers In Space Disc 1 by Da Yoopers",
+    "json": "Da Yoopers/Yoopers In Space/21st Century Yoopers In Space Disc 1 by Da Yoopers/album.json",
+    "artwork": null
+  },
+  "Da Yoopers/We're Still Rockin'": {
+    "artist": "Da Yoopers",
+    "title": "We're Still Rockin'",
+    "json": "Da Yoopers/We're Still Rockin'/album.json",
+    "artwork": null
+  },
+  "Da Yoopers/One Can Short Of A 6 - Pack By Da Yoopers": {
+    "artist": "Da Yoopers",
+    "title": "One Can Short Of A 6 - Pack By Da Yoopers",
+    "json": "Da Yoopers/One Can Short Of A 6 - Pack By Da Yoopers/album.json",
+    "artwork": "Da Yoopers/One Can Short Of A 6 - Pack By Da Yoopers/Artwork/disc.jpg"
+  },
+  "Da Yoopers/Culture Shock": {
+    "artist": "Da Yoopers",
+    "title": "Culture Shock",
+    "json": "Da Yoopers/Culture Shock/album.json",
+    "artwork": null
+  },
+  "Jim Bruer/Jim Breuer and the Loud & Rowdy - Songs from the Garage [2016]": {
+    "artist": "Jim Bruer",
+    "title": "Jim Breuer and the Loud & Rowdy - Songs from the Garage [2016]",
+    "json": "Jim Bruer/Jim Breuer and the Loud & Rowdy - Songs from the Garage [2016]/album.json",
+    "artwork": "Jim Bruer/Jim Breuer and the Loud & Rowdy - Songs from the Garage [2016]/Artwork/disc.jpg"
+  },
+  "George Gobel/At The Sands": {
+    "artist": "George Gobel",
+    "title": "At The Sands",
+    "json": "George Gobel/At The Sands/album.json",
+    "artwork": "George Gobel/At The Sands/Artwork/disc.jpg"
+  },
+  "Reduced Shakespeare Company/The Complete Millennium Musical (Abridged)": {
+    "artist": "Reduced Shakespeare Company",
+    "title": "The Complete Millennium Musical (Abridged)",
+    "json": "Reduced Shakespeare Company/The Complete Millennium Musical (Abridged)/album.json",
+    "artwork": "Reduced Shakespeare Company/The Complete Millennium Musical (Abridged)/Artwork/disc.jpg"
+  },
+  "Jo Brand/Live!": {
+    "artist": "Jo Brand",
+    "title": "Live!",
+    "json": "Jo Brand/Live!/album.json",
+    "artwork": "Jo Brand/Live!/Artwork/disc.jpg"
+  },
+  "Bruce McCulloch/Shame Based Man": {
+    "artist": "Bruce McCulloch",
+    "title": "Shame Based Man",
+    "json": "Bruce McCulloch/Shame Based Man/album.json",
+    "artwork": "Bruce McCulloch/Shame Based Man/Artwork/disc.jpg"
+  },
+  "Humphery Bogart/Love's Lovely Counterfeit": {
+    "artist": "Humphery Bogart",
+    "title": "Love's Lovely Counterfeit",
+    "json": "Humphery Bogart/Love's Lovely Counterfeit/album.json",
+    "artwork": "Humphery Bogart/Love's Lovely Counterfeit/Artwork/disc.jpg"
+  },
+  "Lewis Black/The End Of The Universe": {
+    "artist": "Lewis Black",
+    "title": "The End Of The Universe",
+    "json": "Lewis Black/The End Of The Universe/album.json",
+    "artwork": "Lewis Black/The End Of The Universe/Artwork/disc.jpg"
+  },
+  "Lewis Black/Rules Of Enragement": {
+    "artist": "Lewis Black",
+    "title": "Rules Of Enragement",
+    "json": "Lewis Black/Rules Of Enragement/album.json",
+    "artwork": "Lewis Black/Rules Of Enragement/Artwork/disc.jpg"
+  },
+  "Vivian Stanshall/Sir Henry At Niddi's Kraal": {
+    "artist": "Vivian Stanshall",
+    "title": "Sir Henry At Niddi's Kraal",
+    "json": "Vivian Stanshall/Sir Henry At Niddi's Kraal/album.json",
+    "artwork": "Vivian Stanshall/Sir Henry At Niddi's Kraal/Artwork/disc.jpg"
+  },
+  "Jasper Carrott/The Stun Carrott Tells All": {
+    "artist": "Jasper Carrott",
+    "title": "The Stun Carrott Tells All",
+    "json": "Jasper Carrott/The Stun Carrott Tells All/album.json",
+    "artwork": null
+  },
+  "Woody Woodbury/Looks At Love And Life": {
+    "artist": "Woody Woodbury",
+    "title": "Looks At Love And Life",
+    "json": "Woody Woodbury/Looks At Love And Life/album.json",
+    "artwork": "Woody Woodbury/Looks At Love And Life/Artwork/disc.jpg"
+  },
+  "Jackie Martling/Sgt Pecker": {
+    "artist": "Jackie Martling",
+    "title": "Sgt Pecker",
+    "json": "Jackie Martling/Sgt Pecker/album.json",
+    "artwork": "Jackie Martling/Sgt Pecker/Artwork/disc.jpg"
+  },
+  "Jackie Martling/The Joke Man": {
+    "artist": "Jackie Martling",
+    "title": "The Joke Man",
+    "json": "Jackie Martling/The Joke Man/album.json",
+    "artwork": "Jackie Martling/The Joke Man/Artwork/disc.jpg"
+  },
+  "Jackie Mason/Brand New": {
+    "artist": "Jackie Mason",
+    "title": "Brand New",
+    "json": "Jackie Mason/Brand New/album.json",
+    "artwork": null
+  },
+  "Jackie Mason/The World According To Me": {
+    "artist": "Jackie Mason",
+    "title": "The World According To Me",
+    "json": "Jackie Mason/The World According To Me/album.json",
+    "artwork": null
+  },
+  "An Evening With Groucho 1972": {
+    "artist": "An Evening With Groucho 1972",
+    "title": "An Evening With Groucho 1972",
+    "json": "An Evening With Groucho 1972/album.json",
+    "artwork": "An Evening With Groucho 1972/Artwork/disc.jpg"
+  },
+  "Bob Hope/On The Road To Vietnam": {
+    "artist": "Bob Hope",
+    "title": "On The Road To Vietnam",
+    "json": "Bob Hope/On The Road To Vietnam/album.json",
+    "artwork": "Bob Hope/On The Road To Vietnam/Artwork/disc.jpg"
+  },
+  "Stu Gilliam at the Basin Street West": {
+    "artist": "Stu Gilliam at the Basin Street West",
+    "title": "Stu Gilliam at the Basin Street West",
+    "json": "Stu Gilliam at the Basin Street West/album.json",
+    "artwork": "Stu Gilliam at the Basin Street West/Artwork/disc.jpg"
+  },
+  "The Congress Of Wonders/Sophmoric": {
+    "artist": "The Congress Of Wonders",
+    "title": "Sophmoric",
+    "json": "The Congress Of Wonders/Sophmoric/album.json",
+    "artwork": "The Congress Of Wonders/Sophmoric/Artwork/disc.jpg"
+  },
+  "The Barron Knights/Live In Trouble": {
+    "artist": "The Barron Knights",
+    "title": "Live In Trouble",
+    "json": "The Barron Knights/Live In Trouble/album.json",
+    "artwork": "The Barron Knights/Live In Trouble/Artwork/disc.jpg"
+  },
+  "Craig Shoemaker/Craig Sohemoaker Meets The Movemaster": {
+    "artist": "Craig Shoemaker",
+    "title": "Craig Sohemoaker Meets The Movemaster",
+    "json": "Craig Shoemaker/Craig Sohemoaker Meets The Movemaster/album.json",
+    "artwork": "Craig Shoemaker/Craig Sohemoaker Meets The Movemaster/Artwork/disc.jpg"
+  },
+  "Richard Belzer/Another Lone Nut": {
+    "artist": "Richard Belzer",
+    "title": "Another Lone Nut",
+    "json": "Richard Belzer/Another Lone Nut/album.json",
+    "artwork": "Richard Belzer/Another Lone Nut/Artwork/disc.jpg"
+  },
+  "Jack Paar": {
+    "artist": "Jack Paar",
+    "title": "Jack Paar",
+    "json": "Jack Paar/album.json",
+    "artwork": "Jack Paar/Artwork/disc.jpg"
+  },
+  "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)": {
+    "artist": "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)",
+    "title": "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)",
+    "json": "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)/album.json",
+    "artwork": "Exotic Adrian Street and the Pile Drivers - Naughty But Nice (Full Album)/Artwork/disc.jpg"
+  },
+  "Coleridge Read/Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville": {
+    "artist": "Coleridge Read",
+    "title": "Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville",
+    "json": "Coleridge Read/Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville/album.json",
+    "artwork": "Coleridge Read/Coleridge Read by Yvonne Bonnamy, Richard Burton, William Devlin, John Neville/Artwork/disc.jpg"
+  },
+  "Flip Wilson/Flip The Inside Story of TV's First Black Superstar Audiobook": {
+    "artist": "Flip Wilson",
+    "title": "Flip The Inside Story of TV's First Black Superstar Audiobook",
+    "json": "Flip Wilson/Flip The Inside Story of TV's First Black Superstar Audiobook/album.json",
+    "artwork": null
+  },
+  "Flip Wilson/Pot Luck 1964": {
+    "artist": "Flip Wilson",
+    "title": "Pot Luck 1964",
+    "json": "Flip Wilson/Pot Luck 1964/album.json",
+    "artwork": "Flip Wilson/Pot Luck 1964/Artwork/disc.jpg"
+  },
+  "Read Patrick Garland/Ready By Patrick Garland": {
+    "artist": "Read Patrick Garland",
+    "title": "Ready By Patrick Garland",
+    "json": "Read Patrick Garland/Ready By Patrick Garland/album.json",
+    "artwork": "Read Patrick Garland/Ready By Patrick Garland/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Cop Yer Whack For This": {
+    "artist": "Billy Connolly",
+    "title": "Cop Yer Whack For This",
+    "json": "Billy Connolly/Cop Yer Whack For This/album.json",
+    "artwork": "Billy Connolly/Cop Yer Whack For This/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Raw Meat For The Balcony": {
+    "artist": "Billy Connolly",
+    "title": "Raw Meat For The Balcony",
+    "json": "Billy Connolly/Raw Meat For The Balcony/album.json",
+    "artwork": "Billy Connolly/Raw Meat For The Balcony/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Riotous Assrmbly": {
+    "artist": "Billy Connolly",
+    "title": "Riotous Assrmbly",
+    "json": "Billy Connolly/Riotous Assrmbly/album.json",
+    "artwork": "Billy Connolly/Riotous Assrmbly/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Billy Connolly Highlights  And Footlights": {
+    "artist": "Billy Connolly",
+    "title": "Billy Connolly Highlights  And Footlights",
+    "json": "Billy Connolly/Billy Connolly Highlights  And Footlights/album.json",
+    "artwork": "Billy Connolly/Billy Connolly Highlights  And Footlights/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Atlantic Bridge": {
+    "artist": "Billy Connolly",
+    "title": "Atlantic Bridge",
+    "json": "Billy Connolly/Atlantic Bridge/album.json",
+    "artwork": "Billy Connolly/Atlantic Bridge/Artwork/disc.jpg"
+  },
+  "Billy Connolly/Get Right Intae Him": {
+    "artist": "Billy Connolly",
+    "title": "Get Right Intae Him",
+    "json": "Billy Connolly/Get Right Intae Him/album.json",
+    "artwork": "Billy Connolly/Get Right Intae Him/Artwork/disc.jpg"
+  },
+  "Spike Milligan/EMI Comedy Classics": {
+    "artist": "Spike Milligan",
+    "title": "EMI Comedy Classics",
+    "json": "Spike Milligan/EMI Comedy Classics/album.json",
+    "artwork": "Spike Milligan/EMI Comedy Classics/Artwork/disc.jpg"
+  },
+  "Spike Milligan/The World Of Beachcomber Starring Spike Milligan": {
+    "artist": "Spike Milligan",
+    "title": "The World Of Beachcomber Starring Spike Milligan",
+    "json": "Spike Milligan/The World Of Beachcomber Starring Spike Milligan/album.json",
+    "artwork": "Spike Milligan/The World Of Beachcomber Starring Spike Milligan/Artwork/disc.jpg"
+  },
+  "Mort Sahl/The Future Lies Ahead 1958": {
+    "artist": "Mort Sahl",
+    "title": "The Future Lies Ahead 1958",
+    "json": "Mort Sahl/The Future Lies Ahead 1958/album.json",
+    "artwork": "Mort Sahl/The Future Lies Ahead 1958/Artwork/disc.jpg"
+  },
+  "Mort Sahl/On Relationships 1961 b": {
+    "artist": "Mort Sahl",
+    "title": "On Relationships 1961 b",
+    "json": "Mort Sahl/On Relationships 1961 b/album.json",
+    "artwork": "Mort Sahl/On Relationships 1961 b/Artwork/disc.jpg"
+  },
+  "Mort Sahl/Sing A Song of Watergate 1973": {
+    "artist": "Mort Sahl",
+    "title": "Sing A Song of Watergate 1973",
+    "json": "Mort Sahl/Sing A Song of Watergate 1973/album.json",
+    "artwork": "Mort Sahl/Sing A Song of Watergate 1973/Artwork/disc.jpg"
+  },
+  "Mort Sahl/A Way of Life 1960 c": {
+    "artist": "Mort Sahl",
+    "title": "A Way of Life 1960 c",
+    "json": "Mort Sahl/A Way of Life 1960 c/album.json",
+    "artwork": "Mort Sahl/A Way of Life 1960 c/Artwork/disc.jpg"
+  },
+  "Mort Sahl/At The Hungy I 1960 a": {
+    "artist": "Mort Sahl",
+    "title": "At The Hungy I 1960 a",
+    "json": "Mort Sahl/At The Hungy I 1960 a/album.json",
+    "artwork": "Mort Sahl/At The Hungy I 1960 a/Artwork/disc.jpg"
+  },
+  "Mort Sahl/Anyway Onward 1967": {
+    "artist": "Mort Sahl",
+    "title": "Anyway Onward 1967",
+    "json": "Mort Sahl/Anyway Onward 1967/album.json",
+    "artwork": "Mort Sahl/Anyway Onward 1967/Artwork/disc.jpg"
+  },
+  "Mort Sahl/The Next President 1960 b": {
+    "artist": "Mort Sahl",
+    "title": "The Next President 1960 b",
+    "json": "Mort Sahl/The Next President 1960 b/album.json",
+    "artwork": "Mort Sahl/The Next President 1960 b/Artwork/disc.jpg"
+  },
+  "Mort Sahl/The New Frontier 1961 a": {
+    "artist": "Mort Sahl",
+    "title": "The New Frontier 1961 a",
+    "json": "Mort Sahl/The New Frontier 1961 a/album.json",
+    "artwork": "Mort Sahl/The New Frontier 1961 a/Artwork/disc.jpg"
+  },
+  "Mort Sahl/At Sunset 1955": {
+    "artist": "Mort Sahl",
+    "title": "At Sunset 1955",
+    "json": "Mort Sahl/At Sunset 1955/album.json",
+    "artwork": "Mort Sahl/At Sunset 1955/Artwork/disc.jpg"
+  },
+  "Mort Sahl/Look Forward In Anger 1959": {
+    "artist": "Mort Sahl",
+    "title": "Look Forward In Anger 1959",
+    "json": "Mort Sahl/Look Forward In Anger 1959/album.json",
+    "artwork": "Mort Sahl/Look Forward In Anger 1959/Artwork/disc.jpg"
+  },
+  "The HeeBeeGeeBees/439 Golden Greats": {
+    "artist": "The HeeBeeGeeBees",
+    "title": "439 Golden Greats",
+    "json": "The HeeBeeGeeBees/439 Golden Greats/album.json",
+    "artwork": "The HeeBeeGeeBees/439 Golden Greats/Artwork/disc.jpg"
+  },
+  "Henry Phillips/Number 2": {
+    "artist": "Henry Phillips",
+    "title": "Number 2",
+    "json": "Henry Phillips/Number 2/album.json",
+    "artwork": "Henry Phillips/Number 2/Artwork/disc.jpg"
+  },
+  "Henry Phillips/LA Dream": {
+    "artist": "Henry Phillips",
+    "title": "LA Dream",
+    "json": "Henry Phillips/LA Dream/album.json",
+    "artwork": null
+  },
+  "Henry Phillips/Why Haven't I Heard From You": {
+    "artist": "Henry Phillips",
+    "title": "Why Haven't I Heard From You",
+    "json": "Henry Phillips/Why Haven't I Heard From You/album.json",
+    "artwork": null
+  },
+  "Henry Phillips/On The Shoulders Of Freaks": {
+    "artist": "Henry Phillips",
+    "title": "On The Shoulders Of Freaks",
+    "json": "Henry Phillips/On The Shoulders Of Freaks/album.json",
+    "artwork": "Henry Phillips/On The Shoulders Of Freaks/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/The Lenny Bruce Originals Vol 1": {
+    "artist": "Lenny Bruce",
+    "title": "The Lenny Bruce Originals Vol 1",
+    "json": "Lenny Bruce/The Lenny Bruce Originals Vol 1/album.json",
+    "artwork": "Lenny Bruce/The Lenny Bruce Originals Vol 1/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/1965 - Essential Lenny Bruce, Politics": {
+    "artist": "Lenny Bruce",
+    "title": "1965 - Essential Lenny Bruce, Politics",
+    "json": "Lenny Bruce/1965 - Essential Lenny Bruce, Politics/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/The Trials of Lenny Bruce (The Fall and Rise of an American Icon)": {
+    "artist": "Lenny Bruce",
+    "title": "The Trials of Lenny Bruce (The Fall and Rise of an American Icon)",
+    "json": "Lenny Bruce/The Trials of Lenny Bruce (The Fall and Rise of an American Icon)/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/Lenny Bruce - Let The Buyer Beware": {
+    "artist": "Lenny Bruce",
+    "title": "Lenny Bruce - Let The Buyer Beware",
+    "json": "Lenny Bruce/Lenny Bruce - Let The Buyer Beware/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/The Lenny Bruce Originals, Volume 2": {
+    "artist": "Lenny Bruce",
+    "title": "The Lenny Bruce Originals, Volume 2",
+    "json": "Lenny Bruce/The Lenny Bruce Originals, Volume 2/album.json",
+    "artwork": "Lenny Bruce/The Lenny Bruce Originals, Volume 2/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/Vintage Comedy": {
+    "artist": "Lenny Bruce",
+    "title": "Vintage Comedy",
+    "json": "Lenny Bruce/Vintage Comedy/album.json",
+    "artwork": "Lenny Bruce/Vintage Comedy/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/Lenny Bruce Is Out Again": {
+    "artist": "Lenny Bruce",
+    "title": "Lenny Bruce Is Out Again",
+    "json": "Lenny Bruce/Lenny Bruce Is Out Again/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/Shut Your Mouth and Open Your Mind- The Rise & Reckless Fall of Lenny Bruce": {
+    "artist": "Lenny Bruce",
+    "title": "Shut Your Mouth and Open Your Mind- The Rise & Reckless Fall of Lenny Bruce",
+    "json": "Lenny Bruce/Shut Your Mouth and Open Your Mind- The Rise & Reckless Fall of Lenny Bruce/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/To Is a Preposition; Come Is a Verb": {
+    "artist": "Lenny Bruce",
+    "title": "To Is a Preposition; Come Is a Verb",
+    "json": "Lenny Bruce/To Is a Preposition; Come Is a Verb/album.json",
+    "artwork": "Lenny Bruce/To Is a Preposition; Come Is a Verb/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/The Legendary Berkeley Concert": {
+    "artist": "Lenny Bruce",
+    "title": "The Legendary Berkeley Concert",
+    "json": "Lenny Bruce/The Legendary Berkeley Concert/album.json",
+    "artwork": "Lenny Bruce/The Legendary Berkeley Concert/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/The Law, Lamguage And Lenny Bruce": {
+    "artist": "Lenny Bruce",
+    "title": "The Law, Lamguage And Lenny Bruce",
+    "json": "Lenny Bruce/The Law, Lamguage And Lenny Bruce/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/The Performance Film": {
+    "artist": "Lenny Bruce",
+    "title": "The Performance Film",
+    "json": "Lenny Bruce/The Performance Film/album.json",
+    "artwork": "Lenny Bruce/The Performance Film/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/The Carnegie Hall Concert": {
+    "artist": "Lenny Bruce",
+    "title": "The Carnegie Hall Concert",
+    "json": "Lenny Bruce/The Carnegie Hall Concert/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/Lenny Bruce What I Was Arrested For": {
+    "artist": "Lenny Bruce",
+    "title": "Lenny Bruce What I Was Arrested For",
+    "json": "Lenny Bruce/Lenny Bruce What I Was Arrested For/album.json",
+    "artwork": null
+  },
+  "Lenny Bruce/Live at the Curran Theater": {
+    "artist": "Lenny Bruce",
+    "title": "Live at the Curran Theater",
+    "json": "Lenny Bruce/Live at the Curran Theater/album.json",
+    "artwork": "Lenny Bruce/Live at the Curran Theater/Artwork/disc.jpg"
+  },
+  "Sloppy Daniels": {
+    "artist": "Sloppy Daniels",
+    "title": "Sloppy Daniels",
+    "json": "Sloppy Daniels/album.json",
+    "artwork": "Sloppy Daniels/Artwork/disc.jpg"
+  },
+  "Comic Relief/Comic Relief VII": {
+    "artist": "Comic Relief",
+    "title": "Comic Relief VII",
+    "json": "Comic Relief/Comic Relief VII/album.json",
+    "artwork": null
+  },
+  "Comic Relief/The Best Of Comic relief 90": {
+    "artist": "Comic Relief",
+    "title": "The Best Of Comic relief 90",
+    "json": "Comic Relief/The Best Of Comic relief 90/album.json",
+    "artwork": null
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KEV'S KRISTMAS": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - KEV'S KRISTMAS",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KEV'S KRISTMAS/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KEV'S KRISTMAS/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin Bloody Wilson Christmas Album": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin Bloody Wilson Christmas Album",
+    "json": "Kevin Bloody Wilson/Kevin Bloody Wilson Christmas Album/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin Bloody Wilson Christmas Album/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - THE SECOND KUMIN OF KEV": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - THE SECOND KUMIN OF KEV",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - THE SECOND KUMIN OF KEV/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - THE SECOND KUMIN OF KEV/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - THE WORST OF KEVIN BLOODY WILSON": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - THE WORST OF KEVIN BLOODY WILSON",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - THE WORST OF KEVIN BLOODY WILSON/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - THE WORST OF KEVIN BLOODY WILSON/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - Let Loose Live In The Outback": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - Let Loose Live In The Outback",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - Let Loose Live In The Outback/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - Let Loose Live In The Outback/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - LET'S CALL HIM ... KEV!": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - LET'S CALL HIM ... KEV!",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - LET'S CALL HIM ... KEV!/album.json",
+    "artwork": null
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - BORN AGAIN PISS TANK": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - BORN AGAIN PISS TANK",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - BORN AGAIN PISS TANK/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - BORN AGAIN PISS TANK/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - YOUR AVERAGE AUSTRALIAN YOBBO": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - YOUR AVERAGE AUSTRALIAN YOBBO",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - YOUR AVERAGE AUSTRALIAN YOBBO/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - YOUR AVERAGE AUSTRALIAN YOBBO/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KALGOORLIE LOVE SONGS": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - KALGOORLIE LOVE SONGS",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KALGOORLIE LOVE SONGS/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KALGOORLIE LOVE SONGS/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KEV'S BACK (The Return of the Yobbo)": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - KEV'S BACK (The Return of the Yobbo)",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KEV'S BACK (The Return of the Yobbo)/album.json",
+    "artwork": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - KEV'S BACK (The Return of the Yobbo)/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - MY AUSTRALIAN ROOTS": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin 'Bloody' Wilson - MY AUSTRALIAN ROOTS",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - MY AUSTRALIAN ROOTS/album.json",
+    "artwork": null
+  },
+  "Joyce Grenfell/The Pleasure Of Your Company": {
+    "artist": "Joyce Grenfell",
+    "title": "The Pleasure Of Your Company",
+    "json": "Joyce Grenfell/The Pleasure Of Your Company/album.json",
+    "artwork": null
+  },
+  "Hinge & The Brackett/An Evening With": {
+    "artist": "Hinge & The Brackett",
+    "title": "An Evening With",
+    "json": "Hinge & The Brackett/An Evening With/album.json",
+    "artwork": "Hinge & The Brackett/An Evening With/Artwork/disc.jpg"
+  },
+  "Hinge & The Brackett/Volume 1": {
+    "artist": "Hinge & The Brackett",
+    "title": "Volume 1",
+    "json": "Hinge & The Brackett/Volume 1/album.json",
+    "artwork": "Hinge & The Brackett/Volume 1/Artwork/disc.jpg"
+  },
+  "Jerry Seinfeld/I'm Telling You For The Last Time": {
+    "artist": "Jerry Seinfeld",
+    "title": "I'm Telling You For The Last Time",
+    "json": "Jerry Seinfeld/I'm Telling You For The Last Time/album.json",
+    "artwork": "Jerry Seinfeld/I'm Telling You For The Last Time/Artwork/disc.jpg"
+  },
+  "Rick Reynolds/All Grown Up And No Place To Go": {
+    "artist": "Rick Reynolds",
+    "title": "All Grown Up And No Place To Go",
+    "json": "Rick Reynolds/All Grown Up And No Place To Go/album.json",
+    "artwork": null
+  },
+  "Don Adams/Get Smart": {
+    "artist": "Don Adams",
+    "title": "Get Smart",
+    "json": "Don Adams/Get Smart/album.json",
+    "artwork": "Don Adams/Get Smart/Artwork/disc.jpg"
+  },
+  "Paul Daniels/Magic Show": {
+    "artist": "Paul Daniels",
+    "title": "Magic Show",
+    "json": "Paul Daniels/Magic Show/album.json",
+    "artwork": "Paul Daniels/Magic Show/Artwork/disc.jpg"
+  },
+  "Peter Sellers/The Best Of Sellers": {
+    "artist": "Peter Sellers",
+    "title": "The Best Of Sellers",
+    "json": "Peter Sellers/The Best Of Sellers/album.json",
+    "artwork": "Peter Sellers/The Best Of Sellers/Artwork/disc.jpg"
+  },
+  "Peter Sellers/Sellers Market": {
+    "artist": "Peter Sellers",
+    "title": "Sellers Market",
+    "json": "Peter Sellers/Sellers Market/album.json",
+    "artwork": null
+  },
+  "Peter Sellers/w Joan Colains & Anthony Newley Fool Brittanica": {
+    "artist": "Peter Sellers",
+    "title": "w Joan Colains & Anthony Newley Fool Brittanica",
+    "json": "Peter Sellers/w Joan Colains & Anthony Newley Fool Brittanica/album.json",
+    "artwork": "Peter Sellers/w Joan Colains & Anthony Newley Fool Brittanica/Artwork/disc.jpg"
+  },
+  "Bobcat Golthwait/I Don't Mean To Offend You But You Look Like": {
+    "artist": "Bobcat Golthwait",
+    "title": "I Don't Mean To Offend You But You Look Like",
+    "json": "Bobcat Golthwait/I Don't Mean To Offend You But You Look Like/album.json",
+    "artwork": "Bobcat Golthwait/I Don't Mean To Offend You But You Look Like/Artwork/disc.jpg"
+  },
+  "Judy Tenuta/The Power Of Judyism": {
+    "artist": "Judy Tenuta",
+    "title": "The Power Of Judyism",
+    "json": "Judy Tenuta/The Power Of Judyism/album.json",
+    "artwork": null
+  },
+  "Judy Tenuta/Judy Tenuta Buy This Again Pigs": {
+    "artist": "Judy Tenuta",
+    "title": "Judy Tenuta Buy This Again Pigs",
+    "json": "Judy Tenuta/Judy Tenuta Buy This Again Pigs/album.json",
+    "artwork": "Judy Tenuta/Judy Tenuta Buy This Again Pigs/Artwork/disc.jpg"
+  },
+  "Judy Tenuta/Attention Butt Pirated And Lesbeterians": {
+    "artist": "Judy Tenuta",
+    "title": "Attention Butt Pirated And Lesbeterians",
+    "json": "Judy Tenuta/Attention Butt Pirated And Lesbeterians/album.json",
+    "artwork": "Judy Tenuta/Attention Butt Pirated And Lesbeterians/Artwork/disc.jpg"
+  },
+  "Patton Oswald/Werewolves And Lollipops": {
+    "artist": "Patton Oswald",
+    "title": "Werewolves And Lollipops",
+    "json": "Patton Oswald/Werewolves And Lollipops/album.json",
+    "artwork": null
+  },
+  "Steven Wright/I Have A Pony": {
+    "artist": "Steven Wright",
+    "title": "I Have A Pony",
+    "json": "Steven Wright/I Have A Pony/album.json",
+    "artwork": "Steven Wright/I Have A Pony/Artwork/disc.jpg"
+  },
+  "Lily Tomlin/This Is A Recording": {
+    "artist": "Lily Tomlin",
+    "title": "This Is A Recording",
+    "json": "Lily Tomlin/This Is A Recording/album.json",
+    "artwork": "Lily Tomlin/This Is A Recording/Artwork/disc.jpg"
+  },
+  "The Majestics/Tutti Frutti": {
+    "artist": "The Majestics",
+    "title": "Tutti Frutti",
+    "json": "The Majestics/Tutti Frutti/album.json",
+    "artwork": "The Majestics/Tutti Frutti/Artwork/disc.jpg"
+  },
+  "Frankie Howerd/At The Establishment Club & At The BBC": {
+    "artist": "Frankie Howerd",
+    "title": "At The Establishment Club & At The BBC",
+    "json": "Frankie Howerd/At The Establishment Club & At The BBC/album.json",
+    "artwork": "Frankie Howerd/At The Establishment Club & At The BBC/Artwork/disc.jpg"
+  },
+  "Dr Demento/The Dr Demento Show - Holidays in Dementia, Dec 19, 1976/Christmas in Dementia Disc Two": {
+    "artist": "Dr Demento",
+    "title": "Christmas in Dementia Disc Two",
+    "json": "Dr Demento/The Dr Demento Show - Holidays in Dementia, Dec 19, 1976/Christmas in Dementia Disc Two/album.json",
+    "artwork": null
+  },
+  "Dr Demento/The Dr Demento Show - Holidays in Dementia, Dec 19, 1976/Christmas in Dementia Disc One": {
+    "artist": "Dr Demento",
+    "title": "Christmas in Dementia Disc One",
+    "json": "Dr Demento/The Dr Demento Show - Holidays in Dementia, Dec 19, 1976/Christmas in Dementia Disc One/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Presents Greatest Christmas Novelty CD": {
+    "artist": "Dr Demento",
+    "title": "Dr Demento Presents Greatest Christmas Novelty CD",
+    "json": "Dr Demento/Dr Demento Presents Greatest Christmas Novelty CD/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Spooky Tunes & Scary Melodies": {
+    "artist": "Dr Demento",
+    "title": "Spooky Tunes & Scary Melodies",
+    "json": "Dr Demento/Spooky Tunes & Scary Melodies/album.json",
+    "artwork": "Dr Demento/Spooky Tunes & Scary Melodies/Artwork/disc.jpg"
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 04": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 04",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 04/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 06": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 06",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 06/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 01": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 01",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 01/album.json",
+    "artwork": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 01/Artwork/disc.jpg"
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 12": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 12",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 12/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 08": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 08",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 08/album.json",
+    "artwork": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 08/Artwork/disc.jpg"
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 03": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 03",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 03/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 11": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 11",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 11/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 14": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 14",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 14/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 09": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 09",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 09/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 10": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 10",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 10/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 02": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 02",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 02/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 05": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 05",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 05/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 13": {
+    "artist": "Dr Demento",
+    "title": "Basement Tapes 13",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement Tapes 13/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento Basement Tapes/Basement tapes 07": {
+    "artist": "Dr Demento",
+    "title": "Basement tapes 07",
+    "json": "Dr Demento/Dr Demento Basement Tapes/Basement tapes 07/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento 30th Anniversary Collection/Dr. Demento 30th Anniversary Collection - Disk 2": {
+    "artist": "Dr Demento",
+    "title": "Dr. Demento 30th Anniversary Collection - Disk 2",
+    "json": "Dr Demento/Dr Demento 30th Anniversary Collection/Dr. Demento 30th Anniversary Collection - Disk 2/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento 30th Anniversary Collection/Dr. Demento 30th Anniversary Collection - Disk 1": {
+    "artist": "Dr Demento",
+    "title": "Dr. Demento 30th Anniversary Collection - Disk 1",
+    "json": "Dr Demento/Dr Demento 30th Anniversary Collection/Dr. Demento 30th Anniversary Collection - Disk 1/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento 25th Anniversary Collection/Dr. Demento 25th Anniversary Collection - Disk 2": {
+    "artist": "Dr Demento",
+    "title": "Dr. Demento 25th Anniversary Collection - Disk 2",
+    "json": "Dr Demento/Dr Demento 25th Anniversary Collection/Dr. Demento 25th Anniversary Collection - Disk 2/album.json",
+    "artwork": null
+  },
+  "Dr Demento/Dr Demento 25th Anniversary Collection/Dr. Demento 25th Anniversary Collection - Disc 1": {
+    "artist": "Dr Demento",
+    "title": "Dr. Demento 25th Anniversary Collection - Disc 1",
+    "json": "Dr Demento/Dr Demento 25th Anniversary Collection/Dr. Demento 25th Anniversary Collection - Disc 1/album.json",
+    "artwork": "Dr Demento/Dr Demento 25th Anniversary Collection/Dr. Demento 25th Anniversary Collection - Disc 1/Artwork/disc.jpg"
+  },
+  "Dr Demento/Dr Demento 20th Anniversary Collection/Dr. Demento 20th Anniversary Collection - Disc 1": {
+    "artist": "Dr Demento",
+    "title": "Dr. Demento 20th Anniversary Collection - Disc 1",
+    "json": "Dr Demento/Dr Demento 20th Anniversary Collection/Dr. Demento 20th Anniversary Collection - Disc 1/album.json",
+    "artwork": "Dr Demento/Dr Demento 20th Anniversary Collection/Dr. Demento 20th Anniversary Collection - Disc 1/Artwork/disc.jpg"
+  },
+  "Dr Demento/Dr Demento 20th Anniversary Collection/Dr. Demento 20th Anniversary Collection - Disc 2": {
+    "artist": "Dr Demento",
+    "title": "Dr. Demento 20th Anniversary Collection - Disc 2",
+    "json": "Dr Demento/Dr Demento 20th Anniversary Collection/Dr. Demento 20th Anniversary Collection - Disc 2/album.json",
+    "artwork": "Dr Demento/Dr Demento 20th Anniversary Collection/Dr. Demento 20th Anniversary Collection - Disc 2/Artwork/disc.jpg"
+  },
+  "Oscar Wilde Rewady Basil Rathbone/The Selfish Giant": {
+    "artist": "Oscar Wilde Rewady Basil Rathbone",
+    "title": "The Selfish Giant",
+    "json": "Oscar Wilde Rewady Basil Rathbone/The Selfish Giant/album.json",
+    "artwork": null
+  },
+  "Oscar Wilde Rewady Basil Rathbone/The Nightingdale And The Rose": {
+    "artist": "Oscar Wilde Rewady Basil Rathbone",
+    "title": "The Nightingdale And The Rose",
+    "json": "Oscar Wilde Rewady Basil Rathbone/The Nightingdale And The Rose/album.json",
+    "artwork": null
+  },
+  "Oscar Wilde Rewady Basil Rathbone/The Happy Prince": {
+    "artist": "Oscar Wilde Rewady Basil Rathbone",
+    "title": "The Happy Prince",
+    "json": "Oscar Wilde Rewady Basil Rathbone/The Happy Prince/album.json",
+    "artwork": null
+  },
+  "Harry Shearer/It Must Have Been Something I Said": {
+    "artist": "Harry Shearer",
+    "title": "It Must Have Been Something I Said",
+    "json": "Harry Shearer/It Must Have Been Something I Said/album.json",
+    "artwork": "Harry Shearer/It Must Have Been Something I Said/Artwork/disc.jpg"
+  },
+  "Tony Hancock/Pieces Of Hancock": {
+    "artist": "Tony Hancock",
+    "title": "Pieces Of Hancock",
+    "json": "Tony Hancock/Pieces Of Hancock/album.json",
+    "artwork": "Tony Hancock/Pieces Of Hancock/Artwork/disc.jpg"
+  },
+  "Tony Hancock/A Sunday Afternoon At Home": {
+    "artist": "Tony Hancock",
+    "title": "A Sunday Afternoon At Home",
+    "json": "Tony Hancock/A Sunday Afternoon At Home/album.json",
+    "artwork": null
+  },
+  "Tony Hancock/The Radio Ham-The Blood Donor": {
+    "artist": "Tony Hancock",
+    "title": "The Radio Ham-The Blood Donor",
+    "json": "Tony Hancock/The Radio Ham-The Blood Donor/album.json",
+    "artwork": null
+  },
+  "Tony Hancock/The Reunion Party-The Missing Page": {
+    "artist": "Tony Hancock",
+    "title": "The Reunion Party-The Missing Page",
+    "json": "Tony Hancock/The Reunion Party-The Missing Page/album.json",
+    "artwork": null
+  },
+  "Alan Povey/Owl Greendad Piggot": {
+    "artist": "Alan Povey",
+    "title": "Owl Greendad Piggot",
+    "json": "Alan Povey/Owl Greendad Piggot/album.json",
+    "artwork": "Alan Povey/Owl Greendad Piggot/Artwork/disc.jpg"
+  },
+  "Jimmy Tingle": {
+    "artist": "Jimmy Tingle",
+    "title": "Jimmy Tingle",
+    "json": "Jimmy Tingle/album.json",
+    "artwork": null
+  },
+  "Charlie Drake/Hello My Darlings": {
+    "artist": "Charlie Drake",
+    "title": "Hello My Darlings",
+    "json": "Charlie Drake/Hello My Darlings/album.json",
+    "artwork": "Charlie Drake/Hello My Darlings/Artwork/disc.jpg"
+  },
+  "John Arlott & The Yeties/The Sound Of Cricket": {
+    "artist": "John Arlott & The Yeties",
+    "title": "The Sound Of Cricket",
+    "json": "John Arlott & The Yeties/The Sound Of Cricket/album.json",
+    "artwork": null
+  },
+  "WC Fields/Temperance Lecture": {
+    "artist": "WC Fields",
+    "title": "Temperance Lecture",
+    "json": "WC Fields/Temperance Lecture/album.json",
+    "artwork": "WC Fields/Temperance Lecture/Artwork/disc.jpg"
+  },
+  "WC Fields/Poppy Lux Radio Play": {
+    "artist": "WC Fields",
+    "title": "Poppy Lux Radio Play",
+    "json": "WC Fields/Poppy Lux Radio Play/album.json",
+    "artwork": "WC Fields/Poppy Lux Radio Play/Artwork/disc.jpg"
+  },
+  "WC Fields/The Further Adventures of Larson E Whipsnade and other Taradiddles [": {
+    "artist": "WC Fields",
+    "title": "The Further Adventures of Larson E Whipsnade and other Taradiddles [",
+    "json": "WC Fields/The Further Adventures of Larson E Whipsnade and other Taradiddles [/album.json",
+    "artwork": "WC Fields/The Further Adventures of Larson E Whipsnade and other Taradiddles [/Artwork/disc.jpg"
+  },
+  "Hello Cheeky/The Least Word Of Helloy Cheeky": {
+    "artist": "Hello Cheeky",
+    "title": "The Least Word Of Helloy Cheeky",
+    "json": "Hello Cheeky/The Least Word Of Helloy Cheeky/album.json",
+    "artwork": "Hello Cheeky/The Least Word Of Helloy Cheeky/Artwork/disc.jpg"
+  },
+  "Bob Rivers/Bob Rivers 1-4/Greatest Hits (Disc 3)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits (Disc 3)",
+    "json": "Bob Rivers/Bob Rivers 1-4/Greatest Hits (Disc 3)/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Bob Rivers 1-4/Greatest Hits  (Disc 2)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits  (Disc 2)",
+    "json": "Bob Rivers/Bob Rivers 1-4/Greatest Hits  (Disc 2)/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Bob Rivers 1-4/Greatest Hits  (Disc 4)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits  (Disc 4)",
+    "json": "Bob Rivers/Bob Rivers 1-4/Greatest Hits  (Disc 4)/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Bob Rivers 1-4/Greatest Hits (Disc 1)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits (Disc 1)",
+    "json": "Bob Rivers/Bob Rivers 1-4/Greatest Hits (Disc 1)/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Best Of Bob RIvers Volume 1 and 2": {
+    "artist": "Bob Rivers",
+    "title": "Best Of Bob RIvers Volume 1 and 2",
+    "json": "Bob Rivers/Best Of Bob RIvers Volume 1 and 2/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Bob Rivers 5-7/Greatest Hits (Disc 6)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits (Disc 6)",
+    "json": "Bob Rivers/Bob Rivers 5-7/Greatest Hits (Disc 6)/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Bob Rivers 5-7/Greatest Hits (Disc 5)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits (Disc 5)",
+    "json": "Bob Rivers/Bob Rivers 5-7/Greatest Hits (Disc 5)/album.json",
+    "artwork": null
+  },
+  "Bob Rivers/Bob Rivers 5-7/Greatest Hits (Disc 7)": {
+    "artist": "Bob Rivers",
+    "title": "Greatest Hits (Disc 7)",
+    "json": "Bob Rivers/Bob Rivers 5-7/Greatest Hits (Disc 7)/album.json",
+    "artwork": null
+  },
+  "Gerard Hoffnung/At The Oxford Union": {
+    "artist": "Gerard Hoffnung",
+    "title": "At The Oxford Union",
+    "json": "Gerard Hoffnung/At The Oxford Union/album.json",
+    "artwork": "Gerard Hoffnung/At The Oxford Union/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1997 - Sixteen Scandals": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1997 - Sixteen Scandals",
+    "json": "The Capitol Steps/Songs of 1997 - Sixteen Scandals/album.json",
+    "artwork": "The Capitol Steps/Songs of 1997 - Sixteen Scandals/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2002 - When Bush Comes To Shove": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2002 - When Bush Comes To Shove",
+    "json": "The Capitol Steps/Songs of 2002 - When Bush Comes To Shove/album.json",
+    "artwork": "The Capitol Steps/Songs of 2002 - When Bush Comes To Shove/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2006 - O Christmas Bush (Holiday Release)": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2006 - O Christmas Bush (Holiday Release)",
+    "json": "The Capitol Steps/Songs of 2006 - O Christmas Bush (Holiday Release)/album.json",
+    "artwork": "The Capitol Steps/Songs of 2006 - O Christmas Bush (Holiday Release)/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1990 - Sheik, Rattle & Roll": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1990 - Sheik, Rattle & Roll",
+    "json": "The Capitol Steps/Songs of 1990 - Sheik, Rattle & Roll/album.json",
+    "artwork": "The Capitol Steps/Songs of 1990 - Sheik, Rattle & Roll/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1991 - 76 Bad Loans": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1991 - 76 Bad Loans",
+    "json": "The Capitol Steps/Songs of 1991 - 76 Bad Loans/album.json",
+    "artwork": "The Capitol Steps/Songs of 1991 - 76 Bad Loans/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1993 - The Joy Of Sax": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1993 - The Joy Of Sax",
+    "json": "The Capitol Steps/Songs of 1993 - The Joy Of Sax/album.json",
+    "artwork": "The Capitol Steps/Songs of 1993 - The Joy Of Sax/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2007 - Springtime For Liberals": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2007 - Springtime For Liberals",
+    "json": "The Capitol Steps/Songs of 2007 - Springtime For Liberals/album.json",
+    "artwork": "The Capitol Steps/Songs of 2007 - Springtime For Liberals/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2000 - It's Not Over 'Til The First Lady Sings": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2000 - It's Not Over 'Til The First Lady Sings",
+    "json": "The Capitol Steps/Songs of 2000 - It's Not Over 'Til The First Lady Sings/album.json",
+    "artwork": "The Capitol Steps/Songs of 2000 - It's Not Over 'Til The First Lady Sings/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2001 - One Bush, Two Bush, Old Bush, New Bush": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2001 - One Bush, Two Bush, Old Bush, New Bush",
+    "json": "The Capitol Steps/Songs of 2001 - One Bush, Two Bush, Old Bush, New Bush/album.json",
+    "artwork": "The Capitol Steps/Songs of 2001 - One Bush, Two Bush, Old Bush, New Bush/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1999 - First Lady And The Tramp": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1999 - First Lady And The Tramp",
+    "json": "The Capitol Steps/Songs of 1999 - First Lady And The Tramp/album.json",
+    "artwork": "The Capitol Steps/Songs of 1999 - First Lady And The Tramp/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1984 - Live At The Shoreham": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1984 - Live At The Shoreham",
+    "json": "The Capitol Steps/Songs of 1984 - Live At The Shoreham/album.json",
+    "artwork": "The Capitol Steps/Songs of 1984 - Live At The Shoreham/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2006 - I'm So Indicted": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2006 - I'm So Indicted",
+    "json": "The Capitol Steps/Songs of 2006 - I'm So Indicted/album.json",
+    "artwork": "The Capitol Steps/Songs of 2006 - I'm So Indicted/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1996 - Return To Center": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1996 - Return To Center",
+    "json": "The Capitol Steps/Songs of 1996 - Return To Center/album.json",
+    "artwork": "The Capitol Steps/Songs of 1996 - Return To Center/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1989 & 1990 - Georgie On My Mind": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1989 & 1990 - Georgie On My Mind",
+    "json": "The Capitol Steps/Songs of 1989 & 1990 - Georgie On My Mind/album.json",
+    "artwork": "The Capitol Steps/Songs of 1989 & 1990 - Georgie On My Mind/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1994 - Lord Of The Fries": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1994 - Lord Of The Fries",
+    "json": "The Capitol Steps/Songs of 1994 - Lord Of The Fries/album.json",
+    "artwork": "The Capitol Steps/Songs of 1994 - Lord Of The Fries/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1995 - A Whole Newt World": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1995 - A Whole Newt World",
+    "json": "The Capitol Steps/Songs of 1995 - A Whole Newt World/album.json",
+    "artwork": "The Capitol Steps/Songs of 1995 - A Whole Newt World/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2004 - Papa's Got A Brand New Baghdad": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2004 - Papa's Got A Brand New Baghdad",
+    "json": "The Capitol Steps/Songs of 2004 - Papa's Got A Brand New Baghdad/album.json",
+    "artwork": "The Capitol Steps/Songs of 2004 - Papa's Got A Brand New Baghdad/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1998 - Unzippin' My Doo-Dah": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1998 - Unzippin' My Doo-Dah",
+    "json": "The Capitol Steps/Songs of 1998 - Unzippin' My Doo-Dah/album.json",
+    "artwork": "The Capitol Steps/Songs of 1998 - Unzippin' My Doo-Dah/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1986 - Thank God I'm A Contra Boy": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1986 - Thank God I'm A Contra Boy",
+    "json": "The Capitol Steps/Songs of 1986 - Thank God I'm A Contra Boy/album.json",
+    "artwork": null
+  },
+  "The Capitol Steps/Songs of 2005 - Four More Years In The Bush Leagues": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2005 - Four More Years In The Bush Leagues",
+    "json": "The Capitol Steps/Songs of 2005 - Four More Years In The Bush Leagues/album.json",
+    "artwork": "The Capitol Steps/Songs of 2005 - Four More Years In The Bush Leagues/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1992 - Fools On the Hill": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1992 - Fools On the Hill",
+    "json": "The Capitol Steps/Songs of 1992 - Fools On the Hill/album.json",
+    "artwork": "The Capitol Steps/Songs of 1992 - Fools On the Hill/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1989 - Stand By Your Dan": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1989 - Stand By Your Dan",
+    "json": "The Capitol Steps/Songs of 1989 - Stand By Your Dan/album.json",
+    "artwork": "The Capitol Steps/Songs of 1989 - Stand By Your Dan/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1993 - All I Want For Christmas Is A Tax Increase (Holiday Release)": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1993 - All I Want For Christmas Is A Tax Increase (Holiday Release)",
+    "json": "The Capitol Steps/Songs of 1993 - All I Want For Christmas Is A Tax Increase (Holiday Release)/album.json",
+    "artwork": "The Capitol Steps/Songs of 1993 - All I Want For Christmas Is A Tax Increase (Holiday Release)/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 2008 - Campaign and Suffering": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2008 - Campaign and Suffering",
+    "json": "The Capitol Steps/Songs of 2008 - Campaign and Suffering/album.json",
+    "artwork": "The Capitol Steps/Songs of 2008 - Campaign and Suffering/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1988 - Shamlet - A Political Comedy Of Errors": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1988 - Shamlet - A Political Comedy Of Errors",
+    "json": "The Capitol Steps/Songs of 1988 - Shamlet - A Political Comedy Of Errors/album.json",
+    "artwork": "The Capitol Steps/Songs of 1988 - Shamlet - A Political Comedy Of Errors/Artwork/disc.jpg"
+  },
+  "The Capitol Steps/Songs of 1987 - Workin' 9 To 10": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1987 - Workin' 9 To 10",
+    "json": "The Capitol Steps/Songs of 1987 - Workin' 9 To 10/album.json",
+    "artwork": null
+  },
+  "The Capitol Steps/Songs of 1985 - We Arm The World": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 1985 - We Arm The World",
+    "json": "The Capitol Steps/Songs of 1985 - We Arm The World/album.json",
+    "artwork": null
+  },
+  "The Capitol Steps/Songs of 2003 - Between Iraq and a Hard Place": {
+    "artist": "The Capitol Steps",
+    "title": "Songs of 2003 - Between Iraq and a Hard Place",
+    "json": "The Capitol Steps/Songs of 2003 - Between Iraq and a Hard Place/album.json",
+    "artwork": "The Capitol Steps/Songs of 2003 - Between Iraq and a Hard Place/Artwork/disc.jpg"
+  },
+  "Captain Howdy/Tattoo Of Blood": {
+    "artist": "Captain Howdy",
+    "title": "Tattoo Of Blood",
+    "json": "Captain Howdy/Tattoo Of Blood/album.json",
+    "artwork": null
+  },
+  "Captain Howdy/Bongos, Bass & Bob": {
+    "artist": "Captain Howdy",
+    "title": "Bongos, Bass & Bob",
+    "json": "Captain Howdy/Bongos, Bass & Bob/album.json",
+    "artwork": null
+  },
+  "That Was The Week That Was": {
+    "artist": "That Was The Week That Was",
+    "title": "That Was The Week That Was",
+    "json": "That Was The Week That Was/album.json",
+    "artwork": "That Was The Week That Was/Artwork/disc.jpg"
+  },
+  "Radio Active/Radio Active - CD": {
+    "artist": "Radio Active",
+    "title": "Radio Active - CD",
+    "json": "Radio Active/Radio Active - CD/album.json",
+    "artwork": "Radio Active/Radio Active - CD/Artwork/disc.jpg"
+  },
+  "Shelley Berman/Inside Shelly Berman": {
+    "artist": "Shelley Berman",
+    "title": "Inside Shelly Berman",
+    "json": "Shelley Berman/Inside Shelly Berman/album.json",
+    "artwork": "Shelley Berman/Inside Shelly Berman/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Uncensored": {
+    "artist": "Redd Foxx",
+    "title": "Uncensored",
+    "json": "Redd Foxx/Uncensored/album.json",
+    "artwork": "Redd Foxx/Uncensored/Artwork/disc.jpg"
+  },
+  "Redd Foxx/The Best Of Volume": {
+    "artist": "Redd Foxx",
+    "title": "The Best Of Volume",
+    "json": "Redd Foxx/The Best Of Volume/album.json",
+    "artwork": null
+  },
+  "Redd Foxx/Live And Funny": {
+    "artist": "Redd Foxx",
+    "title": "Live And Funny",
+    "json": "Redd Foxx/Live And Funny/album.json",
+    "artwork": "Redd Foxx/Live And Funny/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Jokes I Can't Tell On TV": {
+    "artist": "Redd Foxx",
+    "title": "Jokes I Can't Tell On TV",
+    "json": "Redd Foxx/Jokes I Can't Tell On TV/album.json",
+    "artwork": null
+  },
+  "Redd Foxx/Laff Of The Party Vol 1": {
+    "artist": "Redd Foxx",
+    "title": "Laff Of The Party Vol 1",
+    "json": "Redd Foxx/Laff Of The Party Vol 1/album.json",
+    "artwork": "Redd Foxx/Laff Of The Party Vol 1/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Sly Sex ( 1960 )": {
+    "artist": "Redd Foxx",
+    "title": "Sly Sex ( 1960 )",
+    "json": "Redd Foxx/Sly Sex ( 1960 )/album.json",
+    "artwork": null
+  },
+  "Redd Foxx/The Best Of Volume 5": {
+    "artist": "Redd Foxx",
+    "title": "The Best Of Volume 5",
+    "json": "Redd Foxx/The Best Of Volume 5/album.json",
+    "artwork": null
+  },
+  "Redd Foxx/Superstar": {
+    "artist": "Redd Foxx",
+    "title": "Superstar",
+    "json": "Redd Foxx/Superstar/album.json",
+    "artwork": "Redd Foxx/Superstar/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Both Sides Of": {
+    "artist": "Redd Foxx",
+    "title": "Both Sides Of",
+    "json": "Redd Foxx/Both Sides Of/album.json",
+    "artwork": "Redd Foxx/Both Sides Of/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Have One On Me": {
+    "artist": "Redd Foxx",
+    "title": "Have One On Me",
+    "json": "Redd Foxx/Have One On Me/album.json",
+    "artwork": "Redd Foxx/Have One On Me/Artwork/disc.jpg"
+  },
+  "Redd Foxx/The Best Of Party Fun": {
+    "artist": "Redd Foxx",
+    "title": "The Best Of Party Fun",
+    "json": "Redd Foxx/The Best Of Party Fun/album.json",
+    "artwork": "Redd Foxx/The Best Of Party Fun/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Sly Sex": {
+    "artist": "Redd Foxx",
+    "title": "Sly Sex",
+    "json": "Redd Foxx/Sly Sex/album.json",
+    "artwork": "Redd Foxx/Sly Sex/Artwork/disc.jpg"
+  },
+  "Redd Foxx/Redd Foxx - Fugg it (The Best Of) - 1998 [FLAC] [RLG]": {
+    "artist": "Redd Foxx",
+    "title": "Redd Foxx - Fugg it (The Best Of) - 1998 [FLAC] [RLG]",
+    "json": "Redd Foxx/Redd Foxx - Fugg it (The Best Of) - 1998 [FLAC] [RLG]/album.json",
+    "artwork": "Redd Foxx/Redd Foxx - Fugg it (The Best Of) - 1998 [FLAC] [RLG]/Artwork/disc.jpg"
+  },
+  "Phil Cool/Not Just A Pretty Face": {
+    "artist": "Phil Cool",
+    "title": "Not Just A Pretty Face",
+    "json": "Phil Cool/Not Just A Pretty Face/album.json",
+    "artwork": "Phil Cool/Not Just A Pretty Face/Artwork/disc.jpg"
+  },
+  "Clive James/Charles Charming’s Challenges On The Pathway To The Throne": {
+    "artist": "Clive James",
+    "title": "Charles Charming’s Challenges On The Pathway To The Throne",
+    "json": "Clive James/Charles Charming’s Challenges On The Pathway To The Throne/album.json",
+    "artwork": "Clive James/Charles Charming’s Challenges On The Pathway To The Throne/Artwork/disc.jpg"
+  },
+  "David Gunson/What Goes Up Might Come Down": {
+    "artist": "David Gunson",
+    "title": "What Goes Up Might Come Down",
+    "json": "David Gunson/What Goes Up Might Come Down/album.json",
+    "artwork": "David Gunson/What Goes Up Might Come Down/Artwork/disc.jpg"
+  },
+  "Aunty Jack/The Auntyology (1972-1985)": {
+    "artist": "Aunty Jack",
+    "title": "The Auntyology (1972-1985)",
+    "json": "Aunty Jack/The Auntyology (1972-1985)/album.json",
+    "artwork": null
+  },
+  "Aunty Jack/Aunty Jack Sings Woolongong": {
+    "artist": "Aunty Jack",
+    "title": "Aunty Jack Sings Woolongong",
+    "json": "Aunty Jack/Aunty Jack Sings Woolongong/album.json",
+    "artwork": null
+  },
+  "The Goodies/Nothing To Do With Us!": {
+    "artist": "The Goodies",
+    "title": "Nothing To Do With Us!",
+    "json": "The Goodies/Nothing To Do With Us!/album.json",
+    "artwork": "The Goodies/Nothing To Do With Us!/Artwork/disc.jpg"
+  },
+  "Milt Karmen/Here's Mit Karmen": {
+    "artist": "Milt Karmen",
+    "title": "Here's Mit Karmen",
+    "json": "Milt Karmen/Here's Mit Karmen/album.json",
+    "artwork": "Milt Karmen/Here's Mit Karmen/Artwork/disc.jpg"
+  },
+  "Watergate The Break-In/Watergate The Break In": {
+    "artist": "Watergate The Break-In",
+    "title": "Watergate The Break In",
+    "json": "Watergate The Break-In/Watergate The Break In/album.json",
+    "artwork": "Watergate The Break-In/Watergate The Break In/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/06 WP Songs For Ners And Perverts": {
+    "artist": "Wally Pleasent",
+    "title": "06 WP Songs For Ners And Perverts",
+    "json": "Wally Pleasent/06 WP Songs For Ners And Perverts/album.json",
+    "artwork": "Wally Pleasent/06 WP Songs For Ners And Perverts/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/03. WP Welcome To Pleasentville": {
+    "artist": "Wally Pleasent",
+    "title": "03. WP Welcome To Pleasentville",
+    "json": "Wally Pleasent/03. WP Welcome To Pleasentville/album.json",
+    "artwork": "Wally Pleasent/03. WP Welcome To Pleasentville/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/04. WP Houses Of The Holy Moly": {
+    "artist": "Wally Pleasent",
+    "title": "04. WP Houses Of The Holy Moly",
+    "json": "Wally Pleasent/04. WP Houses Of The Holy Moly/album.json",
+    "artwork": "Wally Pleasent/04. WP Houses Of The Holy Moly/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/07. Waly Pleasent Happy Hour": {
+    "artist": "Wally Pleasent",
+    "title": "07. Waly Pleasent Happy Hour",
+    "json": "Wally Pleasent/07. Waly Pleasent Happy Hour/album.json",
+    "artwork": "Wally Pleasent/07. Waly Pleasent Happy Hour/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/02. WP Songs ABout Stuff": {
+    "artist": "Wally Pleasent",
+    "title": "02. WP Songs ABout Stuff",
+    "json": "Wally Pleasent/02. WP Songs ABout Stuff/album.json",
+    "artwork": "Wally Pleasent/02. WP Songs ABout Stuff/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/01. WP Monsters Last Ball": {
+    "artist": "Wally Pleasent",
+    "title": "01. WP Monsters Last Ball",
+    "json": "Wally Pleasent/01. WP Monsters Last Ball/album.json",
+    "artwork": "Wally Pleasent/01. WP Monsters Last Ball/Artwork/disc.jpg"
+  },
+  "Bob Newhart/Somethng Like This": {
+    "artist": "Bob Newhart",
+    "title": "Somethng Like This",
+    "json": "Bob Newhart/Somethng Like This/album.json",
+    "artwork": null
+  },
+  "Bob Newhart/The Button Down Concert": {
+    "artist": "Bob Newhart",
+    "title": "The Button Down Concert",
+    "json": "Bob Newhart/The Button Down Concert/album.json",
+    "artwork": "Bob Newhart/The Button Down Concert/Artwork/disc.jpg"
+  },
+  "Morecombe & Wise/An Evening With Eric Wise At Eric Morecombe's Place": {
+    "artist": "Morecombe & Wise",
+    "title": "An Evening With Eric Wise At Eric Morecombe's Place",
+    "json": "Morecombe & Wise/An Evening With Eric Wise At Eric Morecombe's Place/album.json",
+    "artwork": "Morecombe & Wise/An Evening With Eric Wise At Eric Morecombe's Place/Artwork/disc.jpg"
+  },
+  "At Last The 1948 Show/At Last The 1948 Show": {
+    "artist": "At Last The 1948 Show",
+    "title": "At Last The 1948 Show",
+    "json": "At Last The 1948 Show/At Last The 1948 Show/album.json",
+    "artwork": "At Last The 1948 Show/At Last The 1948 Show/Artwork/disc.jpg"
+  },
+  "Tony Capstick/Capstrick Comes Home": {
+    "artist": "Tony Capstick",
+    "title": "Capstrick Comes Home",
+    "json": "Tony Capstick/Capstrick Comes Home/album.json",
+    "artwork": "Tony Capstick/Capstrick Comes Home/Artwork/disc.jpg"
+  },
+  "Smith And Jones/Bitter And Twisted": {
+    "artist": "Smith And Jones",
+    "title": "Bitter And Twisted",
+    "json": "Smith And Jones/Bitter And Twisted/album.json",
+    "artwork": "Smith And Jones/Bitter And Twisted/Artwork/disc.jpg"
+  },
+  "Smith And Jones/Scratch And Sniff": {
+    "artist": "Smith And Jones",
+    "title": "Scratch And Sniff",
+    "json": "Smith And Jones/Scratch And Sniff/album.json",
+    "artwork": "Smith And Jones/Scratch And Sniff/Artwork/disc.jpg"
+  },
+  "Smith And Jones/Alas Smith And Jones": {
+    "artist": "Smith And Jones",
+    "title": "Alas Smith And Jones",
+    "json": "Smith And Jones/Alas Smith And Jones/album.json",
+    "artwork": "Smith And Jones/Alas Smith And Jones/Artwork/disc.jpg"
+  },
+  "Nichols & May/An Evening With": {
+    "artist": "Nichols & May",
+    "title": "An Evening With",
+    "json": "Nichols & May/An Evening With/album.json",
+    "artwork": "Nichols & May/An Evening With/Artwork/disc.jpg"
+  },
+  "Nichols & May/Eamine Doctors": {
+    "artist": "Nichols & May",
+    "title": "Eamine Doctors",
+    "json": "Nichols & May/Eamine Doctors/album.json",
+    "artwork": "Nichols & May/Eamine Doctors/Artwork/disc.jpg"
+  },
+  "Shut Up Little Man An Audio Misaventure": {
+    "artist": "Shut Up Little Man An Audio Misaventure",
+    "title": "Shut Up Little Man An Audio Misaventure",
+    "json": "Shut Up Little Man An Audio Misaventure/album.json",
+    "artwork": "Shut Up Little Man An Audio Misaventure/Artwork/disc.jpg"
+  },
+  "Uncle Bonsai/Myn Ynd Wymyn": {
+    "artist": "Uncle Bonsai",
+    "title": "Myn Ynd Wymyn",
+    "json": "Uncle Bonsai/Myn Ynd Wymyn/album.json",
+    "artwork": "Uncle Bonsai/Myn Ynd Wymyn/Artwork/disc.jpg"
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Rant In E-minor": {
+    "artist": "Bill Hicks",
+    "title": "Rant In E-minor",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Rant In E-minor/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Dangerous": {
+    "artist": "Bill Hicks",
+    "title": "Dangerous",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Dangerous/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Relentless": {
+    "artist": "Bill Hicks",
+    "title": "Relentless",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Relentless/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Love, Laughter and Truth": {
+    "artist": "Bill Hicks",
+    "title": "Love, Laughter and Truth",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Love, Laughter and Truth/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Flying Saucer Tour Vol 1": {
+    "artist": "Bill Hicks",
+    "title": "Flying Saucer Tour Vol 1",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Flying Saucer Tour Vol 1/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/I'm Sorry Folks": {
+    "artist": "Bill Hicks",
+    "title": "I'm Sorry Folks",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/I'm Sorry Folks/album.json",
+    "artwork": "Bill Hicks/Bill Hicks - Comedy Albums/I'm Sorry Folks/Artwork/disc.jpg"
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bill Hicks - Philosophy, The Best Of": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Philosophy, The Best Of",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bill Hicks - Philosophy, The Best Of/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago 1989": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Chicago 1989",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago 1989/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago Funny Firm": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Chicago Funny Firm",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago Funny Firm/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Dark Poet": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Dark Poet",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Dark Poet/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Filling Up The Hump": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Filling Up The Hump",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Filling Up The Hump/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Queens Theatre Late Show": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Queens Theatre Late Show",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Queens Theatre Late Show/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Queens Theatre Early Show": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Queens Theatre Early Show",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Queens Theatre Early Show/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Revelations": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Revelations",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Revelations/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - I'm Sorry Folks/Bill Hicks - I'm Sorry Folks - Part 2": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - I'm Sorry Folks - Part 2",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - I'm Sorry Folks/Bill Hicks - I'm Sorry Folks - Part 2/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - I'm Sorry Folks/Bill Hicks - I'm Sorry Folks - Part 1": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - I'm Sorry Folks - Part 1",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - I'm Sorry Folks/Bill Hicks - I'm Sorry Folks - Part 1/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Egham": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Egham",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Egham/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago 90": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Chicago 90",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago 90/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Relentless In Montreal": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Relentless In Montreal",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Relentless In Montreal/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago 91": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Chicago 91",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Chicago 91/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Salvation (Oxford 1992)": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Salvation (Oxford 1992)",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Salvation (Oxford 1992)/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Salvation (Oxford 1992)/Double": {
+    "artist": "Bill Hicks",
+    "title": "Double",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Salvation (Oxford 1992)/Double/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Brighton": {
+    "artist": "Bill Hicks",
+    "title": "Bill Hicks - Brighton",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Bootlegs/Bill Hicks - Brighton/album.json",
+    "artwork": null
+  },
+  "Bill Hicks/Bill Hicks - Comedy Albums/Arizona Bay": {
+    "artist": "Bill Hicks",
+    "title": "Arizona Bay",
+    "json": "Bill Hicks/Bill Hicks - Comedy Albums/Arizona Bay/album.json",
+    "artwork": "Bill Hicks/Bill Hicks - Comedy Albums/Arizona Bay/Artwork/disc.jpg"
+  },
+  "Carl Reiner & Mel Brooks/The Complete 2000 Year Old Man": {
+    "artist": "Carl Reiner & Mel Brooks",
+    "title": "The Complete 2000 Year Old Man",
+    "json": "Carl Reiner & Mel Brooks/The Complete 2000 Year Old Man/album.json",
+    "artwork": "Carl Reiner & Mel Brooks/The Complete 2000 Year Old Man/Artwork/disc.jpg"
+  },
+  "Carl Reiner & Mel Brooks/2000 And One Years With": {
+    "artist": "Carl Reiner & Mel Brooks",
+    "title": "2000 And One Years With",
+    "json": "Carl Reiner & Mel Brooks/2000 And One Years With/album.json",
+    "artwork": "Carl Reiner & Mel Brooks/2000 And One Years With/Artwork/disc.jpg"
+  },
+  "Carl Reiner & Mel Brooks/The 2000 Year Old Man In Te Year 2000": {
+    "artist": "Carl Reiner & Mel Brooks",
+    "title": "The 2000 Year Old Man In Te Year 2000",
+    "json": "Carl Reiner & Mel Brooks/The 2000 Year Old Man In Te Year 2000/album.json",
+    "artwork": null
+  },
+  "Kenny Everett/The Greatest Adventure Yet From Captain Kremmen": {
+    "artist": "Kenny Everett",
+    "title": "The Greatest Adventure Yet From Captain Kremmen",
+    "json": "Kenny Everett/The Greatest Adventure Yet From Captain Kremmen/album.json",
+    "artwork": "Kenny Everett/The Greatest Adventure Yet From Captain Kremmen/Artwork/disc.jpg"
+  },
+  "Kenny Everett/Kremmes The Movie": {
+    "artist": "Kenny Everett",
+    "title": "Kremmes The Movie",
+    "json": "Kenny Everett/Kremmes The Movie/album.json",
+    "artwork": "Kenny Everett/Kremmes The Movie/Artwork/disc.jpg"
+  },
+  "Minnie Pearl/Howdee!": {
+    "artist": "Minnie Pearl",
+    "title": "Howdee!",
+    "json": "Minnie Pearl/Howdee!/album.json",
+    "artwork": "Minnie Pearl/Howdee!/Artwork/disc.jpg"
+  },
+  "The Humor Of Rowan and Martin": {
+    "artist": "The Humor Of Rowan and Martin",
+    "title": "The Humor Of Rowan and Martin",
+    "json": "The Humor Of Rowan and Martin/album.json",
+    "artwork": "The Humor Of Rowan and Martin/Artwork/disc.jpg"
+  },
+  "Sam Spade/Detective": {
+    "artist": "Sam Spade",
+    "title": "Detective",
+    "json": "Sam Spade/Detective/album.json",
+    "artwork": "Sam Spade/Detective/Artwork/disc.jpg"
+  },
+  "Steve Martin/A Wild And Crazy Guy": {
+    "artist": "Steve Martin",
+    "title": "A Wild And Crazy Guy",
+    "json": "Steve Martin/A Wild And Crazy Guy/album.json",
+    "artwork": "Steve Martin/A Wild And Crazy Guy/Artwork/disc.jpg"
+  },
+  "Steve Martin/Let's Get Small": {
+    "artist": "Steve Martin",
+    "title": "Let's Get Small",
+    "json": "Steve Martin/Let's Get Small/album.json",
+    "artwork": "Steve Martin/Let's Get Small/Artwork/disc.jpg"
+  },
+  "Rodney Rude/Rodney Rude A Legend": {
+    "artist": "Rodney Rude",
+    "title": "Rodney Rude A Legend",
+    "json": "Rodney Rude/Rodney Rude A Legend/album.json",
+    "artwork": null
+  },
+  "Rodney Rude/Ya Mums Bum": {
+    "artist": "Rodney Rude",
+    "title": "Ya Mums Bum",
+    "json": "Rodney Rude/Ya Mums Bum/album.json",
+    "artwork": null
+  },
+  "Rodney Rude/More Grunt": {
+    "artist": "Rodney Rude",
+    "title": "More Grunt",
+    "json": "Rodney Rude/More Grunt/album.json",
+    "artwork": null
+  },
+  "Jimmy Lynch/That Funky Tramp In A Nightclub": {
+    "artist": "Jimmy Lynch",
+    "title": "That Funky Tramp In A Nightclub",
+    "json": "Jimmy Lynch/That Funky Tramp In A Nightclub/album.json",
+    "artwork": "Jimmy Lynch/That Funky Tramp In A Nightclub/Artwork/disc.jpg"
+  },
+  "Eddie Murphy": {
+    "artist": "Eddie Murphy",
+    "title": "Eddie Murphy",
+    "json": "Eddie Murphy/album.json",
+    "artwork": "Eddie Murphy/Artwork/disc.jpg"
+  },
+  "George Carlin/George Carlin - 2016 - I Kinda Like It When a Lotta People Die": {
+    "artist": "George Carlin",
+    "title": "George Carlin - 2016 - I Kinda Like It When a Lotta People Die",
+    "json": "George Carlin/George Carlin - 2016 - I Kinda Like It When a Lotta People Die/album.json",
+    "artwork": "George Carlin/George Carlin - 2016 - I Kinda Like It When a Lotta People Die/Artwork/disc.jpg"
+  },
+  "George Carlin/Live In New York 27th July 1997": {
+    "artist": "George Carlin",
+    "title": "Live In New York 27th July 1997",
+    "json": "George Carlin/Live In New York 27th July 1997/album.json",
+    "artwork": null
+  },
+  "George Carlin/Kelly Carlin - A Carlin Home Companion": {
+    "artist": "George Carlin",
+    "title": "Kelly Carlin - A Carlin Home Companion",
+    "json": "George Carlin/Kelly Carlin - A Carlin Home Companion/album.json",
+    "artwork": null
+  },
+  "The Benzedrine Monks Of Santo Dominca/Chantmania": {
+    "artist": "The Benzedrine Monks Of Santo Dominca",
+    "title": "Chantmania",
+    "json": "The Benzedrine Monks Of Santo Dominca/Chantmania/album.json",
+    "artwork": "The Benzedrine Monks Of Santo Dominca/Chantmania/Artwork/disc.jpg"
+  },
+  "Dennis Miller/I Rant Therefore I Am": {
+    "artist": "Dennis Miller",
+    "title": "I Rant Therefore I Am",
+    "json": "Dennis Miller/I Rant Therefore I Am/album.json",
+    "artwork": null
+  },
+  "Dennis Miller/The White Album": {
+    "artist": "Dennis Miller",
+    "title": "The White Album",
+    "json": "Dennis Miller/The White Album/album.json",
+    "artwork": "Dennis Miller/The White Album/Artwork/disc.jpg"
+  },
+  "Sam Kinison/Live From Hell": {
+    "artist": "Sam Kinison",
+    "title": "Live From Hell",
+    "json": "Sam Kinison/Live From Hell/album.json",
+    "artwork": "Sam Kinison/Live From Hell/Artwork/disc.jpg"
+  },
+  "Sam Kinison/Leader of the Banned": {
+    "artist": "Sam Kinison",
+    "title": "Leader of the Banned",
+    "json": "Sam Kinison/Leader of the Banned/album.json",
+    "artwork": "Sam Kinison/Leader of the Banned/Artwork/disc.jpg"
+  },
+  "Sam Kinison/Sam Spoken Here  21 November 1987": {
+    "artist": "Sam Kinison",
+    "title": "Sam Spoken Here  21 November 1987",
+    "json": "Sam Kinison/Sam Spoken Here  21 November 1987/album.json",
+    "artwork": null
+  },
+  "Sam Kinison/Have You Seen Me Lately_": {
+    "artist": "Sam Kinison",
+    "title": "Have You Seen Me Lately_",
+    "json": "Sam Kinison/Have You Seen Me Lately_/album.json",
+    "artwork": "Sam Kinison/Have You Seen Me Lately_/Artwork/disc.jpg"
+  },
+  "Sam Kinison/Louder Than Hell": {
+    "artist": "Sam Kinison",
+    "title": "Louder Than Hell",
+    "json": "Sam Kinison/Louder Than Hell/album.json",
+    "artwork": "Sam Kinison/Louder Than Hell/Artwork/disc.jpg"
+  },
+  "Andrew Dice Clay/Andrew Dice Clay - Dice Rules": {
+    "artist": "Andrew Dice Clay",
+    "title": "Andrew Dice Clay - Dice Rules",
+    "json": "Andrew Dice Clay/Andrew Dice Clay - Dice Rules/album.json",
+    "artwork": "Andrew Dice Clay/Andrew Dice Clay - Dice Rules/Artwork/disc.jpg"
+  },
+  "Andrew Dice Clay/Andrew Dice Clay - Dice": {
+    "artist": "Andrew Dice Clay",
+    "title": "Andrew Dice Clay - Dice",
+    "json": "Andrew Dice Clay/Andrew Dice Clay - Dice/album.json",
+    "artwork": "Andrew Dice Clay/Andrew Dice Clay - Dice/Artwork/disc.jpg"
+  },
+  "Andrew Dice Clay/Andreew Dice Clay - 40 Too Long": {
+    "artist": "Andrew Dice Clay",
+    "title": "Andreew Dice Clay - 40 Too Long",
+    "json": "Andrew Dice Clay/Andreew Dice Clay - 40 Too Long/album.json",
+    "artwork": "Andrew Dice Clay/Andreew Dice Clay - 40 Too Long/Artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/03. _.. Is It Something I Said_": {
+    "artist": "Richard Pryor",
+    "title": "03. _.. Is It Something I Said_",
+    "json": "Richard Pryor/_..And It's Deep Too!/03. _.. Is It Something I Said_/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/03. _.. Is It Something I Said_/Artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/08. Here and Now": {
+    "artist": "Richard Pryor",
+    "title": "08. Here and Now",
+    "json": "Richard Pryor/_..And It's Deep Too!/08. Here and Now/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/08. Here and Now/Artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/04. Bicentennial Nigger": {
+    "artist": "Richard Pryor",
+    "title": "04. Bicentennial Nigger",
+    "json": "Richard Pryor/_..And It's Deep Too!/04. Bicentennial Nigger/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/04. Bicentennial Nigger/Artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/02. That Nigger's Crazy": {
+    "artist": "Richard Pryor",
+    "title": "02. That Nigger's Crazy",
+    "json": "Richard Pryor/_..And It's Deep Too!/02. That Nigger's Crazy/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/02. That Nigger's Crazy/Artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/09. That African-American Is STILL Crazy—Good Shit From The Vaults": {
+    "artist": "Richard Pryor",
+    "title": "09. That African-American Is STILL Crazy—Good Shit From The Vaults",
+    "json": "Richard Pryor/_..And It's Deep Too!/09. That African-American Is STILL Crazy—Good Shit From The Vaults/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/09. That African-American Is STILL Crazy—Good Shit From The Vaults/artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/07. Live On The Sunset Strip": {
+    "artist": "Richard Pryor",
+    "title": "07. Live On The Sunset Strip",
+    "json": "Richard Pryor/_..And It's Deep Too!/07. Live On The Sunset Strip/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/07. Live On The Sunset Strip/artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/01. Richard Pryor": {
+    "artist": "Richard Pryor",
+    "title": "01. Richard Pryor",
+    "json": "Richard Pryor/_..And It's Deep Too!/01. Richard Pryor/album.json",
+    "artwork": "Richard Pryor/_..And It's Deep Too!/01. Richard Pryor/artwork/disc.jpg"
+  },
+  "Richard Pryor/_..And It's Deep Too!/05. & 06. Wanted Live In Concert": {
+    "artist": "Richard Pryor",
+    "title": "05. & 06. Wanted Live In Concert",
+    "json": "Richard Pryor/_..And It's Deep Too!/05. & 06. Wanted Live In Concert/album.json",
+    "artwork": null
+  },
+  "Richard Pryor/Richard Pryor's Greatest Hits": {
+    "artist": "Richard Pryor",
+    "title": "Richard Pryor's Greatest Hits",
+    "json": "Richard Pryor/Richard Pryor's Greatest Hits/album.json",
+    "artwork": "Richard Pryor/Richard Pryor's Greatest Hits/Artwork/disc.jpg"
+  },
+  "Richard Pryor/Craps (After Hours)": {
+    "artist": "Richard Pryor",
+    "title": "Craps (After Hours)",
+    "json": "Richard Pryor/Craps (After Hours)/album.json",
+    "artwork": "Richard Pryor/Craps (After Hours)/Artwork/disc.jpg"
+  },
+  "Richard Pryor/The Wizard of Comedy": {
+    "artist": "Richard Pryor",
+    "title": "The Wizard of Comedy",
+    "json": "Richard Pryor/The Wizard of Comedy/album.json",
+    "artwork": "Richard Pryor/The Wizard of Comedy/Artwork/disc.jpg"
+  },
+  "Penn Jilette": {
+    "artist": "Penn Jilette",
+    "title": "Penn Jilette",
+    "json": "Penn Jilette/album.json",
+    "artwork": null
+  },
+  "Penn Jilette/Bongos Bass & Bob/Never Mind The Sex Pistols": {
+    "artist": "Penn Jilette",
+    "title": "Never Mind The Sex Pistols",
+    "json": "Penn Jilette/Bongos Bass & Bob/Never Mind The Sex Pistols/album.json",
+    "artwork": "Penn Jilette/Bongos Bass & Bob/Never Mind The Sex Pistols/Artwork/disc.jpg"
+  },
+  "Penn Jilette/Captain Howdy/Tattoo Of Blood": {
+    "artist": "Penn Jilette",
+    "title": "Tattoo Of Blood",
+    "json": "Penn Jilette/Captain Howdy/Tattoo Of Blood/album.json",
+    "artwork": "Penn Jilette/Captain Howdy/Tattoo Of Blood/Artwork/disc.jpg"
+  },
+  "Doodoo Wah/For Amusement Only": {
+    "artist": "Doodoo Wah",
+    "title": "For Amusement Only",
+    "json": "Doodoo Wah/For Amusement Only/album.json",
+    "artwork": "Doodoo Wah/For Amusement Only/Artwork/disc.jpg"
+  },
+  "Doodoo Wah/5.0": {
+    "artist": "Doodoo Wah",
+    "title": "5.0",
+    "json": "Doodoo Wah/5.0/album.json",
+    "artwork": null
+  },
+  "Doodoo Wah/Doodoo Wah": {
+    "artist": "Doodoo Wah",
+    "title": "Doodoo Wah",
+    "json": "Doodoo Wah/Doodoo Wah/album.json",
+    "artwork": null
+  },
+  "Doodoo Wah/Deep Six": {
+    "artist": "Doodoo Wah",
+    "title": "Deep Six",
+    "json": "Doodoo Wah/Deep Six/album.json",
+    "artwork": null
+  },
+  "Allen & Rossi At The Sands": {
+    "artist": "Allen & Rossi At The Sands",
+    "title": "Allen & Rossi At The Sands",
+    "json": "Allen & Rossi At The Sands/album.json",
+    "artwork": "Allen & Rossi At The Sands/Artwork/disc.jpg"
+  },
+  "Belle Barth/If I Embarass You Please Tell Your Friends": {
+    "artist": "Belle Barth",
+    "title": "If I Embarass You Please Tell Your Friends",
+    "json": "Belle Barth/If I Embarass You Please Tell Your Friends/album.json",
+    "artwork": "Belle Barth/If I Embarass You Please Tell Your Friends/Artwork/disc.jpg"
+  },
+  "Phil Madoc/Poems And Parts": {
+    "artist": "Phil Madoc",
+    "title": "Poems And Parts",
+    "json": "Phil Madoc/Poems And Parts/album.json",
+    "artwork": "Phil Madoc/Poems And Parts/Artwork/disc.jpg"
+  },
+  "David Cross/Shut Up You Fi'ng  Baby": {
+    "artist": "David Cross",
+    "title": "Shut Up You Fi'ng  Baby",
+    "json": "David Cross/Shut Up You Fi'ng  Baby/album.json",
+    "artwork": null
+  },
+  "David Cross/Its Not Funny": {
+    "artist": "David Cross",
+    "title": "Its Not Funny",
+    "json": "David Cross/Its Not Funny/album.json",
+    "artwork": "David Cross/Its Not Funny/Artwork/disc.jpg"
+  },
+  "John Herouvim/Prime Cuts": {
+    "artist": "John Herouvim",
+    "title": "Prime Cuts",
+    "json": "John Herouvim/Prime Cuts/album.json",
+    "artwork": null
+  },
+  "The Bonno Dog Doo Dah Band/Pearl Aquor des Chiens": {
+    "artist": "The Bonno Dog Doo Dah Band",
+    "title": "Pearl Aquor des Chiens",
+    "json": "The Bonno Dog Doo Dah Band/Pearl Aquor des Chiens/album.json",
+    "artwork": "The Bonno Dog Doo Dah Band/Pearl Aquor des Chiens/Artwork/disc.jpg"
+  },
+  "The Bonno Dog Doo Dah Band/Gorilla": {
+    "artist": "The Bonno Dog Doo Dah Band",
+    "title": "Gorilla",
+    "json": "The Bonno Dog Doo Dah Band/Gorilla/album.json",
+    "artwork": "The Bonno Dog Doo Dah Band/Gorilla/Artwork/disc.jpg"
+  },
+  "The Bonno Dog Doo Dah Band/Tadpoles": {
+    "artist": "The Bonno Dog Doo Dah Band",
+    "title": "Tadpoles",
+    "json": "The Bonno Dog Doo Dah Band/Tadpoles/album.json",
+    "artwork": "The Bonno Dog Doo Dah Band/Tadpoles/Artwork/disc.jpg"
+  },
+  "The Bonno Dog Doo Dah Band/Let's Make U And Be Friendly": {
+    "artist": "The Bonno Dog Doo Dah Band",
+    "title": "Let's Make U And Be Friendly",
+    "json": "The Bonno Dog Doo Dah Band/Let's Make U And Be Friendly/album.json",
+    "artwork": "The Bonno Dog Doo Dah Band/Let's Make U And Be Friendly/Artwork/disc.jpg"
+  },
+  "The Bonno Dog Doo Dah Band/The Doughnut In Granny's Greenhouse": {
+    "artist": "The Bonno Dog Doo Dah Band",
+    "title": "The Doughnut In Granny's Greenhouse",
+    "json": "The Bonno Dog Doo Dah Band/The Doughnut In Granny's Greenhouse/album.json",
+    "artwork": "The Bonno Dog Doo Dah Band/The Doughnut In Granny's Greenhouse/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1962 - The Two Sides of The Smothers Brothers": {
+    "artist": "The Smothers Brothers",
+    "title": "1962 - The Two Sides of The Smothers Brothers",
+    "json": "The Smothers Brothers/1962 - The Two Sides of The Smothers Brothers/album.json",
+    "artwork": "The Smothers Brothers/1962 - The Two Sides of The Smothers Brothers/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1961 - Live at the Purple Onion": {
+    "artist": "The Smothers Brothers",
+    "title": "1961 - Live at the Purple Onion",
+    "json": "The Smothers Brothers/1961 - Live at the Purple Onion/album.json",
+    "artwork": "The Smothers Brothers/1961 - Live at the Purple Onion/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1966 - Mom Always Liked You Best!": {
+    "artist": "The Smothers Brothers",
+    "title": "1966 - Mom Always Liked You Best!",
+    "json": "The Smothers Brothers/1966 - Mom Always Liked You Best!/album.json",
+    "artwork": "The Smothers Brothers/1966 - Mom Always Liked You Best!/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1968 - Smothers Brothers Comedy Hour": {
+    "artist": "The Smothers Brothers",
+    "title": "1968 - Smothers Brothers Comedy Hour",
+    "json": "The Smothers Brothers/1968 - Smothers Brothers Comedy Hour/album.json",
+    "artwork": "The Smothers Brothers/1968 - Smothers Brothers Comedy Hour/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1964 - It Must Have Been Something I Said!": {
+    "artist": "The Smothers Brothers",
+    "title": "1964 - It Must Have Been Something I Said!",
+    "json": "The Smothers Brothers/1964 - It Must Have Been Something I Said!/album.json",
+    "artwork": "The Smothers Brothers/1964 - It Must Have Been Something I Said!/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1963 - Curb Your Tongue, Knave!": {
+    "artist": "The Smothers Brothers",
+    "title": "1963 - Curb Your Tongue, Knave!",
+    "json": "The Smothers Brothers/1963 - Curb Your Tongue, Knave!/album.json",
+    "artwork": "The Smothers Brothers/1963 - Curb Your Tongue, Knave!/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1965 - Tour de Farce American History and Other Unrelated Subjects": {
+    "artist": "The Smothers Brothers",
+    "title": "1965 - Tour de Farce American History and Other Unrelated Subjects",
+    "json": "The Smothers Brothers/1965 - Tour de Farce American History and Other Unrelated Subjects/album.json",
+    "artwork": "The Smothers Brothers/1965 - Tour de Farce American History and Other Unrelated Subjects/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1966 - The Smothers Brothers Play It Straight": {
+    "artist": "The Smothers Brothers",
+    "title": "1966 - The Smothers Brothers Play It Straight",
+    "json": "The Smothers Brothers/1966 - The Smothers Brothers Play It Straight/album.json",
+    "artwork": "The Smothers Brothers/1966 - The Smothers Brothers Play It Straight/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1965 - Aesop's Fables": {
+    "artist": "The Smothers Brothers",
+    "title": "1965 - Aesop's Fables",
+    "json": "The Smothers Brothers/1965 - Aesop's Fables/album.json",
+    "artwork": "The Smothers Brothers/1965 - Aesop's Fables/Artwork/disc.jpg"
+  },
+  "The Smothers Brothers/1963 - Think Ethnic!": {
+    "artist": "The Smothers Brothers",
+    "title": "1963 - Think Ethnic!",
+    "json": "The Smothers Brothers/1963 - Think Ethnic!/album.json",
+    "artwork": "The Smothers Brothers/1963 - Think Ethnic!/Artwork/disc.jpg"
+  },
+  "Steve Allen": {
+    "artist": "Steve Allen",
+    "title": "Steve Allen",
+    "json": "Steve Allen/album.json",
+    "artwork": "Steve Allen/Artwork/disc.jpg"
+  },
+  "Sandra Bernhard/I'm Stll Here Damn It!": {
+    "artist": "Sandra Bernhard",
+    "title": "I'm Stll Here Damn It!",
+    "json": "Sandra Bernhard/I'm Stll Here Damn It!/album.json",
+    "artwork": "Sandra Bernhard/I'm Stll Here Damn It!/Artwork/disc.jpg"
+  },
+  "Groucho Marx/An Evening With Groucho T": {
+    "artist": "Groucho Marx",
+    "title": "An Evening With Groucho T",
+    "json": "Groucho Marx/An Evening With Groucho T/album.json",
+    "artwork": "Groucho Marx/An Evening With Groucho T/Artwork/disc.jpg"
+  },
+  "Rudy Ray Moore/The Cockpit": {
+    "artist": "Rudy Ray Moore",
+    "title": "The Cockpit",
+    "json": "Rudy Ray Moore/The Cockpit/album.json",
+    "artwork": "Rudy Ray Moore/The Cockpit/Artwork/disc.jpg"
+  },
+  "Rudy Ray Moore/Sweet Peter Jeeter": {
+    "artist": "Rudy Ray Moore",
+    "title": "Sweet Peter Jeeter",
+    "json": "Rudy Ray Moore/Sweet Peter Jeeter/album.json",
+    "artwork": null
+  },
+  "The Two Ronnies/Vol 3": {
+    "artist": "The Two Ronnies",
+    "title": "Vol 3",
+    "json": "The Two Ronnies/Vol 3/album.json",
+    "artwork": "The Two Ronnies/Vol 3/Artwork/disc.jpg"
+  },
+  "The Two Ronnies/Jehosophat and Jones": {
+    "artist": "The Two Ronnies",
+    "title": "Jehosophat and Jones",
+    "json": "The Two Ronnies/Jehosophat and Jones/album.json",
+    "artwork": "The Two Ronnies/Jehosophat and Jones/Artwork/disc.jpg"
+  },
+  "The Two Ronnies/Vol 4": {
+    "artist": "The Two Ronnies",
+    "title": "Vol 4",
+    "json": "The Two Ronnies/Vol 4/album.json",
+    "artwork": "The Two Ronnies/Vol 4/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1985] Get Out Of My Room": {
+    "artist": "Cheech & Chong",
+    "title": "[1985] Get Out Of My Room",
+    "json": "Cheech & Chong/[1985] Get Out Of My Room/album.json",
+    "artwork": "Cheech & Chong/[1985] Get Out Of My Room/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1981] Cheech & Chong's Greatest Hit": {
+    "artist": "Cheech & Chong",
+    "title": "[1981] Cheech & Chong's Greatest Hit",
+    "json": "Cheech & Chong/[1981] Cheech & Chong's Greatest Hit/album.json",
+    "artwork": "Cheech & Chong/[1981] Cheech & Chong's Greatest Hit/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/Cheech And Chong/Up In Smoke": {
+    "artist": "Cheech & Chong",
+    "title": "Up In Smoke",
+    "json": "Cheech & Chong/Cheech And Chong/Up In Smoke/album.json",
+    "artwork": "Cheech & Chong/Cheech And Chong/Up In Smoke/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1979] Up In Smoke": {
+    "artist": "Cheech & Chong",
+    "title": "[1979] Up In Smoke",
+    "json": "Cheech & Chong/[1979] Up In Smoke/album.json",
+    "artwork": "Cheech & Chong/[1979] Up In Smoke/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1980] Let's Make A New Dope Deal": {
+    "artist": "Cheech & Chong",
+    "title": "[1980] Let's Make A New Dope Deal",
+    "json": "Cheech & Chong/[1980] Let's Make A New Dope Deal/album.json",
+    "artwork": null
+  },
+  "Cheech & Chong/[2002] Where There's Smoke There's Cheech & Chong/(Disc 1)": {
+    "artist": "Cheech & Chong",
+    "title": "(Disc 1)",
+    "json": "Cheech & Chong/[2002] Where There's Smoke There's Cheech & Chong/(Disc 1)/album.json",
+    "artwork": null
+  },
+  "Cheech & Chong/[2002] Where There's Smoke There's Cheech & Chong/(Disc 2)": {
+    "artist": "Cheech & Chong",
+    "title": "(Disc 2)",
+    "json": "Cheech & Chong/[2002] Where There's Smoke There's Cheech & Chong/(Disc 2)/album.json",
+    "artwork": null
+  },
+  "Cheech & Chong/[1972] Big Bambu": {
+    "artist": "Cheech & Chong",
+    "title": "[1972] Big Bambu",
+    "json": "Cheech & Chong/[1972] Big Bambu/album.json",
+    "artwork": "Cheech & Chong/[1972] Big Bambu/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1971] Cheech And Chong": {
+    "artist": "Cheech & Chong",
+    "title": "[1971] Cheech And Chong",
+    "json": "Cheech & Chong/[1971] Cheech And Chong/album.json",
+    "artwork": "Cheech & Chong/[1971] Cheech And Chong/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1976] Sleeping Beauty": {
+    "artist": "Cheech & Chong",
+    "title": "[1976] Sleeping Beauty",
+    "json": "Cheech & Chong/[1976] Sleeping Beauty/album.json",
+    "artwork": null
+  },
+  "Cheech & Chong/[1973] Los Cochinos": {
+    "artist": "Cheech & Chong",
+    "title": "[1973] Los Cochinos",
+    "json": "Cheech & Chong/[1973] Los Cochinos/album.json",
+    "artwork": "Cheech & Chong/[1973] Los Cochinos/Artwork/disc.jpg"
+  },
+  "Cheech & Chong/[1974] Wedding Album": {
+    "artist": "Cheech & Chong",
+    "title": "[1974] Wedding Album",
+    "json": "Cheech & Chong/[1974] Wedding Album/album.json",
+    "artwork": "Cheech & Chong/[1974] Wedding Album/Artwork/disc.jpg"
+  },
+  "Bill Cosby/My Father Confused Me": {
+    "artist": "Bill Cosby",
+    "title": "My Father Confused Me",
+    "json": "Bill Cosby/My Father Confused Me/album.json",
+    "artwork": "Bill Cosby/My Father Confused Me/Artwork/disc.jpg"
+  },
+  "Bill Cosby/Inside The Mind Of Bill COsby": {
+    "artist": "Bill Cosby",
+    "title": "Inside The Mind Of Bill COsby",
+    "json": "Bill Cosby/Inside The Mind Of Bill COsby/album.json",
+    "artwork": "Bill Cosby/Inside The Mind Of Bill COsby/Artwork/disc.jpg"
+  },
+  "Graham Chapman/Six Pack Full Of Lies": {
+    "artist": "Graham Chapman",
+    "title": "Six Pack Full Of Lies",
+    "json": "Graham Chapman/Six Pack Full Of Lies/album.json",
+    "artwork": "Graham Chapman/Six Pack Full Of Lies/Artwork/disc.jpg"
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Abraham!": {
+    "artist": "Marx Brothers",
+    "title": "Abraham!",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Abraham!/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Pagliacci": {
+    "artist": "Marx Brothers",
+    "title": "Pagliacci",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Pagliacci/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/The Spiwit Of Spwing": {
+    "artist": "Marx Brothers",
+    "title": "The Spiwit Of Spwing",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/The Spiwit Of Spwing/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Second Movement from the Beer Barrel Polka": {
+    "artist": "Marx Brothers",
+    "title": "Second Movement from the Beer Barrel Polka",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Second Movement from the Beer Barrel Polka/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Livingston Marx, African Explorer": {
+    "artist": "Marx Brothers",
+    "title": "Livingston Marx, African Explorer",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Livingston Marx, African Explorer/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/The All Star Cowboy Hour": {
+    "artist": "Marx Brothers",
+    "title": "The All Star Cowboy Hour",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/The All Star Cowboy Hour/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Doctor People Are Double and Take it Truth or Ignorance it Pays to be Information": {
+    "artist": "Marx Brothers",
+    "title": "Doctor People Are Double and Take it Truth or Ignorance it Pays to be Information",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Doctor People Are Double and Take it Truth or Ignorance it Pays to be Information/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Time Marxes On": {
+    "artist": "Marx Brothers",
+    "title": "Time Marxes On",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Time Marxes On/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Plebo You Bet Your Life": {
+    "artist": "Marx Brothers",
+    "title": "Plebo You Bet Your Life",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Plebo You Bet Your Life/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/The Start Of The Marx Briothers": {
+    "artist": "Marx Brothers",
+    "title": "The Start Of The Marx Briothers",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/The Start Of The Marx Briothers/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Groucho's Mother": {
+    "artist": "Marx Brothers",
+    "title": "Groucho's Mother",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Groucho's Mother/album.json",
+    "artwork": null
+  },
+  "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Groucho In The Marines": {
+    "artist": "Marx Brothers",
+    "title": "Groucho In The Marines",
+    "json": "Marx Brothers/Three Hours, Fifty Nine Minutes, Fifty One Seconds With The Marx Brothers/Groucho In The Marines/album.json",
+    "artwork": null
+  },
+  "Joe E Ross/Should Lesbians Be Allowed To Play Football": {
+    "artist": "Joe E Ross",
+    "title": "Should Lesbians Be Allowed To Play Football",
+    "json": "Joe E Ross/Should Lesbians Be Allowed To Play Football/album.json",
+    "artwork": "Joe E Ross/Should Lesbians Be Allowed To Play Football/Artwork/disc.jpg"
+  },
+  "James Gregory/It Could Be A Law I DOn't Know": {
+    "artist": "James Gregory",
+    "title": "It Could Be A Law I DOn't Know",
+    "json": "James Gregory/It Could Be A Law I DOn't Know/album.json",
+    "artwork": "James Gregory/It Could Be A Law I DOn't Know/Artwork/disc.jpg"
+  },
+  "Fred Blassie/King OIf Men": {
+    "artist": "Fred Blassie",
+    "title": "King OIf Men",
+    "json": "Fred Blassie/King OIf Men/album.json",
+    "artwork": null
+  },
+  "TMS/On LW": {
+    "artist": "TMS",
+    "title": "On LW",
+    "json": "TMS/On LW/album.json",
+    "artwork": "TMS/On LW/Artwork/disc.jpg"
+  },
+  "TMS/Test Match Special": {
+    "artist": "TMS",
+    "title": "Test Match Special",
+    "json": "TMS/Test Match Special/album.json",
+    "artwork": "TMS/Test Match Special/Artwork/disc.jpg"
+  },
+  "Compilation/The Best Of Party Fun": {
+    "artist": "Compilation",
+    "title": "The Best Of Party Fun",
+    "json": "Compilation/The Best Of Party Fun/album.json",
+    "artwork": null
+  },
+  "Gareth Reybolds/Riddles With Disease": {
+    "artist": "Gareth Reybolds",
+    "title": "Riddles With Disease",
+    "json": "Gareth Reybolds/Riddles With Disease/album.json",
+    "artwork": "Gareth Reybolds/Riddles With Disease/Artwork/disc.jpg"
+  },
+  "Ben Elton/Motormouth & Motorvation/Ben Elton - Motormouth": {
+    "artist": "Ben Elton",
+    "title": "Ben Elton - Motormouth",
+    "json": "Ben Elton/Motormouth & Motorvation/Ben Elton - Motormouth/album.json",
+    "artwork": "Ben Elton/Motormouth & Motorvation/Ben Elton - Motormouth/Artwork/disc.jpg"
+  },
+  "Ben Elton/Motormouth & Motorvation/Ben Elton - Motorvation": {
+    "artist": "Ben Elton",
+    "title": "Ben Elton - Motorvation",
+    "json": "Ben Elton/Motormouth & Motorvation/Ben Elton - Motorvation/album.json",
+    "artwork": "Ben Elton/Motormouth & Motorvation/Ben Elton - Motorvation/Artwork/disc.jpg"
+  },
+  "Ben Elton/Ben Elton - Live 1989": {
+    "artist": "Ben Elton",
+    "title": "Ben Elton - Live 1989",
+    "json": "Ben Elton/Ben Elton - Live 1989/album.json",
+    "artwork": "Ben Elton/Ben Elton - Live 1989/Artwork/disc.jpg"
+  },
+  "Ben Elton/Ben Elton - Very Live 1993": {
+    "artist": "Ben Elton",
+    "title": "Ben Elton - Very Live 1993",
+    "json": "Ben Elton/Ben Elton - Very Live 1993/album.json",
+    "artwork": "Ben Elton/Ben Elton - Very Live 1993/Artwork/disc.jpg"
+  },
+  "Allan Sherman/Disc 2": {
+    "artist": "Allan Sherman",
+    "title": "Disc 2",
+    "json": "Allan Sherman/Disc 2/album.json",
+    "artwork": null
+  },
+  "Allan Sherman/Disc 4": {
+    "artist": "Allan Sherman",
+    "title": "Disc 4",
+    "json": "Allan Sherman/Disc 4/album.json",
+    "artwork": null
+  },
+  "Allan Sherman/Disc 7": {
+    "artist": "Allan Sherman",
+    "title": "Disc 7",
+    "json": "Allan Sherman/Disc 7/album.json",
+    "artwork": null
+  },
+  "Allan Sherman/Disc 3": {
+    "artist": "Allan Sherman",
+    "title": "Disc 3",
+    "json": "Allan Sherman/Disc 3/album.json",
+    "artwork": null
+  },
+  "Allan Sherman/Disc 5": {
+    "artist": "Allan Sherman",
+    "title": "Disc 5",
+    "json": "Allan Sherman/Disc 5/album.json",
+    "artwork": null
+  },
+  "Tom Lehrer/The Remains Of Tom Lehrer": {
+    "artist": "Tom Lehrer",
+    "title": "The Remains Of Tom Lehrer",
+    "json": "Tom Lehrer/The Remains Of Tom Lehrer/album.json",
+    "artwork": null
+  },
+  "Cal Stewart - Uncle Josh": {
+    "artist": "Cal Stewart - Uncle Josh",
+    "title": "Cal Stewart - Uncle Josh",
+    "json": "Cal Stewart - Uncle Josh/album.json",
+    "artwork": null
+  },
+  "Tim Conway & Ernie Ghoulardi Anderson/Bull": {
+    "artist": "Tim Conway & Ernie Ghoulardi Anderson",
+    "title": "Bull",
+    "json": "Tim Conway & Ernie Ghoulardi Anderson/Bull/album.json",
+    "artwork": "Tim Conway & Ernie Ghoulardi Anderson/Bull/Artwork/disc.jpg"
+  },
+  "Tim Conway & Ernie Ghoulardi Anderson/Are We On": {
+    "artist": "Tim Conway & Ernie Ghoulardi Anderson",
+    "title": "Are We On",
+    "json": "Tim Conway & Ernie Ghoulardi Anderson/Are We On/album.json",
+    "artwork": "Tim Conway & Ernie Ghoulardi Anderson/Are We On/Artwork/disc.jpg"
+  },
+  "Bert Lahr/On Screen Stage& Radio": {
+    "artist": "Bert Lahr",
+    "title": "On Screen Stage& Radio",
+    "json": "Bert Lahr/On Screen Stage& Radio/album.json",
+    "artwork": "Bert Lahr/On Screen Stage& Radio/Artwork/disc.jpg"
+  },
+  "Not The Nine O'Clock News": {
+    "artist": "Not The Nine O'Clock News",
+    "title": "Not The Nine O'Clock News",
+    "json": "Not The Nine O'Clock News/album.json",
+    "artwork": null
+  },
+  "Rev. Billy C. Wirtz/Unchained Maladies": {
+    "artist": "Rev. Billy C. Wirtz",
+    "title": "Unchained Maladies",
+    "json": "Rev. Billy C. Wirtz/Unchained Maladies/album.json",
+    "artwork": null
+  },
+  "Rev. Billy C. Wirtz/Turn for the Wirtz- Confessions of a Hillbilly Love-God": {
+    "artist": "Rev. Billy C. Wirtz",
+    "title": "Turn for the Wirtz- Confessions of a Hillbilly Love-God",
+    "json": "Rev. Billy C. Wirtz/Turn for the Wirtz- Confessions of a Hillbilly Love-God/album.json",
+    "artwork": "Rev. Billy C. Wirtz/Turn for the Wirtz- Confessions of a Hillbilly Love-God/Artwork/disc.jpg"
+  },
+  "Rev. Billy C. Wirtz/Songs Of Faith And Inflammation": {
+    "artist": "Rev. Billy C. Wirtz",
+    "title": "Songs Of Faith And Inflammation",
+    "json": "Rev. Billy C. Wirtz/Songs Of Faith And Inflammation/album.json",
+    "artwork": null
+  },
+  "The Frantics/Boot To The Head 1987": {
+    "artist": "The Frantics",
+    "title": "Boot To The Head 1987",
+    "json": "The Frantics/Boot To The Head 1987/album.json",
+    "artwork": "The Frantics/Boot To The Head 1987/Artwork/disc.jpg"
+  },
+  "The Frantics/Frantic Times 1984": {
+    "artist": "The Frantics",
+    "title": "Frantic Times 1984",
+    "json": "The Frantics/Frantic Times 1984/album.json",
+    "artwork": "The Frantics/Frantic Times 1984/Artwork/disc.jpg"
+  },
+  "The Frantics/Enemies Of Reason 2006": {
+    "artist": "The Frantics",
+    "title": "Enemies Of Reason 2006",
+    "json": "The Frantics/Enemies Of Reason 2006/album.json",
+    "artwork": "The Frantics/Enemies Of Reason 2006/Artwork/disc.jpg"
+  },
+  "The Frantics/Official Bootleg CD—Live at the Tim Sims Playhouse 2004": {
+    "artist": "The Frantics",
+    "title": "Official Bootleg CD—Live at the Tim Sims Playhouse 2004",
+    "json": "The Frantics/Official Bootleg CD—Live at the Tim Sims Playhouse 2004/album.json",
+    "artwork": "The Frantics/Official Bootleg CD—Live at the Tim Sims Playhouse 2004/Artwork/disc.jpg"
+  },
+  "Dick Gregory/Frankenstein": {
+    "artist": "Dick Gregory",
+    "title": "Frankenstein",
+    "json": "Dick Gregory/Frankenstein/album.json",
+    "artwork": null
+  },
+  "Dick Gregory/The Light Side Of The Dark Side": {
+    "artist": "Dick Gregory",
+    "title": "The Light Side Of The Dark Side",
+    "json": "Dick Gregory/The Light Side Of The Dark Side/album.json",
+    "artwork": null
+  },
+  "Dick Gregory/At Kent State": {
+    "artist": "Dick Gregory",
+    "title": "At Kent State",
+    "json": "Dick Gregory/At Kent State/album.json",
+    "artwork": null
+  },
+  "Dick Gregory/DICK GREGORY -- The Light Side _ The Dark Side": {
+    "artist": "Dick Gregory",
+    "title": "DICK GREGORY -- The Light Side _ The Dark Side",
+    "json": "Dick Gregory/DICK GREGORY -- The Light Side _ The Dark Side/album.json",
+    "artwork": null
+  },
+  "Eddie Izzard/Believe Me": {
+    "artist": "Eddie Izzard",
+    "title": "Believe Me",
+    "json": "Eddie Izzard/Believe Me/album.json",
+    "artwork": "Eddie Izzard/Believe Me/Artwork/disc.jpg"
+  },
+  "Lenny Henry/Three Of A Kind": {
+    "artist": "Lenny Henry",
+    "title": "Three Of A Kind",
+    "json": "Lenny Henry/Three Of A Kind/album.json",
+    "artwork": "Lenny Henry/Three Of A Kind/Artwork/disc.jpg"
+  },
+  "Lenny Henry/Live And Unleashed": {
+    "artist": "Lenny Henry",
+    "title": "Live And Unleashed",
+    "json": "Lenny Henry/Live And Unleashed/album.json",
+    "artwork": "Lenny Henry/Live And Unleashed/Artwork/disc.jpg"
+  },
+  "Godfrey Cambridge/At The Hotel Aladdin": {
+    "artist": "Godfrey Cambridge",
+    "title": "At The Hotel Aladdin",
+    "json": "Godfrey Cambridge/At The Hotel Aladdin/album.json",
+    "artwork": "Godfrey Cambridge/At The Hotel Aladdin/Artwork/disc.jpg"
+  },
+  "Richard Dimbleby/The Voice Of": {
+    "artist": "Richard Dimbleby",
+    "title": "The Voice Of",
+    "json": "Richard Dimbleby/The Voice Of/album.json",
+    "artwork": "Richard Dimbleby/The Voice Of/Artwork/disc.jpg"
+  },
+  "Peter Cook/The Misty Mr Wisty": {
+    "artist": "Peter Cook",
+    "title": "The Misty Mr Wisty",
+    "json": "Peter Cook/The Misty Mr Wisty/album.json",
+    "artwork": "Peter Cook/The Misty Mr Wisty/Artwork/disc.jpg"
+  },
+  "Denis Leary/No Cure For Cancer": {
+    "artist": "Denis Leary",
+    "title": "No Cure For Cancer",
+    "json": "Denis Leary/No Cure For Cancer/album.json",
+    "artwork": "Denis Leary/No Cure For Cancer/Artwork/disc.jpg"
+  },
+  "Denis Leary/Lock And Load": {
+    "artist": "Denis Leary",
+    "title": "Lock And Load",
+    "json": "Denis Leary/Lock And Load/album.json",
+    "artwork": null
+  },
+  "Worm Quartet/05. Worm Quartet Stupid Video Game Music": {
+    "artist": "Worm Quartet",
+    "title": "05. Worm Quartet Stupid Video Game Music",
+    "json": "Worm Quartet/05. Worm Quartet Stupid Video Game Music/album.json",
+    "artwork": "Worm Quartet/05. Worm Quartet Stupid Video Game Music/Artwork/disc.jpg"
+  },
+  "Worm Quartet/07. Worm Quartet The Pac-Man Assemblage Assortment Thingy of Selections That Plays Extendedly": {
+    "artist": "Worm Quartet",
+    "title": "07. Worm Quartet The Pac-Man Assemblage Assortment Thingy of Selections That Plays Extendedly",
+    "json": "Worm Quartet/07. Worm Quartet The Pac-Man Assemblage Assortment Thingy of Selections That Plays Extendedly/album.json",
+    "artwork": "Worm Quartet/07. Worm Quartet The Pac-Man Assemblage Assortment Thingy of Selections That Plays Extendedly/Artwork/disc.jpg"
+  },
+  "Worm Quartet/06. Wirm Quartet Songs Of The Maniacs": {
+    "artist": "Worm Quartet",
+    "title": "06. Wirm Quartet Songs Of The Maniacs",
+    "json": "Worm Quartet/06. Wirm Quartet Songs Of The Maniacs/album.json",
+    "artwork": "Worm Quartet/06. Wirm Quartet Songs Of The Maniacs/Artwork/disc.jpg"
+  },
+  "Worm Quartet/04. Worm Quartet Mental Notes": {
+    "artist": "Worm Quartet",
+    "title": "04. Worm Quartet Mental Notes",
+    "json": "Worm Quartet/04. Worm Quartet Mental Notes/album.json",
+    "artwork": "Worm Quartet/04. Worm Quartet Mental Notes/Artwork/disc.jpg"
+  },
+  "Worm Quartet/01. Worm Quartet Take the Fire Back (Prometheus Has Left the Building)": {
+    "artist": "Worm Quartet",
+    "title": "01. Worm Quartet Take the Fire Back (Prometheus Has Left the Building)",
+    "json": "Worm Quartet/01. Worm Quartet Take the Fire Back (Prometheus Has Left the Building)/album.json",
+    "artwork": null
+  },
+  "Worm Quartet/03. Worm Quartet Sumophobia Alpha 2 EX Super Championship Turbo Edition": {
+    "artist": "Worm Quartet",
+    "title": "03. Worm Quartet Sumophobia Alpha 2 EX Super Championship Turbo Edition",
+    "json": "Worm Quartet/03. Worm Quartet Sumophobia Alpha 2 EX Super Championship Turbo Edition/album.json",
+    "artwork": "Worm Quartet/03. Worm Quartet Sumophobia Alpha 2 EX Super Championship Turbo Edition/Artwork/disc.jpg"
+  },
+  "Radio Free Vestibule/Sketches Songs and Shoes": {
+    "artist": "Radio Free Vestibule",
+    "title": "Sketches Songs and Shoes",
+    "json": "Radio Free Vestibule/Sketches Songs and Shoes/album.json",
+    "artwork": "Radio Free Vestibule/Sketches Songs and Shoes/Artwork/disc.jpg"
+  },
+  "Howie Nave/I Can't Believe I Sang That": {
+    "artist": "Howie Nave",
+    "title": "I Can't Believe I Sang That",
+    "json": "Howie Nave/I Can't Believe I Sang That/album.json",
+    "artwork": null
+  },
+  "Chris Rock/Roll With The New": {
+    "artist": "Chris Rock",
+    "title": "Roll With The New",
+    "json": "Chris Rock/Roll With The New/album.json",
+    "artwork": "Chris Rock/Roll With The New/Artwork/disc.jpg"
+  },
+  "Chris Rock/Bigger And Blacker": {
+    "artist": "Chris Rock",
+    "title": "Bigger And Blacker",
+    "json": "Chris Rock/Bigger And Blacker/album.json",
+    "artwork": "Chris Rock/Bigger And Blacker/Artwork/disc.jpg"
+  },
+  "Chris Rock/Born Suspect": {
+    "artist": "Chris Rock",
+    "title": "Born Suspect",
+    "json": "Chris Rock/Born Suspect/album.json",
+    "artwork": "Chris Rock/Born Suspect/Artwork/disc.jpg"
+  },
+  "Bernard Miles/Over The Gate": {
+    "artist": "Bernard Miles",
+    "title": "Over The Gate",
+    "json": "Bernard Miles/Over The Gate/album.json",
+    "artwork": "Bernard Miles/Over The Gate/Artwork/disc.jpg"
+  },
+  "No Time": {
+    "artist": "No Time",
+    "title": "No Time",
+    "json": "No Time/album.json",
+    "artwork": "No Time/Artwork/disc.jpg"
+  },
+  "Bo Burnham/Bo Burnham - Words Words Words - (2010)": {
+    "artist": "Bo Burnham",
+    "title": "Bo Burnham - Words Words Words - (2010)",
+    "json": "Bo Burnham/Bo Burnham - Words Words Words - (2010)/album.json",
+    "artwork": null
+  },
+  "Firesign Theatre/Dear Friends 1972": {
+    "artist": "Firesign Theatre",
+    "title": "Dear Friends 1972",
+    "json": "Firesign Theatre/Dear Friends 1972/album.json",
+    "artwork": null
+  },
+  "Firesign Theatre/In the Next World, You're on Your Own  1975": {
+    "artist": "Firesign Theatre",
+    "title": "In the Next World, You're on Your Own  1975",
+    "json": "Firesign Theatre/In the Next World, You're on Your Own  1975/album.json",
+    "artwork": "Firesign Theatre/In the Next World, You're on Your Own  1975/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/I Think We're All Bozos on This Bus  1971": {
+    "artist": "Firesign Theatre",
+    "title": "I Think We're All Bozos on This Bus  1971",
+    "json": "Firesign Theatre/I Think We're All Bozos on This Bus  1971/album.json",
+    "artwork": "Firesign Theatre/I Think We're All Bozos on This Bus  1971/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Lawyer's Hospital": {
+    "artist": "Firesign Theatre",
+    "title": "Lawyer's Hospital",
+    "json": "Firesign Theatre/Lawyer's Hospital/album.json",
+    "artwork": "Firesign Theatre/Lawyer's Hospital/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Don't Crush That Dwarf, Hand Me the Pliers ( 1970": {
+    "artist": "Firesign Theatre",
+    "title": "Don't Crush That Dwarf, Hand Me the Pliers ( 1970",
+    "json": "Firesign Theatre/Don't Crush That Dwarf, Hand Me the Pliers ( 1970/album.json",
+    "artwork": null
+  },
+  "Firesign Theatre/Eat Or Be Eaten": {
+    "artist": "Firesign Theatre",
+    "title": "Eat Or Be Eaten",
+    "json": "Firesign Theatre/Eat Or Be Eaten/album.json",
+    "artwork": "Firesign Theatre/Eat Or Be Eaten/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Give Me Immortality Or Give Me Death": {
+    "artist": "Firesign Theatre",
+    "title": "Give Me Immortality Or Give Me Death",
+    "json": "Firesign Theatre/Give Me Immortality Or Give Me Death/album.json",
+    "artwork": "Firesign Theatre/Give Me Immortality Or Give Me Death/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Not Insane Not Insane or Anything You Want To  1972": {
+    "artist": "Firesign Theatre",
+    "title": "Not Insane Not Insane or Anything You Want To  1972",
+    "json": "Firesign Theatre/Not Insane Not Insane or Anything You Want To  1972/album.json",
+    "artwork": "Firesign Theatre/Not Insane Not Insane or Anything You Want To  1972/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Waiting for the Electrician or Someone Like Him 1968": {
+    "artist": "Firesign Theatre",
+    "title": "Waiting for the Electrician or Someone Like Him 1968",
+    "json": "Firesign Theatre/Waiting for the Electrician or Someone Like Him 1968/album.json",
+    "artwork": "Firesign Theatre/Waiting for the Electrician or Someone Like Him 1968/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/How Can You Be in Two Places at Once When You're Not Anywhere at All  1969": {
+    "artist": "Firesign Theatre",
+    "title": "How Can You Be in Two Places at Once When You're Not Anywhere at All  1969",
+    "json": "Firesign Theatre/How Can You Be in Two Places at Once When You're Not Anywhere at All  1969/album.json",
+    "artwork": "Firesign Theatre/How Can You Be in Two Places at Once When You're Not Anywhere at All  1969/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Everything You Know Is Wrong ( 1974": {
+    "artist": "Firesign Theatre",
+    "title": "Everything You Know Is Wrong ( 1974",
+    "json": "Firesign Theatre/Everything You Know Is Wrong ( 1974/album.json",
+    "artwork": null
+  },
+  "Firesign Theatre/The Tale of the Giant Rat of Sumatra 1974": {
+    "artist": "Firesign Theatre",
+    "title": "The Tale of the Giant Rat of Sumatra 1974",
+    "json": "Firesign Theatre/The Tale of the Giant Rat of Sumatra 1974/album.json",
+    "artwork": "Firesign Theatre/The Tale of the Giant Rat of Sumatra 1974/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Fighting Clowns": {
+    "artist": "Firesign Theatre",
+    "title": "Fighting Clowns",
+    "json": "Firesign Theatre/Fighting Clowns/album.json",
+    "artwork": "Firesign Theatre/Fighting Clowns/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/The Three Faces Of Al": {
+    "artist": "Firesign Theatre",
+    "title": "The Three Faces Of Al",
+    "json": "Firesign Theatre/The Three Faces Of Al/album.json",
+    "artwork": "Firesign Theatre/The Three Faces Of Al/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Pink Hotel Burns Down": {
+    "artist": "Firesign Theatre",
+    "title": "Pink Hotel Burns Down",
+    "json": "Firesign Theatre/Pink Hotel Burns Down/album.json",
+    "artwork": "Firesign Theatre/Pink Hotel Burns Down/Artwork/disc.jpg"
+  },
+  "Lewis Grizzard/On The Roat With Lewis Grizzard": {
+    "artist": "Lewis Grizzard",
+    "title": "On The Roat With Lewis Grizzard",
+    "json": "Lewis Grizzard/On The Roat With Lewis Grizzard/album.json",
+    "artwork": null
+  },
+  "Lewis Grizzard/Standup Comedy - Lewis Grizzard - Don't Believe I'da Told That! [320mp3]": {
+    "artist": "Lewis Grizzard",
+    "title": "Standup Comedy - Lewis Grizzard - Don't Believe I'da Told That! [320mp3]",
+    "json": "Lewis Grizzard/Standup Comedy - Lewis Grizzard - Don't Believe I'da Told That! [320mp3]/album.json",
+    "artwork": null
+  },
+  "Sean Hughes/Live And Seriously Funny": {
+    "artist": "Sean Hughes",
+    "title": "Live And Seriously Funny",
+    "json": "Sean Hughes/Live And Seriously Funny/album.json",
+    "artwork": null
+  },
+  "On The Air/A Golden Hour Of Comedy": {
+    "artist": "On The Air",
+    "title": "A Golden Hour Of Comedy",
+    "json": "On The Air/A Golden Hour Of Comedy/album.json",
+    "artwork": null
+  },
+  "Cleetus T Judd/Bipolar And Proud": {
+    "artist": "Cleetus T Judd",
+    "title": "Bipolar And Proud",
+    "json": "Cleetus T Judd/Bipolar And Proud/album.json",
+    "artwork": "Cleetus T Judd/Bipolar And Proud/Artwork/disc.jpg"
+  },
+  "Cleetus T Judd/Did I Shave My Back For This": {
+    "artist": "Cleetus T Judd",
+    "title": "Did I Shave My Back For This",
+    "json": "Cleetus T Judd/Did I Shave My Back For This/album.json",
+    "artwork": null
+  },
+  "Cleetus T Judd/Cledus Navidad": {
+    "artist": "Cleetus T Judd",
+    "title": "Cledus Navidad",
+    "json": "Cleetus T Judd/Cledus Navidad/album.json",
+    "artwork": "Cleetus T Judd/Cledus Navidad/Artwork/disc.jpg"
+  },
+  "Cleetus T Judd/Cleetus T Judd - No Relation": {
+    "artist": "Cleetus T Judd",
+    "title": "Cleetus T Judd - No Relation",
+    "json": "Cleetus T Judd/Cleetus T Judd - No Relation/album.json",
+    "artwork": "Cleetus T Judd/Cleetus T Judd - No Relation/Artwork/disc.jpg"
+  },
+  "Cleetus T Judd/Cledus Envy": {
+    "artist": "Cleetus T Judd",
+    "title": "Cledus Envy",
+    "json": "Cleetus T Judd/Cledus Envy/album.json",
+    "artwork": "Cleetus T Judd/Cledus Envy/Artwork/disc.jpg"
+  },
+  "Cleetus T Judd/Juddmental": {
+    "artist": "Cleetus T Judd",
+    "title": "Juddmental",
+    "json": "Cleetus T Judd/Juddmental/album.json",
+    "artwork": null
+  },
+  "Ellen Degeneres/Taste This": {
+    "artist": "Ellen Degeneres",
+    "title": "Taste This",
+    "json": "Ellen Degeneres/Taste This/album.json",
+    "artwork": "Ellen Degeneres/Taste This/Artwork/disc.jpg"
+  },
+  "I'm Sorry I Haven't A Clue/I'm Sorry I Haven't A Clue": {
+    "artist": "I'm Sorry I Haven't A Clue",
+    "title": "I'm Sorry I Haven't A Clue",
+    "json": "I'm Sorry I Haven't A Clue/I'm Sorry I Haven't A Clue/album.json",
+    "artwork": "I'm Sorry I Haven't A Clue/I'm Sorry I Haven't A Clue/Artwork/disc.jpg"
+  },
+  "Spike Jones/Anthology": {
+    "artist": "Spike Jones",
+    "title": "Anthology",
+    "json": "Spike Jones/Anthology/album.json",
+    "artwork": null
+  },
+  "Spike Jones/60 Years Of Music America Hates Best": {
+    "artist": "Spike Jones",
+    "title": "60 Years Of Music America Hates Best",
+    "json": "Spike Jones/60 Years Of Music America Hates Best/album.json",
+    "artwork": "Spike Jones/60 Years Of Music America Hates Best/Artwork/disc.jpg"
+  },
+  "Wilfred Brambell/Steptoe A La Cart": {
+    "artist": "Wilfred Brambell",
+    "title": "Steptoe A La Cart",
+    "json": "Wilfred Brambell/Steptoe A La Cart/album.json",
+    "artwork": "Wilfred Brambell/Steptoe A La Cart/Artwork/disc.jpg"
+  },
+  "Barrry Humpheries/12 Inches Of Les": {
+    "artist": "Barrry Humpheries",
+    "title": "12 Inches Of Les",
+    "json": "Barrry Humpheries/12 Inches Of Les/album.json",
+    "artwork": "Barrry Humpheries/12 Inches Of Les/Artwork/disc.jpg"
+  },
+  "Spinal Tap": {
+    "artist": "Spinal Tap",
+    "title": "Spinal Tap",
+    "json": "Spinal Tap/album.json",
+    "artwork": "Spinal Tap/Artwork/disc.jpg"
+  },
+  "John Bird/The Collected Broadcasts Of Idi Amin": {
+    "artist": "John Bird",
+    "title": "The Collected Broadcasts Of Idi Amin",
+    "json": "John Bird/The Collected Broadcasts Of Idi Amin/album.json",
+    "artwork": "John Bird/The Collected Broadcasts Of Idi Amin/Artwork/disc.jpg"
+  },
+  "Orson Bean/At The Hungry I": {
+    "artist": "Orson Bean",
+    "title": "At The Hungry I",
+    "json": "Orson Bean/At The Hungry I/album.json",
+    "artwork": "Orson Bean/At The Hungry I/Artwork/disc.jpg"
+  }
+}

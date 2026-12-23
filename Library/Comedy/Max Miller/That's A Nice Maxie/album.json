@@ -1,0 +1,52 @@
+{
+  "category": "Comedy",
+  "artist": "Max Miller",
+  "title": "That's A Nice Maxie",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 8033.855,
+  "tracks": [
+    {
+      "number": 5,
+      "filename": "05 That's Nice Maxie 01.mp3",
+      "title": "Track 05",
+      "duration_seconds": 1343.843292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTU3X2poN2pE?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "06 That's Nice Maxie 02.mp3",
+      "title": "Track 01",
+      "duration_seconds": 1405.831875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2MDE5XzNma1Nr?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Max Miller - That's Nice Maxie [WzZd9R3vpfY].mp3",
+      "title": "Max Miller - That's Nice Maxie [WzZd9R3vpfY]",
+      "duration_seconds": 2725.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczODEwX2U0NW5B?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Max Miller - That-s Nice Max - side 1.mp3",
+      "title": "Cover",
+      "duration_seconds": 1221.564082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTEzX2M2SjNv?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Max Miller - That-s Nice Max - side 2.mp3",
+      "title": "Cover",
+      "duration_seconds": 1337.286531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTIyX0tDQjFm?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

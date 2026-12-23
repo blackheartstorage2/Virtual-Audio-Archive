@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1985 - We Arm The World",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2052.595,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - We Arm the World (entire CD).mp3",
+      "title": "We Arm The World",
+      "duration_seconds": 2052.595189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NTM5X2FLTjhz?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

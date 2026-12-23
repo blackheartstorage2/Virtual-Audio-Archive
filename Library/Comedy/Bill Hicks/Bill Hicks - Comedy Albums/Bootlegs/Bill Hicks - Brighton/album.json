@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Brighton",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4404.82,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - (Ding Dong) Bush Is Dead.mp3",
+      "title": "01 - (Ding Dong) Bush Is Dead",
+      "duration_seconds": 350.171429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDA0X3MyTkty?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Come Back Shane.mp3",
+      "title": "02 - Come Back Shane",
+      "duration_seconds": 167.78449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDAxX001eEtN?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Wacky Iranians.mp3",
+      "title": "03 - Wacky Iranians",
+      "duration_seconds": 156.969796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDEzX21LOVhF?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The Show's Gonna Start Any Momen.mp3",
+      "title": "04 - The Show's Gonna Start Any Momen",
+      "duration_seconds": 269.688163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDA2XzN3V0kx?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - I'm Bilbo Hicks.mp3",
+      "title": "05 - I'm Bilbo Hicks",
+      "duration_seconds": 200.202449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDEwX2gxNjlK?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Jesus, What Balls!.mp3",
+      "title": "06 - Jesus, What Balls!",
+      "duration_seconds": 193.541224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDExXzhpaGtU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Assassination Pun.mp3",
+      "title": "07 - Assassination Pun",
+      "duration_seconds": 221.492245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDE1X25DRU5l?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - You Are Free To Do What We Tell.mp3",
+      "title": "08 - You Are Free To Do What We Tell",
+      "duration_seconds": 376.241633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDE3X3hYSUtF?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - You're Goin' To Hell, Boy!.mp3",
+      "title": "09 - You're Goin' To Hell, Boy!",
+      "duration_seconds": 343.902041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDIzX3NDYXZR?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Your 12 Year Old Sketch.mp3",
+      "title": "10 - Your 12 Year Old Sketch",
+      "duration_seconds": 250.226939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDIyX1E4cGVR?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Nicotine BandAid.mp3",
+      "title": "11 - Nicotine BandAid",
+      "duration_seconds": 244.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDI1X09yUW9a?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Reginald Denny.mp3",
+      "title": "12 - Reginald Denny",
+      "duration_seconds": 234.997551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDI4X2tYZVZu?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Snooker Highlights.mp3",
+      "title": "13 - Snooker Highlights",
+      "duration_seconds": 405.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDMwXzg0UzJh?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Charlie Hodge.mp3",
+      "title": "14 - Charlie Hodge",
+      "duration_seconds": 719.986939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDMxX29ITkJj?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Einstein Proved That.mp3",
+      "title": "15 - Einstein Proved That",
+      "duration_seconds": 269.818776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDMzX0NsbE9G?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - I'm Sorry Folks - Part 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 760.9,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Welcome (Dylan).mp3",
+      "title": "Welcome (Dylan)",
+      "duration_seconds": 41.306667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzE3X1psSmdB?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Smokers Passing Out.mp3",
+      "title": "Smokers Passing Out",
+      "duration_seconds": 61.055333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzExX0ZkMVI2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Sobriety Test Pt 1.mp3",
+      "title": "Sobriety Test Pt 1",
+      "duration_seconds": 102.407,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzIwX2U4TGdj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Sobriety Test Pt 2.mp3",
+      "title": "Sobriety Test Pt 2",
+      "duration_seconds": 117.636333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzE2X0dBWTJP?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Sobriety Test Pt 3.mp3",
+      "title": "Sobriety Test Pt 3",
+      "duration_seconds": 59.696667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzI5X004VVR5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Avoid Inhaling.mp3",
+      "title": "Avoid Inhaling",
+      "duration_seconds": 25.920333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzIzX29hMkVm?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Driving Whilst Smoking.mp3",
+      "title": "Driving Whilst Smoking",
+      "duration_seconds": 37.31,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzI1X3JOS0NP?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Hypocritical Bastards.mp3",
+      "title": "Hypocritical Bastards",
+      "duration_seconds": 74.691,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzMwX0hhaXVJ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Satanic Messages.mp3",
+      "title": "Satanic Messages",
+      "duration_seconds": 55.203667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzMzX2IzWXZG?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Any Questions.mp3",
+      "title": "Any Questions",
+      "duration_seconds": 49.274,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzM3X0wwVUlw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Loser Antenna.mp3",
+      "title": "Loser Antenna",
+      "duration_seconds": 39.347333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzM4XzJIMU5L?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - The Nightmare Begins.mp3",
+      "title": "The Nightmare Begins",
+      "duration_seconds": 97.052,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NzQwX2FGTHM1?inline=1"
+    }
+  ],
+  "artwork": []
+}

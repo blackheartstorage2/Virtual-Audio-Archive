@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Chicago 90",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3597.12,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Intro.mp3",
+      "title": "01 - Intro",
+      "duration_seconds": 79.272,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDY4X3Q2VE1B?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Smoking Chi, NY.mp3",
+      "title": "02 - Smoking Chi, NY",
+      "duration_seconds": 176.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDYwX0tvRHh3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Drinking.mp3",
+      "title": "03 - Drinking",
+      "duration_seconds": 488.376,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDc5X0NYaWdN?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Smoking.mp3",
+      "title": "04 - Smoking",
+      "duration_seconds": 341.892,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDcxXzZWS3p2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Drugs.mp3",
+      "title": "05 - Drugs",
+      "duration_seconds": 734.652,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDg1X2J5dXVO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Keith And Jim.mp3",
+      "title": "06 - Keith And Jim",
+      "duration_seconds": 142.452,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDkwXzFXTlJr?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Rock.mp3",
+      "title": "07 - Rock",
+      "duration_seconds": 293.148,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDc2XzFYRkJ6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Porn Adverts.mp3",
+      "title": "08 - Porn Adverts",
+      "duration_seconds": 235.368,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDgzX1N4OGxy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Sex.mp3",
+      "title": "09 - Sex",
+      "duration_seconds": 317.196,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDk2X1FsRmRt?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Christians.mp3",
+      "title": "10 - Christians",
+      "duration_seconds": 75.096,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NTA3X3VMWmRC?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Women.mp3",
+      "title": "11 - Women",
+      "duration_seconds": 183.564,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDg4XzFLcG0z?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Work.mp3",
+      "title": "12 - Work",
+      "duration_seconds": 130.788,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDkzX0dEdHo4?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Hotels.mp3",
+      "title": "13 - Hotels",
+      "duration_seconds": 283.716,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDk3X1JjV3Fz?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Jackin Off.mp3",
+      "title": "14 - Jackin Off",
+      "duration_seconds": 114.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5NDk5X0tUbFFt?inline=1"
+    }
+  ],
+  "artwork": []
+}

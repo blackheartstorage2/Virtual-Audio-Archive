@@ -1,0 +1,166 @@
+{
+  "category": "Comedy",
+  "artist": "The Frantics",
+  "title": "Frantic Times 1984",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3425.75,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Car Noises.mp3",
+      "title": "- Car Noises",
+      "duration_seconds": 181.916735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzkwX1p6cDFH?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Ed's Perfume.mp3",
+      "title": "- Ed's Perfume",
+      "duration_seconds": 77.609796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzkxX0lyRWFG?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Human Race.mp3",
+      "title": "- The Human Race",
+      "duration_seconds": 139.023673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzg5X1ZHc0Vo?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Mrs. Sarnicky's Soap.mp3",
+      "title": "- Mrs. Sarnicky's Soap",
+      "duration_seconds": 76.303673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzg4X3k3QWZq?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Heaven Is for Presbyterians.mp3",
+      "title": "- Heaven Is for Presbyterians",
+      "duration_seconds": 235.52,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzkyX0szUm9s?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Good Shit.mp3",
+      "title": "- Good Shit",
+      "duration_seconds": 33.828571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1MzkzX2RLM1Zt?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Odd Things.mp3",
+      "title": "- Odd Things",
+      "duration_seconds": 313.077551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzk0X2VpdHNy?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Sex Book.mp3",
+      "title": "- Sex Book",
+      "duration_seconds": 270.994286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzk1X3F2cHo3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Last Will (Boot to the Head).mp3",
+      "title": "- Last Will (Boot to the Head)",
+      "duration_seconds": 190.772245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzk2X1E1TXlH?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Magnum Weekend.mp3",
+      "title": "- Magnum Weekend",
+      "duration_seconds": 141.296327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzk3X04weTI1?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Raccoon Startler.mp3",
+      "title": "- Raccoon Startler",
+      "duration_seconds": 228.519184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzk4X0t4aU9p?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Reach for the Top.mp3",
+      "title": "- Reach for the Top",
+      "duration_seconds": 144.74449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1Mzk5X3NUVlJ5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Truth Song.mp3",
+      "title": "- Truth Song",
+      "duration_seconds": 199.627755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDAwX09YaGVj?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Roman Numerals.mp3",
+      "title": "- Roman Numerals",
+      "duration_seconds": 191.89551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDAxXzRqdlpO?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Sidewalk Jerry.mp3",
+      "title": "- Sidewalk Jerry",
+      "duration_seconds": 72.933878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDAyX0N3UDNF?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - You Were Speeding.mp3",
+      "title": "- You Were Speeding",
+      "duration_seconds": 114.651429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDAzX3NLdlE0?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Mrs. Sarnicky's Toilet Paper.mp3",
+      "title": "- Mrs. Sarnicky's Toilet Paper",
+      "duration_seconds": 74.161633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDA0X01kMURN?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Lonely Guy in a Room.mp3",
+      "title": "- Lonely Guy in a Room",
+      "duration_seconds": 112.509388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDA1X1lCSERQ?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - How to Write a Song Song.mp3",
+      "title": "- How to Write a Song Song",
+      "duration_seconds": 136.411429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDA2X1hMUmFi?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Outgrossing.mp3",
+      "title": "- Outgrossing",
+      "duration_seconds": 234.292245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDA3X29aYzFV?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Quennel's Mom.mp3",
+      "title": "- Quennel's Mom",
+      "duration_seconds": 255.660408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMDc1NDA4X0JybWc3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/R-5500241-1394983418-4138.jpg",
+    "Artwork/R-10229968-1493773821-7436.jpg"
+  ]
+}

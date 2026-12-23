@@ -1,0 +1,139 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr. Demento 25th Anniversary Collection - Disk 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3375.156,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Particle Man.MP3",
+      "title": "Particle Man",
+      "duration_seconds": 116.4832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODU4X0NZRUxk?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Sensitive New Age Guys.MP3",
+      "title": "Sensitive New Age Guys",
+      "duration_seconds": 219.06605,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODY1X1FBWmE2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Hunting Song.MP3",
+      "title": "The Hunting Song",
+      "duration_seconds": 105.38115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODY3X3BRTTU4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Achy Breaky Song.MP3",
+      "title": "Achy Breaky Song",
+      "duration_seconds": 201.250525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODU2X3VxTkhW?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - In Heaven There Is No Beer.MP3",
+      "title": "In Heaven There Is No Beer",
+      "duration_seconds": 148.09135,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODY2X2JFOEpY?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - I Gotta Get A Fake I.D..MP3",
+      "title": "I Gotta Get A Fake I.D.",
+      "duration_seconds": 186.02115,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODUzXzYxYXNr?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Peter The Meter Reader.MP3",
+      "title": "Peter The Meter Reader",
+      "duration_seconds": 150.8081,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODU0X2hwZmt2?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Everybody Wants My Fanny.MP3",
+      "title": "Everybody Wants My Fanny",
+      "duration_seconds": 128.3689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODYzX0FXTnh3?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Entering Marion.MP3",
+      "title": "Entering Marion",
+      "duration_seconds": 239.755025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODYyX2J3MEVJ?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - 'Cause I'm A Blonde.MP3",
+      "title": "'Cause I'm A Blonde",
+      "duration_seconds": 135.317475,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODU5X1dXaGtz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Leader Of The Laundromat.MP3",
+      "title": "Leader Of The Laundromat",
+      "duration_seconds": 192.65625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODYxX2o5dm03?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Song Of The Sewer.MP3",
+      "title": "Song Of The Sewer",
+      "duration_seconds": 157.495425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODU1X3U5RWVm?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Mr. Custer.MP3",
+      "title": "Mr. Custer",
+      "duration_seconds": 184.192575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODYwXzY0SU5h?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Second Week Of Deer Camp.MP3",
+      "title": "Second Week Of Deer Camp",
+      "duration_seconds": 169.250525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODUwX0ppbEha?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Timothy.MP3",
+      "title": "Timothy",
+      "duration_seconds": 166.089725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODY0X2lCeHFi?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Stardrek.MP3",
+      "title": "Stardrek",
+      "duration_seconds": 293.044825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODU3X3JpQW9B?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Three Little Pigs.MP3",
+      "title": "Three Little Pigs",
+      "duration_seconds": 261.332175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODUxX0NmbG04?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Moose Turd Pie.MP3",
+      "title": "Moose Turd Pie",
+      "duration_seconds": 320.55175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODUyX2xOZGxl?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/disc 2.jpg"
+  ]
+}

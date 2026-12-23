@@ -1,0 +1,123 @@
+{
+  "category": "Comedy",
+  "artist": "Lily Tomlin",
+  "title": "This Is A Recording",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2423.667,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. Alexander Graham Bell [FBTe4_rVR_w].mp3",
+      "title": ". Alexander Graham Bell [FBTe4_rVR_w]",
+      "duration_seconds": 161.306122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTQ1X0ZtZ1Fh?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. The Marriage Counselor [-ZD43oNQ0PI].mp3",
+      "title": ". The Marriage Counselor [-ZD43oNQ0PI]",
+      "duration_seconds": 158.197551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTQ2XzFVcDNt?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Joan Crawford [ysW39BhHCdU].mp3",
+      "title": ". Joan Crawford [ysW39BhHCdU]",
+      "duration_seconds": 206.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTQ3X3U5UlJK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Obscene Phone Call [mtvdTOj5Sh0].mp3",
+      "title": ". Obscene Phone Call [mtvdTOj5Sh0]",
+      "duration_seconds": 59.533061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTQ0X0tUUG5P?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. The Repairman [BLEAWlOLrtg].mp3",
+      "title": ". The Repairman [BLEAWlOLrtg]",
+      "duration_seconds": 208.169796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTQ5XzZ1YmlO?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. The Strike [loekWbe99e0].mp3",
+      "title": ". The Strike [loekWbe99e0]",
+      "duration_seconds": 249.469388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTUyX1hZeTBo?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Peeved [uZs3BmfDX_k].mp3",
+      "title": ". Peeved [uZs3BmfDX_k]",
+      "duration_seconds": 38.974694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTUzX0xndnZF?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008 Ernestine [AWw9T83YkFE].mp3",
+      "title": "Ernestine [AWw9T83YkFE]",
+      "duration_seconds": 102.791837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTU0X2xsaERZ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. The Pageant [N4GHJ1Asg94].mp3",
+      "title": ". The Pageant [N4GHJ1Asg94]",
+      "duration_seconds": 154.98449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTU1X2FCdDBM?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. The F.B.I. [007hBHZ3EDE].mp3",
+      "title": ". The F.B.I. [007hBHZ3EDE]",
+      "duration_seconds": 187.350204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTU4X0tvbURy?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. The Mafia And The Pope [nbcMVkxDC3w].mp3",
+      "title": ". The Mafia And The Pope [nbcMVkxDC3w]",
+      "duration_seconds": 179.278367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTU5X0Y2d0E5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012. Mrs. Mitchell [WorXN-BpN2U].mp3",
+      "title": ". Mrs. Mitchell [WorXN-BpN2U]",
+      "duration_seconds": 279.222857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTYxXzlQc2Va?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "013. Awards Dinner [6zkycCSBpvI].mp3",
+      "title": ". Awards Dinner [6zkycCSBpvI]",
+      "duration_seconds": 235.075918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTYyX0R5QjNI?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "014. Bowswick 9 [mom8uvd8QYo].mp3",
+      "title": ". Bowswick 9 [mom8uvd8QYo]",
+      "duration_seconds": 151.301224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTYzX3JyNG1X?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "015. I.B.M. [Ne8XLaUqNXI].mp3",
+      "title": ". I.B.M. [Ne8XLaUqNXI]",
+      "duration_seconds": 51.226122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTY0X2tldFpE?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "At The Playboy Club & Breaks Up The Network",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3562.083,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jackie Moms Mabley at The Playboy Club & Breaks Up the Network.mp3",
+      "title": "At the Playboy Club & Breaks up the Network",
+      "duration_seconds": 3562.083265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDUzX3J1U3JN?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Watergate The Break-In",
+  "title": "Watergate The Break In",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3644.526,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Watergate the Break-In [dRG8tlL599A].mp3",
+      "title": "Watergate the Break-In [dRG8tlL599A]",
+      "duration_seconds": 3644.525714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc3NTUxX0NvbXQ2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

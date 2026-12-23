@@ -1,0 +1,89 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - BORN AGAIN PISS TANK",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2330.75,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - Born Again Piss Tank.mp3",
+      "title": "Born Again Piss Tank",
+      "duration_seconds": 334.268167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTA3XzIyOG9O?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - Kev's Love Song (Dinkum 'bout Ya Da.mp3",
+      "title": "Kev's Love Song (Dinkum 'bout Ya Da",
+      "duration_seconds": 241.951422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTA2X0FJZlhh?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - Super Mega Fugly.mp3",
+      "title": "Super Mega Fugly",
+      "duration_seconds": 162.199589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTAzX28xZ2Z2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - Manuel The Bandito.mp3",
+      "title": "Manuel The Bandito",
+      "duration_seconds": 234.402044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTA0X0VkMVRx?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - I Knew The Bride (When She Used To Be Moll).mp3",
+      "title": "I Knew The Bride (When She Used To Be Moll)",
+      "duration_seconds": 252.687756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTA1X3FKd2c2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - Fair And Just.mp3",
+      "title": "Fair And Just",
+      "duration_seconds": 193.389792,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTA5X2pMUktj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - Anytime At All.mp3",
+      "title": "Anytime At All",
+      "duration_seconds": 164.237167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTEwXzcyek4w?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - The Kid (He Swears A Little Bit).mp3",
+      "title": "The Kid (He Swears A Little Bit)",
+      "duration_seconds": 354.251833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTA4X0YzVTFZ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - Dick On Her Mind.mp3",
+      "title": "Dick On Her Mind",
+      "duration_seconds": 200.495125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTEzX3FPaktM?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - Rootin' In The Back Of The Ute.mp3",
+      "title": "Rootin' In The Back Of The Ute",
+      "duration_seconds": 192.867378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTExX0h5VWNI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

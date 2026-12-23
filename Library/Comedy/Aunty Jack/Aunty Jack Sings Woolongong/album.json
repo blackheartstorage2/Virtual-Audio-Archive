@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Aunty Jack",
+  "title": "Aunty Jack Sings Woolongong",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2891.807,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Rip Off.mp3",
+      "title": "Rip Off",
+      "duration_seconds": 178.494694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTU3XzVpbnRu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 I've Been Everywhere.mp3",
+      "title": "I've Been Everywhere",
+      "duration_seconds": 160.339592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTU5X0toM1pZ?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 The Kid Eager.mp3",
+      "title": "The Kid Eager",
+      "duration_seconds": 100.675918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTYwX0p6NkFF?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Doin' the Aunty.mp3",
+      "title": "Doin' the Aunty",
+      "duration_seconds": 111.072653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTU4X1NuQm9T?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Man of 1000 Faces.mp3",
+      "title": "Man of 1000 Faces",
+      "duration_seconds": 46.837551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTYxX0MySHB6?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Last Refrain.mp3",
+      "title": "Last Refrain",
+      "duration_seconds": 195.787755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTYyX3YyM2pG?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Veggie Queen.mp3",
+      "title": "Veggie Queen",
+      "duration_seconds": 183.928163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTYzX3pVSmdH?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Wollongong the Brave.mp3",
+      "title": "Wollongong the Brave",
+      "duration_seconds": 392.542041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTY0X3F4QlB2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Wollongong the Brave Revisited.mp3",
+      "title": "Wollongong the Brave Revisited",
+      "duration_seconds": 13.400816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTY1X0tLUFFo?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Head of the Pack.mp3",
+      "title": "Head of the Pack",
+      "duration_seconds": 58.044082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTY2X2JzeXh2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Spider's Bucks Lunch.mp3",
+      "title": "Spider's Bucks Lunch",
+      "duration_seconds": 61.152653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTY3X3RxM0sx?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Ri Fol Tit Men.mp3",
+      "title": "Ri Fol Tit Men",
+      "duration_seconds": 162.063673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTY4XzlCUUZa?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Don't Take It Off.mp3",
+      "title": "Don't Take It Off",
+      "duration_seconds": 26.697143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTY5X2hxQXZz?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 What's on in Wollongong.mp3",
+      "title": "What's on in Wollongong",
+      "duration_seconds": 28.26449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTcwX0I3S0Vk?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Snowy Aloha.mp3",
+      "title": "Snowy Aloha",
+      "duration_seconds": 103.366531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTcxX3BzTkNC?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Tarzan Super Ape.mp3",
+      "title": "Tarzan Super Ape",
+      "duration_seconds": 353.906939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTc2XzRiUE93?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Fish Milk Shakes.mp3",
+      "title": "Fish Milk Shakes",
+      "duration_seconds": 53.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTgyX216NFlt?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 The Western Lady.mp3",
+      "title": "The Western Lady",
+      "duration_seconds": 120.398367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTg1X29hQVZk?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Aunty Jack 'n the Box.mp3",
+      "title": "Aunty Jack 'n the Box",
+      "duration_seconds": 339.147755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTg2X2JobDZ4?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Nagasaki Blues.mp3",
+      "title": "Nagasaki Blues",
+      "duration_seconds": 202.475102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTg5X3BqTWRB?inline=1"
+    }
+  ],
+  "artwork": []
+}

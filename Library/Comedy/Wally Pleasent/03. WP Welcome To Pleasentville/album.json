@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Wally Pleasent",
+  "title": "03. WP Welcome To Pleasentville",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2347.546,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. She's Addicted to Clothes [dM5M9zsIHjo].mp3",
+      "title": ". She's Addicted to Clothes [dM5M9zsIHjo]",
+      "duration_seconds": 129.358367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjAyX2YyOTlK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Merry Christmas Time Again [i9vnl5E66WY].mp3",
+      "title": ". Merry Christmas Time Again [i9vnl5E66WY]",
+      "duration_seconds": 131.604898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjA0X3JLWlRz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. I Hate Cops [-VKrPozZ8jQ].mp3",
+      "title": ". I Hate Cops [-VKrPozZ8jQ]",
+      "duration_seconds": 171.41551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjA1X0JTdnBM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. I've Got a Garden [MSrI1tRpCI8].mp3",
+      "title": ". I've Got a Garden [MSrI1tRpCI8]",
+      "duration_seconds": 179.565714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjA2X3FnNlFn?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Rock-n-Roll Yard Sales [ObgRKepgbpw].mp3",
+      "title": ". Rock-n-Roll Yard Sales [ObgRKepgbpw]",
+      "duration_seconds": 143.516735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjEwX2xrZmhW?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. How I Got Lost On the Road Less Traveled But Then Got Instant Karma On I-96 [3BoF1Uky45c].mp3",
+      "title": ". How I Got Lost On the Road Less Traveled But Then Got Instant Karma On I-96 [3BoF1Uky45c]",
+      "duration_seconds": 268.355918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjExX2l6OVY2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Only Everything [mTtpT4PWv08].mp3",
+      "title": ". Only Everything [mTtpT4PWv08]",
+      "duration_seconds": 191.007347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjEzX2R1ajU4?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. I Was a Teenage Republican [zY2NewoHKrA].mp3",
+      "title": ". I Was a Teenage Republican [zY2NewoHKrA]",
+      "duration_seconds": 135.88898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjE0X3Z5VUdv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Farmhand a-Go-Go [4GaQsJDLEtU].mp3",
+      "title": ". Farmhand a-Go-Go [4GaQsJDLEtU]",
+      "duration_seconds": 185.887347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjE1XzB2S01L?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010. Rock Song [DZGEDThPZnI].mp3",
+      "title": ". Rock Song [DZGEDThPZnI]",
+      "duration_seconds": 160.548571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTk2X1dQUnhm?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011. Man With a Tan [K35Bk1hJWT8].mp3",
+      "title": ". Man With a Tan [K35Bk1hJWT8]",
+      "duration_seconds": 209.658776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTk3X0NhTmZI?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. It's a Beautiful Day [zYHKZUIhrlo].mp3",
+      "title": ". It's a Beautiful Day [zYHKZUIhrlo]",
+      "duration_seconds": 216.946939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTk4X3ZHVHcy?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. I Was a Teenage Republican (George Bush Megamix Version) [fyoPPvZehms].mp3",
+      "title": ". I Was a Teenage Republican (George Bush Megamix Version) [fyoPPvZehms]",
+      "duration_seconds": 155.297959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NTk5XzJOWWZv?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "0013. Smoking [cyy8zQ1M9uk].mp3",
+      "title": ". Smoking [cyy8zQ1M9uk]",
+      "duration_seconds": 68.493061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjAxX01BNWN6?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

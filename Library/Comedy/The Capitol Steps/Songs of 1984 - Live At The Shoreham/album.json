@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "The Capitol Steps",
+  "title": "Songs of 1984 - Live At The Shoreham",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2759.129,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Capitol Steps - Live at the Shoreham (entire cd).mp3",
+      "title": "Capitol Steps: Live At The Shoreham",
+      "duration_seconds": 2759.129256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjQ0NDA5XzR3R2FN?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

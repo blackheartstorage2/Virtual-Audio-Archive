@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Two Ronnies",
+  "title": "Vol 4",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2718.459,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Two Ronnies - Vol.  4 (Full LP) [lGtO6gz-2MU].mp3",
+      "title": "The Two Ronnies - Vol.  4 (Full LP) [lGtO6gz-2MU]",
+      "duration_seconds": 2718.458776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1OTEzX3cyWHZw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "category": "Comedy",
+  "artist": "Mr Zipp",
+  "title": "Unplugged",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2910.224,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (16).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 278.073469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDc3X29iTWU2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (11).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 207.751837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDgzX29pWXlz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (10).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 239.203265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDg2X3FGdkRp?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (11).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 233.482449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTA4Xzl5ajBi?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (13).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 412.839184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTAwX01WbzNU?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 06 Track 6 (8).mp3",
+      "title": "06 Track 6",
+      "duration_seconds": 237.217959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTExX3oyTVVz?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 07 Track 7 (13).mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 223.137959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDc2X1R0cU5l?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 08 Track 8 (9).mp3",
+      "title": "08 Track 8",
+      "duration_seconds": 233.482449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDg0X3dVWXNX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 09 Track 9 (10).mp3",
+      "title": "09 Track 9",
+      "duration_seconds": 262.922449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDg3X2lQNlFI?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 10 Track 10 (12).mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 181.394286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDc0X2VJanVk?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 11 Track 11 (9).mp3",
+      "title": "11 Track 11",
+      "duration_seconds": 211.2,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTE4X1BhMmJr?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 12 Track 12 (7).mp3",
+      "title": "12 Track 12",
+      "duration_seconds": 189.518367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDc1X2Rxamxp?inline=1"
+    }
+  ],
+  "artwork": []
+}

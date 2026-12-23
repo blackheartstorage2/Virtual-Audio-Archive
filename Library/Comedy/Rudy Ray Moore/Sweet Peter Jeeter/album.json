@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Rudy Ray Moore",
+  "title": "Sweet Peter Jeeter",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1944.294,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Rudy Ray Moore - Sweet Peter Jeeter.mp3",
+      "title": "Sweet Peter Jeeter",
+      "duration_seconds": 1944.293878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5ODg1MDU4X1hTdGlP?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/R-7183305-1683483291-7846.jpg",
+    "Artwork/R-7183305-1683483386-4809 (1).jpg",
+    "Artwork/R-7183305-1683483386-4809.jpg",
+    "Artwork/R-7183305-1683483386-9564 (1).jpg",
+    "Artwork/R-7183305-1683483386-9564.jpg",
+    "Artwork/rudy.jpg"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3541.969,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 01 - Al 'n Yetta.mp3",
+      "title": "Al 'n Yetta",
+      "duration_seconds": 206.315102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTg3X1FOTGUx?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 02 - Medley (Barry Is The Baby's Name & Horowitz & Get On The Garden Freeway).mp3",
+      "title": "Medley (Barry Is The Baby's Name & Horowitz & Get On The Garden Freeway)",
+      "duration_seconds": 135.57551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTg4X1VOeHR6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 03 - Mexican Hat Dance.mp3",
+      "title": "Mexican Hat Dance",
+      "duration_seconds": 124.003265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTkwX080bUlF?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 04 - The Bronx Bird Watcher.mp3",
+      "title": "The Bronx Bird Watcher",
+      "duration_seconds": 192.835918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTg5X0I5QjJW?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 05 - The Let's All Call Up A. T. &.T. And Protest To The President March.mp3",
+      "title": "The Let's All Call Up A. T. &.T. And Protest To The President March",
+      "duration_seconds": 158.537143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTkxX3RaN0RM?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 06 - Harvey And Sheila.mp3",
+      "title": "Harvey And Sheila",
+      "duration_seconds": 215.693061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTkyX1JabENZ?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 07 - Won't You Come Home, Disraeli.mp3",
+      "title": "Won't You Come Home, Disraeli",
+      "duration_seconds": 141.688163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTk1XzBpWmRD?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 08 - No One's Perfect.mp3",
+      "title": "No One's Perfect",
+      "duration_seconds": 215.275102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTk2Xzh0aUVO?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 09 - When I Was A Lad.mp3",
+      "title": "When I Was A Lad",
+      "duration_seconds": 157.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTk3XzBrMzg4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 10 - Me.mp3",
+      "title": "Me",
+      "duration_seconds": 156.133878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTk4X1hueXU2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 11 - Shticks Of One And Half A Dozen Of The Other.mp3",
+      "title": "Shticks Of One And Half A Dozen Of The Other",
+      "duration_seconds": 349.387755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMTk5X2pwdGhy?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 12 - Chopped Liver.mp3",
+      "title": "Chopped Liver",
+      "duration_seconds": 252.395102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjAxX2s2OXNI?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 13 - Smart Ass.mp3",
+      "title": "Smart Ass",
+      "duration_seconds": 92.26449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjAyX0Y2M0J2?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 14 - You Went The Wrong Way, Old King Louie.mp3",
+      "title": "You Went The Wrong Way, Old King Louie",
+      "duration_seconds": 210.703673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjAzXzRQTXZq?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 15 - Automation.mp3",
+      "title": "Automation",
+      "duration_seconds": 204.094694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjA0X3lRcVRY?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 16 - I See Bones.mp3",
+      "title": "I See Bones",
+      "duration_seconds": 199.497143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjA1X1Y5cHdt?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 17 - Hungarian Goulash No. 5.mp3",
+      "title": "Hungarian Goulash No. 5",
+      "duration_seconds": 157.257143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjA2X3VGUUNi?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 18 - Headaches.mp3",
+      "title": "Headaches",
+      "duration_seconds": 175.647347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjA3X2xOYmNt?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Allan Sherman - My Son The Box (Disc 2) - 19 - Here's To The Crabgrass [with Jacqueline Ward].mp3",
+      "title": "Here's To The Crabgrass [with Jacqueline Ward]",
+      "duration_seconds": 196.806531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMjA4X2xkVWFV?inline=1"
+    }
+  ],
+  "artwork": []
+}

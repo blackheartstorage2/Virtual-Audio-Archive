@@ -1,0 +1,22 @@
+{
+  "category": "Comedy",
+  "artist": "Peter Sellers",
+  "title": "Sellers Market",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3596.199,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Peter Sellers - Sellers Market Full Album [kMDmhlMeImc].mp3",
+      "title": "Peter Sellers - Sellers Market Full Album [kMDmhlMeImc]",
+      "duration_seconds": 3596.199184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA4MjU3XzR0NXpZ?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/R-4611519-1441274271-4832.jpg",
+    "Artwork/R-4611519-1682101452-8220Sm disc.jpg"
+  ]
+}

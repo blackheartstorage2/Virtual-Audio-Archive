@@ -1,0 +1,52 @@
+{
+  "category": "Comedy",
+  "artist": "Max Miller",
+  "title": "Live At The Met",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4394.841,
+  "tracks": [
+    {
+      "number": 3,
+      "filename": "03 Max At The Met 01.mp3",
+      "title": "Track 03",
+      "duration_seconds": 458.579625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTQ4X3Q1WUhj?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Max At The Met 02.mp3",
+      "title": "Track 04",
+      "duration_seconds": 693.028583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTQ5X3pJSEdk?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Max Miller - Live at the Met [p3QpRK7MnK4].mp3",
+      "title": "Max Miller - Live at the Met [p3QpRK7MnK4]",
+      "duration_seconds": 1320.803265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNzcwX2RqUzBB?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Max Miller - Max at the Met side 1.mp3",
+      "title": "Cover",
+      "duration_seconds": 970.24,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTEwX1pCSWVQ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Max Miller - Max at the Met side 2.mp3",
+      "title": "Cover",
+      "duration_seconds": 952.189388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk1OTEyX3NtRmNp?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

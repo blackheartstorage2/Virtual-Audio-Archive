@@ -1,0 +1,160 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Dr. Demento 30th Anniversary Collection - Disk 1",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4175.349,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Daffy Duck's Rhapsody.MP3",
+      "title": "Daffy Duck's Rhapsody",
+      "duration_seconds": 187.64075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODkyX2o3TGl0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Yoda.MP3",
+      "title": "Yoda",
+      "duration_seconds": 233.825225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODk4XzdXWkRx?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The Elements.MP3",
+      "title": "The Elements",
+      "duration_seconds": 119.644,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODg5X09OaW54?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Deteriorata.MP3",
+      "title": "Deteriorata",
+      "duration_seconds": 265.0938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTA1XzVYOTha?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Charlie Brown.MP3",
+      "title": "Charlie Brown",
+      "duration_seconds": 138.922375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTA4X0FLalpT?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Dungeons and Dragons.MP3",
+      "title": "Dungeons and Dragons",
+      "duration_seconds": 208.5387,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTAzX3YwOHZX?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Eskimo.MP3",
+      "title": "Eskimo",
+      "duration_seconds": 125.730525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODk3X3VndFhQ?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - The Ballad of Bilbo Baggins.MP3",
+      "title": "The Ballad of Bilbo Baggins",
+      "duration_seconds": 138.76565,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTAyXzFVREY2?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kill the Wabbit.MP3",
+      "title": "Kill the Wabbit",
+      "duration_seconds": 133.77625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODk0X1U2Tnk4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Stress.MP3",
+      "title": "Stress",
+      "duration_seconds": 207.284825,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTAxX0xxRVV6?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - On the Shoulders of Freaks.MP3",
+      "title": "On the Shoulders of Freaks",
+      "duration_seconds": 169.9036,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODkzX2I0dnVZ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Bras on 45 (Family Version).MP3",
+      "title": "Bras on 45 (Family Version)",
+      "duration_seconds": 240.225225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTAwX1lubkph?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Polka Dot Undies.MP3",
+      "title": "Polka Dot Undies",
+      "duration_seconds": 268.9338,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODkwX2JSd3VE?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini.MP3",
+      "title": "Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini",
+      "duration_seconds": 141.482375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTA3XzJWQkxD?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - The Thing.MP3",
+      "title": "The Thing",
+      "duration_seconds": 136.466875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODg4X0NUaE53?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - (How I Spent My Summer Vacation) or A Day at the Beach with Pedro & Man - Part I.MP3",
+      "title": "(How I Spent My Summer Vacation) or A Day at the Beach with Pedro & Man - Part I",
+      "duration_seconds": 271.91175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODk2XzE2MU9z?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - The Biggest Ball of Twine in Minnesota.MP3",
+      "title": "The Biggest Ball of Twine in Minnesota",
+      "duration_seconds": 407.382775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODk1X0FqWW92?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - My Ding-A-Ling (Single Version).MP3",
+      "title": "My Ding-A-Ling (Single Version)",
+      "duration_seconds": 255.872575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODkxX2VMMTNO?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - It's a Gas.MP3",
+      "title": "It's a Gas",
+      "duration_seconds": 127.5591,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3ODk5X1R0cUxh?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - I Want My Baby Back.MP3",
+      "title": "I Want My Baby Back",
+      "duration_seconds": 201.27665,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTA2X2NMOWhE?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Last Will and Temperament.MP3",
+      "title": "Last Will and Temperament",
+      "duration_seconds": 195.11175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTM3OTA0X0QxZUJV?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/disc 1.jpg"
+  ]
+}

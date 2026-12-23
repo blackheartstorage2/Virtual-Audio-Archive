@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Groucho's Mother",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 747.285,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Brothers - Groucho's Mother [XSuajM2MHt4].mp3",
+      "title": "Marx Brothers - Groucho's Mother [XSuajM2MHt4]",
+      "duration_seconds": 747.284898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNTYyX1AzM2sw?inline=1"
+    }
+  ],
+  "artwork": []
+}

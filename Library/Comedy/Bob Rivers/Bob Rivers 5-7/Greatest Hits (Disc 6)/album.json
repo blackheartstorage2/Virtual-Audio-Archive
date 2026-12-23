@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits (Disc 6)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3008.444,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- Stan Writes Santa.mp3",
+      "title": "Stan Writes Santa",
+      "duration_seconds": 203.31102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTcyXzB6dFo1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- Strawberry Rehabs Forever.mp3",
+      "title": "Strawberry Rehabs Forever",
+      "duration_seconds": 191.190204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTc0X1ZjQjR6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- Suck On My Cock.mp3",
+      "title": "Suck On My Cock",
+      "duration_seconds": 133.955918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTczX0tpREtK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- Take A Whack On The U.S. Side.mp3",
+      "title": "Take A Whack On The U.S. Side",
+      "duration_seconds": 175.15102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTc1X2cxY3Bm?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- Taliban On The Run.mp3",
+      "title": "Taliban On The Run",
+      "duration_seconds": 161.410612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTc2X2J6djJ1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- The 12 Drugs of Christmas.mp3",
+      "title": "The 12 Drugs Of Christmas",
+      "duration_seconds": 201.06449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTc3X1ozYkZK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- The AOL Song.mp3",
+      "title": "The AOL Song",
+      "duration_seconds": 104.437551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTc4X3dobzYw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- The Chimney Song.mp3",
+      "title": "The Chimney Song",
+      "duration_seconds": 131.73551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTc5XzU3RkhN?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- The Devil Went Down To Jamaica.mp3",
+      "title": "The Devil Went Down To Jamaica ",
+      "duration_seconds": 162.246531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTgwX2ZBSHo3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- The Girl With Emphysema.mp3",
+      "title": "The Girl With Emphysema",
+      "duration_seconds": 167.47102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTgxX21WVzJK?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- The Little Hooters Girl.mp3",
+      "title": "The Little Hooters Girl",
+      "duration_seconds": 112.875102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTgyX2VtN3JL?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- The No Smoking Song.mp3",
+      "title": "The No Smoking Song",
+      "duration_seconds": 139.206531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTgzX0FvbHht?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- The Restroom Door Said, 'Gentlemen'.mp3",
+      "title": "The Restroom Door Said, 'Gentlemen'",
+      "duration_seconds": 94.72,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTg0X0tJUjRI?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- The Taliban Can.mp3",
+      "title": "The Taliban Can",
+      "duration_seconds": 118.622041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTg1X1FISzFW?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- There's A Santa Who Looks A Lot Like Elvis.mp3",
+      "title": "There's A Santa Who Looks A Lot Like Elvis",
+      "duration_seconds": 161.227755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTg3XzR1UGla?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- Tight Christmas.mp3",
+      "title": "Tight Christmas",
+      "duration_seconds": 174.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTg4X2Q0U2pl?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- Toy Sack.mp3",
+      "title": "Toy Sack",
+      "duration_seconds": 153.80898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTg5X0N3SmZQ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- Walk With An Erection.mp3",
+      "title": "Walk with An Erection",
+      "duration_seconds": 207.438367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTkwX04xNHBp?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- Walkin' 'Round in Women's Underwear.mp3",
+      "title": "Walkin' 'Round In Women's Underwear",
+      "duration_seconds": 113.110204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTkxXzhJUnRz?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Bob Rivers- Wappin'.mp3",
+      "title": "Wappin'",
+      "duration_seconds": 101.407347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTkyX2JyYnNP?inline=1"
+    }
+  ],
+  "artwork": []
+}

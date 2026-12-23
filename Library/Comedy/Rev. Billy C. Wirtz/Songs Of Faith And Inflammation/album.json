@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "Rev. Billy C. Wirtz",
+  "title": "Songs Of Faith And Inflammation",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2696.908,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (22).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 182.778776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTIyX0hPUU9L?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (17).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 49.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDc4X2NBcnVm?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (18).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 40.254694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTIzX2NVQm9C?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (18).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 245.159184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTEwX3VyNDh1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 06 Track 6 (14).mp3",
+      "title": "06 Track 6",
+      "duration_seconds": 93.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTIwX2h2YzVz?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 07 Track 7 (18).mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 349.022041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTA5X0ZEMVhj?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 08 Track 8 (14).mp3",
+      "title": "08 Track 8",
+      "duration_seconds": 200.803265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTEzX0xsSHFK?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 09 Track 9 (14).mp3",
+      "title": "09 Track 9",
+      "duration_seconds": 244.767347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDg1XzdkWFNH?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 10 Track 10 (16).mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 127.137959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDg4X2hjaVpZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 11 Track 11 (13).mp3",
+      "title": "11 Track 11",
+      "duration_seconds": 83.40898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDgwXzFIbHVk?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 12 Track 12 (10).mp3",
+      "title": "12 Track 12",
+      "duration_seconds": 337.136327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDgyX0s4Y2Y3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 13 Track 13 (8).mp3",
+      "title": "13 Track 13",
+      "duration_seconds": 198.896327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDc5X2k4dmQx?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 14 Track 14 (7).mp3",
+      "title": "14 Track 14",
+      "duration_seconds": 186.723265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTEyX2JqMWdP?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 15 Track 15 (5).mp3",
+      "title": "15 Track 15",
+      "duration_seconds": 358.034286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MDgxXzQ4RWZU?inline=1"
+    }
+  ],
+  "artwork": []
+}

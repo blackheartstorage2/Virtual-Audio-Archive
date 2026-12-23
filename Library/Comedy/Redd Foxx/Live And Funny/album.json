@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Live And Funny",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1676.016,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "REDD FOXX_ _Live And Funny_, Volume One (full album).mp3",
+      "title": "REDD FOXX_ _Live And Funny_, Volume One (full album)",
+      "duration_seconds": 1676.016327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjM4X2lneEta?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

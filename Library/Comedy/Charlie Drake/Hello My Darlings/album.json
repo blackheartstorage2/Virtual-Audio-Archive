@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Charlie Drake",
+  "title": "Hello My Darlings",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1965.296,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Charlie Drake - Hello My Darlings Full Album Audio Only [F2_eSFN7uxI].mp3",
+      "title": "Charlie Drake - Hello My Darlings Full Album Audio Only [F2_eSFN7uxI]",
+      "duration_seconds": 1965.296327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYzNDczX2luazhY?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

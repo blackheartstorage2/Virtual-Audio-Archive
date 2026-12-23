@@ -1,0 +1,97 @@
+{
+  "category": "Comedy",
+  "artist": "The Bonno Dog Doo Dah Band",
+  "title": "Tadpoles",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2163.775,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. Hunting Tigers out in India (2007 Remaster) [rMpxYMpYwq0].mp3",
+      "title": ". Hunting Tigers out in India (2007 Remaster) [rMpxYMpYwq0]",
+      "duration_seconds": 188.682449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzE3X1NDaG95?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Shirt (2007 Remaster) [e9UeylyEhkk].mp3",
+      "title": ". Shirt (2007 Remaster) [e9UeylyEhkk]",
+      "duration_seconds": 269.217959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzE5X2MyZ0JC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Tubas in the Moonlight (2007 Remaster) [KbJOb0Acxzc].mp3",
+      "title": ". Tubas in the Moonlight (2007 Remaster) [KbJOb0Acxzc]",
+      "duration_seconds": 145.031837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzE4X2ExMXZV?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Dr Jazz (2007 Remaster) [cICBwyJtJkU].mp3",
+      "title": ". Dr Jazz (2007 Remaster) [cICBwyJtJkU]",
+      "duration_seconds": 163.082449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzIwX1dLdEdh?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. The Monster Mash (2007 Remaster) [D7B9oW8_s1Q].mp3",
+      "title": ". The Monster Mash (2007 Remaster) [D7B9oW8_s1Q]",
+      "duration_seconds": 179.09551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzI0X1oxbDhP?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. I'm the Urban Spaceman (2007 Remaster) [c1VWK1j2BwM].mp3",
+      "title": ". I'm the Urban Spaceman (2007 Remaster) [c1VWK1j2BwM]",
+      "duration_seconds": 146.181224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzI1X05UcDVN?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. Ali Baba's Camel (2007 Remaster) [01S1c3ePTvw].mp3",
+      "title": ". Ali Baba's Camel (2007 Remaster) [01S1c3ePTvw]",
+      "duration_seconds": 210.520816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzI2X2lkcWw1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Laughing Blues (2007 Remaster) [dmXc5ZpBuaI].mp3",
+      "title": ". Laughing Blues (2007 Remaster) [dmXc5ZpBuaI]",
+      "duration_seconds": 224.914286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzI3XzczSXFU?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. By a Waterfall (Footlight Parade) (2007 Remaster) [DXH0InB7ajk].mp3",
+      "title": ". By a Waterfall (Footlight Parade) (2007 Remaster) [DXH0InB7ajk]",
+      "duration_seconds": 191.085714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzI4X0g5WGN6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010. Mr Apollo (2007 Remaster) [VmDAwA9jIPU].mp3",
+      "title": ". Mr Apollo (2007 Remaster) [VmDAwA9jIPU]",
+      "duration_seconds": 260.101224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzI5X3p6Qkd3?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Canyons of Your Mind (2007 Remaster) [F_HobJRse9A].mp3",
+      "title": ". Canyons of Your Mind (2007 Remaster) [F_HobJRse9A]",
+      "duration_seconds": 185.861224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzMwX3d2eHA0?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "03. _.. Is It Something I Said_",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3089.737,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Eulogy.mp3",
+      "title": "Eulogy",
+      "duration_seconds": 229.694694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTA4XzdSYkk4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Shortage of White People.mp3",
+      "title": "Shortage of White People",
+      "duration_seconds": 83.774694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTEwX0NjWWt2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 New Niggers.mp3",
+      "title": "New Niggers",
+      "duration_seconds": 239.804082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTA5X3BDdFE3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Cocaine.mp3",
+      "title": "Cocaine",
+      "duration_seconds": 250.070204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTExX05xd2pQ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Just Us.mp3",
+      "title": "Just Us",
+      "duration_seconds": 229.407347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTE1X1lwYURK?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Mudbone (intro).mp3",
+      "title": "Mudbone (intro)",
+      "duration_seconds": 343.797551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTI0X1M5U3NK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Mudbone - Little Feets.mp3",
+      "title": "Mudbone - Little Feets",
+      "duration_seconds": 709.537959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTIyXzRXWU1p?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 When Your Woman Leaves You.mp3",
+      "title": "When Your Woman Leaves You",
+      "duration_seconds": 389.616327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTIxX2tBdGts?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 The Goodnight Kiss.mp3",
+      "title": "The Goodnight Kiss",
+      "duration_seconds": 108.329796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTIzX3ZqeVF5?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Women Are Beautiful.mp3",
+      "title": "Women Are Beautiful",
+      "duration_seconds": 53.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTMxX0M4U25O?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Our Text for Today.mp3",
+      "title": "Our Text for Today",
+      "duration_seconds": 222.354286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTI1XzlJdHVJ?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Ali.mp3",
+      "title": "Ali",
+      "duration_seconds": 230.138776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNTI2X3Q0ampr?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

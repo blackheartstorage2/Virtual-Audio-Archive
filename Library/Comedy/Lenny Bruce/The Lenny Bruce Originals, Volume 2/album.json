@@ -1,0 +1,121 @@
+{
+  "category": "Comedy",
+  "artist": "Lenny Bruce",
+  "title": "The Lenny Bruce Originals, Volume 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3478.518,
+  "tracks": [
+    {
+      "number": 5,
+      "filename": "05 Esther Costello Story.mp3",
+      "title": "Esther Costello Story",
+      "duration_seconds": 162.429388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDI2X3VmWVRm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Bronchitis.mp3",
+      "title": "Bronchitis",
+      "duration_seconds": 79.307755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDMwXzJSNVdj?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 My Trip to Miami.mp3",
+      "title": "My Trip to Miami",
+      "duration_seconds": 222.61551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDI4X0YxaWl0?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 The Tribunal.mp3",
+      "title": "The Tribunal",
+      "duration_seconds": 176.509388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDI5XzlRdG0x?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 The Palladium.mp3",
+      "title": "The Palladium",
+      "duration_seconds": 1205.577143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDM0X1pvT2dv?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Our Governors.mp3",
+      "title": "Our Governors",
+      "duration_seconds": 215.614694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDM1X1p0Y2F0?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "11 Lima, Ohio.mp3",
+      "title": "Lima, Ohio",
+      "duration_seconds": 458.501224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDM4X1RCRGI0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "13 Shelley Berman _ Chicago _ Nightclub Owners.mp3",
+      "title": "Shelley Berman / Chicago / Nightclub Owners",
+      "duration_seconds": 268.747755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDQwXzg5eEN3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "14 How to Relax Your Colored Friends at Parties.mp3",
+      "title": "How to Relax Your Colored Friends at Parties",
+      "duration_seconds": 200.933878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDQxXzZtdDJ0?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "15 The Lost Boy.mp3",
+      "title": "The Lost Boy",
+      "duration_seconds": 108.382041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDQ0X2FkVnQz?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "16 Marriage Divorce & Motels.mp3",
+      "title": "Marriage Divorce & Motels",
+      "duration_seconds": 328.045714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDQ1X0ZMSDdx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "17 Don's Big Dago.mp3",
+      "title": "Don's Big Dago",
+      "duration_seconds": 51.853061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjIxMDQ2X0s1RjFu?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/17.jpg",
+    "Artwork/R-1014977-1527401315-9404.jpg",
+    "Artwork/R-13891505-1563443551-3004.jpg",
+    "Artwork/R-13891505-1563443614-9763.jpg",
+    "Artwork/R-13891505-1563443630-3051.jpg",
+    "Artwork/R-13891505-1563443630-5232.jpg"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "Goodbye Pop",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2487.237,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Intro Goodbye Pop.mp3",
+      "title": "Intro/Goodbye Pop",
+      "duration_seconds": 217.028125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDgxX21FZHhH?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 The Mel Brewer Show.mp3",
+      "title": "The Mel Brewer Show",
+      "duration_seconds": 196.025875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDgzX0tHNWQ0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Down the Dial to Kung Fu Xmas.mp3",
+      "title": "Down the Dial to: Kung Fu Xmas",
+      "duration_seconds": 283.014,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDgyX3EzT1lT?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 A History of The Beatles.mp3",
+      "title": "A History of The Beatles",
+      "duration_seconds": 114.02725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDgwX1lva20w?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 The B Side of Love.mp3",
+      "title": "The B Side of Love",
+      "duration_seconds": 205.012,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDg2X1VDV0Mw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 I'm a Woman.mp3",
+      "title": "I'm a Woman",
+      "duration_seconds": 247.016625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDkwX2ZkaE05?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 A History of Neil Young.mp3",
+      "title": "A History of Neil Young",
+      "duration_seconds": 72.023313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDkxX1FBNTJ1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Old Maid (So Cal Brings Me Down).mp3",
+      "title": "Old Maid(SoCal Brings Me Down)",
+      "duration_seconds": 250.021,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MDkzXzFJTlpF?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Roger & Sid -- The Art Rock Suite.mp3",
+      "title": "Roger&Sid: The Art Rock Suite",
+      "duration_seconds": 553.019563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTAxXzhTQlBS?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 The Return of Ron Fields.mp3",
+      "title": "The Return of Ron Fields",
+      "duration_seconds": 183.017313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTAyX2ZiUzR3?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Down to Jamaica.mp3",
+      "title": "Down to Jamaica",
+      "duration_seconds": 82.027313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTIzX1pYdWRm?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Goodbye Ron Mel and Pop.mp3",
+      "title": "Goodbye Ron Mel and Pop",
+      "duration_seconds": 85.004813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk3MTczX1FlTnU2?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/R-2745157-1540621855-8740.jpg"
+  ]
+}

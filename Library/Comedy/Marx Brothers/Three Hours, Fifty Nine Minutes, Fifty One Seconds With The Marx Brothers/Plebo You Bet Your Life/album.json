@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Marx Brothers",
+  "title": "Plebo You Bet Your Life",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1842.887,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Marx Bothers - Plebo You Bet Your Life! [x3kzTWPZiRA].mp3",
+      "title": "Marx Bothers - Plebo You Bet Your Life! [x3kzTWPZiRA]",
+      "duration_seconds": 1842.886531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjczNjM4X0FncUxL?inline=1"
+    }
+  ],
+  "artwork": []
+}

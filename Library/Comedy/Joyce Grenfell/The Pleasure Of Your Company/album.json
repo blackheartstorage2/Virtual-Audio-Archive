@@ -1,0 +1,29 @@
+{
+  "category": "Comedy",
+  "artist": "Joyce Grenfell",
+  "title": "The Pleasure Of Your Company",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2442.423,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Joyce Grenfell Requests the Pleasure of your Company Full LP [n5Ver0AeAls].mp3",
+      "title": "Joyce Grenfell Requests the Pleasure of your Company Full LP [n5Ver0AeAls]",
+      "duration_seconds": 2442.422857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY1MjUyX051S1hu?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/R-19038391-1622989482-9648.jpg"
+  ]
+}

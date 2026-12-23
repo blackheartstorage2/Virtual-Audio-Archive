@@ -1,0 +1,141 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "Official National Lampoon Stereo Test and Demonstration Record",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2646.91,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Introduction to Side One.mp3",
+      "title": "Introduction to Side One",
+      "duration_seconds": 76.460425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTE4X09NRzVq?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Test_ Voice.mp3",
+      "title": "Test: Voice",
+      "duration_seconds": 53.0547,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTE3X0pSTlE3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Test_ Balance.mp3",
+      "title": "Test: Balance",
+      "duration_seconds": 52.558378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTE1X05OSzJR?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Demonstration_ Several Parameters.mp3",
+      "title": "Demonstration: Several Parameters",
+      "duration_seconds": 285.831856,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTE2X2ZjU2ZG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Demonstration_ Seperation.mp3",
+      "title": "Demonstration: Seperation",
+      "duration_seconds": 73.900425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTI1X2pXQTk5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Demonstration_ Frequency Response.mp3",
+      "title": "Demonstration: Frequency Response",
+      "duration_seconds": 384.182878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTM2X2hzRUlN?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Test_ Unmodulated Grooves.mp3",
+      "title": "Test: Unmodulated Grooves",
+      "duration_seconds": 125.6751,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTM5X05UYU1i?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Special Service.mp3",
+      "title": "Special Service",
+      "duration_seconds": 81.057978,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTQxX1BESHlJ?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Test_ End Of Side One.mp3",
+      "title": "Test: End Of Side One",
+      "duration_seconds": 77.061225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTQ0X3pmNlVu?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Introduction to Side Two.mp3",
+      "title": "Introduction to Side Two",
+      "duration_seconds": 28.473478,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTQ1X3FoQWtu?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Test_ Realism.mp3",
+      "title": "Test: Realism",
+      "duration_seconds": 108.591025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTQ4X1JsMFlY?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Test_ Resistance Accuracy.mp3",
+      "title": "Test: Resistance Accuracy",
+      "duration_seconds": 372.558378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTQ5X2g5QVMy?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Test_ Phasing.mp3",
+      "title": "Test: Phasing",
+      "duration_seconds": 279.823678,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTUwX2FudEdF?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Test_ Exaggeration.mp3",
+      "title": "Test: Exaggeration",
+      "duration_seconds": 234.866956,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTU2X0ljT3k1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Test_ Listener.mp3",
+      "title": "Test: Listener",
+      "duration_seconds": 175.856325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTU3X2xVRjFJ?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 The Punishment Band.mp3",
+      "title": "The Punishment Band",
+      "duration_seconds": 132.0751,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTYwX2Nxb3BM?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Conclusion.mp3",
+      "title": "Conclusion",
+      "duration_seconds": 104.881656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTY1X2hTZDZH?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg"
+  ]
+}

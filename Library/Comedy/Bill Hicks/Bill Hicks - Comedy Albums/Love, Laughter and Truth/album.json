@@ -1,0 +1,136 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Love, Laughter and Truth",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2636.304,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Smokers Vs. Drinkers.mp3",
+      "title": "01 - Smokers Vs. Drinkers",
+      "duration_seconds": 93.59675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTk1XzFydkZa?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Drunk Driving.mp3",
+      "title": "02 - Drunk Driving",
+      "duration_seconds": 413.49225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTk4X1N2Qk9t?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - New York Apartment.mp3",
+      "title": "03 - New York Apartment",
+      "duration_seconds": 113.475917,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTk2X2dQeDE5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - My One Man Show.mp3",
+      "title": "04 - My One Man Show",
+      "duration_seconds": 92.551833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTk3XzBFS0pC?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Pot Smoking.mp3",
+      "title": "05 - Pot Smoking",
+      "duration_seconds": 71.340417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDAwX3RnS1pM?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Drugs Are Bad.mp3",
+      "title": "06 - Drugs Are Bad",
+      "duration_seconds": 194.40325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDAxX1MzTnI3?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Children On Airplanes.mp3",
+      "title": "07 - Children On Airplanes",
+      "duration_seconds": 232.751,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDAyX1ltWjE3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - 50 Year Smoker.mp3",
+      "title": "08 - 50 Year Smoker",
+      "duration_seconds": 98.011417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDA3X1ZRbXFs?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Smoking In Heaven.mp3",
+      "title": "09 - Smoking In Heaven",
+      "duration_seconds": 237.348583,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDA0X3NEd0pI?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Australia.mp3",
+      "title": "10 - Australia",
+      "duration_seconds": 138.318333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDA2X1YxOXBj?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Satiating The American Comedy Audiance.mp3",
+      "title": "11 - Satiating The American Comedy Audiance",
+      "duration_seconds": 44.74775,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDA4X3pwMGZn?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Dance Club.mp3",
+      "title": "12 - Dance Club",
+      "duration_seconds": 104.620417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDA5X01BaE1a?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Speaking Of Homosexuality.mp3",
+      "title": "13 - Speaking Of Homosexuality",
+      "duration_seconds": 152.189417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDEwX0x5UFFv?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Poe-Naw-Grah-Fee.mp3",
+      "title": "14 - Poe-Naw-Grah-Fee",
+      "duration_seconds": 106.762417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDExX3hvd2N4?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - A Question For The Ladies.mp3",
+      "title": "15 - A Question For The Ladies",
+      "duration_seconds": 273.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDEzX2s4VWt4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - My Favorite New Kid.mp3",
+      "title": "16 - My Favorite New Kid",
+      "duration_seconds": 67.709417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDE3X2U3Njho?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - You Can't Get Bitter.mp3",
+      "title": "17 - You Can't Get Bitter",
+      "duration_seconds": 173.296333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDE4X3QyRkVQ?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Closing Bit.mp3",
+      "title": "18 - Closing Bit",
+      "duration_seconds": 27.768167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDI0X3VyYW8z?inline=1"
+    }
+  ],
+  "artwork": []
+}

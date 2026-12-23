@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits  (Disc 2)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2752.026,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- Caught Me One Handed.mp3",
+      "title": "Caught Me One Handed",
+      "duration_seconds": 125.596735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDI2X2tQOHo5?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- Chatroom.mp3",
+      "title": "Chatroom",
+      "duration_seconds": 152.346122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDI4X2h5NzdC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- Cheney's Got a Gun.mp3",
+      "title": "Cheney's Got A Gun",
+      "duration_seconds": 136.698776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDI5X1RCMnl5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- Christmas Money (That's What I Want).mp3",
+      "title": "Christmas Money (That's What I Want)",
+      "duration_seconds": 136.698776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDI3X0FxRmNK?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- Clean The Catbox.mp3",
+      "title": "Clean The Catbox",
+      "duration_seconds": 122.697143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDMyX0hHZzRu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- Condom Song.mp3",
+      "title": "Condom Song",
+      "duration_seconds": 226.847347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDMzX3NqOUNS?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- Cows With Guns.mp3",
+      "title": "Cows With Guns",
+      "duration_seconds": 168.202449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDM0X21GdUpE?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- Dirty Deeds Done With Sheep.mp3",
+      "title": "Dirty Deeds Done With Sheep",
+      "duration_seconds": 156.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDM1XzNYdUQ4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- Doin' It Doggystyle.mp3",
+      "title": "Doin' It Doggystyle",
+      "duration_seconds": 155.167347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDM2XzZWbWZ2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- Dolly Parton's Tits.mp3",
+      "title": "Dolly Parton's Tits",
+      "duration_seconds": 116.088163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDM4XzhQeVcz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- Drivers On The Phone.mp3",
+      "title": "Drivers On The Phone",
+      "duration_seconds": 148.088163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDM5X2lrMDhs?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- Elmo's Got A Gun.mp3",
+      "title": "Elmo's Got A Gun",
+      "duration_seconds": 80.84898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDQyX0VjM0pX?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- Fart In An Elevator.mp3",
+      "title": "Fart In An Elevator",
+      "duration_seconds": 211.043265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDQzX09WUjdv?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- Feelin' Boobies.mp3",
+      "title": "Feelin' Boobies",
+      "duration_seconds": 74.213878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDQ1X3NoMElM?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- For Those Who Bombed Iraq.mp3",
+      "title": "For Those Who Bombed Iraq",
+      "duration_seconds": 118.752653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDQ2X1E2YnVx?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- Foreigners.mp3",
+      "title": "Foreigners",
+      "duration_seconds": 76.59102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDQ3X2tnTE1i?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- Free As A Turd.mp3",
+      "title": "Free As A Turd",
+      "duration_seconds": 130.377143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDQ4X0tkZTRV?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- Free Ballin'.mp3",
+      "title": "Free Ballin'",
+      "duration_seconds": 153.103673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDUwX2YyREM0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- Frosty The Pervert.mp3",
+      "title": "Frosty The Pervert",
+      "duration_seconds": 146.12898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDUxX0NWQXFq?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Bob Rivers- Getting Fatter All The Time.mp3",
+      "title": "Getting Fatter All The Time",
+      "duration_seconds": 116.114286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDUzX1dKaUx3?inline=1"
+    }
+  ],
+  "artwork": []
+}

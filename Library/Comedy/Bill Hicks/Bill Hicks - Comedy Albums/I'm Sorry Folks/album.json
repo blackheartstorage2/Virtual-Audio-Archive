@@ -1,0 +1,83 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "I'm Sorry Folks",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1942.335,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Courage of My Own Beliefs.mp3",
+      "title": "The Courage of My Own Beliefs",
+      "duration_seconds": 127.712653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQyX1h3OFF4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 You Suck.mp3",
+      "title": "You Suck",
+      "duration_seconds": 131.892245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQzX0tTNjd3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 That's a Nice Fella Back There.mp3",
+      "title": "That's a Nice Fella Back There",
+      "duration_seconds": 127.137959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQxX0wwUE16?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Peeing on the Dead.mp3",
+      "title": "Peeing on the Dead",
+      "duration_seconds": 162.063673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQ0X04ycExN?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 I Do Suck.mp3",
+      "title": "I Do Suck",
+      "duration_seconds": 204.146939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQ1X2NYMUlG?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 This Is Comedy Hell.mp3",
+      "title": "This Is Comedy Hell",
+      "duration_seconds": 125.518367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQ2X2lPRDB4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Anti-Christ.mp3",
+      "title": "Anti-Christ",
+      "duration_seconds": 225.097143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQ3X0JLbXE1?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Freebird.mp3",
+      "title": "Freebird",
+      "duration_seconds": 228.231837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQ4X2JISGZy?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 You Will Be the First to Leave.mp3",
+      "title": "You Will Be the First to Leave",
+      "duration_seconds": 228.153469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTQ5XzlJZVRC?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 This Is My Second Show.mp3",
+      "title": "This Is My Second Show",
+      "duration_seconds": 382.380408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4MTUwXzNPZEE1?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg"
+}

@@ -1,0 +1,109 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin 'Bloody' Wilson - THE SECOND KUMIN OF KEV",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2184.679,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kbw - The Local.mp3",
+      "title": "The Local",
+      "duration_seconds": 172.517958,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjE2X2doSU1k?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kbw - Kev's Wedding Waltz.mp3",
+      "title": "Kev's Wedding Waltz",
+      "duration_seconds": 184.612667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjEzXzV0QmV4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kbw - The Apprentice.mp3",
+      "title": "The Apprentice",
+      "duration_seconds": 199.136756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjE0X29PZk5M?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kbw - Ol' Langs Iron.mp3",
+      "title": "Ol' Langs Iron",
+      "duration_seconds": 186.0755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjIwX0pyUUlH?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kbw - Chucka Browneye For Australia.mp3",
+      "title": "Chucka Browneye For Australia",
+      "duration_seconds": 97.363667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjE1X3lOMGdC?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kbw - More Tea Vicar.mp3",
+      "title": "More Tea Vicar",
+      "duration_seconds": 208.671422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjE3X3dlVTd0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kbw - Pussy Tricks.mp3",
+      "title": "Pussy Tricks",
+      "duration_seconds": 183.7245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjE4X29Vckdr?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kbw - Don't Touch Your Sister (A Tasmania.mp3",
+      "title": "Don't Touch Your Sister (A Tasmanian Love Song)",
+      "duration_seconds": 219.068167,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjE5X3haOFBy?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kbw - Don't Be A Bunny.mp3",
+      "title": "Don't Be A Bunny",
+      "duration_seconds": 222.150625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjI2X1k3cjNp?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kbw - Nigel Krap.mp3",
+      "title": "Nigel Krap",
+      "duration_seconds": 251.616756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjIxX2FXbUIw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kbw - Out Of Bounds.mp3",
+      "title": "Out Of Bounds",
+      "duration_seconds": 259.740833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NjIyX0kwcnJK?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/kbw nevers disc.jpg"
+  ]
+}

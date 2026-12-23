@@ -1,0 +1,129 @@
+{
+  "category": "Comedy",
+  "artist": "Martin Lawrence",
+  "title": "Funk It",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3584.914,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Open With Rev. Ford.mp3",
+      "title": "Open With Rev. Ford",
+      "duration_seconds": 254.955102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjAzX1k5MUVT?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Doin' Time In Hollywood.mp3",
+      "title": "Doin' Time In Hollywood",
+      "duration_seconds": 220.499592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjA0X0VZQlVp?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Door to Door Comic.mp3",
+      "title": "Door to Door Comic",
+      "duration_seconds": 28.656327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjA2X3BJb3FP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Wash Yo' Ass.mp3",
+      "title": "Wash Yo' Ass",
+      "duration_seconds": 72.85551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjA1X2hCVzRv?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Executive Pussy.mp3",
+      "title": "Executive Pussy",
+      "duration_seconds": 211.252245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjA3X0c4dUlR?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Had One Girl.mp3",
+      "title": "Had One Girl",
+      "duration_seconds": 645.694694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjA4X0ZORWEw?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Bobbitt.mp3",
+      "title": "Bobbitt",
+      "duration_seconds": 744.986122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjA5X3VJNElK?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Jesus Chicken.mp3",
+      "title": "Jesus Chicken",
+      "duration_seconds": 55.24898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjEwX1o1bEl4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 The Friendly Skies.mp3",
+      "title": "The Friendly Skies",
+      "duration_seconds": 220.342857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjExX2Z2N1Zt?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Everybody's a Gangsta.mp3",
+      "title": "Everybody's a Gangsta",
+      "duration_seconds": 223.033469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjEyX2NQT2lR?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 70's Heckle.mp3",
+      "title": "70's Heckle",
+      "duration_seconds": 78.341224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjEzX3dZYXdE?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Weekend Wash.mp3",
+      "title": "Weekend Wash",
+      "duration_seconds": 58.279184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjE0X3p5Q0k2?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Cops.mp3",
+      "title": "Cops",
+      "duration_seconds": 150.726531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjE1XzhqSW4y?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 The Dog.mp3",
+      "title": "The Dog",
+      "duration_seconds": 190.667755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjE2X25NOEZX?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Frontin' On the Cellular.mp3",
+      "title": "Frontin' On the Cellular",
+      "duration_seconds": 117.86449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjE3X3RscHcz?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Suicide.mp3",
+      "title": "Suicide",
+      "duration_seconds": 311.510204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NjE4X0MySFRW?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

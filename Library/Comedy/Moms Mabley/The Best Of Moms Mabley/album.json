@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Moms Mabley",
+  "title": "The Best Of Moms Mabley",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2167.902,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Best of Mom-s Mabley - full 1968 album.mp3",
+      "title": "Cover",
+      "duration_seconds": 2167.902041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwMzA3MDMwX0VLMmJZ?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "category": "Comedy",
+  "artist": "Robert Klein",
+  "title": "Mind Over Matter",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3241.718,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Final Record Offer.mp3",
+      "title": "Final Record Offer",
+      "duration_seconds": 78.471837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODY3X3lodWta?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Fred Capossella.mp3",
+      "title": "Fred Capossella",
+      "duration_seconds": 94.772245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODY5X1NmamJP?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Feminine_Maculine.mp3",
+      "title": "Feminine/Maculine",
+      "duration_seconds": 123.846531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODY2X3Vvbm1a?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 100% Undetectible Hairpiece.mp3",
+      "title": "100% Undetectible Hairpiece",
+      "duration_seconds": 92.865306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODY4XzJiMEps?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Crime and Punishment.mp3",
+      "title": "Crime and Punishment",
+      "duration_seconds": 194.612245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODc2X0NOZXpu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Jacques Cousteau.mp3",
+      "title": "Jacques Cousteau",
+      "duration_seconds": 61.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODc4XzBhVlh1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Juergen's Myasthenia.mp3",
+      "title": "Juergen's Myasthenia",
+      "duration_seconds": 38.817959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODgzX0N6ckdo?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Mysticism.mp3",
+      "title": "Mysticism",
+      "duration_seconds": 132.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODg1X2dhY1pu?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 The Borscht Belt.mp3",
+      "title": "The Borscht Belt",
+      "duration_seconds": 152.920816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODg4XzZlb1V6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Our Heroes.mp3",
+      "title": "Our Heroes",
+      "duration_seconds": 159.555918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzODkwX05Oc2ty?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The National Anthem.mp3",
+      "title": "The National Anthem",
+      "duration_seconds": 186.122449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTA0X3dxNjZy?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Oil.mp3",
+      "title": "Oil",
+      "duration_seconds": 50.938776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTA2X3hkOFlR?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 On the Road.mp3",
+      "title": "On the Road",
+      "duration_seconds": 267.206531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTExX04wS2hN?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Test on This.mp3",
+      "title": "Test on This",
+      "duration_seconds": 257.541224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTEzX0x3NXM1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Graffiti.mp3",
+      "title": "Graffiti",
+      "duration_seconds": 52.009796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTE0X1AzN1Ru?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 No News News (Milton Lewis).mp3",
+      "title": "No News News (Milton Lewis)",
+      "duration_seconds": 80.483265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTIwXzV1Qldq?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Wallowing in Watergate.mp3",
+      "title": "Wallowing in Watergate",
+      "duration_seconds": 398.210612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTI4XzZxcURM?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Greed and Jeopardy.mp3",
+      "title": "Greed and Jeopardy",
+      "duration_seconds": 230.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTI5X2VRVldZ?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 The Ted Mack Amateur Hour.mp3",
+      "title": "The Ted Mack Amateur Hour",
+      "duration_seconds": 130.66449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTQzXzB0RzFs?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 In Praise of the Harmonica.mp3",
+      "title": "In Praise of the Harmonica",
+      "duration_seconds": 167.314286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTQ0XzBKMEV3?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Obligatory Drug Bit_ First Time Stoned.mp3",
+      "title": "Obligatory Drug Bit: First Time Stoned",
+      "duration_seconds": 18.99102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTQ4X1JTVm1k?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 _Mind Over Matter_.mp3",
+      "title": "\"Mind Over Matter\"",
+      "duration_seconds": 271.516735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTUwX2IyaTh5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "category": "Comedy",
+  "artist": "Patton Oswald",
+  "title": "Werewolves And Lollipops",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3499.886,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. Here We Go [ClVnMlgiR-w].mp3",
+      "title": ". Here We Go [ClVnMlgiR-w]",
+      "duration_seconds": 33.515102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTE4X2ZmbnZJ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. America Has Spoken [CZzUBqS_2sM].mp3",
+      "title": ". America Has Spoken [CZzUBqS_2sM]",
+      "duration_seconds": 206.706939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDkzX0Z4TUww?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Beautiful People And A Bridge Troll [EwalEmwigkY].mp3",
+      "title": ". Beautiful People And A Bridge Troll [EwalEmwigkY]",
+      "duration_seconds": 186.331429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDkyX2owUmdQ?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Clean Filth [AE50vrFX_lM].mp3",
+      "title": ". Clean Filth [AE50vrFX_lM]",
+      "duration_seconds": 117.106939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTA4X0VSU0w2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. The Miracle Of Childbirth .mp3",
+      "title": ". The Miracle Of Childbirth ",
+      "duration_seconds": 159.738776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTQyXzJmRThR?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "005. You Are Allowed 20 Birthday Parties [sbJs-Ul1QFo].mp3",
+      "title": ". You Are Allowed 20 Birthday Parties [sbJs-Ul1QFo]",
+      "duration_seconds": 338.076735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTQ2X2hLbFdP?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "008. The Dukes Of Hazzard [9XEmHGG0pNY].mp3",
+      "title": ". The Dukes Of Hazzard [9XEmHGG0pNY]",
+      "duration_seconds": 131.683265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTM1X0ZCNWIz?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "009. Alternate Earth [cVAJCi1mm8A].mp3",
+      "title": ". Alternate Earth [cVAJCi1mm8A]",
+      "duration_seconds": 71.392653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDkwX1p2NmpL?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "010. Best Week Never [j9-J-QnQZRI].mp3",
+      "title": ". Best Week Never [j9-J-QnQZRI]",
+      "duration_seconds": 110.915918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDk5X0tVU2R1?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "011. At Midnight I Will Kill George Lucas With a Shovel [snfOVpFV0d4].mp3",
+      "title": ". At Midnight I Will Kill George Lucas With a Shovel [snfOVpFV0d4]",
+      "duration_seconds": 275.696327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNDk0XzN1ejBo?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Physics For Poets [qm0R4EMLFrk].mp3",
+      "title": ". Physics For Poets [qm0R4EMLFrk]",
+      "duration_seconds": 245.86449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTIzX1NFVXZY?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012. Bubble Of Sanity [WoPpyJetDyY].mp3",
+      "title": ". Bubble Of Sanity [WoPpyJetDyY]",
+      "duration_seconds": 66.115918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTAzXzBRb2dI?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "013. Sterling, Virginia [QDMj3gi-48E].mp3",
+      "title": ". Sterling, Virginia [QDMj3gi-48E]",
+      "duration_seconds": 79.36,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTI3X1FpM0t6?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "014. The Gatekeepers Of Coolness [2GLRSBjJe10].mp3",
+      "title": ". The Gatekeepers Of Coolness [2GLRSBjJe10]",
+      "duration_seconds": 188.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTM2XzR1V1kx?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "015. Racist Cell Phones [DvI5EdRwGrk].mp3",
+      "title": ". Racist Cell Phones [DvI5EdRwGrk]",
+      "duration_seconds": 100.440816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTI0X1JuMGhK?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "016. The Baby In The Universe [Ho3CJDWRKxk].mp3",
+      "title": ". The Baby In The Universe [Ho3CJDWRKxk]",
+      "duration_seconds": 120.476735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTMxX1BOaXVn?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "017. Married & Single [g-WqCqJisys].mp3",
+      "title": ". Married & Single [g-WqCqJisys]",
+      "duration_seconds": 16.770612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTIyX0tLSUJ0?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "018. I Tell A Story About Birth Control And Deal With A Retarded Heckler [52_7UcvHw1Y].mp3",
+      "title": ". I Tell A Story About Birth Control And Deal With A Retarded Heckler [52_7UcvHw1Y]",
+      "duration_seconds": 357.485714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTE5X0xkMzFP?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "019. Great Food Is Cooked By Psychos [K--2gKR5zi8].mp3",
+      "title": ". Great Food Is Cooked By Psychos [K--2gKR5zi8]",
+      "duration_seconds": 154.409796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTEzX3BueERS?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "020. Wackity Schmackity Doo! [stuFuQOaHzM].mp3",
+      "title": ". Wackity Schmackity Doo! [stuFuQOaHzM]",
+      "duration_seconds": 135.444898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTQ0X1BQTFBK?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "021. Death Bed [3jYyYl3RdjI].mp3",
+      "title": ". Death Bed [3jYyYl3RdjI]",
+      "duration_seconds": 227.291429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTEwXzBhVUxk?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "022. Cirque De Soleil [0luzmwRU5FM].mp3",
+      "title": ". Cirque De Soleil [0luzmwRU5FM]",
+      "duration_seconds": 176.64,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMzAwNTA2X2NqUVhE?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/R-1012538-1184703521.jpg",
+    "Artwork/R-1012538-1184703537.jpg"
+  ]
+}

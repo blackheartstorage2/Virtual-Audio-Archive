@@ -1,0 +1,122 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1965 - Aesop's Fables",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2217.117,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Aesop's Fables - 01 - Overture -Aesop's Fables Our Way.mp3",
+      "title": "Overture -Aesop's Fables Our Way",
+      "duration_seconds": 78.654694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzg5X2xZZ1VZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Aesop's Fables - 02 - Greedy Dog.mp3",
+      "title": "Greedy Dog",
+      "duration_seconds": 147.147755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzg3X2dueHVV?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Aesop's Fables - 03 - Fox (Maybe I'd Better Stay Me.).mp3",
+      "title": "Fox (Maybe I'd Better Stay Me.)",
+      "duration_seconds": 29.44,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzg2X1dKUXZI?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Aesop's Fables - 04 - Boy Who Cried Wolf.mp3",
+      "title": "Boy Who Cried Wolf",
+      "duration_seconds": 299.990204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzg4X2h4bzhS?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Aesop's Fables - 05 - Fly (Maybe I'd Better Stay Me).mp3",
+      "title": "Fly (Maybe I'd Better Stay Me)",
+      "duration_seconds": 24.946939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzkwX0NIR3hu?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Aesop's Fables - 06 - Dog and the Thief.mp3",
+      "title": "Dog and the Thief",
+      "duration_seconds": 203.52,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzkxX09TSlk4?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Aesop's Fables - 07 - Worm (Maybe I'd Better Stay Me).mp3",
+      "title": "Worm (Maybe I'd Better Stay Me)",
+      "duration_seconds": 27.872653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzkyX1p5cnEx?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Aesop's Fables - 08 - Farmer and His Sons.mp3",
+      "title": "Farmer and His Sons",
+      "duration_seconds": 269.322449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3MzkzXzZlVE45?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Aesop's Fables - 09 - Fox and the Grapes.mp3",
+      "title": "Fox and the Grapes",
+      "duration_seconds": 272.666122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzk1X3JEZ1Na?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Aesop's Fables - 10 - Jellyfish (Maybe I'd Better Stay Me).mp3",
+      "title": "Jellyfish (Maybe I'd Better Stay Me)",
+      "duration_seconds": 20.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzk2X0N1OXJI?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Aesop's Fables - 11 - Bird and the Jar.mp3",
+      "title": "Bird and the Jar",
+      "duration_seconds": 388.597551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzk3X0Q3VlBr?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Aesop's Fables - 12 - Mosquito (Maybe I'd Better Stay Me).mp3",
+      "title": "Mosquito (Maybe I'd Better Stay Me)",
+      "duration_seconds": 27.350204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzk4X3lyUW1S?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Aesop's Fables - 13 - Two Frogs.mp3",
+      "title": "Two Frogs",
+      "duration_seconds": 268.303673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3Mzk5Xzk3R3dC?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Aesop's Fables - 14 - A Car (Maybe I'd Better Stay Me).mp3",
+      "title": "A Car (Maybe I'd Better Stay Me)",
+      "duration_seconds": 48.326531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDAwX0I5NWRD?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Aesop's Fables - 15 - Aesop Knew (Reprise).mp3",
+      "title": "Aesop Knew (Reprise)",
+      "duration_seconds": 110.262857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDAxXzZ4V0hW?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/03.jpg"
+  ]
+}

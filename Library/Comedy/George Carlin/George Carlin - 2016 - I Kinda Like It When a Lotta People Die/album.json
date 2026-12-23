@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "George Carlin",
+  "title": "George Carlin - 2016 - I Kinda Like It When a Lotta People Die",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3382.622,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Boston Rant 1957.mp3",
+      "title": "Boston Rant 1957",
+      "duration_seconds": 336.352653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0Mjg4X2tPRnV6?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Rats and Squealers.mp3",
+      "title": "Rats and Squealers",
+      "duration_seconds": 418.821224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0Mjg2X2FjbUx6?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Cocaine.mp3",
+      "title": "Cocaine",
+      "duration_seconds": 27.167347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0MjgzX09IUnhz?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - The Fecal Differential.mp3",
+      "title": "The Fecal Differential",
+      "duration_seconds": 192.731429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0Mjg1X21EeHFq?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Tired of Songs.mp3",
+      "title": "Tired of Songs",
+      "duration_seconds": 203.337143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0Mjg3XzFTcVQy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - The First Enema.mp3",
+      "title": "The First Enema",
+      "duration_seconds": 326.635102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0Mjk0X3c1b0tx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Uncle Dave.mp3",
+      "title": "Uncle Dave",
+      "duration_seconds": 586.840816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0Mjk2XzE3UTR3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Jerry Hamza Interview (Bonus).mp3",
+      "title": "Jerry Hamza Interview (Bonus)",
+      "duration_seconds": 477.413878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0MzA4X25LMkF6?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Rocco Urbisci Interview (Bonus).mp3",
+      "title": "Rocco Urbisci Interview (Bonus)",
+      "duration_seconds": 295.288163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0MzU4XzNDYlhu?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - I Kinda Like It When a Lotta People Die, 6-23-2001 (Bonus).mp3",
+      "title": "I Kinda Like It When a Lotta People Die, 6-23-2001 (Bonus)",
+      "duration_seconds": 518.034286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg0MzYzX2NUbTlU?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

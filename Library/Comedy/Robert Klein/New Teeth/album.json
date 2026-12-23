@@ -1,0 +1,142 @@
+{
+  "category": "Comedy",
+  "artist": "Robert Klein",
+  "title": "New Teeth",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3171.056,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Mother Isn't Always Right.mp3",
+      "title": "Mother Isn't Always Right",
+      "duration_seconds": 145.345306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTY4X2piN1Vv?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Six Clean Words You Can Say Anywhere.mp3",
+      "title": "Six Clean Words You Can Say Anywhere",
+      "duration_seconds": 215.066122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTcxX3RiQWc4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 At the Dentist.mp3",
+      "title": "At the Dentist",
+      "duration_seconds": 533.159184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTcwX0VxY3Z6?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Continental Steel.mp3",
+      "title": "Continental Steel",
+      "duration_seconds": 83.853061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTY5X2wyOER5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Science Marches On.mp3",
+      "title": "Science Marches On",
+      "duration_seconds": 222.354286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTc5X3diMXcw?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 On Campus.mp3",
+      "title": "On Campus",
+      "duration_seconds": 78.419592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTgxXzliODRt?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Stranger in a Strange Land.mp3",
+      "title": "Stranger in a Strange Land",
+      "duration_seconds": 137.16898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTg0X1pHbW9m?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 On the Bayou (The Bayou Song).mp3",
+      "title": "On the Bayou (The Bayou Song)",
+      "duration_seconds": 74.657959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTg1X0FnSUdm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Animals All.mp3",
+      "title": "Animals All",
+      "duration_seconds": 287.399184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTg5X2s2YkRm?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Illusions.mp3",
+      "title": "Illusions",
+      "duration_seconds": 189.701224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTkxX05ENDNi?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Fear the Greatest Salesman.mp3",
+      "title": "Fear the Greatest Salesman",
+      "duration_seconds": 172.930612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzOTk0X1FLUldq?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Young People's Guide to the Orchestra.mp3",
+      "title": "Young People's Guide to the Orchestra",
+      "duration_seconds": 335.281633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDAyX3pVWWk3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Ferrill Cynch.mp3",
+      "title": "Ferrill Cynch",
+      "duration_seconds": 45.165714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDAzXzVBakVs?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Odd Jobs.mp3",
+      "title": "Odd Jobs",
+      "duration_seconds": 141.635918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDA0X0ZORjNY?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Actors' Strike.mp3",
+      "title": "Actors' Strike",
+      "duration_seconds": 80.666122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDA1XzM5TnVS?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Scary Story (Nebs' Tune).mp3",
+      "title": "Scary Story (Nebs' Tune)",
+      "duration_seconds": 228.858776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDA2X0FEVm9h?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Babe Ruth Story.mp3",
+      "title": "Babe Ruth Story",
+      "duration_seconds": 132.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDExX1lYTGlF?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Mobutaba.mp3",
+      "title": "Mobutaba",
+      "duration_seconds": 66.45551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjY0MDEyX2hNa0M5?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

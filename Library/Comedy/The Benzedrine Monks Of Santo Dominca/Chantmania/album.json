@@ -1,0 +1,60 @@
+{
+  "category": "Comedy",
+  "artist": "The Benzedrine Monks Of Santo Dominca",
+  "title": "Chantmania",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 971.99,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 (Theme From) The Monkees.mp3",
+      "title": "(Theme From) The Monkees",
+      "duration_seconds": 184.737959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODgwX3c2eW1k?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 We Will Rock You.mp3",
+      "title": "We Will Rock You",
+      "duration_seconds": 147.252245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODgzXzVuU1hR?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Losing My Religion.mp3",
+      "title": "Losing My Religion",
+      "duration_seconds": 153.338776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODgxX1RKOFdK?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Smells Like Teen Spirit.mp3",
+      "title": "Smells Like Teen Spirit",
+      "duration_seconds": 227.866122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODgyX3BMcENN?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Da Ya Think I'm Sexy_.mp3",
+      "title": "Da Ya Think I'm Sexy?",
+      "duration_seconds": 182.177959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODg2X25sUGEy?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 The Monks' Vow Of Silence.mp3",
+      "title": "The Monks' Vow Of Silence",
+      "duration_seconds": 76.617143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwODg3X0piOGE4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

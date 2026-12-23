@@ -1,0 +1,86 @@
+{
+  "category": "Comedy",
+  "artist": "Mort Sahl",
+  "title": "Look Forward In Anger 1959",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2741.932,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Brubeck, Bomb Tests, Disney's Labor Problems.mp3",
+      "title": "- Brubeck, Bomb Tests, Disney's Labor Problems",
+      "duration_seconds": 389.267667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTA5X2NqTkw0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Christmas and Mono, Highway Patrol.mp3",
+      "title": "- Christmas and Mono, Highway Patrol",
+      "duration_seconds": 237.514833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTA4X3E0aDlk?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Mort the Actor, War Movies.mp3",
+      "title": "- Mort the Actor, War Movies",
+      "duration_seconds": 282.586833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTA1XzIybGRm?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - New-York Actors in LA, 'The Day Cantor's Closed'.mp3",
+      "title": "- New-York Actors in LA, 'The Day Cantor's Closed'",
+      "duration_seconds": 358.958833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTA2X0xXSzRH?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Psychiatrists in Beverly Hills, Mort's Self Analysis.mp3",
+      "title": "- Psychiatrists in Beverly Hills, Mort's Self Analysis",
+      "duration_seconds": 149.431417,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTE3X0hrVG9L?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - The AMA, Mono, Girls at Smith College.mp3",
+      "title": "- The AMA, Mono, Girls at Smith College",
+      "duration_seconds": 194.268667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTE4X0VKRFRK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Atheism, 'Bombed' on the Freeway.mp3",
+      "title": "- Atheism, 'Bombed' on the Freeway",
+      "duration_seconds": 420.880667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTE5X0tRRjZ3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Mort's profile in 'The Mirror News'.mp3",
+      "title": "- Mort's profile in 'The Mirror News'",
+      "duration_seconds": 69.590333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTIyXzZvOTdl?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Monterey's Jazz Festival.mp3",
+      "title": "- Monterey's Jazz Festival",
+      "duration_seconds": 582.753833,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTIzX2F4ODRy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Mort on CBS, The Civil War on ABC.mp3",
+      "title": "- Mort on CBS, The Civil War on ABC",
+      "duration_seconds": 56.679083,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2NTI0X01EdEh3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/02.jpg"
+  ]
+}

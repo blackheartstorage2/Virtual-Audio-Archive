@@ -1,0 +1,156 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "09. That African-American Is STILL Crazy—Good Shit From The Vaults",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4176.405,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 46.524082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjYyX1BITXBF?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Mudbone Goes to Hollywood (alternate version).mp3",
+      "title": "Mudbone Goes to Hollywood (alternate version)",
+      "duration_seconds": 547.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjY0X2F0UTg4?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Fame, Part 1.mp3",
+      "title": "Fame, Part 1",
+      "duration_seconds": 174.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjYzX0RUSFk3?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Black Messiah.mp3",
+      "title": "Black Messiah",
+      "duration_seconds": 50.520816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjY2X3dxbmN5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Life.mp3",
+      "title": "Life",
+      "duration_seconds": 45.87102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjY1X1dvelJ2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Death.mp3",
+      "title": "Death",
+      "duration_seconds": 189.779592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjY4X3lMTFU2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 My Funeral.mp3",
+      "title": "My Funeral",
+      "duration_seconds": 69.694694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjY3X2tGaU5C?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Acid (alternate version).mp3",
+      "title": "Acid (alternate version)",
+      "duration_seconds": 95.425306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjcxX3JyaWx0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Patty Hearst.mp3",
+      "title": "Patty Hearst",
+      "duration_seconds": 233.351837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjY5XzdlcWx4?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Fighting.mp3",
+      "title": "Fighting",
+      "duration_seconds": 158.589388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjczX2VKaWZ0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 The Law.mp3",
+      "title": "The Law",
+      "duration_seconds": 252.342857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjcyX1FFQ0R3?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 History Lesson.mp3",
+      "title": "History Lesson",
+      "duration_seconds": 277.786122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjc1X0NRZ3lF?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 I Don't Give a Fuck.mp3",
+      "title": "I Don't Give a Fuck",
+      "duration_seconds": 315.742041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjc0X1BFYWIx?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Fame, Part 2.mp3",
+      "title": "Fame, Part 2",
+      "duration_seconds": 239.725714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjc3Xzcyb2Fw?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Therapy.mp3",
+      "title": "Therapy",
+      "duration_seconds": 73.795918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjc2X0JKVW1s?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 W.A.S.P.'S.mp3",
+      "title": "W.A.S.P.'S",
+      "duration_seconds": 111.438367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjc5X0dsd0RE?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Getting Older.mp3",
+      "title": "Getting Older",
+      "duration_seconds": 242.782041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjc4X01Gd1d5?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 God.mp3",
+      "title": "God",
+      "duration_seconds": 293.22449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjgwX2lPYUVj?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Dog.mp3",
+      "title": "Dog",
+      "duration_seconds": 120.685714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjgyXzlGUmx6?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "20 M.S..mp3",
+      "title": "M.S.",
+      "duration_seconds": 637.23102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjgxX3pyQ2VG?inline=1"
+    }
+  ],
+  "artwork": [
+    "artwork/disc.jpg"
+  ],
+  "cover": "artwork/cover.jpg",
+  "pages": [
+    "artwork/01.jpg"
+  ]
+}

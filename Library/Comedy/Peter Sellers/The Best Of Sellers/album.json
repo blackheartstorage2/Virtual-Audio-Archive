@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Peter Sellers",
+  "title": "The Best Of Sellers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2144.261,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Peter Sellers ‎– The Best Of Sellers Remastered 2012 Full Album.mp3",
+      "title": "Cover",
+      "duration_seconds": 2144.261224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NjQ1NDg2X3NKcHZM?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

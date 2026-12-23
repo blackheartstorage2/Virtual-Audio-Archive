@@ -1,0 +1,150 @@
+{
+  "category": "Comedy",
+  "artist": "Bob Rivers",
+  "title": "Greatest Hits  (Disc 4)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2935.014,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bob Rivers- I Saw Daddy Kissing Santa Claus.mp3",
+      "title": "I Saw Daddy Kissing Santa Claus",
+      "duration_seconds": 173.505306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDcwX2d4aVdZ?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Bob Rivers- I Saw Her Leaning There.mp3",
+      "title": "I Saw Her Leaning There",
+      "duration_seconds": 106.318367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDcxX0s1WmhX?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Bob Rivers- I Saw Mommy Fucking Santa Claus.mp3",
+      "title": "I Saw Mommy Fucking Santa Claus",
+      "duration_seconds": 162.533878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDczX0ZaWWZO?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Bob Rivers- I Used to Rock & Roll All Night.mp3",
+      "title": "I Used To Rock & Roll All Night",
+      "duration_seconds": 139.964082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDcyX1RoVzZy?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Bob Rivers- I Want A Blow-Up Doll For Christmas.mp3",
+      "title": "I Want A Blow-Up Doll For Christmas",
+      "duration_seconds": 131.082449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDc0X3dKeHpB?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Bob Rivers- I Want A Boob Job For Christmas.mp3",
+      "title": "I Want A Boob Job For Christmas",
+      "duration_seconds": 162.429388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDgyX3g5R0lU?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Bob Rivers- I Want My MP3.mp3",
+      "title": "I Want My MP3",
+      "duration_seconds": 118.961633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDg1X2FKTTln?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Bob Rivers- I'll Be Stoned For Christmas.mp3",
+      "title": "I'll Be Stoned For Christmas",
+      "duration_seconds": 147.356735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDg4XzdZSzlw?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Bob Rivers- I'll Never Shit Solid Again.mp3",
+      "title": "I'll Never Shit Solid Again",
+      "duration_seconds": 196.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDkxX1gzOW9Q?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Bob Rivers- I'm A Weight Watcher.mp3",
+      "title": "I'm A Weight Watcher",
+      "duration_seconds": 102.29551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDkyXzBPOEpD?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Bob Rivers- Ice Fish Baby.mp3",
+      "title": "Ice Fish Baby",
+      "duration_seconds": 219.219592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDkzXzBYcVF5?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Bob Rivers- Inflatable Woman.mp3",
+      "title": "Inflatable Woman",
+      "duration_seconds": 164.937143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDk0X21RVGlr?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Bob Rivers- Its The Most Fattening Time of The Year.mp3",
+      "title": "Its The Most Fattening Time Of The Year",
+      "duration_seconds": 172.434286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDk1X3J0S29r?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Bob Rivers- Itty Bitty Titties.mp3",
+      "title": "Itty Bitty Titties",
+      "duration_seconds": 218.827755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDk4X3ByRkVx?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Bob Rivers- Joy To The World.mp3",
+      "title": "Joy To The World",
+      "duration_seconds": 82.337959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NDk5X3BadW9Z?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Bob Rivers- Kill The Wabbit.mp3",
+      "title": "Kill The Wabbit",
+      "duration_seconds": 137.038367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTAwXzE0bXk3?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Bob Rivers- Kittycat Song.mp3",
+      "title": "Kittycat Song",
+      "duration_seconds": 80.74449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTAxX3RzRUhG?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Bob Rivers- Leader Of Iraq.mp3",
+      "title": "Leader Of Iraq",
+      "duration_seconds": 96.391837,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTAyX05RNXJr?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Bob Rivers- Leroy The Redneck Reindeer.mp3",
+      "title": "Leroy The Redneck Reindeer",
+      "duration_seconds": 197.198367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTA0XzZsT1BI?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Bob Rivers- Little Hummer Girl.mp3",
+      "title": "Little Hummer Girl",
+      "duration_seconds": 124.813061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MTY4NTA1X01LZ2VL?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,117 @@
+{
+  "category": "Comedy",
+  "artist": "The Smothers Brothers",
+  "title": "1965 - Tour de Farce American History and Other Unrelated Subjects",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2671.01,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Tour De Farce - 01 - Siblings.mp3",
+      "title": "Siblings",
+      "duration_seconds": 225.314125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDA4XzFWSWky?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Tour De Farce - 02 - That's My Song.mp3",
+      "title": "That's My Song",
+      "duration_seconds": 185.399,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDA2X1pGVlZC?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Tour De Farce - 03 - American History 2A.mp3",
+      "title": "American History 2A",
+      "duration_seconds": 293.312378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDA3X3p6bkFq?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Tour De Farce - 04 - Mediocre Fred.mp3",
+      "title": "Mediocre Fred",
+      "duration_seconds": 106.198422,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDA5XzBxaXNq?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Tour De Farce - 05 - The Military Lovers.mp3",
+      "title": "The Military Lovers",
+      "duration_seconds": 55.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDEwX3NUSnh0?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Tour De Farce - 06 - The Measle Song.mp3",
+      "title": "The Measle Song",
+      "duration_seconds": 130.280625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDExX0RZRjV0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Tour De Farce - 07 - Since My Canary Died.mp3",
+      "title": "Since My Canary Died",
+      "duration_seconds": 345.358378,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDEyX1ZHRVFL?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Tour De Farce - 08 - American History 2B.mp3",
+      "title": "American History 2B",
+      "duration_seconds": 324.781125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDEzX3VsQ1p1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Tour De Farce - 09 - Eskimo Dog.mp3",
+      "title": "Eskimo Dog",
+      "duration_seconds": 311.021878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDE0X3dlQldC?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Tour De Farce - 10 - The Put-On Song.mp3",
+      "title": "The Put-On Song",
+      "duration_seconds": 41.385938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDE1X1VGU3Z0?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Tour De Farce - 11 - She's Gone Forever.mp3",
+      "title": "She's Gone Forever",
+      "duration_seconds": 228.553313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDE2X2JQSmZI?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Tour De Farce - 12 - Life And The Song Of Life.mp3",
+      "title": "Life And The Song Of Life",
+      "duration_seconds": 216.563125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDE3X1pHMlh1?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Tour De Farce - 13 - Wagon Wheels.mp3",
+      "title": "Wagon Wheels",
+      "duration_seconds": 95.746756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDE4X25LVE9D?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Tour De Farce - 14 - Time And Song Of Time.mp3",
+      "title": "Time And Song Of Time",
+      "duration_seconds": 112.047189,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3ODE3NDE5X0xrRnpL?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/R-1535860-1338039980-1960.jpg"
+  ]
+}

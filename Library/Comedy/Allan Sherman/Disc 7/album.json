@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "Allan Sherman",
+  "title": "Disc 7",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4727.118,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "2-01 Allan Sherman - Al 'n Yetta.mp3",
+      "title": "Al 'n Yetta",
+      "duration_seconds": 209.110204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzYwX1hJSDU1?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "3-19 Allan Sherman - My Son, the Vampire (single version).mp3",
+      "title": "My Son, the Vampire (single version)",
+      "duration_seconds": 146.468571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzYyX25wa3B5?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box, NOT (Disc 7) - 01 - Peter And The Commissar.mp3",
+      "title": "Peter And The Commissar",
+      "duration_seconds": 1470.82449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzYzX0E2OVhF?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box, NOT (Disc 7) - 02 - Introduction.mp3",
+      "title": "Introduction",
+      "duration_seconds": 181.995102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzYxX3UxVXh1?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Allan Sherman - My Son The Box, NOT (Disc 7) - 03 - Variations On 'How Dry I Am'.mp3",
+      "title": "Variations On 'How Dry I Am'",
+      "duration_seconds": 583.57551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzY0XzVVREVh?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Allan Sherman - My Son The Box, NOT (Disc 7) - 04 - The End Of A Symphony.mp3",
+      "title": "The End Of A Symphony",
+      "duration_seconds": 488.097959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzY2X1VrazZD?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box, NOT - 01 - Jake's Song (Sam's Song) [with 'Son' Jake].mp3",
+      "title": "Jakes Song (Sam's Song)",
+      "duration_seconds": 158.902857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzY3X2dKOUty?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box, NOT - 02 - A Satchel and a Seck [with Sylvia Froos].mp3",
+      "title": "A Satchel and a Seck",
+      "duration_seconds": 146.651429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzcwX3FXMmxq?inline=1"
+    },
+    {
+      "number": 1,
+      "filename": "Allan Sherman - My Son The Box, NOT - 03 - Let's Talk About The New Album! [Dr. Demento (per)version] (Part 1).mp3",
+      "title": "Let's Talk About The New Album! (Part 1)",
+      "duration_seconds": 617.325714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzcyXzJFWTdO?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Allan Sherman - My Son The Box, NOT - 04 - Let's Talk About The New Album! [Dr. Demento (per)version] (Part 2).mp3",
+      "title": "Let's Talk About The New Album! (Part 2)",
+      "duration_seconds": 572.865306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzc0X09nbklG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Allan Sherman - My Son The Box, NOT - 05 -The Fig Leaves are Falling.mp3",
+      "title": "The Fig Leaves Are Falling",
+      "duration_seconds": 151.301224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjAzMzc2X3ZNTDNY?inline=1"
+    }
+  ],
+  "artwork": []
+}

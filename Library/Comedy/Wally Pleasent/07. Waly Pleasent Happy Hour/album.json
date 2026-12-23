@@ -1,0 +1,110 @@
+{
+  "category": "Comedy",
+  "artist": "Wally Pleasent",
+  "title": "07. Waly Pleasent Happy Hour",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2385.215,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. In Colorado [PRGSJeUCn7M].mp3",
+      "title": ". In Colorado [PRGSJeUCn7M]",
+      "duration_seconds": 185.547755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjgxX0JVNUw2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Bless the Day [OoHApmXziz4].mp3",
+      "title": ". Bless the Day [OoHApmXziz4]",
+      "duration_seconds": 123.559184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjgyX21UbjFw?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Addition X Subtraction [x9iL5dCfPYw].mp3",
+      "title": ". Addition X Subtraction [x9iL5dCfPYw]",
+      "duration_seconds": 188.734694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njg0XzZJcUg5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. I Lost My Phone [drZt49ZRMaQ].mp3",
+      "title": ". I Lost My Phone [drZt49ZRMaQ]",
+      "duration_seconds": 140.564898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njg1X0ZxVUxG?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Happy Hour [H0sge_gMGkQ].mp3",
+      "title": ". Happy Hour [H0sge_gMGkQ]",
+      "duration_seconds": 199.366531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njg2X3RiMXJv?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Something in the Air [xv2b9FXQMvM].mp3",
+      "title": ". Something in the Air [xv2b9FXQMvM]",
+      "duration_seconds": 139.572245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njg3X2Y4SjJi?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Oh, Doctor Please [61CbhUYWM4A].mp3",
+      "title": ". Oh, Doctor Please [61CbhUYWM4A]",
+      "duration_seconds": 213.446531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjkwX0FGUzRB?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. Just Right [xo3zC8JLvCU].mp3",
+      "title": ". Just Right [xo3zC8JLvCU]",
+      "duration_seconds": 160.261224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjkxXzVlTUYx?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Mustache Man [QSQuX7km0OU].mp3",
+      "title": ". Mustache Man [QSQuX7km0OU]",
+      "duration_seconds": 120.502857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjkyX2ZBazZn?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010.. Mixed Tape [mu8mi6oDw2U].mp3",
+      "title": ".. Mixed Tape [mu8mi6oDw2U]",
+      "duration_seconds": 192.940408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njc1X1RIb3JN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011. Neck Tattoo [07rwrzv9CdY].mp3",
+      "title": ". Neck Tattoo [07rwrzv9CdY]",
+      "duration_seconds": 167.732245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njc0X21hTkZh?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. Excitedly Britannica [8sBlzXdIDUQ].mp3",
+      "title": ". Excitedly Britannica [8sBlzXdIDUQ]",
+      "duration_seconds": 288.809796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njc2X05vek1q?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. Sad Rock 'n' Roll Story [xIJxgGGohNk].mp3",
+      "title": ". Sad Rock 'n' Roll Story [xIJxgGGohNk]",
+      "duration_seconds": 264.176327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5Njc4X0x2VXBi?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

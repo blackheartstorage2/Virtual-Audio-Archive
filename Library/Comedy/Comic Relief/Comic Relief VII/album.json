@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Comic Relief",
+  "title": "Comic Relief VII",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4620.173,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (6).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 355.108571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDI5X0g5OUh0?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (6).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 334.680816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDMxX2JPNDNp?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (5).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 358.19102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDUxXzJ6bWx1?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (5).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 485.929796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDQyX1JmRDhI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Robin & Billy - Robin & Billy (Discuss the O.J. Simpson Trial).mp3",
+      "title": "Robin & Billy (Discuss the O.J. Simpson Trial)",
+      "duration_seconds": 152.816327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDQxXzBaNEp4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 06 Track 6 (4).mp3",
+      "title": "06 Track 6",
+      "duration_seconds": 233.586939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDUzX0FHY2FD?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 07 Track 7 (7).mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 363.62449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDI4X0JOdXE5?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 08 Track 8 (5).mp3",
+      "title": "08 Track 8",
+      "duration_seconds": 396.225306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDQ0X0tEeHd5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 09 Track 9 (6).mp3",
+      "title": "09 Track 9",
+      "duration_seconds": 267.52,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDQ1X01FNTVv?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 10 Track 10 (7).mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 308.166531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDQzX1h2clNk?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 11 Track 11 (4).mp3",
+      "title": "11 Track 11",
+      "duration_seconds": 338.02449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDUyXzB6Q3JW?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 12 Track 12 (2).mp3",
+      "title": "12 Track 12",
+      "duration_seconds": 608.731429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDUwXzE2REJI?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 14 Track 14 (2).mp3",
+      "title": "14 Track 14",
+      "duration_seconds": 417.567347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDMwX29HWDY3?inline=1"
+    }
+  ],
+  "artwork": []
+}

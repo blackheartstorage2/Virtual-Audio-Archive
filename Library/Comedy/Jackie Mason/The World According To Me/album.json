@@ -1,0 +1,45 @@
+{
+  "category": "Comedy",
+  "artist": "Jackie Mason",
+  "title": "The World According To Me",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4055.693,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (9).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 775.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTU4X296ZFNW?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2.mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 309.55102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTU1X25iZWNv?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (8).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 1105.684898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTU3XzJtMTdk?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (7).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 658.050612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTY3XzgxSGlk?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (7).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 1206.491429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTU2X091WUFV?inline=1"
+    }
+  ],
+  "artwork": []
+}

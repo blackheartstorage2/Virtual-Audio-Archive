@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Shelley Berman",
+  "title": "Inside Shelly Berman",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2875.246,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Shelly Berman 'Inside Shelly Berman' 1959.mp3",
+      "title": "Shelly Berman 'Inside Shelly Berman' 1959",
+      "duration_seconds": 2875.245625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4NzgzXzVCOXR3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

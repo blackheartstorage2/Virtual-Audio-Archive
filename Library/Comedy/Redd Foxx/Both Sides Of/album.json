@@ -1,0 +1,30 @@
+{
+  "category": "Comedy",
+  "artist": "Redd Foxx",
+  "title": "Both Sides Of",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2557.231,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Both Sides of Redd Foxx (Side 1).mp3",
+      "title": "Cover",
+      "duration_seconds": 1161.247347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjM5X3UzRGdL?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "The Both Sides of Redd Foxx (Side 2).mp3",
+      "title": "Cover",
+      "duration_seconds": 1395.983673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTE3MjU4MjQxX2VCbDR4?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

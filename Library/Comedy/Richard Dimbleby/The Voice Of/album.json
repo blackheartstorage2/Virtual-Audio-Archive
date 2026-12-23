@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Dimbleby",
+  "title": "The Voice Of",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3072.914,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Richard Dimbleby - The Voice of Richard Dimbleby LP [urYsAEnECRQ].mp3",
+      "title": "Richard Dimbleby - The Voice of Richard Dimbleby LP [urYsAEnECRQ]",
+      "duration_seconds": 3072.914286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0NzQ0X21WQzFk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

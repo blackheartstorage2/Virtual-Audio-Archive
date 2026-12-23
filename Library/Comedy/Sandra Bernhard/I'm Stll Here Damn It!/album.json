@@ -1,0 +1,158 @@
+{
+  "category": "Comedy",
+  "artist": "Sandra Bernhard",
+  "title": "I'm Stll Here Damn It!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4374.439,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Walk Tall.mp3",
+      "title": "Walk Tall",
+      "duration_seconds": 367.203265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTk3XzZwZlJl?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Difficult Times.mp3",
+      "title": "Difficult Times",
+      "duration_seconds": 135.131429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTk0X0hHZGNm?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 On the Runway.mp3",
+      "title": "On the Runway",
+      "duration_seconds": 363.102041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTk2X0Vxcmhk?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Telephones.mp3",
+      "title": "Telephones",
+      "duration_seconds": 144.274286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY5OTk1X2VFQ05O?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Too Many Magazines.mp3",
+      "title": "Too Many Magazines",
+      "duration_seconds": 69.381224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDAyX0hCUENL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Courtney Love.mp3",
+      "title": "Courtney Love",
+      "duration_seconds": 320.705306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDA0XzRRNks2?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 The Beautiful Women in Hollywood.mp3",
+      "title": "The Beautiful Women in Hollywood",
+      "duration_seconds": 140.617143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDA1X1E4WGRm?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Peanuts.mp3",
+      "title": "Peanuts",
+      "duration_seconds": 152.920816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDExX09rWDM0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Lilith Fair.mp3",
+      "title": "Lilith Fair",
+      "duration_seconds": 439.457959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDEyX01ESVJs?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Nightingale.mp3",
+      "title": "Nightingale",
+      "duration_seconds": 262.661224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDEzX3U2VmE2?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Designer Culture.mp3",
+      "title": "Designer Culture",
+      "duration_seconds": 92.813061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDE3X054SktU?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Romance & Drugs.mp3",
+      "title": "Romance & Drugs",
+      "duration_seconds": 224.10449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDIwX0huWFk0?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Mama's Getting Hot.mp3",
+      "title": "Mama's Getting Hot",
+      "duration_seconds": 133.32898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDIyX25lWEto?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Jazzy Spider.mp3",
+      "title": "Jazzy Spider",
+      "duration_seconds": 125.23102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDI2XzlrV3dE?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Fabulous Trip to Morocco _ God Is Good.mp3",
+      "title": "Fabulous Trip to Morocco / God Is Good",
+      "duration_seconds": 391.88898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDI5X1hvclIw?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Sandy's Taxi.mp3",
+      "title": "Sandy's Taxi",
+      "duration_seconds": 114.050612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDMwX2xwUWJl?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Hermino Is My House Painter.mp3",
+      "title": "Hermino Is My House Painter",
+      "duration_seconds": 126.302041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDMzXzVLeUFi?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 That's My L.A..mp3",
+      "title": "That's My L.A.",
+      "duration_seconds": 121.469388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDM0X2dGSm9o?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Midnight Train to Georgia.mp3",
+      "title": "Midnight Train to Georgia",
+      "duration_seconds": 204.826122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDM2X1lUZTdz?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 On the Runway (remix).mp3",
+      "title": "On the Runway (remix)",
+      "duration_seconds": 444.969796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMDM5X3JPMUt2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

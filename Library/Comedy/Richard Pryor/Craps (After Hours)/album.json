@@ -1,0 +1,228 @@
+{
+  "category": "Comedy",
+  "artist": "Richard Pryor",
+  "title": "Craps (After Hours)",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2177.097,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Gettin' High.mp3",
+      "title": "Gettin' High",
+      "duration_seconds": 64.914286,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjk0X0hnaXVV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 F__K From Memory.mp3",
+      "title": "F**K From Memory",
+      "duration_seconds": 154.488163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjk2X3hjdGNn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Big Tits.mp3",
+      "title": "Big Tits",
+      "duration_seconds": 55.405714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjk1X0piTXZi?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Gettin' Some.mp3",
+      "title": "Gettin' Some",
+      "duration_seconds": 45.322449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjk3X3BsODRi?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 President Nixon.mp3",
+      "title": "President Nixon",
+      "duration_seconds": 35.239184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjk4X1JnT2p1?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Tryin' to Get Some.mp3",
+      "title": "Tryin' to Get Some",
+      "duration_seconds": 96.679184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNjk5X2FUenZx?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Cool.mp3",
+      "title": "Cool",
+      "duration_seconds": 78.759184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzAwX3VNQkc3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Cops_The Line-Up.mp3",
+      "title": "Cops/The Line-Up",
+      "duration_seconds": 254.955102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzAxX2hnSHN1?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Masturbating.mp3",
+      "title": "Masturbating",
+      "duration_seconds": 10.945306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzAyX1dINXgw?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Religion.mp3",
+      "title": "Religion",
+      "duration_seconds": 132.989388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzAzX3RNZTJN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Block Preachers.mp3",
+      "title": "Block Preachers",
+      "duration_seconds": 107.128163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzA0XzdYeE96?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Being Born.mp3",
+      "title": "Being Born",
+      "duration_seconds": 12.199184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzA1X0JMYkxG?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Blow Our Image.mp3",
+      "title": "Blow Our Image",
+      "duration_seconds": 35.004082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzA2X2M4NHdK?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Blackjack.mp3",
+      "title": "Blackjack",
+      "duration_seconds": 16.84898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzA3X2pCTkNG?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 I Spy Cops.mp3",
+      "title": "I Spy Cops",
+      "duration_seconds": 85.446531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzA4X3BEZTdq?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Sugar Ray.mp3",
+      "title": "Sugar Ray",
+      "duration_seconds": 92.133878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzA5X0NZejY5?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 White Folks.mp3",
+      "title": "White Folks",
+      "duration_seconds": 54.595918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzEwX1RtUmdD?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Indians.mp3",
+      "title": "Indians",
+      "duration_seconds": 39.836735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzExX3BFOEJ0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Ass Wupin'.mp3",
+      "title": "Ass Wupin'",
+      "duration_seconds": 53.211429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzEyX3FCQjQz?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Got a Dollar.mp3",
+      "title": "Got a Dollar",
+      "duration_seconds": 59.428571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzEzX1U0dUtJ?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 Dope_Wino_Panthers.mp3",
+      "title": "Dope/Wino/Panthers",
+      "duration_seconds": 30.458776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzE0X09RSVds?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 After Hours.mp3",
+      "title": "After Hours",
+      "duration_seconds": 51.226122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzE1XzFDaVcz?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "24 280 Pound Ass.mp3",
+      "title": "280 Pound Ass",
+      "duration_seconds": 39.967347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzE2X1JUTjBL?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "25 Crap Game.mp3",
+      "title": "Crap Game",
+      "duration_seconds": 323.448163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzE3X1lSNHBl?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "26 Insurance Man.mp3",
+      "title": "Insurance Man",
+      "duration_seconds": 28.26449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzE4X0xKRnY1?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "27 Black and Proud.mp3",
+      "title": "Black and Proud",
+      "duration_seconds": 25.730612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzE5X0ZOZmJB?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "28 Gettin' the Nut.mp3",
+      "title": "Gettin' the Nut",
+      "duration_seconds": 67.239184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzIwX0EzZTBR?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "29 Jackin' Off.mp3",
+      "title": "Jackin' Off",
+      "duration_seconds": 17.136327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzIxX0NsdGcy?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "30 Snappin' Pussy.mp3",
+      "title": "Snappin' Pussy",
+      "duration_seconds": 29.492245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzIyX1h2eWJM?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "31 Fartin'.mp3",
+      "title": "Fartin'",
+      "duration_seconds": 78.602449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5NjYzNzIzX2pSbTdn?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

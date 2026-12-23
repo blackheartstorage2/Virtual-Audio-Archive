@@ -1,0 +1,179 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "National Lampoon's Lemmings",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2726.803,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "National Lampoon - Lemmings - 01 - Stage Announcements 1.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 110.688813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTY5X2NBeHdD?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "National Lampoon - Lemmings - 02 - Lemmings Lament.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 189.787567,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTcxXzNtWDRV?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "National Lampoon - Lemmings - 03 - Stage Announcements 2.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 127.4855,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTY4X2JLcmV5?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "National Lampoon - Lemmings - 04 - Positively Wall Street.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 162.489625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTcwXzUxOFBo?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "National Lampoon - Lemmings - 05 - Weather Person.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 115.495313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTcyX3UyR3RC?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "National Lampoon - Lemmings - 06 - Pizza Man.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 225.888813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTc0X01BU29K?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "National Lampoon - Lemmings - 07 - Stage Announcements 3.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 57.999813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTc1X21uOXFw?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "National Lampoon - Lemmings - 08 - Colorado.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 252.690438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTc4X2xTbk10?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "National Lampoon - Lemmings - 09 - Richie Havens.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 21.585125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTc5XzJHRkgz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "National Lampoon - Lemmings - 10 - Crowd Rain Chant.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 60.089625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTgyX0VVMjdZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "National Lampoon - Lemmings - 11 - Stage Announcements 4.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 29.395756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTgzX1d2aWhR?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "National Lampoon - Lemmings - 12 - Papa Was a Running-Dog Lackey of the Bourgeoisie.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 157.578567,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTg0X2JvM3d5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "National Lampoon - Lemmings - 13 - All-Star Dead Band.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 69.101878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTg1X2lDQ0Jk?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "National Lampoon - Lemmings - 14 - Stage Announcements 5.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 31.4855,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTg3X0cyYTlQ?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "National Lampoon - Lemmings - 15 - Highway Toes.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 161.784313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTg4X2RsYU5w?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "National Lampoon - Lemmings - 16 - Hells Angel.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 138.901067,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTg5X3lnR0tz?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "National Lampoon - Lemmings - 17 - Stage Announcements 6.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 19.782689,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTkxX1NiQ2pm?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "National Lampoon - Lemmings - 18 - Farmer Yassir.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 136.184313,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTkyX01XVGV2?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "National Lampoon - Lemmings - 19 - Lonely at the Bottom.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 347.802256,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTk0X0dpM2hV?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "National Lampoon - Lemmings - 20 - Megagroupie.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 80.386756,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTk2XzhVb21W?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "National Lampoon - Lemmings - 21 - Megadeath.mp3",
+      "title": "National Lampoon Lemmings",
+      "duration_seconds": 230.199,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2OTk4X0ZDM3dB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg",
+    "Artwork/09.jpg",
+    "Artwork/10.jpg",
+    "Artwork/11.jpg",
+    "Artwork/12.jpg",
+    "Artwork/13.jpg",
+    "Artwork/14.jpg",
+    "Artwork/15.jpg",
+    "Artwork/16.jpg",
+    "Artwork/17.jpg"
+  ]
+}

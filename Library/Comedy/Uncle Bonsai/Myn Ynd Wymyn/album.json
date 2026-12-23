@@ -1,0 +1,138 @@
+{
+  "category": "Comedy",
+  "artist": "Uncle Bonsai",
+  "title": "Myn Ynd Wymyn",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4463.673,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 The Voice of God.mp3",
+      "title": "The Voice of God",
+      "duration_seconds": 118.700408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NTY5X2dZeVNs?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Men and Women.mp3",
+      "title": "Men and Women",
+      "duration_seconds": 260.623673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NTc0X0xCUHc3?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Doug at His Moms.mp3",
+      "title": "Doug at His Moms",
+      "duration_seconds": 308.532245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NTcwX3l2NVZP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Womb for Rent.mp3",
+      "title": "Womb for Rent",
+      "duration_seconds": 387.343673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NTc2X3hqWkU2?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 K-mart.mp3",
+      "title": "K-mart",
+      "duration_seconds": 302.785306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NjIxX3dkbjNW?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Bedroom Eyes.mp3",
+      "title": "Bedroom Eyes",
+      "duration_seconds": 284.05551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2Njg2X202VDlK?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Midas Touch.mp3",
+      "title": "Midas Touch",
+      "duration_seconds": 256.653061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NzExX2tQRkg1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Folk Song.mp3",
+      "title": "Folk Song",
+      "duration_seconds": 278.726531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NzU2X09CMU5i?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Family Restaurant.mp3",
+      "title": "Family Restaurant",
+      "duration_seconds": 346.305306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2NzcwX2JsaWdB?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Julie Andrews.mp3",
+      "title": "Julie Andrews",
+      "duration_seconds": 119.849796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2ODU1X3RiZ056?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Another Fat Song.mp3",
+      "title": "Another Fat Song",
+      "duration_seconds": 198.29551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2ODY1X1hwWW0z?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Takin' the Kids to Disney World.mp3",
+      "title": "Takin' the Kids to Disney World",
+      "duration_seconds": 279.196735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2OTEyX041UGpW?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Then God Made Malls.mp3",
+      "title": "Then God Made Malls",
+      "duration_seconds": 389.668571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2OTIzXzA3UHlQ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Me and Mrs. Middle America.mp3",
+      "title": "Me and Mrs. Middle America",
+      "duration_seconds": 259.63102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2OTU4X2FXbjFq?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Big Chihuahua.mp3",
+      "title": "Big Chihuahua",
+      "duration_seconds": 139.31102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY2OTYyX0VZS1di?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Woman With A _Y_ (Womyn).mp3",
+      "title": "Woman With A \"Y\" (Womyn)",
+      "duration_seconds": 263.340408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY3MDIzX0d2Z3ZN?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Making Fun of Foreigners.mp3",
+      "title": "Making Fun of Foreigners",
+      "duration_seconds": 270.654694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjY3MDM0X2I5RzBO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.png",
+    "Artwork/02.jpg",
+    "Artwork/03.png",
+    "Artwork/04.png"
+  ]
+}

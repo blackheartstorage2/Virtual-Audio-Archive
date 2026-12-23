@@ -1,0 +1,202 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Egham",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 5845.284,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Fascists 1 Humans Nothing.mp3",
+      "title": "01 - Fascists 1 Humans Nothing",
+      "duration_seconds": 338.616,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTI1X3lMN2th?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 2,
+      "filename": "02 - Comedy Gold.mp3",
+      "title": "02 - Comedy Gold",
+      "duration_seconds": 189.108,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTIwX0dFbmhO?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 3,
+      "filename": "03 - That's Artillery.mp3",
+      "title": "03 - That's Artillery",
+      "duration_seconds": 189.684,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTI0X2FaSkJn?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 4,
+      "filename": "04 - We Don't Drink Ice.mp3",
+      "title": "04 - We Don't Drink Ice",
+      "duration_seconds": 195.588,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTIyX0g3U3FT?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 5,
+      "filename": "05 - Bill Doesn't Like Snooker.mp3",
+      "title": "05 - Bill Doesn't Like Snooker",
+      "duration_seconds": 43.344,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTI2XzFGUmlx?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 6,
+      "filename": "06 - The Hallmark Of Art.mp3",
+      "title": "06 - The Hallmark Of Art",
+      "duration_seconds": 182.916,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTMwX3Y1MHBi?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 7,
+      "filename": "07 - We Know She's Not A Good Actre.mp3",
+      "title": "07 - We Know She's Not A Good Actre",
+      "duration_seconds": 208.872,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTI5X0hsVnM0?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 8,
+      "filename": "08 - The New Living Bible.mp3",
+      "title": "08 - The New Living Bible",
+      "duration_seconds": 131.724,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTI4X3VWSHZl?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 9,
+      "filename": "09 - Not A Physics Major.mp3",
+      "title": "09 - Not A Physics Major",
+      "duration_seconds": 316.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTMxX3JOSG5t?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 10,
+      "filename": "10 - Found My Brand.mp3",
+      "title": "10 - Found My Brand",
+      "duration_seconds": 296.388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTMyX1l2eUls?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 11,
+      "filename": "11 - Your Denial Is Beneath You.mp3",
+      "title": "11 - Your Denial Is Beneath You",
+      "duration_seconds": 343.584,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTMzX2NpMUdT?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 12,
+      "filename": "12 - You'll Never Get Us, Coppers.mp3",
+      "title": "12 - You'll Never Get Us, Coppers",
+      "duration_seconds": 291.096,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTM1XzFHakY1?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 13,
+      "filename": "13 - Really Special Cows.mp3",
+      "title": "13 - Really Special Cows",
+      "duration_seconds": 485.388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTM2X2l1OFpy?inline=1",
+      "disc": 1
+    },
+    {
+      "number": 1,
+      "filename": "01 - We Lost A Moron.mp3",
+      "title": "01 - We Lost A Moron",
+      "duration_seconds": 230.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTM4X3dWQmJR?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "02 - I Love America.mp3",
+      "title": "02 - I Love America",
+      "duration_seconds": 191.304,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQyXzA5bDhX?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 2,
+      "filename": "03 - We Hated Them.mp3",
+      "title": "03 - We Hated Them",
+      "duration_seconds": 210.204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQzX0ZzcGpN?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 4,
+      "filename": "04 - A Comedy Dead End.mp3",
+      "title": "04 - A Comedy Dead End",
+      "duration_seconds": 326.268,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQxX1M0UUpD?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 5,
+      "filename": "05 - There's A Monster In Every Loch.mp3",
+      "title": "05 - There's A Monster In Every Loch",
+      "duration_seconds": 93.816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQwX0IzUDE1?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 6,
+      "filename": "06 - Sex Phone Lines.mp3",
+      "title": "06 - Sex Phone Lines",
+      "duration_seconds": 357.192,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQ1X0U1bWhV?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 7,
+      "filename": "07 - The Royal College Of Something.mp3",
+      "title": "07 - The Royal College Of Something",
+      "duration_seconds": 284.184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQ4X1pxNlVa?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 8,
+      "filename": "08 - Crude Question.mp3",
+      "title": "08 - Crude Question",
+      "duration_seconds": 221.292,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQ3X2tvWGdJ?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 9,
+      "filename": "09 - Am I In Your Way.mp3",
+      "title": "09 - Am I In Your Way",
+      "duration_seconds": 314.172,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTQ5X1FhSzhC?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 10,
+      "filename": "10 - Sex Kittens.mp3",
+      "title": "10 - Sex Kittens",
+      "duration_seconds": 258.264,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTUyX2xVc1o4?inline=1",
+      "disc": 2
+    },
+    {
+      "number": 11,
+      "filename": "11 - Back To The Clinic.mp3",
+      "title": "11 - Back To The Clinic",
+      "duration_seconds": 146.016,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5OTUxX1FzRVVm?inline=1",
+      "disc": 2
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,175 @@
+{
+  "category": "Comedy",
+  "artist": "Dr Demento",
+  "title": "Basement Tapes 10",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4242.072,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Dr. Demento - Basement Tapes 10 - 01 - Steve Goodie  Quidditch Ball Wizard.mp3",
+      "title": "Quidditch Ball Wizard",
+      "duration_seconds": 180.457075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTc1X2JIaDJt?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Dr. Demento - Basement Tapes 10 - 02 - Eric Schwartz  Charliesomething.mp3",
+      "title": "Charliesomething",
+      "duration_seconds": 164.626875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTczX3pPUXB0?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Dr. Demento - Basement Tapes 10 - 03 - Tom Tuerff  First House.mp3",
+      "title": "First House",
+      "duration_seconds": 171.627675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTc2X1hiTERr?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Dr. Demento - Basement Tapes 10 - 04 - The Four Postmen  Let Me Make You Smile In Bed.mp3",
+      "title": "Let Me Make You Smile In Bed",
+      "duration_seconds": 139.627675,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTc0X094Ujln?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Dr. Demento - Basement Tapes 10 - 05 - Lorne Elliott  Tonight Is The Night.mp3",
+      "title": "Tonight Is The Night",
+      "duration_seconds": 142.344425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTgwX214cGVm?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Dr. Demento - Basement Tapes 10 - 06 - Lord of the Pants  Shes A Guy.mp3",
+      "title": "She's A Guy",
+      "duration_seconds": 217.420325,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTc4X0VlcFlM?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Dr. Demento - Basement Tapes 10 - 07 - Asylum Street Speakers  Winning The War On Drugs.mp3",
+      "title": "Winning The War On Drugs",
+      "duration_seconds": 188.607275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTc5X05tUnJ6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Dr. Demento - Basement Tapes 10 - 08 - The Scurvy Pirates  Crayfish.mp3",
+      "title": "Crayfish",
+      "duration_seconds": 150.31175,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTgxX3ZCRG9M?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Dr. Demento - Basement Tapes 10 - 09 - Slim Beltbuckle  Booger.mp3",
+      "title": "Booger",
+      "duration_seconds": 167.186875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTgyXzA2TTQ0?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "Dr. Demento - Basement Tapes 10 - 10 - Weird Al Yankovic  Stop Draggin My Car Around (Demo).mp3",
+      "title": "Stop Draggin' My Car Around (Demo)",
+      "duration_seconds": 200.832575,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTgzXzRPNzdJ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Dr. Demento - Basement Tapes 10 - 11 - David M. Kilgore  We Got A Stick For That.mp3",
+      "title": "We Got A Stick For That",
+      "duration_seconds": 207.5983,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTg0X2hOTHZn?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "Dr. Demento - Basement Tapes 10 - 12 - Bill Larkin  Im Just Your Mom.mp3",
+      "title": "I'm Just Your Mom",
+      "duration_seconds": 192.76075,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTg1X0hVWjFk?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "Dr. Demento - Basement Tapes 10 - 13 - Tony Goldmark  Penguin On The Telly.mp3",
+      "title": "Penguin On The Telly",
+      "duration_seconds": 211.28155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTg2X3VXSlJP?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "Dr. Demento - Basement Tapes 10 - 14 - The Four Postmen  The Horrible Movie Song.mp3",
+      "title": "The Horrible Movie Song",
+      "duration_seconds": 216.009725,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTg3X2gxRENy?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "Dr. Demento - Basement Tapes 10 - 15 - Dan Hart  Sex N Violence.mp3",
+      "title": "Sex 'N' Violence",
+      "duration_seconds": 165.515025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTg4X0tTQVc4?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "Dr. Demento - Basement Tapes 10 - 16 - Harvey Sid Fisher with Nikki Davis  I Want Sex.mp3",
+      "title": "I Want Sex",
+      "duration_seconds": 128.447275,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTk0X0JGY04z?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "Dr. Demento - Basement Tapes 10 - 17 - George Formby  The Window Cleaner.mp3",
+      "title": "The Window Cleaner",
+      "duration_seconds": 170.974625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTkzX2psZlhR?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "Dr. Demento - Basement Tapes 10 - 18 - Les Barker  Reinstalling Windows.mp3",
+      "title": "Reinstalling Windows",
+      "duration_seconds": 129.021975,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTkxX0w1YUFN?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "Dr. Demento - Basement Tapes 10 - 19 - Marilyn Rucker  Email Legends.mp3",
+      "title": "Email Legends",
+      "duration_seconds": 195.92155,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTkyX1BHakpr?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "Dr. Demento - Basement Tapes 10 - 20 - Steve Goodie  Renting.mp3",
+      "title": "Renting",
+      "duration_seconds": 229.410525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTk1X09FRThT?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "Dr. Demento - Basement Tapes 10 - 21 - Mr. Xs Briefcase  Suicide Hotline.mp3",
+      "title": "Suicide Hotline",
+      "duration_seconds": 209.8187,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTk4X2kyYnZy?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "Dr. Demento - Basement Tapes 10 - 22 - Rob Paravonian  Pachelbel (Live At AlCon).mp3",
+      "title": "Pachelbel (Live At AlCon)",
+      "duration_seconds": 266.844,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTk3X0drRzdM?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "Dr. Demento - Basement Tapes 10 - 23 - Mike Toomey  How The Grinch Stole Chanukah.mp3",
+      "title": "How The Grinch Stole Chanukah",
+      "duration_seconds": 195.425225,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTc3OTk5X1Y2NEto?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/R-4597882-1552240827-8435.jpg"
+  ]
+}

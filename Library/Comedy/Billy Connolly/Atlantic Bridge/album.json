@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Billy Connolly",
+  "title": "Atlantic Bridge",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3601.371,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Billy Connolly - Atlantic Bridge (Full LP) [RLj5NqlUoTc].mp3",
+      "title": "Billy Connolly - Atlantic Bridge (Full LP) [RLj5NqlUoTc]",
+      "duration_seconds": 3601.371429,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjYyNzMyX0oxR0lI?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

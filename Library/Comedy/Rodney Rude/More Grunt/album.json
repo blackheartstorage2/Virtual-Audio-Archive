@@ -1,0 +1,73 @@
+{
+  "category": "Comedy",
+  "artist": "Rodney Rude",
+  "title": "More Grunt",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1037.965,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Intro.mp3",
+      "title": "- Intro",
+      "duration_seconds": 116.140408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjAxX0dWakxK?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Rodney Rude -  Answering machine msg1.mp3",
+      "title": "Rodney Rude -  Answering machine msg1",
+      "duration_seconds": 19.077375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjA0X05acjRz?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Rodney Rude - Homeless Fuck.mp3",
+      "title": "Rodney Rude - Homeless Fuck",
+      "duration_seconds": 84.72,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjA2X09TSnlS?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Rodney Rude - I Hate Cats.mp3",
+      "title": "Rodney Rude - I Hate Cats",
+      "duration_seconds": 174.862667,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjA3X01nWUhv?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Rodney Rude - John Howard.MP3",
+      "title": "Rodney Rude - John Howard",
+      "duration_seconds": 158.851625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjEwX1hXS0Vl?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Rodney Rude - KFC killed my.mp3",
+      "title": "Rodney Rude - KFC killed my",
+      "duration_seconds": 281.727938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjEzX0xlbVIw?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "Rodney Rude - McDonalds revisited 'Are you the McManager'.mp3",
+      "title": "Rodney Rude - McDonalds revisited 'Are you the McManager'",
+      "duration_seconds": 153.895375,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjE2X2ZpaGRy?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "Rodney Rude - The Doctor.mp3",
+      "title": "Rodney Rude - The Doctor",
+      "duration_seconds": 40.2,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjMyX3BLZFJ4?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "Rodney Rude - Ya mum.mp3",
+      "title": "Rodney Rude - Ya mum",
+      "duration_seconds": 8.489333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNDUwMjM2X01BNTZW?inline=1"
+    }
+  ],
+  "artwork": []
+}

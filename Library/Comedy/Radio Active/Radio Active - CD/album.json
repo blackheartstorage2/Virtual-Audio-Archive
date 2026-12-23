@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Radio Active",
+  "title": "Radio Active - CD",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3183.099,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Radio Active - LP [gKcqbJgjhX8].mp3",
+      "title": "Radio Active - LP [gKcqbJgjhX8]",
+      "duration_seconds": 3183.098776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc0NTc3X1N4NmZv?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "category": "Comedy",
+  "artist": "Jimmy Tingle",
+  "title": "Jimmy Tingle",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4650.188,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (11).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 91.245714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDk0X3pWZmw1?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 02 Track 2 (10).mp3",
+      "title": "02 Track 2",
+      "duration_seconds": 93.988571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTI0X2Z6ZEFn?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 03 Track 3 (9).mp3",
+      "title": "03 Track 3",
+      "duration_seconds": 146.886531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDkyX3dnUVVX?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 04 Track 4 (9).mp3",
+      "title": "04 Track 4",
+      "duration_seconds": 69.877551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDkxXzl3MHkw?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 05 Track 5 (9).mp3",
+      "title": "05 Track 5",
+      "duration_seconds": 372.166531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTE3X3dkeVdh?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 06 Track 6 (6).mp3",
+      "title": "06 Track 6",
+      "duration_seconds": 166.478367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg4X2pmOEE4?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 07 Track 7 (10).mp3",
+      "title": "07 Track 7",
+      "duration_seconds": 225.541224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTE5XzhkYkZ6?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 08 Track 8 (7).mp3",
+      "title": "08 Track 8",
+      "duration_seconds": 430.863673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDk3X2tCNFVq?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 09 Track 9 (8).mp3",
+      "title": "09 Track 9",
+      "duration_seconds": 290.377143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTI1X0lSQmJV?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 10 Track 10 (9).mp3",
+      "title": "10 Track 10",
+      "duration_seconds": 45.818776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTIwXzZaUFZr?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 11 Track 11 (6).mp3",
+      "title": "11 Track 11",
+      "duration_seconds": 191.268571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg5X0lwMVBS?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 12 Track 12 (6).mp3",
+      "title": "12 Track 12",
+      "duration_seconds": 186.77551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg3X1JweFpQ?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 13 Track 13 (3).mp3",
+      "title": "13 Track 13",
+      "duration_seconds": 40.672653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDkzX05tbEJE?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 14 Track 14 (4).mp3",
+      "title": "14 Track 14",
+      "duration_seconds": 156.630204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTE4X2FrNjhV?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 15 Track 15 (4).mp3",
+      "title": "15 Track 15",
+      "duration_seconds": 189.64898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTAzX0VBZmRi?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 16 Track 16 (3).mp3",
+      "title": "16 Track 16",
+      "duration_seconds": 237.479184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDk1X3J1aEUy?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 17 Track 17 (2).mp3",
+      "title": "17 Track 17",
+      "duration_seconds": 223.320816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTIyX2pVUTNu?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 18 Track 18 (2).mp3",
+      "title": "18 Track 18",
+      "duration_seconds": 254.850612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg2X1pnbjVD?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 19 Track 19 (2).mp3",
+      "title": "19 Track 19",
+      "duration_seconds": 134.478367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDk2X3EzRDF6?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 20 Track 20 (1).mp3",
+      "title": "20 Track 20",
+      "duration_seconds": 113.502041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTIxX1p6a2hK?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 21 Track 21 (1).mp3",
+      "title": "21 Track 21",
+      "duration_seconds": 184.973061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg0X0pCOTJU?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 22 Track 22 (1).mp3",
+      "title": "22 Track 22",
+      "duration_seconds": 291.317551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NTE2X3daWmlR?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "23 23 Track 23.mp3",
+      "title": "23 Track 23",
+      "duration_seconds": 512.026122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg1X0Y3SlJU?inline=1"
+    }
+  ],
+  "artwork": []
+}

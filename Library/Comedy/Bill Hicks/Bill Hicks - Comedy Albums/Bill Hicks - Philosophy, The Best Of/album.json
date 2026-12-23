@@ -1,0 +1,157 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Philosophy, The Best Of",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4070.453,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Greetings.mp3",
+      "title": "01 - Greetings",
+      "duration_seconds": 76.538813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDM3XzVHRzZU?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Flying Saucer Tour.mp3",
+      "title": "02 - Flying Saucer Tour",
+      "duration_seconds": 199.157563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDQwX0dLQWtR?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Please Do Not Disturb.mp3",
+      "title": "03 - Please Do Not Disturb",
+      "duration_seconds": 418.429438,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDQxX3lNUHFB?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Gays In The Military.mp3",
+      "title": "04 - Gays In The Military",
+      "duration_seconds": 147.644125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDQ0X1NFYTNp?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Smoking.mp3",
+      "title": "05 - Smoking",
+      "duration_seconds": 331.049813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDUwX2p3aHpx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Great Times On Drugs.mp3",
+      "title": "06 - Great Times On Drugs",
+      "duration_seconds": 646.635125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDQ5X3hWUHhD?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Sex On Trial.mp3",
+      "title": "07 - Sex On Trial",
+      "duration_seconds": 187.428625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDUzX0hybDFm?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - What Is Pornography.mp3",
+      "title": "08 - What Is Pornography",
+      "duration_seconds": 213.969,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDU0X0RDV0J0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Save Willie.mp3",
+      "title": "09 - Save Willie",
+      "duration_seconds": 65.828625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDYwX0p2SEph?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Confession Time (COPS).mp3",
+      "title": "10 - Confession Time (COPS)",
+      "duration_seconds": 50.939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDU5X2lxa2Nx?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Step On The Gas (LA Riots).mp3",
+      "title": "11 - Step On The Gas (LA Riots)",
+      "duration_seconds": 289.828625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDYyX0U3dnBx?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Hooligans.mp3",
+      "title": "12 - Hooligans",
+      "duration_seconds": 238.210625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDY0X080UkR5?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Politics In America.mp3",
+      "title": "13 - Politics In America",
+      "duration_seconds": 38.791875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDY3X21lYjlT?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - The Elite.mp3",
+      "title": "14 - The Elite",
+      "duration_seconds": 63.947813,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDY5X0QyaDNX?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Time To Evolve.mp3",
+      "title": "15 - Time To Evolve",
+      "duration_seconds": 178.886563,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDcxX0NYam9O?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Odd Beliefs.mp3",
+      "title": "16 - Odd Beliefs",
+      "duration_seconds": 47.83025,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDcyX0RnME1D?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Dinosaurs In The Bible.mp3",
+      "title": "17 - Dinosaurs In The Bible",
+      "duration_seconds": 357.302875,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDc3X01ySEVo?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Easter.mp3",
+      "title": "18 - Easter",
+      "duration_seconds": 78.628625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDc5X1V5T1dl?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Gideon's.mp3",
+      "title": "19 - Gideon's",
+      "duration_seconds": 64.339625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDgxX3NmTlI3?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - Your Children Aren't Specials.mp3",
+      "title": "20 - Your Children Aren't Specials",
+      "duration_seconds": 196.884938,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDg1X1c2bVZ3?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - The Sanctify Of Life.mp3",
+      "title": "21 - The Sanctify Of Life",
+      "duration_seconds": 178.18125,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTcwMDg3X2E3OFAx?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "WC Fields",
+  "title": "The Further Adventures of Larson E Whipsnade and other Taradiddles [",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2769.162,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "W.C.  Fields - The Further Adventures of Larson E Whipsnade and other Taradiddles [IY_WF_-W-04].mp3",
+      "title": "W.C.  Fields - The Further Adventures of Larson E Whipsnade and other Taradiddles [IY_WF_-W-04]",
+      "duration_seconds": 2769.162449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjgwOTY2XzBMN2dl?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.webp",
+    "Artwork/02.jpg"
+  ]
+}

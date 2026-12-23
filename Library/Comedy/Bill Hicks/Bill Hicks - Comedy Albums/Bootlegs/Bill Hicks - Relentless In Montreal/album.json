@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Hicks",
+  "title": "Bill Hicks - Relentless In Montreal",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3796.92,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - I Love My Job 1.mp3",
+      "title": "01 - I Love My Job",
+      "duration_seconds": 288.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODM5X3pjdHZN?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - The News 1.mp3",
+      "title": "02 - The News",
+      "duration_seconds": 77.004,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODM1XzdiNW9B?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - The War 1.mp3",
+      "title": "03 - The War",
+      "duration_seconds": 455.04,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQwX2RXdTNw?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - You Ain't From Around Her 1.mp3",
+      "title": "04 - You Ain't From Around Her",
+      "duration_seconds": 205.02,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODM4XzI1dVpu?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - HeeHaw The Book 1.mp3",
+      "title": "05 - HeeHaw The Book",
+      "duration_seconds": 108.036,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQyX0ZPWHRl?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Evolution! Evolution! 1.mp3",
+      "title": "06 - Evolution! Evolution!",
+      "duration_seconds": 54.036,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQzX1pwMEVF?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Smoking 1.mp3",
+      "title": "07 - Smoking",
+      "duration_seconds": 155.988,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQxX01UYzhj?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - I'm Bill Hicks And I'm Dead No 1.mp3",
+      "title": "08 - I'm Bill Hicks And I'm Dead No",
+      "duration_seconds": 360.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQ0X0xITkhh?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - What Is Pornography 1.mp3",
+      "title": "09 - What Is Pornography",
+      "duration_seconds": 364.068,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQ1X2xiWTd2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Odd Beliefs 1.mp3",
+      "title": "10 - Odd Beliefs",
+      "duration_seconds": 211.068,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQ3X05KTXVJ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Time For A Question 1.mp3",
+      "title": "11 - Time For A Question",
+      "duration_seconds": 450.072,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQ4XzVNNTRP?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Drugs Have Done Good Things 1.mp3",
+      "title": "12 - Drugs Have Done Good Things",
+      "duration_seconds": 212.04,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODQ5X2xER1A3?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - Sewing Judas Priest 1.mp3",
+      "title": "13 - Sewing Judas Priest",
+      "duration_seconds": 327.996,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODUxXzVXdHNl?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - God's Will 1.mp3",
+      "title": "14 - God's Will",
+      "duration_seconds": 328.068,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODUyXzgzY1dP?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Great Time On Drugs 1.mp3",
+      "title": "15 - Great Time On Drugs",
+      "duration_seconds": 200.34,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTY5ODUzX1VKbEJa?inline=1"
+    }
+  ],
+  "artwork": []
+}

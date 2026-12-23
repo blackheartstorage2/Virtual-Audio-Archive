@@ -1,0 +1,177 @@
+{
+  "category": "Comedy",
+  "artist": "Jerry Seinfeld",
+  "title": "I'm Telling You For The Last Time",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 4538.958,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Track 1_2.mp3",
+      "title": "Track 1_2",
+      "duration_seconds": 126.772245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTI0X1p5bmln?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Track 2_2.mp3",
+      "title": "Track 2_2",
+      "duration_seconds": 157.570612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTI2X0pSZWxl?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Track 3_2.mp3",
+      "title": "Track 3_2",
+      "duration_seconds": 418.873469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTI3XzNrcEFt?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Track 4_2.mp3",
+      "title": "Track 4_2",
+      "duration_seconds": 89.678367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTI1X3NtZGg1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Track 5_2.mp3",
+      "title": "Track 5_2",
+      "duration_seconds": 401.136327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTI4XzRvRXV3?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Track 6_2.mp3",
+      "title": "Track 6_2",
+      "duration_seconds": 585.508571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTI5X1NOM3dh?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Track 7.mp3",
+      "title": "Track 7",
+      "duration_seconds": 192.10449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTMwX1NwQ3Q0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Track 7_1.mp3",
+      "title": "Track 7_1",
+      "duration_seconds": 223.425306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTMxX1VmcnNh?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Track 8_1.mp3",
+      "title": "Track 8_1",
+      "duration_seconds": 204.199184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTMyX1pmZnVq?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Track 9_1.mp3",
+      "title": "Track 9_1",
+      "duration_seconds": 453.01551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTMzX0N1ajBi?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 Track 10_1.mp3",
+      "title": "Track 10_1",
+      "duration_seconds": 75.232653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTM0XzBOcmtZ?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 Track 11_1.mp3",
+      "title": "Track 11_1",
+      "duration_seconds": 44.617143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTM1X1ZtTXNE?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 Track 12_1.mp3",
+      "title": "Track 12_1",
+      "duration_seconds": 221.283265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTM2X3F2QVlN?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 Track 13_1.mp3",
+      "title": "Track 13_1",
+      "duration_seconds": 68.493061,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTM3X29yOTNS?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 Track 14_1.mp3",
+      "title": "Track 14_1",
+      "duration_seconds": 32.313469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTM4X05BT1Vl?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 Track 15_1.mp3",
+      "title": "Track 15_1",
+      "duration_seconds": 80.483265,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTM5X1R1dUNB?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 Track 16_1.mp3",
+      "title": "Track 16_1",
+      "duration_seconds": 138.527347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTQwX3dlbXlr?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 Track 17_1.mp3",
+      "title": "Track 17_1",
+      "duration_seconds": 97.201633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTQxX1JlT1pj?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 Track 18_1.mp3",
+      "title": "Track 18_1",
+      "duration_seconds": 101.407347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTQyX2dKMkl0?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 Track 19_1.mp3",
+      "title": "Track 19_1",
+      "duration_seconds": 406.021224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTQzXzZMckps?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 Track 20.mp3",
+      "title": "Track 20",
+      "duration_seconds": 127.137959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTQ0X09JVnEx?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 Track 21.mp3",
+      "title": "Track 21",
+      "duration_seconds": 293.955918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjA0NTQ1XzNjQ2VB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg",
+    "Artwork/07.jpg",
+    "Artwork/08.jpg"
+  ]
+}
