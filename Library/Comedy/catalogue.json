@@ -3028,5 +3028,227 @@
     "title": "At The Hungry I",
     "json": "Orson Bean/At The Hungry I/album.json",
     "artwork": "Orson Bean/At The Hungry I/Artwork/disc.jpg"
+  },
+  "Andy Huggins/Early Bird Special": {
+    "artist": "Andy Huggins",
+    "title": "Early Bird Special",
+    "json": "Andy Huggins/Early Bird Special/album.json",
+    "artwork": "Andy Huggins/Early Bird Special/Artwork/disc.jpg"
+  },
+  "Atsuko Okatsuka/But I Control Me": {
+    "artist": "Atsuko Okatsuka",
+    "title": "But I Control Me",
+    "json": "Atsuko Okatsuka/But I Control Me/album.json",
+    "artwork": "Atsuko Okatsuka/But I Control Me/Artwork/disc.jpg"
+  },
+  "Beth Stelling/Simply The Beth": {
+    "artist": "Beth Stelling",
+    "title": "Simply The Beth",
+    "json": "Beth Stelling/Simply The Beth/album.json",
+    "artwork": "Beth Stelling/Simply The Beth/Artwork/disc.jpg"
+  },
+  "Bill Maher/Live From Okalahoma": {
+    "artist": "Bill Maher",
+    "title": "Live From Okalahoma",
+    "json": "Bill Maher/Live From Okalahoma/album.json",
+    "artwork": "Bill Maher/Live From Okalahoma/Artwork/disc.jpg"
+  },
+  "Bill Oddie/Distinctly Oddie": {
+    "artist": "Bill Oddie",
+    "title": "Distinctly Oddie",
+    "json": "Bill Oddie/Distinctly Oddie/album.json",
+    "artwork": "Bill Oddie/Distinctly Oddie/Artwork/disc.jpg"
+  },
+  "Chinedu Unaka/Mostly Kidding": {
+    "artist": "Chinedu Unaka",
+    "title": "Mostly Kidding",
+    "json": "Chinedu Unaka/Mostly Kidding/album.json",
+    "artwork": null
+  },
+  "Cleetus T Judd/Boogity, Boogity A Tribute to the Comedic Genius of Ray Stevens": {
+    "artist": "Cleetus T Judd",
+    "title": "Boogity, Boogity A Tribute to the Comedic Genius of Ray Stevens",
+    "json": "Cleetus T Judd/Boogity, Boogity A Tribute to the Comedic Genius of Ray Stevens/album.json",
+    "artwork": "Cleetus T Judd/Boogity, Boogity A Tribute to the Comedic Genius of Ray Stevens/Artwork/disc.jpg"
+  },
+  "Cleetus T Judd/I Stoled This Record": {
+    "artist": "Cleetus T Judd",
+    "title": "I Stoled This Record",
+    "json": "Cleetus T Judd/I Stoled This Record/album.json",
+    "artwork": null
+  },
+  "Cleetus T Judd/Just ANother Day In Paradise": {
+    "artist": "Cleetus T Judd",
+    "title": "Just ANother Day In Paradise",
+    "json": "Cleetus T Judd/Just ANother Day In Paradise/album.json",
+    "artwork": "Cleetus T Judd/Just ANother Day In Paradise/Artwork/disc.jpg"
+  },
+  "Cleetus T Judd/Parodyziac!!": {
+    "artist": "Cleetus T Judd",
+    "title": "Parodyziac!!",
+    "json": "Cleetus T Judd/Parodyziac!!/album.json",
+    "artwork": null
+  },
+  "Cleetus T Judd/Polyrically Uncorrect": {
+    "artist": "Cleetus T Judd",
+    "title": "Polyrically Uncorrect",
+    "json": "Cleetus T Judd/Polyrically Uncorrect/album.json",
+    "artwork": null
+  },
+  "Da Yoopers/Yoopers In Space/21st Century Yoopers In Space Disc 2 by Da Yoopers": {
+    "artist": "Da Yoopers",
+    "title": "21st Century Yoopers In Space Disc 2 by Da Yoopers",
+    "json": "Da Yoopers/Yoopers In Space/21st Century Yoopers In Space Disc 2 by Da Yoopers/album.json",
+    "artwork": null
+  },
+  "Da Yoopers/Yoopy Do Wah": {
+    "artist": "Da Yoopers",
+    "title": "Yoopy Do Wah",
+    "json": "Da Yoopers/Yoopy Do Wah/album.json",
+    "artwork": null
+  },
+  "Don Rickles/Hello Dummy": {
+    "artist": "Don Rickles",
+    "title": "Hello Dummy",
+    "json": "Don Rickles/Hello Dummy/album.json",
+    "artwork": "Don Rickles/Hello Dummy/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Anything You Want To Shakespere's Last Comedie": {
+    "artist": "Firesign Theatre",
+    "title": "Anything You Want To Shakespere's Last Comedie",
+    "json": "Firesign Theatre/Anything You Want To Shakespere's Last Comedie/album.json",
+    "artwork": "Firesign Theatre/Anything You Want To Shakespere's Last Comedie/Artwork/disc.jpg"
+  },
+  "Firesign Theatre/Just Folks A Firesign Chat": {
+    "artist": "Firesign Theatre",
+    "title": "Just Folks A Firesign Chat",
+    "json": "Firesign Theatre/Just Folks A Firesign Chat/album.json",
+    "artwork": "Firesign Theatre/Just Folks A Firesign Chat/Artwork/disc.jpg"
+  },
+  "Humphery Bogart/Lux Radio Theatre": {
+    "artist": "Humphery Bogart",
+    "title": "Lux Radio Theatre",
+    "json": "Humphery Bogart/Lux Radio Theatre/album.json",
+    "artwork": null
+  },
+  "I'm Sorry I'll Sing That Again/I'm Sorry I'll Sing That Again": {
+    "artist": "I'm Sorry I'll Sing That Again",
+    "title": "I'm Sorry I'll Sing That Again",
+    "json": "I'm Sorry I'll Sing That Again/I'm Sorry I'll Sing That Again/album.json",
+    "artwork": "I'm Sorry I'll Sing That Again/I'm Sorry I'll Sing That Again/Artwork/disc.jpg"
+  },
+  "Jonathan Winters/Another Day Another World": {
+    "artist": "Jonathan Winters",
+    "title": "Another Day Another World",
+    "json": "Jonathan Winters/Another Day Another World/album.json",
+    "artwork": "Jonathan Winters/Another Day Another World/Artwork/disc.jpg"
+  },
+  "Jonathan Winters/Here's Jonathan": {
+    "artist": "Jonathan Winters",
+    "title": "Here's Jonathan",
+    "json": "Jonathan Winters/Here's Jonathan/album.json",
+    "artwork": "Jonathan Winters/Here's Jonathan/Artwork/disc.jpg"
+  },
+  "Jonathan Winters/Wings It": {
+    "artist": "Jonathan Winters",
+    "title": "Wings It",
+    "json": "Jonathan Winters/Wings It/album.json",
+    "artwork": "Jonathan Winters/Wings It/Artwork/disc.jpg"
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - 20 Years Of Kev/Kevin Bloody Wilson - 20 Years Of Kev - Cd1": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin Bloody Wilson - 20 Years Of Kev - Cd1",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - 20 Years Of Kev/Kevin Bloody Wilson - 20 Years Of Kev - Cd1/album.json",
+    "artwork": null
+  },
+  "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - 20 Years Of Kev/Kevin Bloody Wilson - 20 Years Of Kev - Cd2": {
+    "artist": "Kevin Bloody Wilson",
+    "title": "Kevin Bloody Wilson - 20 Years Of Kev - Cd2",
+    "json": "Kevin Bloody Wilson/Kevin 'Bloody' Wilson - 20 Years Of Kev/Kevin Bloody Wilson - 20 Years Of Kev - Cd2/album.json",
+    "artwork": null
+  },
+  "Larry The Cable Guy/Remain Seated": {
+    "artist": "Larry The Cable Guy",
+    "title": "Remain Seated",
+    "json": "Larry The Cable Guy/Remain Seated/album.json",
+    "artwork": "Larry The Cable Guy/Remain Seated/Artwork/disc.jpg"
+  },
+  "Lenny Bruce/1961 - Warning, Lenny Bruce Is Out Again": {
+    "artist": "Lenny Bruce",
+    "title": "1961 - Warning, Lenny Bruce Is Out Again",
+    "json": "Lenny Bruce/1961 - Warning, Lenny Bruce Is Out Again/album.json",
+    "artwork": null
+  },
+  "Monty Python": {
+    "artist": "Monty Python",
+    "title": "Monty Python",
+    "json": "Monty Python/album.json",
+    "artwork": null
+  },
+  "National Lampoon/National Lampoon's Radio Dinner": {
+    "artist": "National Lampoon",
+    "title": "National Lampoon's Radio Dinner",
+    "json": "National Lampoon/National Lampoon's Radio Dinner/album.json",
+    "artwork": "National Lampoon/National Lampoon's Radio Dinner/Artwork/disc.jpg"
+  },
+  "Rodney Rude/Rodney Rude - Frog Sack": {
+    "artist": "Rodney Rude",
+    "title": "Rodney Rude - Frog Sack",
+    "json": "Rodney Rude/Rodney Rude - Frog Sack/album.json",
+    "artwork": null
+  },
+  "The Bonno Dog Doo Dah Band/Keensham": {
+    "artist": "The Bonno Dog Doo Dah Band",
+    "title": "Keensham",
+    "json": "The Bonno Dog Doo Dah Band/Keensham/album.json",
+    "artwork": "The Bonno Dog Doo Dah Band/Keensham/Artwork/disc.jpg"
+  },
+  "The Two Ronnies/Vol 2 Me And Him": {
+    "artist": "The Two Ronnies",
+    "title": "Vol 2 Me And Him",
+    "json": "The Two Ronnies/Vol 2 Me And Him/album.json",
+    "artwork": "The Two Ronnies/Vol 2 Me And Him/Artwork/disc.jpg"
+  },
+  "Tom Segura/Completely Normal": {
+    "artist": "Tom Segura",
+    "title": "Completely Normal",
+    "json": "Tom Segura/Completely Normal/album.json",
+    "artwork": "Tom Segura/Completely Normal/Artwork/disc.jpg"
+  },
+  "Vaughn Meader/Vaughn Meader The First Family": {
+    "artist": "Vaughn Meader",
+    "title": "Vaughn Meader The First Family",
+    "json": "Vaughn Meader/Vaughn Meader The First Family/album.json",
+    "artwork": "Vaughn Meader/Vaughn Meader The First Family/Artwork/disc.jpg"
+  },
+  "Vaughn Meader/Volume 2": {
+    "artist": "Vaughn Meader",
+    "title": "Volume 2",
+    "json": "Vaughn Meader/Volume 2/album.json",
+    "artwork": "Vaughn Meader/Volume 2/Artwork/disc.jpg"
+  },
+  "Wally Pleasent/05. WP Wally World": {
+    "artist": "Wally Pleasent",
+    "title": "05. WP Wally World",
+    "json": "Wally Pleasent/05. WP Wally World/album.json",
+    "artwork": "Wally Pleasent/05. WP Wally World/Artwork/disc.jpg"
+  },
+  "Worm Quartet/08. Worm Quartet Cape Tedium": {
+    "artist": "Worm Quartet",
+    "title": "08. Worm Quartet Cape Tedium",
+    "json": "Worm Quartet/08. Worm Quartet Cape Tedium/album.json",
+    "artwork": "Worm Quartet/08. Worm Quartet Cape Tedium/Artwork/disc.jpg"
+  },
+  "Worm Quartet/Faster than A Speeding mullet": {
+    "artist": "Worm Quartet",
+    "title": "Faster than A Speeding mullet",
+    "json": "Worm Quartet/Faster than A Speeding mullet/album.json",
+    "artwork": "Worm Quartet/Faster than A Speeding mullet/Artwork/disc.jpg"
+  },
+  "Worm Quartet/Worm Quartet Singles": {
+    "artist": "Worm Quartet",
+    "title": "Worm Quartet Singles",
+    "json": "Worm Quartet/Worm Quartet Singles/album.json",
+    "artwork": null
   }
 }

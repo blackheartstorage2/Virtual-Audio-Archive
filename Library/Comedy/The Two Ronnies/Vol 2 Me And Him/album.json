@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "The Two Ronnies",
+  "title": "Vol 2 Me And Him",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2654.433,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "The Two Ronnies Vol  2 … \"Me and Him\" Full album [JBkR4a1NJdY].mp3",
+      "title": "The Two Ronnies Vol  2 … \"Me and Him\" Full album [JBkR4a1NJdY]",
+      "duration_seconds": 2654.432653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjc1Njc5X1NHa0tx?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

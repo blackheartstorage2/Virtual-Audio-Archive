@@ -1,0 +1,20 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Maher",
+  "title": "Live From Okalahoma",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3790.315,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bill Maher: Live from Oklahoma (FULL ALBUM) Stand-Up Comedy [Qjf8-FzlwDM].mp3",
+      "title": "Bill Maher: Live from Oklahoma (FULL ALBUM) Stand-Up Comedy [Qjf8-FzlwDM]",
+      "duration_seconds": 3790.315102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODQ2XzhLZjR2?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg"
+}

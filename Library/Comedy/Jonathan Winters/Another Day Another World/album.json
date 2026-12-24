@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Jonathan Winters",
+  "title": "Another Day Another World",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2142.877,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jonathan Winters - \"Another Day, Another World\" 1962 FULL MONO ALBUM [ntCSEaKqXak].mp3",
+      "title": "Jonathan Winters - \"Another Day, Another World\" 1962 FULL MONO ALBUM [ntCSEaKqXak]",
+      "duration_seconds": 2142.876735,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTE5X1haaGRO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

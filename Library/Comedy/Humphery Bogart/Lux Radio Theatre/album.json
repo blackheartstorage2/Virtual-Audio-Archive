@@ -1,0 +1,21 @@
+{
+  "category": "Comedy",
+  "artist": "Humphery Bogart",
+  "title": "Lux Radio Theatre",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3428.833,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Humphrey Bogart & Lauren Bacall The Lux Radio Theatre – The Lux Radio Theater \"To Have And Have Not\" [jOYIFxJAfbY].mp3",
+      "title": "Humphrey Bogart & Lauren Bacall The Lux Radio Theatre – The Lux Radio Theater \"To Have And Have Not\" [jOYIFxJAfbY]",
+      "duration_seconds": 3428.832653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyMjY0NzI5X082WG1Q?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

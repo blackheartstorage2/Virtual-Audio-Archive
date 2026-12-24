@@ -1,0 +1,90 @@
+{
+  "category": "Comedy",
+  "artist": "National Lampoon",
+  "title": "National Lampoon's Radio Dinner",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2526.465,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 Deteriorata.mp3",
+      "title": "Deteriorata",
+      "duration_seconds": 258.066878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODMyX3NkVFpk?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 Phono Phunnies _ Teenyrap _ it's Obvious.mp3",
+      "title": "Phono Phunnies / Teenyrap / it's Obvious",
+      "duration_seconds": 154.256278,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODMxXzhtWXN1?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 Catch It And You Keep It _ Pigeons _ Teenyrap _ 'Quinas 'n' 'Rasmus _Phono Phunnies _ Teenyrap.mp3",
+      "title": "Catch It And You Keep It / Pigeons / Teenyrap / 'Quinas 'n' 'Rasmus /Phono Phunnies / Teenyrap ",
+      "duration_seconds": 580.966478,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODMzX3hjaE02?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 Magical Misery Tour.mp3",
+      "title": "Magical Misery Tour",
+      "duration_seconds": 240.9828,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODM0XzN3WE0z?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 Those Fabulous Sixties.mp3",
+      "title": "Those Fabulous Sixties",
+      "duration_seconds": 105.668525,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODQzX1hrSXdx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 Profiles In Chrome.mp3",
+      "title": "Profiles In Chrome",
+      "duration_seconds": 478.461978,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODQ2X0JoVXpu?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 Teenyrap _ Phono Phunnies _ Pigeons _ Support Your Local Polece.mp3",
+      "title": "Teenyrap / Phono Phunnies / Pigeons / Support Your Local Polece",
+      "duration_seconds": 142.814625,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODQ5XzRFenRm?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 Pull The Tregos _ Teenyrap _ ng Asi _ Phono Phunnies.mp3",
+      "title": "Pull The Tregos / Teenyrap / ng Asi / Phono Phunnies",
+      "duration_seconds": 365.064425,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODUxX0VhN1Y5?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 Concert In Bangladesh.mp3",
+      "title": "Concert In Bangladesh",
+      "duration_seconds": 192.656278,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODY5X0J2SXJo?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 The Voice Of The Future.mp3",
+      "title": "The Voice Of The Future",
+      "duration_seconds": 7.526478,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTk2ODcxX0FvbzY3?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "Faster than A Speeding mullet",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 9968.232,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - I'm Gonna Procreate.mp3",
+      "title": "Album cover",
+      "duration_seconds": 265.8,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjgyX2xuZlhs?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Great Idea For A Song.mp3",
+      "title": "Album cover",
+      "duration_seconds": 206.616,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjgxX0FBZTVK?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Unreleased.mp3",
+      "title": "Album cover",
+      "duration_seconds": 3477.096,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjgwX1ZVRjMw?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - If Gregg Yeti Doesn't Rejoin The Flashing Astonishers I'm Going.mp3",
+      "title": "Album cover",
+      "duration_seconds": 85.608,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njc5X0YzT0Z1?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Archie Got An STD.mp3",
+      "title": "Album cover",
+      "duration_seconds": 132.432,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njc4X0pCOVJL?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Ode To Ziploc The African Albino Claw-Footed Water Frog.mp3",
+      "title": "Album cover",
+      "duration_seconds": 70.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njc2X3hhd0Q0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Let's Make Fun Of The Amish.mp3",
+      "title": "Album cover",
+      "duration_seconds": 96.144,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njc1X3RpSlBF?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "09 - Eat Here And Die.mp3",
+      "title": "Album cover",
+      "duration_seconds": 184.32,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njc0XzR6NFZE?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "10 - Sonata For Piano And Moron In C Major.mp3",
+      "title": "Album cover",
+      "duration_seconds": 20.76,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjczX2VFMWZy?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "11 - Getting Shot In The Face Sucks.mp3",
+      "title": "Album cover",
+      "duration_seconds": 30.696,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjcyX0xzVGpN?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "12 - Raisins In Disguise⧸Iguana.mp3",
+      "title": "Album cover",
+      "duration_seconds": 7.104,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjcxX3Q0dTdK?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "13 - Calculator In My Bum.mp3",
+      "title": "Album cover",
+      "duration_seconds": 18.12,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjcwX1lJc3kx?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "14 - Broom Broom Broom.mp3",
+      "title": "Album cover",
+      "duration_seconds": 5.544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjY4X2hYSFJN?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "15 - Abstract Beauty.mp3",
+      "title": "Album cover",
+      "duration_seconds": 3584.28,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjY5XzVSYjN3?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "16 - Find The Dead Wingless Legless Fly In Your Box Of Raisins.mp3",
+      "title": "Album cover",
+      "duration_seconds": 19.344,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjY3X1lWZlVS?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "17 - Lice And Rice.mp3",
+      "title": "Album cover",
+      "duration_seconds": 4.176,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjY2X2Jxek5H?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "18 - The Face Of A Child.mp3",
+      "title": "Album cover",
+      "duration_seconds": 15.336,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjY1X1lQQzM1?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "19 - Thank You.mp3",
+      "title": "Album cover",
+      "duration_seconds": 8.232,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjY0X0VUVTlv?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "20 - Smell My Nipple, Win A Prize.mp3",
+      "title": "Album cover",
+      "duration_seconds": 7.104,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjYzX1FQSTF3?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "21 - Dead Tacos.mp3",
+      "title": "Album cover",
+      "duration_seconds": 10.656,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjYyX05RVUdR?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "22 - Why Do The Elderly Growl At Cucumbers?.mp3",
+      "title": "Album cover",
+      "duration_seconds": 41.16,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjYxXzRaYUVY?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "23 - Salmon In Disguise.mp3",
+      "title": "Album cover",
+      "duration_seconds": 4.584,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjYwX09JdGdE?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "24 - Yak Aquarium.mp3",
+      "title": "Album cover",
+      "duration_seconds": 8.424,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjU5X1FGUjlW?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "25 - Toasterama.mp3",
+      "title": "Album cover",
+      "duration_seconds": 6.0,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjU4X1pRU1hL?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "26 - Wookiee Weeniee.mp3",
+      "title": "Album cover",
+      "duration_seconds": 17.664,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjU3X1pxRnZi?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "27 - Sorry, We're No Longer Buying Lizard Shit.mp3",
+      "title": "Album cover",
+      "duration_seconds": 34.536,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjU2X2gzdXFD?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "28 - My Wife.mp3",
+      "title": "Album cover",
+      "duration_seconds": 154.008,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjU1X0o2RjRl?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "29 - J.R.O. (Intro).mp3",
+      "title": "Album cover",
+      "duration_seconds": 108.312,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjU0X21kcG91?inline=1"
+    },
+    {
+      "number": 29,
+      "filename": "30 - J.R.O..mp3",
+      "title": "Album cover",
+      "duration_seconds": 103.896,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjUzX2ZDd0RU?inline=1"
+    },
+    {
+      "number": 30,
+      "filename": "31 - [I Wanna Wipe] A Booger On Dan (Rather).mp3",
+      "title": "Album cover",
+      "duration_seconds": 47.136,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjUwXzZuUEE3?inline=1"
+    },
+    {
+      "number": 31,
+      "filename": "32 - Eskimo Pie Is Not Pie And Contains Very Little Eskimo.mp3",
+      "title": "Album cover",
+      "duration_seconds": 157.344,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjQ3X2hhOHNN?inline=1"
+    },
+    {
+      "number": 32,
+      "filename": "33 - Strap-On Brain.mp3",
+      "title": "Album cover",
+      "duration_seconds": 308.376,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjQ5X2tNM3ZT?inline=1"
+    },
+    {
+      "number": 33,
+      "filename": "34 - Coffee (2003 Grind).mp3",
+      "title": "Album cover",
+      "duration_seconds": 301.128,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjQ4XzVqMVdv?inline=1"
+    },
+    {
+      "number": 34,
+      "filename": "35 - Bonus Track #1.mp3",
+      "title": "Album cover",
+      "duration_seconds": 36.408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2NjQ2X3JWRU5t?inline=1"
+    },
+    {
+      "number": 35,
+      "filename": "36 - Bonus Track #2.mp3",
+      "title": "Album cover",
+      "duration_seconds": 27.48,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njg3X255N0Zj?inline=1"
+    },
+    {
+      "number": 36,
+      "filename": "37 - Bonus Track #3.mp3",
+      "title": "Album cover",
+      "duration_seconds": 11.952,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njg2X1ZsYUpX?inline=1"
+    },
+    {
+      "number": 37,
+      "filename": "38 - Bonus Track #4.mp3",
+      "title": "Album cover",
+      "duration_seconds": 349.536,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjM2Njg1X1poTlVO?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

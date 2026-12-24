@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Vaughn Meader",
+  "title": "Vaughn Meader The First Family",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2149.669,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Vaughn Meader \"The First Family\" 1962 FULL ALBUM [Xwu8S6Ekx9w].mp3",
+      "title": "Vaughn Meader \"The First Family\" 1962 FULL ALBUM [Xwu8S6Ekx9w]",
+      "duration_seconds": 2149.668571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MzkzXzljVjdk?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

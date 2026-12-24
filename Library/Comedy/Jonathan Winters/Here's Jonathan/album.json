@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Jonathan Winters",
+  "title": "Here's Jonathan",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2300.421,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jonathan Winters - \"Here's Jonathan\" 1961 FULL MONO ALBUM [F7bP7CihixA].mp3",
+      "title": "Jonathan Winters - \"Here's Jonathan\" 1961 FULL MONO ALBUM [F7bP7CihixA]",
+      "duration_seconds": 2300.421224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTIwX2t1S2Jt?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

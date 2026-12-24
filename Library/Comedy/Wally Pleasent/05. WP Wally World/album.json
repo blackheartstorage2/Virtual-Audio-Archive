@@ -1,0 +1,110 @@
+{
+  "category": "Comedy",
+  "artist": "Wally Pleasent",
+  "title": "05. WP Wally World",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2062.89,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. The Day Ted Nugent Killed All the Animals [OBfXMWXl_y4].mp3",
+      "title": ". The Day Ted Nugent Killed All the Animals [OBfXMWXl_y4]",
+      "duration_seconds": 185.364898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQzX2dFbmt4?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. Bigger Than Elvis [i7TOKSItodk].mp3",
+      "title": ". Bigger Than Elvis [i7TOKSItodk]",
+      "duration_seconds": 135.915102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQ0X2NCeFdl?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. Let's Play Life [P4VEMYDa7pk].mp3",
+      "title": ". Let's Play Life [P4VEMYDa7pk]",
+      "duration_seconds": 207.673469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQ1X0VlaTdP?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. I Want a Stalker [R5sTtsLm09w].mp3",
+      "title": ". I Want a Stalker [R5sTtsLm09w]",
+      "duration_seconds": 158.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQ2X1dWalI5?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. Hardcore Man [EMB65ViUeWs].mp3",
+      "title": ". Hardcore Man [EMB65ViUeWs]",
+      "duration_seconds": 143.124898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQ3X1JVcUo5?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06. Quincy [1PREpD8bO38].mp3",
+      "title": ". Quincy [1PREpD8bO38]",
+      "duration_seconds": 77.949388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQ4X29jVTZ5?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07. Mojo? [yQv_1GnRVHY].mp3",
+      "title": ". Mojo? [yQv_1GnRVHY]",
+      "duration_seconds": 141.270204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQ5X1NpQ1pU?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08. The Ballad of Ty Cobb [mkGgryhuK-Y].mp3",
+      "title": ". The Ballad of Ty Cobb [mkGgryhuK-Y]",
+      "duration_seconds": 125.23102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjUwX0FScm9H?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Love is... (Overproduced 1980's Soundtrack Mix) [EDVjTmvvkD8].mp3",
+      "title": ". Love is... (Overproduced 1980's Soundtrack Mix) [EDVjTmvvkD8]",
+      "duration_seconds": 216.999184,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjUxX2hjR1o3?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "0010. Bingo Addict Grandma [APFjXJ4PXMs].mp3",
+      "title": ". Bingo Addict Grandma [APFjXJ4PXMs]",
+      "duration_seconds": 122.488163,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQxX2pzRlNR?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "0011. Amusement Park Death Song [W3Hi_z3Y5VA].mp3",
+      "title": ". Amusement Park Death Song [W3Hi_z3Y5VA]",
+      "duration_seconds": 122.122449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjM4X1FIVVR2?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "0012. Rumble at the Karaoke Bar [XAS-bEs_gnU].mp3",
+      "title": ". Rumble at the Karaoke Bar [XAS-bEs_gnU]",
+      "duration_seconds": 237.165714,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjQwXzR0cmJO?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "0013. Bonus Track [2rLQ-q_soJ4].mp3",
+      "title": ". Bonus Track [2rLQ-q_soJ4]",
+      "duration_seconds": 189.100408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTM1MjM5NjM5X3V0TVNa?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg"
+  ]
+}

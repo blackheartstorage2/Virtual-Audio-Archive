@@ -1,0 +1,31 @@
+{
+  "category": "Comedy",
+  "artist": "Worm Quartet",
+  "title": "Worm Quartet Singles",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 611.592,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Let Me Hold That Redacted PDF (The Jeffrey Epstein Client List) | MC Lars.mp3",
+      "title": "Album cover",
+      "duration_seconds": 189.024,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTE1X0kzTk1V?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "I Was in the Weird Al Pit at Riot Fest.mp3",
+      "title": "Album cover",
+      "duration_seconds": 283.032,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTE2X2hmMHEw?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Whole Lotta Don't Wanna.mp3",
+      "title": "Album cover",
+      "duration_seconds": 139.536,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ4MTE0X1o2clpR?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,101 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "Yoopy Do Wah",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2528.832,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01. - Nite Crawler Boogie.mp3",
+      "title": ". - Nite Crawler Boogie",
+      "duration_seconds": 164.232,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzM2X2hXM1Rk?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02. - Happy Birthday Fungus Face.mp3",
+      "title": ". - Happy Birthday Fungus Face",
+      "duration_seconds": 181.92,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzM5XzVCdWQ2?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03. - The Transplant Song.mp3",
+      "title": ". - The Transplant Song",
+      "duration_seconds": 193.08,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzM3X0wxSE8x?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04. - Pizza In My Shorts.mp3",
+      "title": ". - Pizza In My Shorts",
+      "duration_seconds": 202.344,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzM4X3BoNjNE?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05. - Nudsies wedding Reception.mp3",
+      "title": ". - Nudsies wedding Reception",
+      "duration_seconds": 232.416,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzQ3X3hFR2dR?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06.  When One Love Dies.mp3",
+      "title": ".  When One Love Dies",
+      "duration_seconds": 198.216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzQ5Xzd3NUNv?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07.  2nd  Week Of Deer Camp II.mp3",
+      "title": ".  2nd  Week Of Deer Camp II",
+      "duration_seconds": 187.992,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzUwX1I2WWF5?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08.  Two Bagger.mp3",
+      "title": ".  Two Bagger",
+      "duration_seconds": 201.624,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzUxX3N5Qjhm?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09. Little Rat Ronette.mp3",
+      "title": ". Little Rat Ronette",
+      "duration_seconds": 158.928,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzYxX0F3QUZP?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10.  Free Beer.mp3",
+      "title": ".  Free Beer",
+      "duration_seconds": 184.848,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzYyXzVKUGph?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11. Heikki Lunta.mp3",
+      "title": ". Heikki Lunta",
+      "duration_seconds": 196.464,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzYzX0tENXhM?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12. Who Goosed Da Moose?.mp3",
+      "title": ". Who Goosed Da Moose?",
+      "duration_seconds": 237.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzY0XzZ2SlMx?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13. Dj Blues.mp3",
+      "title": ". Dj Blues",
+      "duration_seconds": 189.72,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwMzcyXzZkenM0?inline=1"
+    }
+  ],
+  "artwork": []
+}

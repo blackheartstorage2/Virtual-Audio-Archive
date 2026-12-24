@@ -1,0 +1,25 @@
+{
+  "category": "Comedy",
+  "artist": "Vaughn Meader",
+  "title": "Volume 2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2621.388,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Vaughn Meader \"The First Family Volume Two\" 1963 FULL ALBUM [ZqX2U3HifEY].mp3",
+      "title": "Vaughn Meader \"The First Family Volume Two\" 1963 FULL ALBUM [ZqX2U3HifEY]",
+      "duration_seconds": 2621.387755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mzk0XzdYMFpL?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

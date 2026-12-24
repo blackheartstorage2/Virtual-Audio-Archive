@@ -1,0 +1,98 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Just ANother Day In Paradise",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2476.983,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "34 - My Cellmate Thinks I'm Sexy.mp3",
+      "title": "My Cellmate Thinks I'm Sexy",
+      "duration_seconds": 223.921633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODIxX0E5eGMy?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "35 - Goodbye Squirrel.mp3",
+      "title": "Goodbye Squirrel",
+      "duration_seconds": 238.654694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODIwX1hBN1ND?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "36 - What The *$@# Did You Say.mp3",
+      "title": "What The *$@# Did You Say",
+      "duration_seconds": 239.046531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODE5X2k1M3Bo?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "37 - More Beaver.mp3",
+      "title": "More Beaver",
+      "duration_seconds": 160.261224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODE4XzQ0ZklK?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "38 - The Record Deal.mp3",
+      "title": "The Record Deal",
+      "duration_seconds": 278.778776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODI1XzNaa2w4?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "39 - How Do You Milk A Cow.mp3",
+      "title": "How Do You Milk A Cow",
+      "duration_seconds": 185.364898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODI2X3BkYVJ5?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "40 - A Night I Can't Remember.mp3",
+      "title": "A Night I Can't Remember",
+      "duration_seconds": 236.329796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODI3X3BEeGhn?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "41 - Momma's Boy.mp3",
+      "title": "Momma's Boy",
+      "duration_seconds": 242.259592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODI4X2hObXpX?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "42 - Wife Naggin'.mp3",
+      "title": "Wife Naggin'",
+      "duration_seconds": 153.652245,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODM3X3paZEN2?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "43 - Plowboy.mp3",
+      "title": "Plowboy",
+      "duration_seconds": 264.489796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODQ1X0xyWTBp?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "44 - Merry Christmas From The Whole Fam Damily.mp3",
+      "title": "Merry Christmas From The Whole Fam Damily",
+      "duration_seconds": 254.223673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODQ2X3JuNGxW?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg",
+    "Artwork/04.jpg",
+    "Artwork/05.jpg",
+    "Artwork/06.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Firesign Theatre",
+  "title": "Anything You Want To Shakespere's Last Comedie",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3475.56,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Firesign Theatre - Anythynge You Want To: Shakespeare's Lost Comedie.mp3",
+      "title": "Album cover",
+      "duration_seconds": 3475.56,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDQ5X05RNWhS?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

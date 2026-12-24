@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Atsuko Okatsuka",
+  "title": "But I Control Me",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2456.738,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Atsuko Okatsuka: But I Control Me (FULL ALBUM) [UsY30Cb3rxs].mp3",
+      "title": "Atsuko Okatsuka: But I Control Me (FULL ALBUM) [UsY30Cb3rxs]",
+      "duration_seconds": 2456.737959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODQwX3ZJWTlp?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

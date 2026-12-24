@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Jonathan Winters",
+  "title": "Wings It",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2449.476,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Jonathan Winters - \"Jonathan Winters... Wings It!\" 1968 FULL STEREO ALBUM [A34qywwwy-8].mp3",
+      "title": "Jonathan Winters - \"Jonathan Winters... Wings It!\" 1968 FULL STEREO ALBUM [A34qywwwy-8]",
+      "duration_seconds": 2449.475918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTIyX2xpZkZB?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "I Stoled This Record",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2455.928,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Cledus Busted!.mp3",
+      "title": "Cledus Busted!",
+      "duration_seconds": 11.859592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzQ3XzNkaTk2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - If Shania Was Mine.mp3",
+      "title": "If Shania Was Mine",
+      "duration_seconds": 192.705306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzUwX3o0ZTFl?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Cledus T. Judd - (She's Got a Butt) Bigger Than The Beatles.mp3",
+      "title": "Cledus T. Judd - (She's Got a Butt) Bigger Than The Beatles",
+      "duration_seconds": 233.534694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzQ5X09YenFY?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "03 - The Change.mp3",
+      "title": "The Change",
+      "duration_seconds": 186.67102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzQ4X3JjZ0hJ?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "04 - Skoal: The Grundy County Spitting Incident.mp3",
+      "title": "Skoal: The Grundy County Spitting Incident",
+      "duration_seconds": 144.613878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzUyX1NLd3dx?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "05 - Jackson (Alan That Is).mp3",
+      "title": "Jackson (Alan That Is)",
+      "duration_seconds": 182.93551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzU3XzlUUDhD?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "06 - You Have No Right To Remain Violent.mp3",
+      "title": "You Have No Right To Remain Violent",
+      "duration_seconds": 198.138776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzU4X01MQWY1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "07 - Cardirac Style.mp3",
+      "title": "Cardirac Style",
+      "duration_seconds": 184.189388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzcwX2k2d2Vv?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "08 - Quit Teasin' Me Ed.mp3",
+      "title": "Quit Teasin' Me Ed",
+      "duration_seconds": 185.887347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzYzX0Fmek5R?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "09 - I'm Not In Here For Love (Just Yer Beer).mp3",
+      "title": "I'm Not In Here For Love (Just Yer Beer)",
+      "duration_seconds": 214.204082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzY0X05xcGYz?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "10 - Cledus Went Down To Florida.mp3",
+      "title": "Cledus Went Down To Florida",
+      "duration_seconds": 199.810612,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzc4X28yc0Jn?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "11 - 1-900-Sheila.mp3",
+      "title": "1-900-Sheila",
+      "duration_seconds": 186.122449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzgyXzdVWjZD?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "12 - Stoled: The Copyright Infringement Incident.mp3",
+      "title": "Stoled: The Copyright Infringement Incident",
+      "duration_seconds": 141.139592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzc5X1hob25M?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "13 - Grandpa Got Runned Over By A John Deere.mp3",
+      "title": "Grandpa Got Runned Over By A John Deere",
+      "duration_seconds": 194.115918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwNzgwX214VWdp?inline=1"
+    }
+  ],
+  "artwork": []
+}

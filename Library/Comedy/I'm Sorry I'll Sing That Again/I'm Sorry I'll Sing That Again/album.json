@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "I'm Sorry I'll Sing That Again",
+  "title": "I'm Sorry I'll Sing That Again",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3598.655,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "ISIRTA: I'm Sorry I'll Sing That Again! Full Album [5XDzLsEyO2E].mp3",
+      "title": "ISIRTA: I'm Sorry I'll Sing That Again! Full Album [5XDzLsEyO2E]",
+      "duration_seconds": 3598.654694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTE2X2hVMVdw?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

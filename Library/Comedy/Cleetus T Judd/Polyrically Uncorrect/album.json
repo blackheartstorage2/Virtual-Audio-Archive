@@ -1,0 +1,95 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Polyrically Uncorrect",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2307.056,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Polyrically Uncorrect.mp3",
+      "title": "Polyrically Uncorrect",
+      "duration_seconds": 201.926531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQzX0NMaExI?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Garth Must Be Busy.mp3",
+      "title": "Garth Must Be Busy",
+      "duration_seconds": 238.262857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQ0X0hoVUpG?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - [if I Had] Kellie Pickler's….mp3",
+      "title": "[if I Had] Kellie Pickler's…",
+      "duration_seconds": 169.482449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQxX3VUVzNG?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Cledus T Judd \"Waitin' On Obama\" official video.mp3",
+      "title": "Cledus T Judd \"Waitin' On Obama\" official video",
+      "duration_seconds": 250.98449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQyX2QyUldx?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Cooter.mp3",
+      "title": "Cooter",
+      "duration_seconds": 192.417959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQ1X00yNGhB?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Washing Airplanes.mp3",
+      "title": "Washing Airplanes",
+      "duration_seconds": 235.023673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQ2X0UyZmk1?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Tailgatin'.mp3",
+      "title": "Tailgatin'",
+      "duration_seconds": 187.742041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTQ5X3k2d1g1?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Hard Time.mp3",
+      "title": "Hard Time",
+      "duration_seconds": 193.515102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTUwX0lMeXc0?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Merger On Music Row.mp3",
+      "title": "Merger On Music Row",
+      "duration_seconds": 262.138776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTUxX3llb0NT?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Dang It', I'm Vixen.mp3",
+      "title": "Dang It', I'm Vixen",
+      "duration_seconds": 191.320816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTUzX3VMNDlp?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Christmas In Rehab.mp3",
+      "title": "Christmas In Rehab",
+      "duration_seconds": 184.241633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTU0X3NxOHg4?inline=1"
+    }
+  ],
+  "artwork": [],
+  "pages": [
+    "Artwork/ctj bck.jpg",
+    "Artwork/ctj dcp6.jpg",
+    "Artwork/ctj dpg5.jpg",
+    "Artwork/ctj P3.jpg",
+    "Artwork/images (19).jpg",
+    "Artwork/images (20).jpg"
+  ]
+}

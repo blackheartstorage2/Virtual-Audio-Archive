@@ -1,0 +1,87 @@
+{
+  "category": "Comedy",
+  "artist": "Kevin Bloody Wilson",
+  "title": "Kevin Bloody Wilson - 20 Years Of Kev - Cd2",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3499.448,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Kevin Bloody Wilson - Bali Belly Song.mp3",
+      "title": "Bali Belly Song",
+      "duration_seconds": 162.617589,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDkyX3Y1d2o2?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Kevin Bloody Wilson - That Kuckin` Cats Back.mp3",
+      "title": "That Kuckin` Cats Back",
+      "duration_seconds": 324.028211,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDkzX21ZTzVD?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Kevin Bloody Wilson - She`s a Good`n.mp3",
+      "title": "She`s a Good`n",
+      "duration_seconds": 212.302458,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDkxX0hCbkJM?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Kevin Bloody Wilson - Nigel Talkabout.mp3",
+      "title": "Nigel Talkabout",
+      "duration_seconds": 516.916333,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDk1XzRjWTMy?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Kevin Bloody Wilson - Dilligaf.mp3",
+      "title": "Dilligaf",
+      "duration_seconds": 150.235544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDk0X0Q4RHRt?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Kevin Bloody Wilson - Can`t Say Cunt In Canada.mp3",
+      "title": "Can`t Say Cunt In Canada",
+      "duration_seconds": 183.019211,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDk3X0RvdXB6?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Kevin Bloody Wilson - Absolute Cunt of a Day.mp3",
+      "title": "Absolute Cunt of a Day",
+      "duration_seconds": 198.953922,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDk4X2JhUVln?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Kevin Bloody Wilson - New Christmas Song.mp3",
+      "title": "New Christmas Song",
+      "duration_seconds": 200.939211,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTAyX3pGRXYz?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Kevin Bloody Wilson - The Browneye Medley.mp3",
+      "title": "The Browneye Medley",
+      "duration_seconds": 307.571044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NDk5X2xQdGhN?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Kevin Bloody Wilson - Living Next Door to Alan.mp3",
+      "title": "Living Next Door to Alan",
+      "duration_seconds": 1050.4935,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTAwX1pYNDdB?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - Kevin Bloody Wilson - Rootin` in the Back of the Ute.mp3",
+      "title": "Rootin` in the Back of the Ute",
+      "duration_seconds": 192.371044,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTA3NTg3NTAxX1JiMTJ2?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Larry The Cable Guy",
+  "title": "Remain Seated",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3965.466,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Larry the Cable Guy: Remain Seated (FULL ALBUM) [YK7v9GuGsJA].mp3",
+      "title": "Larry the Cable Guy: Remain Seated (FULL ALBUM) [YK7v9GuGsJA]",
+      "duration_seconds": 3965.466122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTQwX1NtalFK?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

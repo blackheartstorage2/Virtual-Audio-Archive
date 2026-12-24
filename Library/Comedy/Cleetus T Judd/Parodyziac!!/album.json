@@ -1,0 +1,206 @@
+{
+  "category": "Comedy",
+  "artist": "Cleetus T Judd",
+  "title": "Parodyziac!!",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 9386.292,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Cledus T. Judd - Gone Funky.mp3",
+      "title": "Cledus T. Judd - Gone Funky",
+      "duration_seconds": 198.922449,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODQ5X0NCY29G?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "01 - Cledus T. Judd - It's A Great Day To Be A Guy.mp3",
+      "title": "Cledus T. Judd - It's A Great Day To Be A Guy",
+      "duration_seconds": 255.216327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODUyX3V1cHBB?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "02 - [She's Got A Butt] Bigger Than The Beatles.mp3",
+      "title": "[She's Got A Butt] Bigger Than The Beatles",
+      "duration_seconds": 210.860408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODUwX0NEd2N4?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "02 - Cledus T. Judd - Coronary Life.mp3",
+      "title": "Cledus T. Judd - Coronary Life",
+      "duration_seconds": 319.869388,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODUxX0pja0Vh?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "03 - Unreleased.mp3",
+      "title": "Unreleased",
+      "duration_seconds": 3477.080816,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODU2X2dmS2h2?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "05 - Cledus T. Judd - Skoal: The Grundy County Spitting Incident.mp3",
+      "title": "Cledus T. Judd - Skoal: The Grundy County Spitting Incident",
+      "duration_seconds": 193.306122,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODU3X2RJMldz?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "06 - Cledus T. Judd - How Do You Milk A Cow.mp3",
+      "title": "Cledus T. Judd - How Do You Milk A Cow",
+      "duration_seconds": 211.278367,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODU4X2JMY3lG?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "06 - Only 364 Shopping Days 'Til Christmas.mp3",
+      "title": "Only 364 Shopping Days 'Til Christmas",
+      "duration_seconds": 194.324898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODYwX1dkRjdM?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "07 - Cledus T. Judd - Did I Shave My Back For This?.mp3",
+      "title": "Cledus T. Judd - Did I Shave My Back For This?",
+      "duration_seconds": 246.308571,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODYxXzZwcDEz?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "07 - Cledus T. Judd - Shania, I'm Broke.mp3",
+      "title": "Cledus T. Judd - Shania, I'm Broke",
+      "duration_seconds": 227.761633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODYzX1FNN2RY?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "10 - Cledus T. Judd - Plowboy.mp3",
+      "title": "Cledus T. Judd - Plowboy",
+      "duration_seconds": 275.382857,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODY0X3MzOGRT?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "14 - Wives Do It All The Time.mp3",
+      "title": "Wives Do It All The Time",
+      "duration_seconds": 174.915918,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODY1X1owWWMx?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "15 - First Redneck On The Internet.mp3",
+      "title": "First Redneck On The Internet",
+      "duration_seconds": 221.64898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODY2X1hjc0dX?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "16 - Every Bulb In The House Is Blown.mp3",
+      "title": "Every Bulb In The House Is Blown",
+      "duration_seconds": 178.912653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODY3X0g0ZWRK?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "67 - Gotta Pee.mp3",
+      "title": "Gotta Pee",
+      "duration_seconds": 180.715102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODY4X3pYSzd2?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "73 - Gone Funky.mp3",
+      "title": "Gone Funky",
+      "duration_seconds": 199.262041,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODY5XzMyVVJh?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "74 - Cledus T. Judd - Please Take the Girl.mp3",
+      "title": "Cledus T. Judd - Please Take the Girl",
+      "duration_seconds": 238.524082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODcwX25FbmpW?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "75 - Cledus T. Judd - Motel Californie.mp3",
+      "title": "Cledus T. Judd - Motel Californie",
+      "duration_seconds": 306.364082,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODcyX1RPQ0dM?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "76 - [Weight's Goin] Up Down, up Down.mp3",
+      "title": "[Weight's Goin] Up Down, up Down",
+      "duration_seconds": 199.209796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwODk1XzJRbWpP?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "77 - Indian In-Laws.mp3",
+      "title": "Indian In-Laws",
+      "duration_seconds": 179.40898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTA5X1kxMWRn?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "78 - Stinkin' Problem.mp3",
+      "title": "Stinkin' Problem",
+      "duration_seconds": 170.057143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTEwX1VuYWZm?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "79 - Cledus T. Judd - Where's Your Mommy ( Official Music Video ).mp3",
+      "title": "Cledus T. Judd - Where's Your Mommy ( Official Music Video )",
+      "duration_seconds": 256.757551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTExX0NDMVR5?inline=1"
+    },
+    {
+      "number": 23,
+      "filename": "80 - Cledus T. Judd - My Crowd.mp3",
+      "title": "Cledus T. Judd - My Crowd",
+      "duration_seconds": 252.865306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTEyX09lblZ2?inline=1"
+    },
+    {
+      "number": 24,
+      "filename": "86 - Cledus T. Judd - Riding With Inmate Jerome.mp3",
+      "title": "Cledus T. Judd - Riding With Inmate Jerome",
+      "duration_seconds": 196.780408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTEzX043MlpL?inline=1"
+    },
+    {
+      "number": 25,
+      "filename": "87 - Waitin' On Obama.mp3",
+      "title": "Waitin' On Obama",
+      "duration_seconds": 222.484898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTI5X2dsaXN0?inline=1"
+    },
+    {
+      "number": 26,
+      "filename": "Cledus T. Judd- A Little More Hungry Than That (1).mp3",
+      "title": "Cledus T. Judd- A Little More Hungry Than That (1)",
+      "duration_seconds": 189.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTE2XzBockFX?inline=1"
+    },
+    {
+      "number": 27,
+      "filename": "Cledus T. Judd- A Little More Hungry Than That.mp3",
+      "title": "Cledus T. Judd- A Little More Hungry Than That",
+      "duration_seconds": 189.857959,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTE5X2NoeVVl?inline=1"
+    },
+    {
+      "number": 28,
+      "filename": "Honeymoon  Cledus T. Judd (Official Music Video).mp3",
+      "title": "Honeymoon  Cledus T. Judd (Official Music Video)",
+      "duration_seconds": 218.357551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYzMjEwOTMxX1hRQmpK?inline=1"
+    }
+  ],
+  "artwork": []
+}

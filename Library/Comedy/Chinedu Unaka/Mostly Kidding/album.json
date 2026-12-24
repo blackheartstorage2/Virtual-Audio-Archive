@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Chinedu Unaka",
+  "title": "Mostly Kidding",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3547.455,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Chinedu Unaka: Mostly Kidding (FULL ALBUM) [tWzoix43cEU].mp3",
+      "title": "Chinedu Unaka: Mostly Kidding (FULL ALBUM) [tWzoix43cEU]",
+      "duration_seconds": 3547.454694,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODcxX3Z6Q1VU?inline=1"
+    }
+  ],
+  "artwork": [],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

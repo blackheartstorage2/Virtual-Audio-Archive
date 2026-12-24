@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Andy Huggins",
+  "title": "Early Bird Special",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2659.187,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Andy Huggins: Early Bird Special (FULL ALBUM) [kbD2VRXjymg].mp3",
+      "title": "Andy Huggins: Early Bird Special (FULL ALBUM) [kbD2VRXjymg]",
+      "duration_seconds": 2659.186939,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODM3X2VTOXpq?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

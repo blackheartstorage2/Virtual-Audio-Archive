@@ -1,0 +1,23 @@
+{
+  "category": "Comedy",
+  "artist": "Bill Oddie",
+  "title": "Distinctly Oddie",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2212.127,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Bill Oddie - \"Distinctly Oddie\" (1967 Album) [kfURSSBToLY].mp3",
+      "title": "Bill Oddie - \"Distinctly Oddie\" (1967 Album) [kfURSSBToLY]",
+      "duration_seconds": 2212.127347,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU2ODQ3X2FYVk1r?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg"
+  ]
+}

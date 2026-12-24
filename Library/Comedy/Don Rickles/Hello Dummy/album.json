@@ -1,0 +1,24 @@
+{
+  "category": "Comedy",
+  "artist": "Don Rickles",
+  "title": "Hello Dummy",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2140.056,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Don Rickles - \"Hello Dummy\" (Full Album) [n9pSG1FM-I4].mp3",
+      "title": "Don Rickles - \"Hello Dummy\" (Full Album) [n9pSG1FM-I4]",
+      "duration_seconds": 2140.05551,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTA2X2dTaFRV?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg",
+    "Artwork/03.jpg"
+  ]
+}

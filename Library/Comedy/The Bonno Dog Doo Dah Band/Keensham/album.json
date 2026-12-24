@@ -1,0 +1,115 @@
+{
+  "category": "Comedy",
+  "artist": "The Bonno Dog Doo Dah Band",
+  "title": "Keensham",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 2304.731,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "001. You Done My Brain In (2007 Remaster) [ywGaM_GGcCA].mp3",
+      "title": ". You Done My Brain In (2007 Remaster) [ywGaM_GGcCA]",
+      "duration_seconds": 102.060408,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjc5X1hrb012?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "002. Keynsham (2007 Remaster) [8eFk9bAXzkI].mp3",
+      "title": ". Keynsham (2007 Remaster) [8eFk9bAXzkI]",
+      "duration_seconds": 142.053878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjgxX1VISk1W?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "003. Quiet Talks and Summer Walks (2007 Remaster) [e-Uuvb3zctA].mp3",
+      "title": ". Quiet Talks and Summer Walks (2007 Remaster) [e-Uuvb3zctA]",
+      "duration_seconds": 203.284898,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjgyX1IxbU1k?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "004. Tent (2007 Remaster) [EeYowOW648M].mp3",
+      "title": ". Tent (2007 Remaster) [EeYowOW648M]",
+      "duration_seconds": 204.225306,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjgwX2hhMkZ4?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "005. We Were Wrong (2007 Remaster) [zMBGCbxdmFs].mp3",
+      "title": ". We Were Wrong (2007 Remaster) [zMBGCbxdmFs]",
+      "duration_seconds": 152.267755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjgzX0Q5R0Zi?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "006. Joke Shop Man (2007 Remaster) [LS5Pg4Xd9vI].mp3",
+      "title": ". Joke Shop Man (2007 Remaster) [LS5Pg4Xd9vI]",
+      "duration_seconds": 83.173878,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjg0X0FXZEVh?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "007. The Bride Stripped Bare (By the Batchelors) (2007 Remaster) [fq1Ofm6H72o].mp3",
+      "title": ". The Bride Stripped Bare (By the Batchelors) (2007 Remaster) [fq1Ofm6H72o]",
+      "duration_seconds": 158.667755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjg1X2w5VUk3?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "008. Look at Me I'm Wonderful (2007 Remaster) [TxqQm1JFzjw].mp3",
+      "title": ". Look at Me I'm Wonderful (2007 Remaster) [TxqQm1JFzjw]",
+      "duration_seconds": 106.579592,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjg2X3NSOFls?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "009. What Do You Do? (2007 Remaster) [cVJ2aj46Kq4].mp3",
+      "title": ". What Do You Do? (2007 Remaster) [cVJ2aj46Kq4]",
+      "duration_seconds": 191.947755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjg3X2t4Nmxv?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "010, Mr Slaters Parrot (2007 Remaster) [zk8y8H9oRsY].mp3",
+      "title": ", Mr Slaters Parrot (2007 Remaster) [zk8y8H9oRsY]",
+      "duration_seconds": 148.401633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjg4X2pzRndt?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "011. Sport (The Odd Boy) (2007 Remaster) [EH6UBsACHGI].mp3",
+      "title": ". Sport (The Odd Boy) (2007 Remaster) [EH6UBsACHGI]",
+      "duration_seconds": 210.886531,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3Mjg5X1JmdEk2?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "012, I Want to Be with You (2007 Remaster) [IQSSeLoL8cA].mp3",
+      "title": ", I Want to Be with You (2007 Remaster) [IQSSeLoL8cA]",
+      "duration_seconds": 136.698776,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjkwX3lLNEFh?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "013. Noises for the Leg (2007 Remaster) [yGwob5n5fUw].mp3",
+      "title": ". Noises for the Leg (2007 Remaster) [yGwob5n5fUw]",
+      "duration_seconds": 113.449796,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjkxX0VzNVRm?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "014. Busted (2007 Remaster) [3qiNOfp55KQ].mp3",
+      "title": ". Busted (2007 Remaster) [3qiNOfp55KQ]",
+      "duration_seconds": 351.033469,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MjkyX3pZbVJv?inline=1"
+    }
+  ],
+  "artwork": [
+    "Artwork/disc.jpg"
+  ],
+  "cover": "Artwork/cover.jpg",
+  "pages": [
+    "Artwork/01.jpg",
+    "Artwork/02.jpg"
+  ]
+}

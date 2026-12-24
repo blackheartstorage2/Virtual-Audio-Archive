@@ -1,0 +1,164 @@
+{
+  "category": "Comedy",
+  "artist": "Da Yoopers",
+  "title": "21st Century Yoopers In Space Disc 2 by Da Yoopers",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 3843.552,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 - Interviews with carl.mp3",
+      "title": "- Interviews with carl",
+      "duration_seconds": 245.208,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTkwX1ZhNGNV?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "02 - Pasty Just For You.mp3",
+      "title": "- Pasty Just For You",
+      "duration_seconds": 194.928,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTkxX3JtWUdy?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "03 - Buy Me Anudder Beer.mp3",
+      "title": "- Buy Me Anudder Beer",
+      "duration_seconds": 257.64,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTkyX2R4ZHNr?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "04 - Da Turdy Lb Diaper.mp3",
+      "title": "- Da Turdy Lb Diaper",
+      "duration_seconds": 130.296,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTkzX21zQ283?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "05 - Knights Of The Shining Deer.mp3",
+      "title": "- Knights Of The Shining Deer",
+      "duration_seconds": 309.504,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTk2XzR1WXVP?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "06 - Lucky Da Wonder Dog.mp3",
+      "title": "- Lucky Da Wonder Dog",
+      "duration_seconds": 171.048,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTk4X3p5dThE?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "07 - Da Deer Camp Song.mp3",
+      "title": "- Da Deer Camp Song",
+      "duration_seconds": 141.984,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNTk5X29XdDRv?inline=1"
+    },
+    {
+      "number": 8,
+      "filename": "08 - Fish In Heaven.mp3",
+      "title": "- Fish In Heaven",
+      "duration_seconds": 188.832,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjAwX2ZSanhI?inline=1"
+    },
+    {
+      "number": 9,
+      "filename": "09 - Put Dis ON, Eh.mp3",
+      "title": "- Put Dis ON, Eh",
+      "duration_seconds": 104.376,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjAyXzdpZDhY?inline=1"
+    },
+    {
+      "number": 10,
+      "filename": "10 - Sissy Da Cyborg.mp3",
+      "title": "- Sissy Da Cyborg",
+      "duration_seconds": 124.152,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjAzX3dOdFZa?inline=1"
+    },
+    {
+      "number": 11,
+      "filename": "11 - I'm Too Drunk,Boys.mp3",
+      "title": "- I'm Too Drunk,Boys",
+      "duration_seconds": 203.976,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjA2X2hVcDdN?inline=1"
+    },
+    {
+      "number": 12,
+      "filename": "12 - Da Casino Song.mp3",
+      "title": "- Da Casino Song",
+      "duration_seconds": 158.712,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjA3X2JPdkxa?inline=1"
+    },
+    {
+      "number": 13,
+      "filename": "13 - One More Beer.mp3",
+      "title": "- One More Beer",
+      "duration_seconds": 151.224,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjA4XzlSb3FZ?inline=1"
+    },
+    {
+      "number": 14,
+      "filename": "14 - Where's Boris To ?.mp3",
+      "title": "- Where's Boris To ?",
+      "duration_seconds": 120.216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjA5X2R4d3l1?inline=1"
+    },
+    {
+      "number": 15,
+      "filename": "15 - Tanya's Song.mp3",
+      "title": "- Tanya's Song",
+      "duration_seconds": 123.216,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjExX3RqbVBv?inline=1"
+    },
+    {
+      "number": 16,
+      "filename": "16 - Harold Speaks.mp3",
+      "title": "- Harold Speaks",
+      "duration_seconds": 38.712,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjEyX21HZ0t3?inline=1"
+    },
+    {
+      "number": 17,
+      "filename": "17 - Talk Time.mp3",
+      "title": "- Talk Time",
+      "duration_seconds": 507.192,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjEzX0Z5MjhK?inline=1"
+    },
+    {
+      "number": 18,
+      "filename": "18 - Base Station Calling.mp3",
+      "title": "- Base Station Calling",
+      "duration_seconds": 99.84,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjE0X2VrMmNV?inline=1"
+    },
+    {
+      "number": 19,
+      "filename": "19 - Beer Fallout.mp3",
+      "title": "- Beer Fallout",
+      "duration_seconds": 160.968,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjE1X09JNEFk?inline=1"
+    },
+    {
+      "number": 20,
+      "filename": "20 - 12 Inch Bic.mp3",
+      "title": "- 12 Inch Bic",
+      "duration_seconds": 236.544,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjE2X0RSNWZs?inline=1"
+    },
+    {
+      "number": 21,
+      "filename": "21 - Tonight's Movie.mp3",
+      "title": "- Tonight's Movie",
+      "duration_seconds": 72.336,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjE3X2haWmRM?inline=1"
+    },
+    {
+      "number": 22,
+      "filename": "22 - Two Heads.mp3",
+      "title": "- Two Heads",
+      "duration_seconds": 102.648,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTY5MjcwNjE4X3c1V1pR?inline=1"
+    }
+  ],
+  "artwork": []
+}

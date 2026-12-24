@@ -1,0 +1,59 @@
+{
+  "category": "Comedy",
+  "artist": "Monty Python",
+  "title": "Monty Python",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1075.357,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "Abattoire [If1bsN4ivEU].mp3",
+      "title": "Abattoire [If1bsN4ivEU]",
+      "duration_seconds": 163.030204,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTY3X3c3YWFu?inline=1"
+    },
+    {
+      "number": 2,
+      "filename": "Are You Embarrassed Easily? [QAaCom13RDE].mp3",
+      "title": "Are You Embarrassed Easily? [QAaCom13RDE]",
+      "duration_seconds": 145.136327,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTY5XzJ2VTRB?inline=1"
+    },
+    {
+      "number": 3,
+      "filename": "Eric The Half A Bee [ftomw87g61Y].mp3",
+      "title": "Eric The Half A Bee [ftomw87g61Y]",
+      "duration_seconds": 126.537143,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTY4X1FRQmk2?inline=1"
+    },
+    {
+      "number": 4,
+      "filename": "Introduction [ecoCyNo6jIc].mp3",
+      "title": "Introduction [ecoCyNo6jIc]",
+      "duration_seconds": 254.955102,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTcwX0RFNTZI?inline=1"
+    },
+    {
+      "number": 5,
+      "filename": "Silly Noises [WfYx7psTUJs].f251.mp3",
+      "title": "Silly Noises [WfYx7psTUJs].f251",
+      "duration_seconds": 81.841633,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTcxX1ZSZ0lV?inline=1"
+    },
+    {
+      "number": 6,
+      "filename": "Travel Agent [2ewY8CnFae0].f251.mp3",
+      "title": "Travel Agent [2ewY8CnFae0].f251",
+      "duration_seconds": 226.272653,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTcyX3I1OHY0?inline=1"
+    },
+    {
+      "number": 7,
+      "filename": "Yangtse Kiang Song [Bze2hLkYb4s].f251.mp3",
+      "title": "Yangtse Kiang Song [Bze2hLkYb4s].f251",
+      "duration_seconds": 77.583673,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTYyNDU3MTczX3I3clV0?inline=1"
+    }
+  ],
+  "artwork": []
+}
