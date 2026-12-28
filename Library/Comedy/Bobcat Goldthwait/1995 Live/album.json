@@ -1,0 +1,17 @@
+{
+  "category": "Comedy",
+  "artist": "Bobcat Goldthwait",
+  "title": "1995 Live",
+  "audio_source": "OpenDrive",
+  "total_duration_seconds": 1488.588,
+  "tracks": [
+    {
+      "number": 1,
+      "filename": "01 01 Track 1 (5).mp3",
+      "title": "01 Track 1",
+      "duration_seconds": 1488.587755,
+      "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwOTI3ODU2X2xYc0ZH?inline=1"
+    }
+  ],
+  "artwork": []
+}

@@ -953,12 +953,6 @@
     "json": "Peter Sellers/w Joan Colains & Anthony Newley Fool Brittanica/album.json",
     "artwork": "Peter Sellers/w Joan Colains & Anthony Newley Fool Brittanica/Artwork/disc.jpg"
   },
-  "Bobcat Golthwait/I Don't Mean To Offend You But You Look Like": {
-    "artist": "Bobcat Golthwait",
-    "title": "I Don't Mean To Offend You But You Look Like",
-    "json": "Bobcat Golthwait/I Don't Mean To Offend You But You Look Like/album.json",
-    "artwork": "Bobcat Golthwait/I Don't Mean To Offend You But You Look Like/Artwork/disc.jpg"
-  },
   "Judy Tenuta/The Power Of Judyism": {
     "artist": "Judy Tenuta",
     "title": "The Power Of Judyism",
@@ -3249,6 +3243,18 @@
     "artist": "Worm Quartet",
     "title": "Worm Quartet Singles",
     "json": "Worm Quartet/Worm Quartet Singles/album.json",
+    "artwork": null
+  },
+  "Bobcat Goldthwait/I Don't Mean To Offend You But You Look Like": {
+    "artist": "Bobcat Goldthwait",
+    "title": "I Don't Mean To Offend You But You Look Like",
+    "json": "Bobcat Goldthwait/I Don't Mean To Offend You But You Look Like/album.json",
+    "artwork": "Bobcat Goldthwait/I Don't Mean To Offend You But You Look Like/Artwork/disc.jpg"
+  },
+  "Bobcat Goldthwait/1995 Live": {
+    "artist": "Bobcat Goldthwait",
+    "title": "1995 Live",
+    "json": "Bobcat Goldthwait/1995 Live/album.json",
     "artwork": null
   }
 }
