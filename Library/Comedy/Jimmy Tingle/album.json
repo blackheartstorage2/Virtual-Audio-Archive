@@ -167,5 +167,13 @@
       "streaming_url": "https://dev.opendrive.com/api/download/file.json/NjhfMTcwNjQ3NDg1X0Y3SlJU?inline=1"
     }
   ],
-  "artwork": []
+  "cover": "Uncommon Sense/Artwork/cover.webp",
+  "pages": [
+    "Uncommon Sense/Artwork/01.webp",
+    "Uncommon Sense/Artwork/02.jpg",
+    "Uncommon Sense/Artwork/03.webp"
+  ],
+  "artwork": [
+    "Uncommon Sense/Artwork/disc.jpg"
+  ]
 }
